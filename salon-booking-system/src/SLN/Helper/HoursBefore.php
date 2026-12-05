@@ -28,15 +28,15 @@ class SLN_Helper_HoursBefore
         if ($this->to) {
             $this->toString = $txt[$this->to];
         }
+        // Add the minimum notice first, then round up to the next slot.
+        // Rounding first added up to one extra interval on top of the
+        // minimum (at 14:03 with 20-min slots and a 5-min minimum the
+        // first slot was 14:40 instead of 14:20).
         $now = new SLN_DateTime(SLN_TimeFunc::date('Y-m-d H:i:00'));
-        $tmp = $now->format('i');
-        $i             = SLN_Plugin::getInstance()->getSettings()->getInterval();
-        $diff = $tmp % $i;
-        if($diff > 0)
-            $now->modify('+'.( $i - $diff).' minutes');
         if ($this->from) {
             $now->modify($this->from);
         }
+        $now = SLN_Func::alignDateTimeToInterval($now, SLN_Plugin::getInstance()->getSettings()->getInterval());
         $this->fromDate = $now;
         $this->toDate = $now2 = clone $now;
         if ($this->to) {

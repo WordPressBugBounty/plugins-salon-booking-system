@@ -120,23 +120,35 @@ class Plugin {
             || in_array('sln_shop_manager', $user_roles, true);
         $can_access_booking_resize_pref = apply_filters('sln_pwa_can_access_booking_resize_pref', $can_access_booking_resize_pref, $user);
 
+        // Add-ons and plans are bought by whoever runs the salon, not by its staff.
+        $can_view_promos = in_array('administrator', $user_roles, true)
+            || in_array('shop_manager', $user_roles, true)
+            || in_array('sln_shop_manager', $user_roles, true);
+        $can_view_promos = (bool) apply_filters('sln_pwa_can_view_promos', $can_view_promos, $user);
+
         $data = array(
             'is_pro'                           => defined('SLN_VERSION_PAY') && SLN_VERSION_PAY,
             'pro_pricing_url'                  => apply_filters('sln_pwa_pro_pricing_url', defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/'),
             'api'                              => home_url('wp-json/salon/api/mobile/v1/'),
-            'token'                            => (new TokenHelper())->getUserAccessToken($user->ID),
+            'token'                            => (new TokenHelper())->getSessionAccessToken($user->ID, wp_get_session_token()),
             'onesignal_app_id'                 => \SLN_Plugin::getInstance()->getSettings()->get('onesignal_app_id'),
             'locale'                           => explode('_', \SLN_Plugin::getInstance()->getSettings()->getDateLocale())[0],
             'is_shops'                         => apply_filters('sln_is_shops_enabled', false),
             'labels'                           => $labels,
             'can_use_assistant_filter'         => (bool) $can_use_assistant_filter,
             'can_access_booking_resize_pref'   => (bool) $can_access_booking_resize_pref,
-            /** Sample promo cards when store featured add-ons are unavailable. Disable: add_filter('sln_pwa_dummy_promo_cards', '__return_false'). */
-            'dummy_promo_cards'                => (bool) apply_filters('sln_pwa_dummy_promo_cards', true),
-            /** EDD downloads: add-on category + "featured" term; see FeaturedAddonPromos. */
-            'featured_addon_promos'            => FeaturedAddonPromos::get_slides(),
-            /** First promo card: free → PRO or Basic → Business; see PwaLicensePromo. */
-            'license_upgrade_promo'            => PwaLicensePromo::get_for_pwa(),
+            /** Whether to show the "Grow your salon" section at all. */
+            'can_view_promos'                  => $can_view_promos,
+            /** Sample promo cards when the store catalog is unavailable. For layout tests only: add_filter('sln_pwa_dummy_promo_cards', '__return_true'). */
+            'dummy_promo_cards'                => (bool) apply_filters('sln_pwa_dummy_promo_cards', false),
+            /** Featured EDD add-ons that are not installed yet, or null when the catalog is unavailable; see FeaturedAddonPromos. */
+            'featured_addon_promos'            => $can_view_promos ? FeaturedAddonPromos::get_slides() : array(),
+            /** Last promo card: free → PRO or Basic → Business; see PwaLicensePromo. */
+            'license_upgrade_promo'            => $can_view_promos ? PwaLicensePromo::get_for_pwa() : null,
+            /** "See all add-ons" link: the Extensions page, for users who can open it. */
+            'extensions_url'                   => $can_view_promos && current_user_can(apply_filters('salonviews/settings/capability', 'manage_salon'))
+                ? admin_url('admin.php?page=' . \SLN_Admin_Extensions::PAGE)
+                : '',
             /** Smart Waitlist add-on presence: gates the "Waiting list" tab. Set by the add-on. */
             'waitlist_enabled'                 => (bool) apply_filters('sln_pwa_waitlist_enabled', false),
             /** SOAP Notes add-on presence: gates booking/customer SOAP screens. Set by the add-on. */

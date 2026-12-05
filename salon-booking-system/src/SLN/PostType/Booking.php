@@ -1211,7 +1211,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
 		<select name="post_status" id="filter-by-post_status">
 		    <option value=""><?php esc_html_e('All Statuses', 'salon-booking-system') ?></option>
 		    <?php foreach($statuses as $k => $v): ?>
-			<option value="<?php echo $k; ?>" <?php echo ($current === $k ? 'selected' : ''); ?>><?php echo $v; ?></option>
+			<option value="<?php echo esc_attr($k); ?>" <?php selected($current, $k); ?>><?php echo esc_html($v); ?></option>
 		    <?php endforeach ?>
 		</select>
 	    <?php endif ?>
@@ -1220,7 +1220,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             <select name="username" id="filter-by-username">
                 <option value=""><?php esc_html_e('All users name', 'salon-booking-system') ?></option>
                 <?php foreach($users as $k => $v): ?>
-                    <option value="<?php echo $k; ?>" <?php echo ($current === $k ? 'selected' : ''); ?>><?php echo $v; ?></option>
+                    <option value="<?php echo esc_attr($k); ?>" <?php selected($current, $k); ?>><?php echo esc_html($v); ?></option>
                 <?php endforeach ?>
             </select>
 
@@ -1228,7 +1228,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             <select name="service" id="filter-by-service">
                 <option value=""><?php esc_html_e('All services', 'salon-booking-system') ?></option>
                 <?php foreach($services as $v): ?>
-                    <option value="<?php echo $v->getId(); ?>" <?php echo ($current === $v->getId() ? 'selected' : ''); ?>><?php echo $v->getTitle(); ?></option>
+                    <option value="<?php echo esc_attr($v->getId()); ?>" <?php selected($current, $v->getId()); ?>><?php echo esc_html($v->getTitle()); ?></option>
                 <?php endforeach ?>
             </select>
 
@@ -1236,7 +1236,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             <select name="attendant" id="filter-by-attendant">
                 <option value=""><?php esc_html_e('All attendants', 'salon-booking-system') ?></option>
                 <?php foreach($attendants as $v): ?>
-                    <option value="<?php echo $v->getId(); ?>" <?php echo ($current === $v->getId() ? 'selected' : ''); ?>><?php echo $v->getTitle(); ?></option>
+                    <option value="<?php echo esc_attr($v->getId()); ?>" <?php selected($current, $v->getId()); ?>><?php echo esc_html($v->getTitle()); ?></option>
                 <?php endforeach ?>
             </select>
             <?php

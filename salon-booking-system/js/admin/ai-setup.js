@@ -7,6 +7,10 @@
 	var canUndo = false;
 	var sessionStarted = false;
 	var currentUsage = cfg.usage || null;
+	var packsOpen = false;
+	var pricedPacks = []; // last packs received with a price
+	var usageLoading = true;
+	var CREDITS_BEFORE_KEY = 'slnAiCreditsBefore';
 	var $root = $();
 	var speechRecognition = null;
 	var voiceWantListening = false;
@@ -72,6 +76,7 @@
 			return;
 		}
 		currentUsage = usage;
+		rememberPacks(usage);
 		// Calendar widget: track quota silently — no credits meter/paywall chrome.
 		if (isWidget()) {
 			if (!usage.can_chat) {
@@ -120,20 +125,20 @@
 
 		var $buy = $el('#sln-ai-setup-buy');
 		if ($buy.length) {
-			$buy.text(i18n('buyCredits', 'Buy credits'));
-			// Purchase only when the included/purchased balance is exhausted.
-			if (!usage.can_chat) {
-				$buy.removeAttr('hidden');
-			} else {
-				$buy.attr('hidden', true);
-			}
+			// Always available, so salons can buy before they run out. With no
+			// queries left the packs stay open, so there is nothing to toggle.
+			$buy.prop('hidden', usage.purchase_available === false || !usage.can_chat);
 		}
 
 		if (!usage.can_chat) {
 			showPaywall(usage);
 			setBusy(false);
 		} else {
-			hidePaywall();
+			if (packsOpen) {
+				showPaywall(usage);
+			} else {
+				hidePaywall();
+			}
 			$el('#sln-ai-setup-send').prop('disabled', false);
 			$el('#sln-ai-setup-mic').prop('disabled', false);
 			$el('#sln-ai-setup-input').prop('disabled', false);
@@ -146,6 +151,46 @@
 			$wall.attr('hidden', true);
 		}
 		$root.removeClass('is-paywalled');
+		updateBuyButton(false);
+	}
+
+	function updateBuyButton(open) {
+		$el('#sln-ai-setup-buy')
+			.attr('aria-expanded', open ? 'true' : 'false')
+			.text(open ? i18n('closePacks', 'Hide packs') : i18n('buyCredits', 'Buy credits'));
+	}
+
+	function buyStatus(text, isError) {
+		$el('#sln-ai-setup-buy-status').text(text || '').toggleClass('is-error', !!isError);
+	}
+
+	/**
+	 * Older clouds send no packs with chat replies, so the last prices are kept.
+	 * They are dropped when the cloud refuses the site, as buying can't work.
+	 */
+	function rememberPacks(usage) {
+		var packs = $.grep((usage && usage.packs) || [], function (pack) {
+			return !!(pack && pack.id && pack.price_label);
+		});
+		if (usage && usage.cloud_error === 'refused') {
+			pricedPacks = [];
+		} else if (packs.length) {
+			pricedPacks = packs;
+		}
+	}
+
+	function usageLoaded() {
+		usageLoading = false;
+		if (!isWidget() && !$el('#sln-ai-setup-paywall').prop('hidden')) {
+			showPaywall(currentUsage);
+		}
+	}
+
+	function loadUsage() {
+		usageLoading = true;
+		return rest('/usage', 'GET')
+			.done(updateUsage)
+			.always(usageLoaded);
 	}
 
 	function showPaywall(usage) {
@@ -171,8 +216,10 @@
 		if (!$wall.length) {
 			return;
 		}
-		$root.addClass('is-paywalled');
+		var exhausted = !!usage && usage.can_chat === false;
+		$root.toggleClass('is-paywalled', exhausted);
 		$wall.removeAttr('hidden');
+		updateBuyButton(true);
 
 		var $upgrade = $el('#sln-ai-setup-upgrade');
 		if ($upgrade.length) {
@@ -190,26 +237,51 @@
 			}
 		}
 
-		$wall.find('.sln-ai-setup__paywall-title').text(i18n('packsTitle', 'Choose a credit pack'));
+		var refused = !!usage && usage.cloud_error === 'refused';
+		var ready = pricedPacks.length > 0;
+		$wall.find('.sln-ai-setup__paywall-title').text(
+			ready || usageLoading
+				? i18n('packsTitle', 'Choose a credit pack')
+				: i18n('packsMissing', 'Credit packs aren’t available right now')
+		);
 		$wall.find('.sln-ai-setup__paywall-text').text(
-			i18n('usageExhausted', 'No queries left. Buy credits to continue.')
+			exhausted
+				? i18n('usageExhausted', 'No queries left. Buy credits to continue.')
+				: i18n('creditsInfo', 'Purchased credits are used after your monthly queries.')
+		).prop('hidden', !ready);
+
+		var message = '';
+		if (!ready) {
+			if (usageLoading) {
+				message = i18n('packsLoading', 'Loading prices…');
+			} else {
+				message = refused
+					? i18n('packsRefused', 'Our service couldn’t verify this site. Contact support to buy credits here.')
+					: i18n('packsUnavailable', 'We couldn’t load the prices. Check your connection and try again.');
+			}
+		}
+		$el('#sln-ai-setup-packs-message').text(message);
+		// Kept while loading, so keyboard users don't lose their place
+		$el('#sln-ai-setup-retry')
+			.text(i18n('tryAgain', 'Try again'))
+			.prop('hidden', ready)
+			.attr('aria-disabled', usageLoading ? 'true' : 'false');
+
+		var $hint = $wall.find('.sln-ai-setup__paywall-hint').prop('hidden', !ready);
+		$hint.text(
+			i18n('packsHint', 'Credits never expire. Secure checkout — no setup required.') + ' ' +
+			i18n('packsTax', 'You see the final price, including any tax, before you pay.')
 		);
 
-		var $hint = $wall.find('.sln-ai-setup__paywall-hint');
-		$hint.text(i18n('packsHint', 'Credits never expire. Secure checkout — no setup required.'));
-
-		var packs = (usage && usage.packs) || cfg.packs || [];
+		// Never offer a pack without its price
 		var $packs = $el('#sln-ai-setup-packs');
 		$packs.empty();
-		$.each(packs, function (_, pack) {
-			if (!pack || !pack.id) {
-				return;
-			}
+		$.each(pricedPacks, function (_, pack) {
 			var $card = $('<button type="button"/>')
 				.addClass('sln-ai-setup__pack')
 				.attr('data-pack-id', pack.id)
 				.append($('<span/>').addClass('sln-ai-setup__pack-label').text(pack.label || pack.id))
-				.append($('<span/>').addClass('sln-ai-setup__pack-price').text(pack.price_label || ''))
+				.append($('<span/>').addClass('sln-ai-setup__pack-price').text(pack.price_label))
 				.append(
 					$('<span/>')
 						.addClass('sln-ai-setup__pack-cta')
@@ -226,32 +298,97 @@
 		if (!packId) {
 			return;
 		}
+		var $packs = $el('.sln-ai-setup__pack').prop('disabled', true);
 		setBusy(true);
-		appendMessage('system', i18n('checkoutStarting', 'Opening checkout…'));
+		buyStatus(i18n('checkoutStarting', 'Opening checkout…'));
 		rest('/buy-credits', 'POST', {
 			pack_id: packId,
 			return_url: cfg.returnUrl || cfg.pageUrl || window.location.href
 		})
 			.done(function (data) {
-				$el('#sln-ai-setup-messages .sln-ai-setup__msg--system').last().remove();
 				if (data && data.checkout_url) {
+					rememberCredits();
 					window.location.href = data.checkout_url;
 					return;
 				}
-				appendMessage('error', i18n('purchaseUnavailable', 'Credit purchase unavailable.'));
+				$packs.prop('disabled', false);
+				buyStatus(i18n('purchaseUnavailable', 'Credit purchase unavailable.'), true);
 			})
 			.fail(function (xhr) {
-				$el('#sln-ai-setup-messages .sln-ai-setup__msg--system').last().remove();
 				var msg = i18n('purchaseUnavailable', 'Credit purchase unavailable.');
 				if (xhr.responseJSON && xhr.responseJSON.message) {
 					msg = xhr.responseJSON.message;
 				}
-				appendMessage('error', msg);
-				showPaywall(currentUsage || {});
+				$packs.prop('disabled', false);
+				buyStatus(msg, true);
 			})
 			.always(function () {
 				setBusy(false);
 			});
+	}
+
+	function rememberCredits() {
+		try {
+			if (currentUsage && currentUsage.source === 'proxy') {
+				window.sessionStorage.setItem(CREDITS_BEFORE_KEY, String(currentUsage.credits));
+			} else {
+				window.sessionStorage.removeItem(CREDITS_BEFORE_KEY);
+			}
+		} catch (e) {
+			// Storage unavailable: the page won't say when the credits arrive.
+		}
+	}
+
+	/**
+	 * Back from checkout. This alone doesn't mean the payment worked: only the
+	 * cloud's balance shows that, and it can take a moment to change.
+	 */
+	function checkNewCredits() {
+		if (isWidget() || window.location.search.indexOf('ai_credits=1') === -1) {
+			return;
+		}
+		var before = null;
+		try {
+			before = window.sessionStorage.getItem(CREDITS_BEFORE_KEY);
+			window.sessionStorage.removeItem(CREDITS_BEFORE_KEY);
+		} catch (e) {
+			before = null;
+		}
+		// Keep reloads from checking again. Dodo adds its own details to the address too.
+		if (window.history.replaceState && cfg.pageUrl) {
+			window.history.replaceState(null, '', cfg.pageUrl);
+		}
+		if (before === null || isNaN(parseInt(before, 10))) {
+			buyStatus(i18n('creditsPending', 'Your new credits haven’t arrived yet.'));
+			return;
+		}
+
+		var triesLeft = 12;
+		buyStatus(i18n('creditsChecking', 'Checking for your new credits…'));
+		(function check() {
+			rest('/usage', 'GET')
+				.done(function (usage) {
+					if (usage && usage.source === 'proxy') {
+						updateUsage(usage);
+						if (usage.credits > parseInt(before, 10)) {
+							triesLeft = -1;
+							buyStatus(i18n('creditsAdded', 'Your new credits have been added.'));
+						}
+					}
+				})
+				.always(function () {
+					if (triesLeft < 0) {
+						return;
+					}
+					triesLeft--;
+					if (triesLeft > 0) {
+						window.setTimeout(check, 5000);
+					} else {
+						triesLeft = -1;
+						buyStatus(i18n('creditsPending', 'Your new credits haven’t arrived yet.'));
+					}
+				});
+		})();
 	}
 
 	function handleQuotaError(xhr) {
@@ -981,7 +1118,8 @@
 					cfg.welcome ||
 						'Ask me to set your salon opening hours or holidays. I will show a preview before anything is saved.'
 				);
-			});
+			})
+			.always(usageLoaded);
 	}
 
 	function setPanelOpen(open) {
@@ -1010,6 +1148,24 @@
 		}
 	}
 
+	function bindCredits() {
+		$el('#sln-ai-setup-buy').on('click', function () {
+			packsOpen = !packsOpen;
+			if (packsOpen) {
+				showPaywall(currentUsage);
+			} else {
+				hidePaywall();
+			}
+		});
+		$el('#sln-ai-setup-retry').on('click', function () {
+			if (usageLoading) {
+				return;
+			}
+			loadUsage();
+			showPaywall(currentUsage);
+		});
+	}
+
 	function bindChatHandlers() {
 		$el('#sln-ai-setup-send').text((cfg.i18n && cfg.i18n.send) || 'Send');
 		$el('#sln-ai-setup-undo').text((cfg.i18n && cfg.i18n.undo) || 'Undo');
@@ -1019,10 +1175,6 @@
 		);
 		initSuggestions();
 		initVoiceInput();
-
-		$el('#sln-ai-setup-buy').on('click', function () {
-			showPaywall(currentUsage || { purchase_available: true, packs: cfg.packs || [] });
-		});
 
 		$el('#sln-ai-setup-form').on('submit', function (e) {
 			e.preventDefault();
@@ -1174,6 +1326,15 @@
 			return;
 		}
 
+		bindCredits();
+		// WordPress sends true as '1' and false as ''
+		if (!cfg.chatEnabled) {
+			// Credits card only: there is no chat to start
+			updateUsage(currentUsage);
+			loadUsage();
+			checkNewCredits();
+			return;
+		}
 		bindChatHandlers();
 
 		if (isWidget()) {
@@ -1186,6 +1347,7 @@
 			}
 		} else {
 			startSession();
+			checkNewCredits();
 		}
 	}
 

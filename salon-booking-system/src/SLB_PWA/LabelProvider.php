@@ -31,7 +31,11 @@ class LabelProvider
             'upcomingReservationsTitle' => __('Upcoming', 'salon-booking-system'),
             'upcomingReservationsNoResultLabel' => __('No upcoming bookings ...', 'salon-booking-system'),
             'upcomingBookingsScrollAriaLabel' => __('Upcoming bookings', 'salon-booking-system'),
-            'upcomingPromosSectionTitle' => __('Features & add-ons', 'salon-booking-system'),
+            'upcomingPromosSectionTitle' => __('Grow your salon', 'salon-booking-system'),
+            'upcomingPromosSeeAllLabel' => __('See all add-ons', 'salon-booking-system'),
+            'upcomingPromosHideLabel' => __('Hide for 30 days', 'salon-booking-system'),
+            'upcomingPromosPreviousLabel' => __('Previous', 'salon-booking-system'),
+            'upcomingPromosNextLabel' => __('Next', 'salon-booking-system'),
             'upcomingPromoCtaLabel' => __('Learn more', 'salon-booking-system'),
             'upcomingPromo1Title' => __('Dynamic pricing', 'salon-booking-system'),
             'upcomingPromo1Body' => __('Offer demand-based pricing with the Dynamic Pricing add-on for Salon Booking System.', 'salon-booking-system'),
@@ -56,6 +60,8 @@ class LabelProvider
             'resizeBookingConfirmText' => __('This booking will change from %s to %s (%s – %s).', 'salon-booking-system'),
             'resizeBookingConfirmButtonLabel' => __('Change duration', 'salon-booking-system'),
             'resizeBookingCancelButtonLabel' => __('Cancel', 'salon-booking-system'),
+            'sessionExpiredText' => __('This device is no longer connected, so the data shown may be out of date.', 'salon-booking-system'),
+            'sessionExpiredReloadLabel' => __('Reload', 'salon-booking-system'),
             'bookingConflictTitle' => __('Possible conflict', 'salon-booking-system'),
             'bookingConflictText' => __('Do you want to save the booking anyway?', 'salon-booking-system'),
             'bookingConflictConfirmButtonLabel' => __('Save anyway', 'salon-booking-system'),
@@ -87,6 +93,15 @@ class LabelProvider
             'validationMessage' => __('Please fill the required fields', 'salon-booking-system'),
             'selectServicesPlaceholder' => __('Select services', 'salon-booking-system'),
             'selectAttendantsPlaceholder' => __('Select an assistant', 'salon-booking-system'),
+            /* translators: %s: number of assistants the service needs */
+            'selectMultipleAttendantsPlaceholder' => __('Select %s assistants', 'salon-booking-system'),
+            /* translators: 1: assistants selected so far, 2: assistants needed */
+            'attendantsSelectedCounter' => __('%1$s of %2$s selected', 'salon-booking-system'),
+            /* translators: %s: number of assistants the service needs */
+            'multipleAttendantsHelp' => __('This service needs %s assistants at the same time.', 'salon-booking-system'),
+            /* translators: %s: how many more assistants must be selected */
+            'selectMoreAttendantsMessage' => __('Assistants still to select for this service: %s', 'salon-booking-system'),
+            'chooseAttendantsForMeLabel' => __('Choose for me', 'salon-booking-system'),
             'selectResourcesPlaceholder' => __('Select a resource', 'salon-booking-system'),
             'selectServicesSearchPlaceholder' => __('Type service name', 'salon-booking-system'),
             'selectAssistantsSearchPlaceholder' => __('Type assistant name', 'salon-booking-system'),

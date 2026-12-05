@@ -145,8 +145,8 @@ export default {
     },
 
     selectDay(date) {
+      // The calendar reloads the month's stats itself when the date changes
       this.$emit('update:modelValue', new Date(date));
-      this.emitMonthYear();
     },
 
     prevWeek() {

@@ -70,7 +70,7 @@ class SLN_AI_REST_Controller
 			array(
 				'methods'             => WP_REST_Server::READABLE,
 				'callback'            => array($this, 'usage'),
-				'permission_callback' => array($this, 'permissions'),
+				'permission_callback' => array($this, 'creditsPermissions'),
 			)
 		);
 
@@ -80,7 +80,7 @@ class SLN_AI_REST_Controller
 			array(
 				'methods'             => WP_REST_Server::CREATABLE,
 				'callback'            => array($this, 'buyCredits'),
-				'permission_callback' => array($this, 'permissions'),
+				'permission_callback' => array($this, 'creditsPermissions'),
 			)
 		);
 
@@ -214,6 +214,19 @@ class SLN_AI_REST_Controller
 		$cap = apply_filters('salonviews/settings/capability', 'manage_salon');
 
 		return current_user_can($cap) && SLN_AI_Access::isEnabledForCurrentUser();
+	}
+
+	/**
+	 * Credits also pay for features that work when the assistant is off, such as
+	 * Communicator's customer search, so managers can still see and buy them.
+	 *
+	 * @return bool
+	 */
+	public function creditsPermissions()
+	{
+		$cap = apply_filters('salonviews/settings/capability', 'manage_salon');
+
+		return current_user_can($cap) && SLN_AI_Access::canAccessPage();
 	}
 
 	/**
@@ -806,7 +819,7 @@ class SLN_AI_REST_Controller
 			$data['usage'] = $usageSvc->normalize($data['usage']);
 		}
 		if (empty($data['packs']) || ! is_array($data['packs'])) {
-			$data['packs'] = array_values(SLN_AI_Usage::packs());
+			$data['packs'] = $data['usage']['packs'];
 		}
 		$data['status'] = 402;
 		$error->add_data($data);

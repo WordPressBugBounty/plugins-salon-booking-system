@@ -35,6 +35,36 @@ $accessOptions = SLN_AI_Access::options();
 		<?php endif; ?>
 
 		<div class="sln-ai-setup__layout">
+			<div class="sln-ai-setup__main">
+			<?php // Separate from the chat: other features also use credits when the assistant is off ?>
+			<section class="sln-ai-setup__credits" aria-labelledby="sln-ai-setup-credits-title">
+				<div class="sln-ai-setup__credits-top">
+					<h2 id="sln-ai-setup-credits-title" class="sln-ai-setup__credits-title"><?php esc_html_e( 'AI credits', 'salon-booking-system' ); ?></h2>
+					<button type="button" class="button sln-ai-setup__buy-btn" id="sln-ai-setup-buy" aria-expanded="false" aria-controls="sln-ai-setup-paywall" hidden></button>
+				</div>
+				<div id="sln-ai-setup-usage" class="sln-ai-setup__usage" hidden>
+					<div class="sln-ai-setup__usage-row">
+						<span class="sln-ai-setup__usage-label"></span>
+						<strong class="sln-ai-setup__usage-count"></strong>
+					</div>
+					<div class="sln-ai-setup__usage-bar" aria-hidden="true"><span class="sln-ai-setup__usage-bar-fill"></span></div>
+					<p class="sln-ai-setup__usage-meta"></p>
+				</div>
+				<p id="sln-ai-setup-buy-status" class="sln-ai-setup__buy-status" role="status"></p>
+				<div id="sln-ai-setup-paywall" class="sln-ai-setup__paywall" hidden>
+					<div id="sln-ai-setup-upgrade" class="sln-ai-setup__upgrade" hidden>
+						<h3 class="sln-ai-setup__upgrade-title"></h3>
+						<p class="sln-ai-setup__upgrade-text"></p>
+						<a class="button button-primary sln-ai-setup__upgrade-cta" href="#" target="_blank" rel="noopener noreferrer"></a>
+					</div>
+					<h3 class="sln-ai-setup__paywall-title"></h3>
+					<p class="sln-ai-setup__paywall-text"></p>
+					<p id="sln-ai-setup-packs-message" class="sln-ai-setup__packs-message" role="status"></p>
+					<button type="button" class="button sln-ai-setup__retry" id="sln-ai-setup-retry" hidden></button>
+					<div class="sln-ai-setup__packs" id="sln-ai-setup-packs"></div>
+					<p class="description sln-ai-setup__paywall-hint"></p>
+				</div>
+			</section>
 			<?php if ( ! $aiEnabled ) : ?>
 			<div class="sln-ai-setup__chat-panel sln-ai-setup__disabled">
 				<h2><?php esc_html_e( 'The AI assistant is disabled', 'salon-booking-system' ); ?></h2>
@@ -51,28 +81,7 @@ $accessOptions = SLN_AI_Access::options();
 						</div>
 						<span class="sln-ai-setup__chat-label"><?php esc_html_e( 'AI Setup', 'salon-booking-system' ); ?></span>
 					</div>
-					<div id="sln-ai-setup-usage" class="sln-ai-setup__usage" hidden>
-						<div class="sln-ai-setup__usage-row">
-							<span class="sln-ai-setup__usage-label"></span>
-							<strong class="sln-ai-setup__usage-count"></strong>
-						</div>
-						<div class="sln-ai-setup__usage-bar" aria-hidden="true"><span class="sln-ai-setup__usage-bar-fill"></span></div>
-						<p class="sln-ai-setup__usage-meta"></p>
-						<button type="button" class="button sln-ai-setup__buy-btn" id="sln-ai-setup-buy" hidden></button>
-					</div>
 					<p id="sln-ai-setup-welcome" class="sln-ai-setup__chat-welcome"></p>
-				</div>
-
-				<div id="sln-ai-setup-paywall" class="sln-ai-setup__paywall" hidden>
-					<div id="sln-ai-setup-upgrade" class="sln-ai-setup__upgrade" hidden>
-						<h3 class="sln-ai-setup__upgrade-title"></h3>
-						<p class="sln-ai-setup__upgrade-text"></p>
-						<a class="button button-primary sln-ai-setup__upgrade-cta" href="#" target="_blank" rel="noopener noreferrer"></a>
-					</div>
-					<h3 class="sln-ai-setup__paywall-title"></h3>
-					<p class="sln-ai-setup__paywall-text"></p>
-					<div class="sln-ai-setup__packs" id="sln-ai-setup-packs"></div>
-					<p class="description sln-ai-setup__paywall-hint"></p>
 				</div>
 
 				<div id="sln-ai-setup-messages" class="sln-ai-setup__messages" aria-live="polite"></div>
@@ -107,6 +116,7 @@ $accessOptions = SLN_AI_Access::options();
 				</form>
 			</div>
 			<?php endif; ?>
+			</div>
 
 			<aside class="sln-ai-setup__sidebar">
 				<?php if ( $canManage ) : ?>

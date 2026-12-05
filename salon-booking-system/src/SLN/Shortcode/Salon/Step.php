@@ -27,12 +27,42 @@ abstract class SLN_Shortcode_Salon_Step
             add_filter('sln.attendants.renderSortIcon', array($this, 'defaultRenderSortIcon'), 5, 3);
         }
         $bb = $this->getPlugin()->getBookingBuilder();
-        $custom_url = apply_filters('sln.shortcode.render.custom_url', false, $this->getStep(), $this->getShortcode(), $bb);
+        // A step with errors must show them, not hand the customer to another page
+        // (e.g. the WooCommerce checkout leaving from an unavailable summary).
+        $custom_url = $this->hasErrors() ? false : apply_filters('sln.shortcode.render.custom_url', false, $this->getStep(), $this->getShortcode(), $bb);
         if ($custom_url) {
             $this->redirect($custom_url);
         } else {
             return $this->getPlugin()->loadView('shortcode/salon_' . $this->getStep(), $this->getViewData());
         }
+    }
+
+    /**
+     * Check a time for the current customer's own booking.
+     *
+     * A checkout add-on (WooCommerce) holds the time while the customer pays. If they
+     * come back, that hold is their own: the add-on can repeat the check without it.
+     *
+     * @param callable $check function (bool $isRepeat): array of errors. A repeated
+     *                        check must not save anything, such as the day's times.
+     * @param DateTime $date
+     * @return array
+     */
+    protected function checkCustomerAvailability($check, $date)
+    {
+        $errors = (array) $check(false);
+        if (!$errors) {
+            return $errors;
+        }
+
+        /**
+         * @param array    $errors Why the time isn't available.
+         * @param callable $repeat Runs the check again and returns its errors.
+         * @param DateTime $date
+         */
+        return (array) apply_filters('sln.booking.customer_availability_errors', $errors, function () use ($check) {
+            return (array) $check(true);
+        }, $date);
     }
 
     protected function getViewData()

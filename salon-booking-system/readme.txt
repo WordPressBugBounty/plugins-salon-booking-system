@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4.8
-Stable tag: 10.31.18
+Stable tag: 10.31.19
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -370,13 +370,34 @@ PHP 7.4 and above.
 == Changelog ==
 
 
+05.12.2026 - 10.31.19
+
+* Fixed: picking a new day while the booking calendar was still loading could select a closed day, or a day the chosen assistant is unavailable, and let the customer book and pay for it. Availability is now checked again before payment
+* Fixed: customers could get "Your session has expired. Please refresh the page and try again." on the first booking step, or share a booking in progress with other visitors, when a cache plugin stored a page with the booking form in a theme section, widget or page builder. These pages are now kept out of the cache. After updating, clear all caches once
+* Security fix: visitors who were not logged in could turn the plugin's debug setting on or off through the booking form's date check. Only administrators can change it now
+* Fixed: when no dates were available, the booking form showed a date and time that couldn't be booked (e.g. today at 00:40) with no explanation, and "Next step" didn't look disabled. It now shows a message and "Next step" stays disabled until there are dates
+* Fixed: the tabs in the booking form (e.g. "Returning customer? Log in"), the booking summary and Booking My Account could stop switching after each had been opened once, when the theme also loads Bootstrap 4 (e.g. OnePress)
+* Fixed: opening the Mobile Web App on a second device or browser tab with the same account disconnected the first one, which kept showing old bookings, couldn't switch shops and didn't show new bookings until it was reopened (since 10.31.9). Each login now stays connected
+* Fixed: in the Mobile Web App calendar, after selecting another day the bookings of the previous day could stay on screen when the connection was slow or a request failed
+* Fixed: in the Mobile Web App, each booking opened kept refreshing in the background after it was closed, and the upcoming bookings of the previous shop could appear after switching shops
+* Improved: the Mobile Web App shows a message with a "Reload" button when its access is no longer valid, instead of leaving old data on screen
+* Improved: an open Mobile Web App loses access when its WordPress login ends, for example by logging out or with "Log out everywhere else". Logging out staff from the settings, logging out another user from the app, or changing or resetting a password also ends their access to the app and the API on all devices
+* Improved: only the 20 most recent API logins of each user stay active
+* Improved: the add-ons section of the Mobile Web App shows image cards in a carousel and hides add-ons that are already installed
+* Fixed: editing a booking in the Mobile Web App could remove assistants when its service now needs fewer of them or is no longer in the list
+* New: AI credits can be bought from AI Setup at any time, also when the AI assistant is off, instead of only when there are no queries left. The page checks for the new credits after the payment
+* Improved: AI Setup shows the credit pack prices from our store and no longer offers packs without a price. If the prices can't be loaded, it explains why and what to do
+* Fixed: the "Range starts" minimum booking notice hid one more time slot than it should. For example, with 20-minute slots and a 5-minute minimum, at 14:03 the first time offered was 14:40 instead of 14:20
+* Security fix: fixed a stored cross-site scripting issue where a customer name entered in the booking form could run code when an administrator opened the Bookings list. Thanks to Patchstack for the report
+
+
 22.11.2026 - 10.31.18
 
-* Security fix: the booking page accepted any value as the booking client ID, which allowed a crafted link to inject scripts through the on-page debug panel (reflected XSS). Client IDs are now strictly validated and the debug panel is only available to salon managers when debug mode is enabled in the settings
-* Fixed: on hosts whose PHP doesn't allow session settings to be changed at runtime ("Session ini settings cannot be changed at runtime when session.upload_progress.enabled is On"), the plugin stopped with a fatal error on AJAX requests; it now falls back to the server's default session settings
-* New: the customer CSV import has an "Update customers who already exist" option in the column matching window. When a row's email matches an existing customer, their mobile phone and address are replaced with the values in the file and empty notes are filled in; names, passwords and bookings are not changed and no email is sent
-* Improved: redesigned the column matching window of the CSV imports. Columns are matched automatically from common header names, each field shows sample values from the file and whether it is matched, and the window now works on phones
-* Security fix: column names and values from an imported CSV file are now always shown as plain text in the import windows
+* Security fix: a crafted link to the booking page could inject scripts (reflected XSS)
+* Fixed: fatal error on AJAX requests on hosts that don't allow session settings to be changed at runtime
+* New: the customer CSV import can update existing customers, matched by email
+* New: the Mobile Web App can book services that need more than one assistant
+* Fixed: in the Mobile Web App calendar, bookings were shown at the wrong time or not at all when the opening hours start at midnight (00:00)
 
 
 16.11.2026 - 10.31.17

@@ -24,8 +24,29 @@ class FeaturedAddonPromos {
         'bundle',
     );
 
+    /** Categories of plans and bundles: never add-ons, even when also filed under "add-ons". */
+    private const PLAN_CATEGORY_SLUGS = array( 'subscription', 'bundles', 'bundle' );
+
     /**
-     * @return array<int, array{title: string, body: string, href: string, category?: string}>
+     * Plugin folders by product ID. The store omits the file list for products the license
+     * does not cover, so the file-name lookup alone cannot tell that these are installed.
+     */
+    private const PLUGIN_FOLDERS = array(
+        697772 => array( 'woocommerce-checkout' ),
+        802993 => array( 'soap-notes', 'salon-booking-soap-notes' ),
+        804307 => array( 'communicator' ),
+        805259 => array( 'salon-booking-system-packages' ),
+        817097 => array( 'sbs-walkin-totem' ),
+    );
+
+    private const MAX_DESCRIPTION_LENGTH = 160;
+
+    /** Longer unbroken strings are encoded page-builder content, not words. */
+    private const MAX_WORD_LENGTH = 40;
+
+    /**
+     * @return array<int, array<string, string>>|null Null when the store catalog is unavailable,
+     *                                              an empty array when there is nothing to promote.
      */
     public static function get_slides() {
         if ( ! apply_filters( 'sln_pwa_featured_addon_promos_enabled', true ) ) {
@@ -33,10 +54,18 @@ class FeaturedAddonPromos {
         }
 
         $products = self::get_edd_products();
-        if ( empty( $products ) || ! is_array( $products ) ) {
-            return array();
+        if ( empty( $products ) ) {
+            return null;
         }
 
+        return self::build_slides( $products );
+    }
+
+    /**
+     * @param array<int, object> $products EDD store products.
+     * @return array<int, array<string, string>> title, body and href, plus category, image and image_full when available.
+     */
+    public static function build_slides( array $products ) {
         $slides   = array();
         $limit    = (int) apply_filters( 'sln_pwa_featured_addon_promo_limit', 20 );
         $limit    = max( 1, min( 50, $limit ) );
@@ -63,11 +92,15 @@ class FeaturedAddonPromos {
             if ( ! self::categories_include_featured( $cats ) ) {
                 continue;
             }
-            if ( ! self::has_non_parent_category( $cats ) ) {
+            if ( ! self::is_addon( $cats ) ) {
                 continue;
             }
 
-            $title = isset( $info->title ) ? sanitize_text_field( wp_strip_all_tags( (string) $info->title ) ) : '';
+            if ( self::is_installed( $product ) ) {
+                continue;
+            }
+
+            $title = isset( $info->title ) ? self::clean_title( $info->title ) : '';
             if ( $title === '' ) {
                 continue;
             }
@@ -77,10 +110,10 @@ class FeaturedAddonPromos {
                 continue;
             }
 
-            $raw_content = isset( $info->content ) ? (string) $info->content : '';
-            $body        = self::clean_description( $raw_content );
-            if ( $body === '' ) {
-                $body = $title;
+            // The store's short description is written for cards; the page content is only a fallback.
+            $body = isset( $info->excerpt ) ? self::clean_description( $info->excerpt ) : '';
+            if ( $body === '' && isset( $info->content ) ) {
+                $body = self::clean_description( $info->content );
             }
 
             $slide = array(
@@ -92,7 +125,7 @@ class FeaturedAddonPromos {
             if ( $category_label !== '' ) {
                 $slide['category'] = $category_label;
             }
-            $slides[] = $slide;
+            $slides[] = array_merge( $slide, self::get_images( $info ) );
         }
 
         return apply_filters( 'sln_pwa_featured_addon_promos', $slides );
@@ -112,18 +145,82 @@ class FeaturedAddonPromos {
     }
 
     /**
-     * True if there is at least one category slug not in the generic parent list (real add-on type).
+     * True for a product with a specific (non-generic) category, or one filed under
+     * "add-ons" that is not a plan or bundle (e.g. SOAP Notes).
      *
      * @param array<int, object> $categories EDD category objects.
      */
-    private static function has_non_parent_category( array $categories ) {
+    private static function is_addon( array $categories ) {
+        $slugs = array();
         foreach ( $categories as $cat ) {
-            $slug = isset( $cat->slug ) ? strtolower( (string) $cat->slug ) : '';
-            if ( $slug !== '' && ! in_array( $slug, self::$parent_category_slugs, true ) ) {
+            if ( ! empty( $cat->slug ) ) {
+                $slugs[] = strtolower( (string) $cat->slug );
+            }
+        }
+
+        if ( array_diff( $slugs, self::$parent_category_slugs ) ) {
+            return true;
+        }
+
+        return in_array( 'add-ons', $slugs, true ) && ! array_intersect( $slugs, self::PLAN_CATEGORY_SLUGS );
+    }
+
+    /**
+     * Same lookup as the Extensions page (product ID, then file name), plus the known folders.
+     *
+     * @param object $product EDD product.
+     */
+    private static function is_installed( $product ) {
+        if ( ! function_exists( 'get_plugins' ) ) {
+            // The PWA is a front-end page: WordPress does not load this file there.
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+        if ( ! class_exists( '\SLN_Action_Ajax_InstallPlugin' ) ) {
+            return false;
+        }
+
+        $id     = (int) $product->info->id;
+        $result = \SLN_Action_Ajax_InstallPlugin::get_plugin_by_product_id( $id );
+        if ( $result['success'] ) {
+            return true;
+        }
+
+        $names = isset( self::PLUGIN_FOLDERS[ $id ] ) ? self::PLUGIN_FOLDERS[ $id ] : array();
+        foreach ( isset( $product->files ) ? (array) $product->files : array() as $file ) {
+            if ( ! empty( $file->name ) ) {
+                $names[] = (string) $file->name;
+            }
+        }
+
+        foreach ( $names as $name ) {
+            $result = \SLN_Action_Ajax_InstallPlugin::get_plugin( $name );
+            if ( $result['success'] ) {
                 return true;
             }
         }
+
         return false;
+    }
+
+    /**
+     * The store banners can weigh several MB, so cards load WordPress's 768px copy first.
+     * Not every image has one: the app then tries image_full, then shows an icon.
+     *
+     * @param object $info EDD product info.
+     * @return array<string, string>
+     */
+    private static function get_images( $info ) {
+        $full = isset( $info->thumbnail ) && is_string( $info->thumbnail )
+            ? esc_url_raw( $info->thumbnail, array( 'https' ) )
+            : '';
+        if ( $full === '' ) {
+            return array();
+        }
+
+        return array(
+            'image'      => preg_replace( '/\.(png|jpe?g|webp)$/i', '-768x432.$1', $full ),
+            'image_full' => $full,
+        );
     }
 
     /**
@@ -153,16 +250,32 @@ class FeaturedAddonPromos {
         return '';
     }
 
+    /**
+     * Every product name starts with the plugin name, which says nothing inside the app.
+     */
+    private static function clean_title( $title ) {
+        // Decode before stripping, so encoded markup is removed too.
+        $title = sanitize_text_field( html_entity_decode( (string) $title, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+        $short = preg_replace( '/^Salon Booking System(?:\s*[-–—:]\s*|\s+)/iu', '', $title );
+
+        return is_string( $short ) && $short !== '' ? $short : $title;
+    }
+
     private static function clean_description( $content ) {
-        $content = trim( wp_strip_all_tags( preg_replace( '/\[\/?[\w\-]+[^\]]*\]/', '', (string) $content ) ) );
-        $content = preg_replace( '/\s+/', ' ', $content );
-        if ( function_exists( 'mb_strlen' ) && function_exists( 'mb_substr' ) ) {
-            if ( mb_strlen( $content ) > 160 ) {
-                $content = mb_substr( $content, 0, 160 ) . '...';
-            }
-        } elseif ( strlen( $content ) > 160 ) {
-            $content = substr( $content, 0, 160 ) . '...';
+        $content = wp_check_invalid_utf8( (string) $content, true );
+        // Raw HTML/JS blocks hold encoded code: drop what is inside them, not only the tags.
+        $content = preg_replace( '/\[(vc_raw_html|vc_raw_js)\b[^\]]*\].*?\[\/\1\]/is', ' ', $content );
+        $content = preg_replace( '/\[\/?[\w\-]+[^\]]*\]/', ' ', (string) $content );
+        // Decode before stripping, so encoded markup is removed too.
+        $content = wp_strip_all_tags( html_entity_decode( (string) $content, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+        $content = preg_replace( '/\S{' . ( self::MAX_WORD_LENGTH + 1 ) . ',}/u', ' ', $content );
+        $content = trim( (string) preg_replace( '/\s+/u', ' ', (string) $content ) );
+
+        // WordPress provides mb_strlen() and mb_substr() when the PHP extension is missing.
+        if ( mb_strlen( $content ) > self::MAX_DESCRIPTION_LENGTH ) {
+            $content = rtrim( mb_substr( $content, 0, self::MAX_DESCRIPTION_LENGTH ) ) . '…';
         }
+
         return $content;
     }
 

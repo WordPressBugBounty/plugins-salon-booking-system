@@ -44,6 +44,31 @@ class SLN_Helper_PageCache
     }
 
     /**
+     * Exclude the current page because the booking form is being rendered on it.
+     *
+     * maybeExcludeCurrentPage() can only find the shortcode in the queried post's content.
+     * It misses forms placed in theme sections, widgets, templates or page-builder data, so
+     * the form also reports itself here. Page-cache plugins check these signals when the
+     * response ends, so they still apply at this point; the HTTP headers in exclude() are
+     * only sent when the output is buffered.
+     *
+     * @return void
+     */
+    public static function excludeRenderedForm()
+    {
+        if (is_admin() || wp_doing_ajax()) {
+            return;
+        }
+
+        /** This filter is documented in SLN_Helper_PageCache::isBookingPage() */
+        if (!apply_filters('sln_should_bypass_page_cache', true)) {
+            return;
+        }
+
+        self::exclude();
+    }
+
+    /**
      * @return bool
      */
     private static function isBookingPage()

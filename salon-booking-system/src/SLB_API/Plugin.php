@@ -34,6 +34,10 @@ class Plugin {
         // Revoke legacy predictable tokens before any request can present one.
         TokenHelper::revokePredictableTokens();
 
+        // API tokens must not outlive the password they were obtained with.
+        add_action('profile_update', array(TokenHelper::class, 'revokeOnPasswordChange'), 10, 2);
+        add_action('after_password_reset', array(TokenHelper::class, 'revokeOnPasswordReset'));
+
 	if ( ! class_exists( '\WP_REST_Server' ) ) {
             return;
         }

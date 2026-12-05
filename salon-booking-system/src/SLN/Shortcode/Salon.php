@@ -27,6 +27,8 @@ class SLN_Shortcode_Salon
 
     public static function create($attrs)
     {
+        SLN_Helper_PageCache::excludeRenderedForm();
+
         SLN_TimeFunc::startRealTimezone();
         SLN_Action_InitScripts::preloadEnqueueScript();
 

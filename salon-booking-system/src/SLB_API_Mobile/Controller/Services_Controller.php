@@ -280,6 +280,7 @@ class Services_Controller extends REST_Controller
             'execution_order'           => $service->getExecOrder(),
             'break'                     => $service->getBreakDuration()->format('H:i'),
             'empty_assistants'          => $service->isAttendantsEnabled() ? 0 : 1,
+            'assistants_count'          => $service->isMultipleAttendantsForServiceEnabled() ? max(1, (int) $service->getCountMultipleAttendants()) : 1,
             'empty_resources'           => !empty($service->getResources()) ? 0 : 1,
             'description'               => $service->getContent(),
             'categories'                => $categories_ids,
@@ -578,6 +579,12 @@ class Services_Controller extends REST_Controller
                     'arg_options' => array(
                         'default' => 0,
                     ),
+                ),
+                'assistants_count' => array(
+                    'description' => __( 'How many assistants the service needs at the same time.', 'salon-booking-system' ),
+                    'type'        => 'integer',
+                    'context'     => array( 'view' ),
+                    'readonly'    => true,
                 ),
                 'description' => array(
                     'description' => __( 'The description for the resource.', 'salon-booking-system' ),

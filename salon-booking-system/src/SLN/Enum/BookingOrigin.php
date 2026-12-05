@@ -6,6 +6,7 @@ class SLN_Enum_BookingOrigin extends SLN_Enum_AbstractEnum
 	const ORIGIN_ADMIN     = 'Back-end';
 	const ORIGIN_DIRECT    = 'Front-end';
 	const ORIGIN_FORECAST  = 'Forecast';
+	const ORIGIN_PHONE_AI  = 'AI phone';
 
 	/**
 	 * Get display label for origin (converts old labels to new ones)
@@ -23,6 +24,7 @@ class SLN_Enum_BookingOrigin extends SLN_Enum_AbstractEnum
 			'Back-end'   => 'Back-end',
 			'Front-end'  => 'Front-end',
 			'Forecast'   => 'Forecast',
+			'AI phone'   => 'AI phone',
 		);
 
 		return isset($labelMap[$origin]) ? $labelMap[$origin] : $origin;

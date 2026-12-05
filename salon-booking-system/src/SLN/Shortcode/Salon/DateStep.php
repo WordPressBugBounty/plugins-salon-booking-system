@@ -67,13 +67,31 @@ class SLN_Shortcode_Salon_DateStep extends SLN_Shortcode_Salon_Step
             ->setDate($date)
             ->setTime($time)
             ->setCustomerTimezone($timezone);
-        $obj = new SLN_Action_Ajax_CheckDate($this->getPlugin());
-        $obj
-            ->setDate($date)
-            ->setTime($time)
-            ->execute();
-        foreach ($obj->getErrors() as $err) {
-            $this->addError($err);
+        $check = function ($isRepeat) use ($bb, $date, $time) {
+            $obj = new SLN_Action_Ajax_CheckDate($this->getPlugin());
+            $obj->setDate($date)->setTime($time);
+            // execute() can also save the day's times, which are for all customers
+            if ($isRepeat) {
+                $obj->checkDateTime();
+            } else {
+                $obj->execute();
+            }
+            $errors = $obj->getErrors();
+            // Alt step order (services → assistant → date): the assistants are already
+            // chosen, but CheckDate above only checks the salon's general availability.
+            // Check the chosen assistants (or, for "no preference", that one is free)
+            // now, as the summary does: otherwise a day on which they are off or busy
+            // passes this step, and checkouts that leave the form at the summary
+            // (WooCommerce) never meet the summary's own check.
+            if (!$errors && $this->getPlugin()->getSettings()->isFormStepsAltOrder() && $bb->getAttendantsIds()) {
+                $altCheck = new SLN_Action_Ajax_CheckDateAlt($this->getPlugin());
+                $errors   = $altCheck->checkDateTimeServicesAndAttendants($bb->getAttendantsIds(), $bb->getDateTime());
+            }
+
+            return $errors;
+        };
+        foreach ($this->checkCustomerAvailability($check, $bb->getDateTime()) as $err) {
+            $this->addError(is_array($err) ? reset($err) : $err);
         }
         if (!$this->getErrors()) {
             $bb->save();

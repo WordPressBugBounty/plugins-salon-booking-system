@@ -228,6 +228,11 @@ abstract class SLN_Shortcode_Salon_AbstractUserStep extends SLN_Shortcode_Salon_
                     );
                 }, $data);
             }
+            // Single-line customer fields: drop newlines and markup at input.
+            // Output must still be escaped for its context.
+            if (is_string($data) && in_array($fieldName, array('firstname', 'lastname', 'email', 'phone'), true)) {
+                $data = sanitize_text_field($data);
+            }
             $bb->set($fieldName, SLN_Func::filter($data, $filter));
         }
 

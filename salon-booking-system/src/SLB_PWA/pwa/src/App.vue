@@ -1,5 +1,11 @@
 <template>
     <div>
+        <div v-if="sessionExpired" class="session-expired" role="alert">
+            <span>{{ getLabel('sessionExpiredText') }}</span>
+            <button type="button" class="session-expired__reload" @click="reloadPage">
+                {{ getLabel('sessionExpiredReloadLabel') }}
+            </button>
+        </div>
         <TabsList @applyShop="applyShop" :isShopsEnabled="isShopsEnabled"/>
     </div>
 </template>
@@ -10,6 +16,13 @@ import TabsList from './components/TabsList.vue'
 
 export default {
     name: 'App',
+    created() {
+        // Before the tabs mount: their first requests may already be refused
+        window.addEventListener('sln-session-expired', this.onSessionExpired)
+    },
+    beforeUnmount() {
+        window.removeEventListener('sln-session-expired', this.onSessionExpired)
+    },
     mounted() {
         this.loadBookingDragResizePref()
         this.loadSettings()
@@ -37,6 +50,8 @@ export default {
                 'sln-b-canceled': {label: this.getLabel('canceledStatusLabel'), color: '#dc3545'},
             },
             shop: null,
+            /** The API refused the access token (see mixin.js) */
+            sessionExpired: false,
             /** When true, calendar booking cards hide drag-to-resize (see Profile toggle). */
             disableBookingDragResize: false,
         }
@@ -47,6 +62,12 @@ export default {
         },
     },
     methods: {
+        onSessionExpired() {
+            this.sessionExpired = true
+        },
+        reloadPage() {
+            window.location.reload()
+        },
         loadBookingDragResizePref() {
             try {
                 if (!window.slnPWA?.can_access_booking_resize_pref) {
@@ -211,6 +232,32 @@ body {
   background-color: var(--color-background);
   margin-top: 0;
   min-height: 100vh;
+}
+
+/* ── Session expired ── */
+.session-expired {
+  position: sticky;
+  top: 0;
+  z-index: 100001;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px var(--spacing-page);
+  background: #FEF2F2;
+  border-bottom: 1px solid #FECACA;
+  color: #991B1B;
+  font-size: 14px;
+  text-align: left;
+}
+.session-expired__reload {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-error);
+  color: #fff;
+  font-weight: 600;
 }
 
 /* ── Spinner ── */

@@ -148,8 +148,16 @@ msgid "Upcoming bookings"
 msgstr "Nessun appuntamento in programma.."
 
 #: src/SLB_PWA/LabelProvider.php:34
-msgid "Features & add-ons"
-msgstr "Funzioni e add-on"
+msgid "Grow your salon"
+msgstr "Fai crescere il tuo salone"
+
+#: src/SLB_PWA/LabelProvider.php:34
+msgid "See all add-ons"
+msgstr "Vedi tutti gli add-on"
+
+#: src/SLB_PWA/LabelProvider.php:34
+msgid "Hide for 30 days"
+msgstr "Nascondi per 30 giorni"
 
 #: src/SLB_PWA/LabelProvider.php:35
 msgid "Learn more"

@@ -212,14 +212,32 @@
             </li>
           </div>
           <div class="attendant" v-if="isShowAttendant(service)">
-            <vue-select ref="select-assistant" class="service-select" close-on-select
+            <div v-if="isMultipleAssistants(service)" class="attendants-multi-header">
+              <span class="attendants-multi-counter"
+                    :class="{complete: getSelectedAssistantIds(service).length === getAssistantsCount(service)}">
+                {{ formatLabel('attendantsSelectedCounter', getSelectedAssistantIds(service).length, getAssistantsCount(service)) }}
+              </span>
+              <button type="button" class="attendants-auto-btn" @click="chooseAssistantsForMe(service)">
+                {{ getLabel('chooseAttendantsForMeLabel') }}
+              </button>
+            </div>
+            <vue-select ref="select-assistant" class="service-select"
+                        :close-on-select="!isMultipleAssistants(service)"
+                        :multiple="isMultipleAssistants(service)"
+                        :max="isMultipleAssistants(service) ? getAssistantsCount(service) : Infinity"
                         v-model="service.assistant_id"
-                        :options="getAttendantsOrResourcesListBySearch(attendantsList, assistantSearch[index])"
+                        :options="getAssistantOptions(service, assistantSearch[index])"
                         label-by="text" value-by="value"
                         :class="{required: requiredFields.indexOf('services_assistant_' + index) > -1}"
                         @focus="loadAvailabilityAttendants(service.service_id)">
               <template #label="{ selected }">
-                <template v-if="selected">
+                <template v-if="isMultipleAssistants(service)">
+                  <div v-if="selected && selected.length" class="attendant-chips">
+                    <span v-for="opt in selected" :key="opt.value" class="attendant-chip">{{ opt.text }}</span>
+                  </div>
+                  <template v-else>{{ formatLabel('selectMultipleAttendantsPlaceholder', getAssistantsCount(service)) }}</template>
+                </template>
+                <template v-else-if="selected">
                   <div class="option-item option-item-selected"><div class="name"><span>{{ selected.text }}</span></div></div>
                 </template>
                 <template v-else>{{ getLabel('selectAttendantsPlaceholder') }}</template>
@@ -227,6 +245,10 @@
               <template #dropdown-item="{ option }">
                 <div class="option-item">
                   <div class="availability-wrapper">
+                    <span v-if="isMultipleAssistants(service)" class="attendant-check"
+                          :class="{checked: getSelectedAssistantIds(service).indexOf(option.value) > -1}">
+                      <font-awesome-icon v-if="getSelectedAssistantIds(service).indexOf(option.value) > -1" icon="fa-solid fa-check" />
+                    </span>
                     <div class="availability" :class="{available: option.available}"></div>
                     <div class="name">
                       <span>{{ option.text }}</span>
@@ -241,6 +263,13 @@
               <b-form-input v-model="assistantSearch[index]" class="vue-select-search-input"
                             :placeholder="getLabel('selectAssistantsSearchPlaceholder')" @mousedown.stop />
             </li>
+            <template v-if="isMultipleAssistants(service)">
+              <p v-if="requiredFields.indexOf('services_assistant_' + index) > -1 && getMissingAssistantsCount(service) > 0"
+                 class="field-error">
+                {{ formatLabel('selectMoreAttendantsMessage', getMissingAssistantsCount(service)) }}
+              </p>
+              <p class="field-help">{{ formatLabel('multipleAttendantsHelp', getAssistantsCount(service)) }}</p>
+            </template>
           </div>
         </div>
       </template>
@@ -493,6 +522,7 @@ export default {
       this.loadResources(),
       this.loadServicesCategory()
     ]).then(() => {
+      this.normalizeAssistantValues()
       this.isLoadingServicesAssistants = false
       this.elServices.forEach((i, index) => {
         this.addServicesSelectSearchInput(index)
@@ -527,6 +557,8 @@ export default {
         assistant_id: s.assistant_id,
         resource_id: s.resource_id
       })),
+      /** Assistants of the saved booking, by service (see hasSavedAssistants()) */
+      savedAssistants: Object.fromEntries(this.services.map(s => [s.service_id, [].concat(s.assistant_id || []).filter(Boolean)])),
       bookings: [],
       elDiscounts: [...this.discounts],
       elStatus: this.status,
@@ -659,6 +691,7 @@ export default {
     'elServices': {
       deep: true,
       handler() {
+        this.normalizeAssistantValues();
         if (this.isError) {
           this.$emit('error-state', {
             isError: false,
@@ -723,6 +756,7 @@ export default {
           serviceName: serviceItem.name,
           category: categories.join(', '),
           empty_assistants: serviceItem.empty_assistants,
+          assistants_count: parseInt(serviceItem.assistants_count, 10) || 1,
           empty_resources: serviceItem.empty_resources,
           available: available,
         })
@@ -780,7 +814,9 @@ export default {
     },
     bookingServices() {
       return JSON.parse(JSON.stringify(this.elServices)).map(s => {
-        !s.assistant_id ? s.assistant_id = 0 : s.assistant_id;
+        if (!s.assistant_id || (Array.isArray(s.assistant_id) && !s.assistant_id.length)) {
+          s.assistant_id = 0;
+        }
         !s.resource_id ? s.resource_id = 0 : s.resource_id;
         return s;
       })
@@ -989,7 +1025,7 @@ export default {
           });
     },
     loadAvailabilityAttendants(service_id) {
-      this.axios
+      return this.axios
           .post('availability/booking/assistants', {
             date: this.moment(this.elDate).format('YYYY-MM-DD'),
             time: this.moment(this.elTime, this.getTimeFormat()).format('HH:mm'),
@@ -1213,8 +1249,11 @@ export default {
         if (!i.service_id) {
           this.requiredFields.push('services_service_' + index)
         }
-        if (this.isShowAttendant(i) && !i.assistant_id) {
-          this.requiredFields.push('services_assistant_' + index)
+        if (this.isShowAttendant(i)) {
+          const missing = this.isMultipleAssistants(i) ? this.getMissingAssistantsCount(i) > 0 : !i.assistant_id
+          if (missing) {
+            this.requiredFields.push('services_assistant_' + index)
+          }
         }
       })
 
@@ -1328,6 +1367,98 @@ export default {
         refName: 'select-discount',
         searchKey: 'discountSearch',
       })
+    },
+    /**
+     * Services with "multiple assistants" need several assistants at the same
+     * time: their assistant field holds an array of ids instead of one id.
+     */
+    getAssistantsCount(service) {
+      const serviceItem = service && service.service_id
+          ? this.servicesList.find((i) => i.value === service.service_id)
+          : null;
+      const savedCount = this.getSavedAssistantIds(service).length;
+      if (!serviceItem) {
+        // Not loaded yet or no longer offered: what it needs is unknown
+        return Math.max(1, savedCount);
+      }
+      return this.hasSavedAssistants(service)
+          ? Math.max(serviceItem.assistants_count, savedCount)
+          : serviceItem.assistants_count;
+    },
+    getSavedAssistantIds(service) {
+      return (service && service.service_id && this.savedAssistants[service.service_id]) || [];
+    },
+    /**
+     * Whether staff haven't changed the saved assistants. They are then all kept,
+     * even if the service now needs fewer, so that editing something else in the
+     * booking doesn't remove any.
+     */
+    hasSavedAssistants(service) {
+      const saved = this.getSavedAssistantIds(service);
+      const selected = this.getSelectedAssistantIds(service);
+      return saved.length > 0 && saved.length === selected.length && saved.every((id) => selected.indexOf(id) > -1);
+    },
+    isMultipleAssistants(service) {
+      return this.getAssistantsCount(service) > 1;
+    },
+    getSelectedAssistantIds(service) {
+      const value = service.assistant_id;
+      if (Array.isArray(value)) {
+        return value.filter(Boolean);
+      }
+      return value ? [value] : [];
+    },
+    getMissingAssistantsCount(service) {
+      return Math.max(0, this.getAssistantsCount(service) - this.getSelectedAssistantIds(service).length);
+    },
+    getAssistantOptions(service, search) {
+      const list = this.getAttendantsOrResourcesListBySearch(this.attendantsList, search);
+      if (!this.isMultipleAssistants(service)) {
+        return list;
+      }
+      const selected = this.getSelectedAssistantIds(service);
+      const full = selected.length >= this.getAssistantsCount(service);
+      return list.map((option) => ({...option, disabled: full && selected.indexOf(option.value) === -1}));
+    },
+    // Keep each assistant value in the shape its service needs (array or single id).
+    normalizeAssistantValues() {
+      this.elServices.forEach((service) => {
+        const value = service.assistant_id;
+        if (this.isMultipleAssistants(service)) {
+          const ids = this.getSelectedAssistantIds(service).slice(0, this.getAssistantsCount(service));
+          if (!Array.isArray(value) || ids.length !== value.length) {
+            service.assistant_id = ids;
+          }
+        } else if (Array.isArray(value)) {
+          service.assistant_id = value.length ? value[0] : null;
+        }
+      });
+    },
+    chooseAssistantsForMe(service) {
+      if (!service.service_id) {
+        return;
+      }
+      this.loadAvailabilityAttendants(service.service_id).then(() => {
+        const count = this.getAssistantsCount(service);
+        const selected = this.getSelectedAssistantIds(service).filter(
+            (id) => this.attendantsList.some((option) => option.value === id && option.available)
+        );
+        this.attendantsList.forEach((option) => {
+          if (selected.length < count && option.available && selected.indexOf(option.value) === -1) {
+            selected.push(option.value);
+          }
+        });
+        service.assistant_id = selected;
+      });
+    },
+    // Labels may use "%s" (in order) or numbered "%1$s" placeholders.
+    formatLabel(key, ...args) {
+      let label = this.getLabel(key) || '';
+      args.forEach((arg, i) => {
+        label = label.split('%' + (i + 1) + '$s').join(String(arg));
+      });
+      let next = 0;
+      return label.replace(/%s/g, (match) => (next < args.length ? String(args[next++]) : match));
     },
     getAttendantsOrResourcesListBySearch(list, search) {
       if (!search) {
@@ -1637,6 +1768,65 @@ export default {
 .availability.available { background-color: #1EAD3F; }
 .service-name { font-weight: bold; }
 .required { border: solid 1px #9F0404; }
+.field-error {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--color-error, #DC2626);
+}
+
+/* Services that need several assistants */
+.attendants-multi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 4px 0 6px;
+}
+.attendants-multi-counter {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary, #2563EB);
+}
+.attendants-multi-counter.complete { color: var(--color-confirmed, #16A34A); }
+.attendants-auto-btn {
+  border: 1px solid var(--color-border, #E2E8F0);
+  background: transparent;
+  border-radius: var(--radius-pill, 999px);
+  padding: 3px 10px;
+  font-size: 12px;
+  color: var(--color-text-secondary, #64748B);
+  cursor: pointer;
+}
+.attendant-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 6px;
+}
+.attendant-chip {
+  background: var(--color-primary-light, #EFF6FF);
+  color: var(--color-primary, #2563EB);
+  border-radius: var(--radius-pill, 999px);
+  padding: 2px 10px;
+  font-size: 13px;
+}
+.attendant-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  border: 1px solid #94A3B8;
+  border-radius: 4px;
+  font-size: 11px;
+  color: #fff;
+  flex-shrink: 0;
+}
+.attendant-check.checked {
+  background: var(--color-primary, #2563EB);
+  border-color: var(--color-primary, #2563EB);
+}
 
 /* Date picker day styling */
 .day {

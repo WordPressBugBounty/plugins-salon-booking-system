@@ -35,11 +35,22 @@ class SLN_Action_Ajax_CheckDate extends SLN_Action_Ajax_Abstract
                     $this->time = $time;
                 }
                 
-                $settings  = SLN_Plugin::getInstance()->getSettings();
-                $newDebug  = (bool) ( $_POST['sln']['debug'] ?? false );
-                if ( (bool) $settings->get( 'debug' ) !== $newDebug ) {
-                    $settings->set( 'debug', $newDebug );
-                    $settings->save();
+                // Debug panel "Disable" button. This endpoint is public, so the setting
+                // is saved only when an administrator explicitly sends the field with a
+                // valid nonce. Anything else skips this block: the date check itself
+                // must keep working for guests without a nonce.
+                if (
+                    isset( $_POST['sln']['debug'], $_POST['security'] )
+                    && is_string( $_POST['sln']['debug'] )
+                    && current_user_can( 'administrator' )
+                    && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['security'] ) ), 'ajax_post_validation' )
+                ) {
+                    $settings = SLN_Plugin::getInstance()->getSettings();
+                    $newDebug = (bool) sanitize_text_field( wp_unslash( $_POST['sln']['debug'] ) );
+                    if ( (bool) $settings->get( 'debug' ) !== $newDebug ) {
+                        $settings->set( 'debug', $newDebug );
+                        $settings->save();
+                    }
                 }
             }
             if(isset($_POST['_sln_booking_date'])) {

@@ -445,7 +445,10 @@
             if (this.booking && this.booking._openSoap && this.soapNotesEnabled) {
                 this.showSoapEditor = true
             }
-            setInterval(() => this.update(), 60000)
+            this._updateIntervalId = setInterval(() => this.update(), 60000)
+        },
+        beforeUnmount() {
+            clearInterval(this._updateIntervalId)
         },
         components: {
             PayRemainingAmount,

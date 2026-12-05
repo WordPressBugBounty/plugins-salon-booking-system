@@ -41,13 +41,15 @@ if (process.env.NODE_ENV === 'development' && typeof window.slnPWA === 'undefine
         /** Match production: assistant filter chips only for admin + shop managers */
         can_use_assistant_filter: true,
         can_access_booking_resize_pref: true,
-        /** Extra sample promo slides on Upcoming when featured_addon_promos is empty */
+        can_view_promos: true,
+        extensions_url: 'http://localhost:8081/wp-admin/admin.php?page=salon-extensions',
+        /** Extra sample promo slides on Upcoming when featured_addon_promos is null */
         dummy_promo_cards: true,
-        /** Dev mock: set to [] to exercise legacy static promos */
+        /** Dev mock: null shows the static promos (catalog unavailable), [] shows no add-ons */
         featured_addon_promos: [
             {
                 title: 'Sample featured add-on',
-                body: 'Production loads EDD downloads with the featured category plus a specific add-on category (same rules as Salon → Extensions).',
+                body: 'Production loads the featured store add-ons that are not installed yet.',
                 href: 'https://www.salonbookingsystem.com/',
                 category: 'Integrations',
             },
@@ -76,7 +78,11 @@ if (process.env.NODE_ENV === 'development' && typeof window.slnPWA === 'undefine
             customersAddressBookTitle: 'Customers',
             upcomingReservationsNoResultLabel: 'No bookings found',
             upcomingBookingsScrollAriaLabel: 'Upcoming bookings',
-            upcomingPromosSectionTitle: 'Features & add-ons',
+            upcomingPromosSectionTitle: 'Grow your salon',
+            upcomingPromosSeeAllLabel: 'See all add-ons',
+            upcomingPromosHideLabel: 'Hide for 30 days',
+            upcomingPromosPreviousLabel: 'Previous',
+            upcomingPromosNextLabel: 'Next',
             upcomingPromoCtaLabel: 'Learn more',
             upcomingPromo1Title: 'Dynamic pricing',
             upcomingPromo1Body:
@@ -94,6 +100,8 @@ if (process.env.NODE_ENV === 'development' && typeof window.slnPWA === 'undefine
             label3Days: '3 days',
             label1Week: '1 week',
             deleteBookingConfirmText: 'Are you sure you want to delete this booking?',
+            sessionExpiredText: 'This device is no longer connected, so the data shown may be out of date.',
+            sessionExpiredReloadLabel: 'Reload',
             resizeBookingConfirmTitle: 'Change duration?',
             resizeBookingConfirmText: 'This booking will change from %s to %s (%s – %s).',
             resizeBookingConfirmButtonLabel: 'Change duration',
@@ -171,10 +179,21 @@ if (process.env.NODE_ENV === 'development' && typeof window.slnPWA === 'undefine
 export default {
     computed: {
         axios() {
-            return axios.create({
+            const api = axios.create({
                 baseURL: window.slnPWA.api,
                 headers: {'Access-Token': window.slnPWA.token},
             });
+            // The token was refused: nothing can load until the page is reloaded.
+            // App.vue says so, instead of leaving old data on screen. The code is
+            // checked too, as ai/* routes can pass on a 401 from the AI service.
+            api.interceptors.response.use(undefined, (error) => {
+                const response = error?.response;
+                if (response?.status === 401 && response.data?.code === 'salon_rest_cannot_view') {
+                    window.dispatchEvent(new CustomEvent('sln-session-expired'));
+                }
+                return Promise.reject(error);
+            });
+            return api;
         },
         /** Drop-in replacement for moment (Day.js). */
         moment() {

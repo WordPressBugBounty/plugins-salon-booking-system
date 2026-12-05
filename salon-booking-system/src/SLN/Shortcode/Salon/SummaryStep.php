@@ -563,7 +563,17 @@ class SLN_Shortcode_Salon_SummaryStep extends SLN_Shortcode_Salon_Step
                     } else {
                         SLN_Plugin::addLog('[SummaryStep] ✗ CRITICAL: create() succeeded but getLastBooking() returned NULL');
                     }
-                    
+
+                    // Re-check the slot before the customer can pay. The summary's pay
+                    // buttons, and checkouts that leave the form from here (WooCommerce),
+                    // never reach the confirm-time check in dispatchForm(), so a slot that
+                    // was never valid (or was taken meanwhile) would be paid for and
+                    // confirmed. Same check as confirm, so it rejects nothing confirm
+                    // would accept.
+                    if ($draftBooking && !$this->isSlotStillAvailable($draftBooking)) {
+                        $this->addError(self::SLOT_UNAVAILABLE);
+                    }
+
                     // Pass BookingBuilder to extensions for backward compatibility
                     // Extensions like SalonMultishop and Discount expect the builder object
                     // They can call $bb->getLastBooking() themselves if they need the booking
@@ -881,6 +891,33 @@ class SLN_Shortcode_Salon_SummaryStep extends SLN_Shortcode_Salon_Step
      *
      * @param SLN_Wrapper_Booking $bb
      */
+    /**
+     * Whether the booking's services/assistants are still free at its date and time
+     * (the booking itself excluded), using the same check as the confirm step.
+     *
+     * @param SLN_Wrapper_Booking $booking
+     * @return bool
+     */
+    private function isSlotStillAvailable(SLN_Wrapper_Booking $booking)
+    {
+        $this->restoreShopContextFromBooking($booking);
+        $errors = $this->checkCustomerAvailability(function () use ($booking) {
+            $handler = new SLN_Action_Ajax_CheckDateAlt($this->getPlugin());
+            $handler->setBooking($booking);
+
+            return $handler->checkDateTimeServicesAndAttendants($booking->getServicesMeta(), $booking->getStartsAt());
+        }, $booking->getStartsAt());
+        if (empty($errors)) {
+            return true;
+        }
+        SLN_Plugin::addLog(sprintf(
+            '[SummaryStep] Slot unavailable before payment for draft #%d: %s',
+            $booking->getId(),
+            implode(' | ', array_map(function ($e) { return is_array($e) ? reset($e) : $e; }, $errors))
+        ));
+        return false;
+    }
+
     private function restoreShopContextFromBooking(SLN_Wrapper_Booking $bb)
     {
         if (!class_exists('\SalonMultishop\Addon')) {

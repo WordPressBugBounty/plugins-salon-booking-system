@@ -41,6 +41,8 @@ class SLN_Admin_AISetup extends SLN_Admin_AbstractPage
 
 		$config = array(
 			'mode'               => $isWidget ? 'widget' : 'page',
+			// Off: the page only shows the credits card, without the chat.
+			'chatEnabled'        => SLN_AI_Access::isEnabledForCurrentUser(),
 			'restUrl'            => esc_url_raw(rest_url('salon/v1/ai-setup')),
 			'nonce'              => wp_create_nonce('wp_rest'),
 			'pageUrl'            => admin_url('admin.php?page=' . self::PAGE),
@@ -98,11 +100,22 @@ class SLN_Admin_AISetup extends SLN_Admin_AbstractPage
 				'voiceError'    => __('Voice input failed. Check your microphone and try again.', 'salon-booking-system'),
 				'usageLabel'    => __('Queries left this month', 'salon-booking-system'),
 				'usageCredits'  => __('Purchased credits', 'salon-booking-system'),
+				'creditsInfo'   => __('Purchased credits are used after your monthly queries. Customer searches in Communicator use them too.', 'salon-booking-system'),
+				'packsLoading'  => __('Loading prices…', 'salon-booking-system'),
+				'packsMissing'  => __('Credit packs aren’t available right now', 'salon-booking-system'),
+				'packsUnavailable' => __('We couldn’t load the prices. Check your connection and try again. Your balance may be out of date.', 'salon-booking-system'),
+				'packsRefused'  => __('Our service couldn’t verify this site. This can happen if it was moved, copied or reset. Contact support to buy credits here. Your balance may be out of date.', 'salon-booking-system'),
+				'tryAgain'      => __('Try again', 'salon-booking-system'),
+				'closePacks'    => __('Hide packs', 'salon-booking-system'),
+				'creditsChecking' => __('Checking for your new credits…', 'salon-booking-system'),
+				'creditsAdded'  => __('Your new credits have been added.', 'salon-booking-system'),
+				'creditsPending'=> __('Your new credits haven’t arrived yet. If you completed the payment, reload this page in a few minutes. If they still haven’t arrived, contact support before paying again.', 'salon-booking-system'),
 				'usageExhausted'=> __('No queries left. Buy credits to continue.', 'salon-booking-system'),
 				'buyCredits'    => __('Buy credits', 'salon-booking-system'),
 				'buyPack'       => __('Buy', 'salon-booking-system'),
 				'packsTitle'    => __('Choose a credit pack', 'salon-booking-system'),
 				'packsHint'     => __('Credits never expire. Secure checkout — no setup required on your site.', 'salon-booking-system'),
+				'packsTax'      => __('You see the final price, including any tax, before you pay.', 'salon-booking-system'),
 				'purchaseUnavailable' => __('Checkout is temporarily unavailable. Please try again in a few minutes.', 'salon-booking-system'),
 				'checkoutStarting' => __('Opening checkout…', 'salon-booking-system'),
 				'editionFree'   => __('Free: 10 AI queries included each month', 'salon-booking-system'),
@@ -142,7 +155,7 @@ class SLN_Admin_AISetup extends SLN_Admin_AbstractPage
 	 */
 	public static function enqueueAiAssets($mode = 'page')
 	{
-		$version = SLN_Action_InitScripts::ASSETS_VERSION . '-ai-setup-artifact-v23';
+		$version = SLN_Action_InitScripts::ASSETS_VERSION . '-ai-setup-artifact-v26';
 		$mode    = $mode === 'widget' ? 'widget' : 'page';
 
 		wp_enqueue_style(
@@ -165,8 +178,8 @@ class SLN_Admin_AISetup extends SLN_Admin_AbstractPage
 				$version
 			);
 		}
-		// Disabled: keep the styles for the access settings card, skip the chat app.
-		if (! SLN_AI_Access::isEnabledForCurrentUser()) {
+		// Disabled: managers still need the script for the credits card on the page.
+		if (! SLN_AI_Access::isEnabledForCurrentUser() && ($mode === 'widget' || ! SLN_AI_Access::canManage())) {
 			return;
 		}
 		wp_enqueue_script(

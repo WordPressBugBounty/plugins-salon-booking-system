@@ -1359,6 +1359,8 @@ class Bookings_Controller extends REST_Controller
             );
         }
 
+        $this->validate_assistants_count($request->get_param('services'));
+
         $bb->set('services', $services);
 
 	do_action('sln_api_bookings_create_item_post_before_valid', $bb, $request);
@@ -1385,6 +1387,59 @@ class Bookings_Controller extends REST_Controller
 	    'id'	  => $booking->getId(),
 	    'customer_id' => $booking->getUserId(),
 	);
+    }
+
+    /**
+     * Services that need several assistants at the same time must get exactly
+     * that many. On update, services whose assistants did not change are skipped,
+     * so moving an older booking that has fewer assistants keeps working.
+     *
+     * @throws \Exception 400 when a service has the wrong number of assistants.
+     */
+    protected function validate_assistants_count($request_services, $current_booking = null)
+    {
+        if (!SLN_Plugin::getInstance()->getSettings()->isAttendantsEnabled() || !is_array($request_services)) {
+            return;
+        }
+
+        $saved = array();
+        if ($current_booking && $current_booking->getId()) {
+            foreach ($current_booking->getBookingServices()->getItems() as $bs) {
+                $att = $bs->getAttendant();
+                $ids = is_array($att) ? \SLN_Wrapper_Attendant::getArrayAttendantsValue('getId', $att) : ($att ? array($att->getId()) : array());
+                $ids = array_map('intval', (array) $ids);
+                sort($ids);
+                $saved[(int) $bs->getService()->getId()] = $ids;
+            }
+        }
+
+        foreach (array_filter($request_services) as $item) {
+            if (empty($item['service_id'])) {
+                continue;
+            }
+            $service = SLN_Plugin::getInstance()->createService((int) $item['service_id']);
+            if (!$service || !$service->isAttendantsEnabled() || !$service->isMultipleAttendantsForServiceEnabled()) {
+                continue;
+            }
+            $ids = isset($item['assistant_id']) ? (array) $item['assistant_id'] : array();
+            $ids = array_values(array_unique(array_filter(array_map('intval', $ids))));
+            if (empty($ids)) {
+                continue;
+            }
+            sort($ids);
+            if (isset($saved[$service->getId()]) && $saved[$service->getId()] === $ids) {
+                continue;
+            }
+            $required = max(1, (int) $service->getCountMultipleAttendants());
+            if (count($ids) !== $required) {
+                throw new \Exception(esc_html(sprintf(
+                    /* translators: 1: number of assistants, 2: service name */
+                    __('Select %1$d assistants for "%2$s".', 'salon-booking-system'),
+                    $required,
+                    $service->getName()
+                )), 400);
+            }
+        }
     }
 
     protected function update_item_post($request, $id, $customer_id)
@@ -1419,6 +1474,8 @@ class Bookings_Controller extends REST_Controller
         if (!empty($services_durations)) {
             $bb->set('custom_services_durations', $services_durations);
         }
+
+        $this->validate_assistants_count($request->get_param('services'), new SLN_Wrapper_Booking($id));
 
 	do_action('sln_api_bookings_update_item_post_before_valid', $bb, $request);
 

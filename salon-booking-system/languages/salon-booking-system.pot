@@ -115,7 +115,15 @@ msgid "Upcoming bookings"
 msgstr ""
 
 #: src/SLB_PWA/LabelProvider.php:34
-msgid "Features & add-ons"
+msgid "Grow your salon"
+msgstr ""
+
+#: src/SLB_PWA/LabelProvider.php:34
+msgid "See all add-ons"
+msgstr ""
+
+#: src/SLB_PWA/LabelProvider.php:34
+msgid "Hide for 30 days"
 msgstr ""
 
 #: src/SLB_PWA/LabelProvider.php:35

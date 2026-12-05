@@ -341,7 +341,8 @@ final class SLN_Wrapper_Booking_Service
     {
         if(is_object($this->data['attendant'])){
             $attendant = $this->data['attendant']->getId();
-        }elseif(isset($this->data['attendant']) && $this->data['service']->isMultipleAttendantsForServiceEnabled()){
+        }elseif(is_array($this->data['attendant']) || (isset($this->data['attendant']) && $this->data['service']->isMultipleAttendantsForServiceEnabled())){
+            // Any array, even if the service no longer needs several: never save the objects
             $attendant = SLN_Wrapper_Attendant::getArrayAttendantsValue('getId', $this->data['attendant']);
         }else{
             $attendant = $this->data['attendant'];

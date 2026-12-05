@@ -11,7 +11,7 @@ $bookingServices = $booking->getBookingServices()->getItems();
 ?>
 <div class="day-event-item__calendar-day__header"  style="display: flex;">
     <span class="day-event-item__booking_id"  style="margin-right: 0.5rem;" ><?php echo $booking->getId() ?></span>
-    <span class="day-event-item__customer" ><div class="day-event-item__customer-name"><?php echo $booking->getDisplayName() ?></div>
+    <span class="day-event-item__customer" ><div class="day-event-item__customer-name"><?php echo esc_html($booking->getDisplayName()) ?></div>
 	<i class="sln-btn--icon sln-icon--checkmark <?php if (!$booking->getOnProcess()) { echo "hide"; }?>" ></i>
 	</span>
     <span class="sln-event-header-more-icon sln-event-header-more-icon-vertical" style="margin-left: auto;" data-tooltip-id='<?php echo $booking->getId() ?>' ></span>

@@ -7,6 +7,22 @@ use Salon\Util\Time;
 class SLN_Action_Ajax_CheckDateAlt extends SLN_Action_Ajax_CheckDate
 {
 	/**
+	 * When true, getIntervalsArray() checks only the requested day instead of every
+	 * day in the booking window. Used by integrations that ask for one day at a time
+	 * (e.g. a phone agent); the times returned for that day are the same.
+	 *
+	 * @var bool
+	 */
+	protected $singleDayOnly = false;
+
+	public function setSingleDayOnly($flag)
+	{
+		$this->singleDayOnly = (bool) $flag;
+
+		return $this;
+	}
+
+	/**
 	 * @param array        $services
 	 * @param SLN_DateTime $datetime
 	 *
@@ -88,7 +104,11 @@ class SLN_Action_Ajax_CheckDateAlt extends SLN_Action_Ajax_CheckDate
         // Phase timer: whole per-day availability scan (admin+debug only).
         $perf = SLN_Helper_Availability::$perfEnabled;
         $dateLoopStart = $perf ? microtime(true) : 0;
+        $singleDay = $this->singleDayOnly ? $this->getDateTime()->format('Y-m-d') : null;
         foreach($dates as $k => $v) {
+            if ($singleDay !== null && $v->getDateTime()->format('Y-m-d') !== $singleDay) {
+                continue;
+            }
             $available = false;
             $tmpDate   = new SLN_DateTime($v->getDateTime());
             $dateLog = $v->getDateTime()->format('Y-m-d');
@@ -126,7 +146,7 @@ class SLN_Action_Ajax_CheckDateAlt extends SLN_Action_Ajax_CheckDate
             $intervalsArray = $intervals->toArray($timezone);
             $intervalsArray['dates'] = array();
             $intervalsArray['times'] = array();
-            $intervalsArray['noAvailabilityMessage'] = __('No available appointments found for the selected service. No assistant pair is available in the current date range. Please try a different service or contact us.', 'salon-booking-system');
+            $intervalsArray['noAvailabilityMessage'] = __('No dates are currently available for your selection. Please change your selection or contact us.', 'salon-booking-system');
 
             // Override the stale session-derived suggested date with the start of the
             // current booking window (today + min-advance).  Without this, a stale past

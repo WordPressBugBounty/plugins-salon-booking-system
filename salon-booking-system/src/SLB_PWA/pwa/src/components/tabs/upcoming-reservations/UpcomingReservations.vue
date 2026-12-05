@@ -123,12 +123,13 @@
         },
         mounted() {
             this.load();
-            setInterval(() => this.update(), 60000);
+            this._updateIntervalId = setInterval(() => this.update(), 60000);
             this._busyNowIntervalId = setInterval(() => {
                 this.busyNowTick = Date.now();
             }, 30000);
         },
         beforeUnmount() {
+            clearInterval(this._updateIntervalId);
             if (this._busyNowIntervalId) {
                 clearInterval(this._busyNowIntervalId);
             }
@@ -329,6 +330,8 @@
                 });
             },
             load() {
+                // A late answer for the previous shop, period or search is ignored
+                const seq = this._loadSeq = (this._loadSeq || 0) + 1;
                 this.isLoading = true;
                 this.bookingsList = [];
                 this.assistantImagesById = {};
@@ -339,16 +342,18 @@
                     this.fetchAssistantThumbs(),
                 ])
                     .then(([response]) => {
+                        if (seq !== this._loadSeq) return;
                         this.bookingsList = response.data.items;
                         return this.enrichAssistantThumbsForBookings(this.bookingsList);
                     })
                     .finally(() => {
-                        this.isLoading = false;
+                        if (seq === this._loadSeq) this.isLoading = false;
                     });
             },
             loadSearch() {
                 this.timeout && clearTimeout(this.timeout)
                 this.timeout = setTimeout(() => {
+                    const seq = this._loadSeq = (this._loadSeq || 0) + 1;
                     this.isLoading = true;
                     this.bookingsList = [];
                     this.assistantImagesById = {};
@@ -365,19 +370,22 @@
                         this.fetchAssistantThumbs(),
                     ])
                         .then(([response]) => {
+                            if (seq !== this._loadSeq) return;
                             this.bookingsList = response.data.items;
                             return this.enrichAssistantThumbsForBookings(this.bookingsList);
                         })
                         .finally(() => {
-                            this.isLoading = false;
+                            if (seq === this._loadSeq) this.isLoading = false;
                         })
                 }, 1000)
             },
             update() {
+                const seq = this._loadSeq;
                 Promise.all([
                     this.axios.get('bookings/upcoming', {params: {hours: this.hourValue, shop: this.shop ? this.shop.id : null}}),
                     this.fetchAssistantThumbs(),
                 ]).then(([response]) => {
+                    if (seq !== this._loadSeq) return;
                     this.bookingsList = response.data.items;
                     return this.enrichAssistantThumbsForBookings(this.bookingsList);
                 });

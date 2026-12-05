@@ -276,7 +276,8 @@ export default {
       isLoadingTimeslots: false,
       isLoadingCalendar: false,
       isLoading: false,
-      loadingQueue: [],
+      // Bumped by every loadAllData(): an older load must not end the newer one's loading state
+      loadSeq: 0,
 
       // layout configuration
       slotHeight: 110,
@@ -623,6 +624,7 @@ export default {
           this.cachedTimeslots = null;
           this.cachedTimeslotsShopId = null;
           this.activeSlotIndex = -1;
+          this.bookingsList = [];
           this.loadAllData();
         }
       },
@@ -655,6 +657,8 @@ export default {
     date(newVal, oldVal) {
       if (newVal.getTime() !== oldVal?.getTime()) {
         this.filterAttendant = '';
+        // Never show the previous day's bookings under the new date
+        this.bookingsList = [];
         this.loadAllData();
       }
     },
@@ -799,7 +803,10 @@ export default {
       });
     },
     loadAllData() {
-      this.cancelPendingLoads();
+      const seq = ++this.loadSeq;
+      const isCurrent = () => seq === this.loadSeq;
+      // A refresh started for the previous day or shop must not fill the list again
+      this.abortControllers.bookings?.abort();
       this.isLoading = true;
 
       const startTime = performance.now();
@@ -841,19 +848,19 @@ export default {
 
       // Timeslots must resolve before availability/intervals (POST uses first grid time).
       const waveA = [loadSettings(), this.loadTimeslots()];
-      this.loadingQueue = waveA;
 
       Promise.all(waveA)
         .then(() => {
+          if (!isCurrent()) return;
           const waveB = [
             this.loadBookingsList(),
             this.loadAvailabilityIntervals(),
             this.loadLockedTimeslots(),
           ];
-          this.loadingQueue = waveB;
           return Promise.all(waveB);
         })
         .then(() => {
+          if (!isCurrent()) return;
           const followUp = [];
           if (this.isAttendantView && this.$root.settings?.attendant_enabled && !this.attendantsLoaded) {
             followUp.push(this.loadAttendants());
@@ -861,6 +868,7 @@ export default {
           return followUp.length ? Promise.all(followUp) : Promise.resolve();
         })
         .then(() => {
+          if (!isCurrent()) return;
           this.ensureBookingTimesInTimeslots();
           this.$nextTick(() => {
             this.arrangeBookings();
@@ -874,11 +882,10 @@ export default {
           console.error('Error loading calendar data:', error);
         })
         .finally(() => {
-          this.isLoading = false;
+          if (isCurrent()) {
+            this.isLoading = false;
+          }
         });
-    },
-    cancelPendingLoads() {
-      this.loadingQueue = [];
     },
     ensureBookingTimesInTimeslots() {
       if (!this.bookingsList.length || !this.timeslots.length) return;
@@ -1194,8 +1201,10 @@ export default {
           params: this.withShop({}),
           signal: controller.signal,
         });
-        const timeslots = (response.data.items || []).map(time =>
-          time === '00:00' ? this.END_OF_DAY : time
+        // "00:00" means midnight at the END of the day (closing time), except
+        // when it is the first slot: a 24h salon opens at 00:00.
+        const timeslots = (response.data.items || []).map((time, index) =>
+          time === '00:00' && index > 0 ? this.END_OF_DAY : time
         );
         
         // Cache timeslots
@@ -1219,6 +1228,8 @@ export default {
       }
     },
     async loadLockedTimeslots() {
+      // This request isn't aborted: ignore the answer if a newer load has started
+      const seq = this.loadSeq;
       try {
         // OPTIMIZATION: Load both salon and assistant rules in parallel if in attendant view
         if (this.isAttendantView) {
@@ -1236,6 +1247,8 @@ export default {
               }),
             })
           ]);
+
+          if (seq !== this.loadSeq) return;
 
           const salonRules = salonRulesResponse.data?.items || [];
           const assistantsRules = assistantsResponse.data?.assistants_rules || {};
@@ -1258,6 +1271,8 @@ export default {
               date: this.moment(this.date).format('YYYY-MM-DD'),
             }),
           });
+          if (seq !== this.loadSeq) return;
+
           const salonRules = salonRulesResponse.data?.items || [];
           this.lockedTimeslots = this.dedupeRules(salonRules);
         }
@@ -1318,6 +1333,9 @@ export default {
           thumbFetch,
         ]).then(([bookingsRes]) => bookingsRes);
 
+        // The thumbnails request isn't aborted, so a replaced request can still get here
+        if (controller.signal.aborted) return;
+
         const newBookings = response.data.items || [];
         this.bookingsList = newBookings;
 
@@ -1325,8 +1343,10 @@ export default {
           await this.enrichAssistantThumbsForBookings(this.bookingsList);
         }
 
-        // Clear abort controller after success
-        delete this.abortControllers[requestKey];
+        // Clear abort controller after success, unless a newer request owns it
+        if (this.abortControllers[requestKey] === controller) {
+          delete this.abortControllers[requestKey];
+        }
         return response;
       } catch (error) {
         if (error.name === 'AbortError' || error.name === 'CanceledError') {
@@ -1431,6 +1451,8 @@ export default {
     }
     ,
     async update() {
+      // A full load is already fetching the bookings: don't abort its request
+      if (this.isLoading) return;
       try {
         await this.loadBookingsList();
         if (this.$refs.attendantTimeSlots) {
@@ -1466,6 +1488,7 @@ export default {
       this.assistantImagesById = {};
       this.assistantFilterList = [];
       const currentView = this.isAttendantView;
+      const seq = this.loadSeq;
 
       try {
         const thumbFetch = this.canUseAssistantFilter ? this.fetchAssistantThumbs() : Promise.resolve();
@@ -1488,6 +1511,9 @@ export default {
           }),
           thumbFetch,
         ]).then(([bookingsRes]) => bookingsRes);
+
+        // The day, shop or view changed while searching
+        if (seq !== this.loadSeq) return;
 
         this.bookingsList = response.data.items;
         if (this.canUseAssistantFilter) {

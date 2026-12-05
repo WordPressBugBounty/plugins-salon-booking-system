@@ -3,7 +3,7 @@
 
 class SLN_Action_InitScripts
 {
-    const ASSETS_VERSION = SLN_VERSION . '-20261122-client-id-xss';
+    const ASSETS_VERSION = SLN_VERSION . '-20261130-date-step-2';
 	private static $isInclude = false;
 	private $isAdmin;
 	private $plugin;
@@ -99,6 +99,7 @@ class SLN_Action_InitScripts
 			'checkout_field_placeholder' => __('fill this field', 'salon-booking-system'),
 			'txt_close' => __('Close', 'salon-booking-system'),
 			'txt_overbooking' => __('This slot is already booked. Please choose a different time.', 'salon-booking-system'),
+			'txt_no_dates' => __('No dates are currently available for your selection. Please change your selection or contact us.', 'salon-booking-system'),
 			'txt_no_slots_for_day' => __('No available time slots for this day. Please choose another date.', 'salon-booking-system'),
 			'debug' => $s->get('debug') ? '1' : '0',
 			// The on-page debug panel (?sln_debug=1) is only available to salon managers

@@ -243,6 +243,11 @@ class SLN_Admin_SettingTabs_GeneralTab extends SLN_Admin_SettingTabs_AbstractTab
                     $sessions = get_user_meta($user->ID, 'session_tokens', true);
                     if (!empty($sessions)) {
                         WP_Session_Tokens::get_instance($user->ID)->destroy_all();
+                    }
+                    // API logins have no WordPress session, so check them for everyone
+                    $hadTokens = class_exists('\\SLB_API\\Helper\\TokenHelper')
+                        && (new \SLB_API\Helper\TokenHelper())->deleteAllUserAccessTokens($user->ID);
+                    if (!empty($sessions) || $hadTokens) {
                         $count++;
                     }
                 }

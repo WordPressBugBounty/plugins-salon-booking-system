@@ -909,8 +909,11 @@ class SLN_AI_ProxyClient
 		$code = (int) wp_remote_retrieve_response_code($response);
 		$body = json_decode(wp_remote_retrieve_body($response), true);
 		if ($code < 200 || $code >= 300 || ! is_array($body)) {
+			// Trying again won't help here: the site's token needs fixing
+			$refused = is_array($body) && isset($body['code']) && $body['code'] === 'sln_ai_auth_token';
+
 			return new WP_Error(
-				'sln_ai_usage_unavailable',
+				$refused ? 'sln_ai_site_refused' : 'sln_ai_usage_unavailable',
 				__('AI usage service is unavailable.', 'salon-booking-system'),
 				array('status' => $code ? $code : 503)
 			);
@@ -1014,7 +1017,7 @@ class SLN_AI_ProxyClient
 			array(
 				'status' => 402,
 				'usage'  => $normalized,
-				'packs'  => array_values(SLN_AI_Usage::packs()),
+				'packs'  => $normalized['packs'],
 			)
 		);
 	}

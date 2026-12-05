@@ -7,6 +7,8 @@ use WP_Error;
 use WP_REST_Server;
 use WP_Session_Tokens;
 use SLN_Plugin;
+use SLB_API_Mobile\Helper\RequestHelper;
+use SLB_API_Mobile\Helper\TokenHelper;
 
 class Users_Controller extends REST_Controller
 {
@@ -115,6 +117,8 @@ class Users_Controller extends REST_Controller
 
     public function logout_user($request)
     {
+        (new TokenHelper())->deleteUserAccessToken((new RequestHelper())->getAccessToken());
+
         wp_logout();
 
         return rest_ensure_response(array(
@@ -211,6 +215,9 @@ class Users_Controller extends REST_Controller
         if (!empty($sessions)) {
             WP_Session_Tokens::get_instance($user_id)->destroy_all();
         }
+
+        // An open app doesn't use the WordPress session: revoke its access too
+        (new TokenHelper())->deleteAllUserAccessTokens($user_id);
 
         return rest_ensure_response(array(
             'success' => true,

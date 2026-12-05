@@ -923,7 +923,16 @@ class SLN_Wrapper_Booking_Builder
         if (SLN_Enum_CheckoutFields::getField('phone')->isRequired() && empty($this->get('phone'))) {
             $missingFields[] = 'phone';
         }
-        
+
+        /**
+         * Lets an integration accept a booking without some required customer fields,
+         * e.g. a phone booking where the caller has no e-mail address.
+         *
+         * @param string[]                    $missingFields Required fields that are empty.
+         * @param SLN_Wrapper_Booking_Builder $builder       The booking being created.
+         */
+        $missingFields = array_values((array) apply_filters('sln.booking_builder.missing_customer_fields', $missingFields, $this));
+
         // If all required fields present, we're good
         if (empty($missingFields)) {
             SLN_Plugin::addLog('[Booking Validation] ✓ All required customer fields present');

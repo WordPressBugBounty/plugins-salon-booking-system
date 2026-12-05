@@ -1764,10 +1764,14 @@ function sln_loadStep($, data) {
             // in a loading/disabled state, regardless of success, error, or timeout.
             sln_stepLoadingInFlight = false;
             $(".sln-pay-btn--loading").removeClass("sln-pay-btn--loading");
-            $("#sln-step-submit")
-                .attr("disabled", false)
-                .parent()
-                .removeClass("sln-btn--disabled");
+            // Exception: a date step with no available dates keeps "Next" disabled
+            // (see slnUpdateNoDatesState()).
+            if (!$("#salon-step-date").hasClass("sln-no-dates")) {
+                $("#sln-step-submit")
+                    .attr("disabled", false)
+                    .parent()
+                    .removeClass("sln-btn--disabled");
+            }
         },
     };
     if (data instanceof FormData) {
@@ -1953,6 +1957,11 @@ function sln_stepDate($) {
             items.booking_id
         );
         sln_updateDebugDate($, items.debugDate);
+        // Nothing can be booked, so no day should look selected. The picker marks
+        // its current day again on every render (e.g. when changing month).
+        if (slnHasNoDates(items.intervals)) {
+            $("#salon-step-date .datetimepicker-days .day.active").removeClass("active");
+        }
     };
     
     // CRITICAL FIX: Refresh available dates on page load to handle backend changes
@@ -2120,6 +2129,8 @@ function sln_stepDate($) {
     // Holds the in-flight validate() XHR so it can be aborted when a newer
     // request starts (e.g. user changes date while a check is in progress).
     var validateXhr = null;
+    // Day ("Y-m-d") of the latest checkDate request sent.
+    var lastRequestedYmd = null;
 
     // Debounce timer for validate() — prevents a burst of checkDate AJAX
     // requests when the user rapidly taps through calendar dates, which can
@@ -2128,11 +2139,6 @@ function sln_stepDate($) {
     // Guard to avoid infinite auto-retry loops when intervals contain dates
     // but no time slots for the current date.
     var autoRetryEmptyTimes = false;
-    // Suppresses loading indicators on the very first validateImmediate() call
-    // (the silent background refresh on step init). All subsequent calls —
-    // triggered by the user tapping a date — show the full loading UI.
-    var isInitialLoad = true;
-
     // Returns the date-calendar's datetimepicker instance (inline div, with an
     // input fallback for non-inline layouts).
     function slnGetDatePicker() {
@@ -2171,6 +2177,18 @@ function sln_stepDate($) {
         } catch (e) {
             return dateStr;
         }
+    }
+
+    // Converts a time to "HH:MM". With the 12-hour format the server first renders
+    // the hidden field as "3:00pm", but its available times are always "15:00".
+    function slnTimeToHm(time) {
+        var m = /^\s*(\d{1,2}):(\d{2})\s*([ap])?/i.exec(time || "");
+        if (!m) return "";
+        var hours = parseInt(m[1], 10);
+        if (m[3]) {
+            hours = (hours % 12) + (m[3].toLowerCase() === "p" ? 12 : 0);
+        }
+        return (hours < 10 ? "0" : "") + hours + ":" + m[2];
     }
 
     // Applies a canonical "Y-m-d" date to the WHOLE date UI at once: the hidden
@@ -2221,27 +2239,65 @@ function sln_stepDate($) {
         $("#sln_timepicker_viewdate").text(dateString + timePart);
     }
 
-    function validate(obj, autosubmit) {
+    // The customer picked a day with no bookable time: stay on that day, show
+    // a notice, render an empty time list and keep "Next" disabled.
+    function showNoSlotsForSelectedDay(data) {
+        autoRetryEmptyTimes = false;
+        var noSlotsMsg =
+            typeof salon !== "undefined" && salon.txt_no_slots_for_day
+                ? salon.txt_no_slots_for_day
+                : "No available time slots for this day. Please choose another date.";
+        var noSlotsBox = $(
+            '<div class="sln-alert sln-alert--problem"></div>'
+        ).text(noSlotsMsg);
+        $("#sln-notifications")
+            .html("")
+            .addClass("sln-notifications--active")
+            .append(noSlotsBox);
+        $("#sln-debug-notifications")
+            .html("")
+            .addClass("sln-notifications--active")
+            .append(noSlotsBox.clone());
+        $("#sln-step-submit")
+            .attr("disabled", true)
+            .parent()
+            .addClass("sln-btn--disabled");
+        isValid = false;
+        sln_renderAvailableTimeslots($, data);
+        $("body").trigger("sln_date");
+        $("input[name='sln[time]']").val("");
+    }
+
+    // isAutomatic: only for the background check on step init. It shows no loading
+    // UI and may move the form to the suggested day. A check started by the
+    // customer never may, even if it comes first and replaces the automatic one.
+    function validate(obj, autosubmit, isAutomatic) {
         // Apply the loading overlay immediately on every user-triggered call so
         // the calendar is grayed out the instant the day is clicked. Without
         // this, the datetimepicker library rebuilds its HTML on click (erasing
         // all custom "disabled" classes), and the re-application of disabled
         // states via func() only happens ~200 ms later — causing a visible
         // flash where all dates briefly appear available.
-        // Skip on the very first (silent background) load.
-        if (!isInitialLoad) {
+        // Skip on the automatic (silent background) check.
+        if (!isAutomatic) {
             $(".datetimepicker.sln-datetimepicker").addClass("sln-calendar-loading");
+            // Block "Next" from the click on: the previous day's result may still
+            // be on screen (and enabled) during the 400 ms debounce below.
+            $("#sln-step-submit")
+                .attr("disabled", true)
+                .parent()
+                .addClass("sln-btn--disabled");
         }
         // Debounce: cancel any pending call and wait 400 ms of inactivity
         // before actually firing the request. This collapses rapid date
         // changes (e.g. browsing Mon → Tue → Wed) into a single AJAX call.
         clearTimeout(validateDebounceTimer);
         validateDebounceTimer = setTimeout(function () {
-            validateImmediate(obj, autosubmit);
+            validateImmediate(obj, autosubmit, isAutomatic);
         }, 400);
     }
 
-    function validateImmediate(obj, autosubmit) {
+    function validateImmediate(obj, autosubmit, isAutomatic) {
         // Abort any in-flight checkDate request before starting a new one.
         // Without this, rapidly changing dates fires concurrent AJAX calls
         // that can trigger HTTP 429 (Too Many Requests) on rate-limited
@@ -2250,10 +2306,26 @@ function sln_stepDate($) {
             validateXhr.abort();
         }
 
-        // Capture and immediately reset the flag so that any subsequent call
-        // (user date change, auto-retry for empty times) gets the full loading UI.
-        var silentLoad = isInitialLoad;
-        isInitialLoad = false;
+        var silentLoad = !!isAutomatic;
+
+        // The day this request checks. Its response is only valid for this day:
+        // if the customer picks another day before it returns, the response is
+        // stale and must not paint its times under the new day.
+        var requestedYmd = slnDateToYmd($("input[name='sln[date]']").val());
+        var isStale = function () {
+            return slnDateToYmd($("input[name='sln[date]']").val()) !== requestedYmd;
+        };
+        // Dropping a stale response is only safe if the current day has its own
+        // check coming. Re-clicking the day the picker already holds changes
+        // sln[date] without firing changeDay, so no check would follow and the
+        // step would stay locked: queue one. Never submit it automatically: the
+        // customer pressed "Next" for the previous day, not for this one.
+        var recheckIfNeeded = function () {
+            if (slnDateToYmd($("input[name='sln[date]']").val()) !== lastRequestedYmd) {
+                validate(obj, false);
+            }
+        };
+        lastRequestedYmd = requestedYmd;
 
         var form = $(obj).closest("form");
         var validatingMessage =
@@ -2302,7 +2374,56 @@ function sln_stepDate($) {
             method: "POST",
             dataType: "json",
             success: function (data) {
-                $(".sln-alert").remove();
+                // A newer day was picked while this check was running: drop the
+                // response (the newer day's own check is queued or in flight).
+                if (isStale()) {
+                    recheckIfNeeded();
+                    return;
+                }
+                // The initial silent check must keep the errors the server rendered
+                // with the step (e.g. why the submitted day was rejected).
+                var $oldAlerts = $(".sln-alert");
+                if (silentLoad) {
+                    $oldAlerts = $oldAlerts.not(".sln-alert--general");
+                }
+                $oldAlerts.remove();
+                // No date at all can be booked: say so and stop here, before an
+                // autosubmit can send the placeholder date and time. This must come
+                // before the suggested day below, which is only a placeholder here.
+                if (slnHasNoDates(data.intervals)) {
+                    $("#sln-notifications, #sln-debug-notifications")
+                        .html("")
+                        .removeClass("sln-notifications--active");
+                    $("#sln-debug-div").css("overflow-y", "scroll");
+                    isValid = false;
+                    autoRetryEmptyTimes = false;
+                    bindIntervals(data.intervals);
+                    if (data.debug) {
+                        bindDebugTimeLog(data.debug.times);
+                    }
+                    return;
+                }
+                // For an unavailable day the server answers "success" with the
+                // times of the NEAREST open day (suggestedDate). Those times
+                // must never be shown under the day the customer picked.
+                var suggestedYmd = data.success && data.intervals
+                    ? data.intervals.universalSuggestedDate
+                    : null;
+                if (suggestedYmd && requestedYmd && suggestedYmd !== requestedYmd) {
+                    if (silentLoad) {
+                        // Initial automatic load: open the form on the suggested day.
+                        slnApplyDateToUI(suggestedYmd);
+                        requestedYmd = lastRequestedYmd = suggestedYmd;
+                    } else {
+                        // Keep the fresh calendar (dates/full days) but no times.
+                        var noTimes = $.extend({}, data, {
+                            intervals: $.extend({}, data.intervals, { times: {} }),
+                        });
+                        bindIntervals(noTimes.intervals);
+                        showNoSlotsForSelectedDay(noTimes);
+                        return;
+                    }
+                }
                 if (!data.success) {
                     var alertBox = $(
                         '<div class="sln-alert sln-alert--problem"></div>'
@@ -2326,7 +2447,6 @@ function sln_stepDate($) {
                         .removeClass("sln-notifications--active");
                     $("#sln-debug-div").css("overflow-y", "scroll");
                     isValid = true;
-                    if (autosubmit) submit();
                 }
                 if (data.success) {
                     bindIntervals(data.intervals);
@@ -2369,33 +2489,7 @@ function sln_stepDate($) {
                         // USER explicitly picked this day and it has no bookable slots.
                         // Respect the choice: stay on the selected day and show a clear
                         // notice, rather than silently jumping to a different date.
-                        autoRetryEmptyTimes = false;
-                        var noSlotsMsg =
-                            typeof salon !== "undefined" && salon.txt_no_slots_for_day
-                                ? salon.txt_no_slots_for_day
-                                : "No available time slots for this day. Please choose another date.";
-                        var noSlotsBox = $(
-                            '<div class="sln-alert sln-alert--problem"></div>'
-                        ).text(noSlotsMsg);
-                        $("#sln-notifications")
-                            .html("")
-                            .addClass("sln-notifications--active")
-                            .append(noSlotsBox);
-                        $("#sln-debug-notifications")
-                            .html("")
-                            .addClass("sln-notifications--active")
-                            .append(noSlotsBox.clone());
-                        // No time can be selected, so block advancing to the next step.
-                        $("#sln-step-submit")
-                            .attr("disabled", true)
-                            .parent()
-                            .addClass("sln-btn--disabled");
-                        isValid = false;
-                        // Render the (empty) time list for the chosen day so the UI
-                        // reflects reality while the calendar stays on the clicked date.
-                        sln_renderAvailableTimeslots($, data);
-                        $("body").trigger("sln_date");
-                        $("input[name='sln[time]']").val("");
+                        showNoSlotsForSelectedDay(data);
                         return;
                     }
                     autoRetryEmptyTimes = false;
@@ -2406,7 +2500,7 @@ function sln_stepDate($) {
                     // Fall back to the first available slot only when there is no
                     // valid current selection.
                     var availableTimes = Object.values(data.intervals.times);
-                    var currentTimeValue = $("input[name='sln[time]']").val();
+                    var currentTimeValue = slnTimeToHm($("input[name='sln[time]']").val());
                     var timeValue =
                         currentTimeValue && availableTimes.indexOf(currentTimeValue) !== -1
                             ? currentTimeValue
@@ -2425,15 +2519,27 @@ function sln_stepDate($) {
                     sln_renderAvailableTimeslots($, data);
                     $("body").trigger("sln_date");
                     $("input[name='sln[time]']").val(timeValue);
+                    // Only now, with the new times applied, and only for the time the
+                    // customer had chosen. Otherwise they see the new one first.
+                    if (autosubmit && timeValue && timeValue === currentTimeValue) {
+                        submit();
+                    }
                 } else {
                     // Keep last valid intervals/times in UI when validation fails.
                     autoRetryEmptyTimes = false;
+                    if (slnHasNoDates(items.intervals)) {
+                        slnUpdateNoDatesState();
+                    }
                 }
             },
             error: function (xhr, status) {
                 // Aborted requests are intentional (a newer validate() is
                 // already in flight) — skip any UI update for them.
                 if (status === "abort") {
+                    return;
+                }
+                if (isStale()) {
+                    recheckIfNeeded();
                     return;
                 }
                 $(".sln-alert").remove();
@@ -2452,6 +2558,9 @@ function sln_stepDate($) {
                     .parent()
                     .removeClass("sln-btn--disabled");
                 isValid = false;
+                if (slnHasNoDates(items.intervals)) {
+                    slnUpdateNoDatesState();
+                }
             },
             complete: function (xhr, status) {
                 // Always remove the calendar loading overlay once the request
@@ -2462,7 +2571,8 @@ function sln_stepDate($) {
                 // Exception: aborted requests — aborting means a newer
                 // validate() call has already re-applied sln-calendar-loading
                 // and must not have it removed prematurely.
-                if (status !== "abort") {
+                // Same for a stale response: the newer day's check owns the overlay.
+                if (status !== "abort" && !isStale()) {
                     $(".datetimepicker.sln-datetimepicker").removeClass("sln-calendar-loading");
                 }
             },
@@ -2473,6 +2583,40 @@ function sln_stepDate($) {
         $("#sln-debug-div").hide();
     });
 
+    function slnHasNoDates(intervals) {
+        return !!(
+            intervals &&
+            intervals.dates &&
+            !Object.keys(intervals.dates).length
+        );
+    }
+
+    // With no bookable date the pickers only hold a placeholder (e.g. today at
+    // 00:40). Show a message instead of it and block "Next"; undo both as soon as
+    // there are dates again.
+    function slnUpdateNoDatesState() {
+        var noDates = slnHasNoDates(items.intervals);
+        var $form = $("#salon-step-date");
+
+        $form.toggleClass("sln-no-dates", noDates);
+        $form.find(".sln-no-dates-notice").remove();
+        $form.find("#sln_timepicker_viewdate, .sln_timepicker").toggle(!noDates);
+        $("#sln_time").attr("disabled", noDates);
+        $("#sln-step-submit")
+            .attr("disabled", noDates)
+            .parent()
+            .toggleClass("sln-btn--disabled", noDates);
+
+        if (noDates) {
+            $('<div class="sln-alert sln-alert--paddingleft sln-alert--problem sln-no-dates-notice" role="status"></div>')
+                .text(
+                    salon.txt_no_dates ||
+                    "No dates are currently available for your selection. Please change your selection or contact us."
+                )
+                .insertBefore($form.find("#sln_timepicker_viewdate"));
+        }
+    }
+
     function bindIntervals(intervals) {
         items.intervals = intervals;
         $("#salon-step-date").data("intervals", intervals);
@@ -2480,13 +2624,7 @@ function sln_stepDate($) {
         // putOptions($("#sln_date"), intervals.suggestedDate);
         // putOptions($("#sln_time"), intervals.suggestedTime);
 
-        if (!Object.keys(intervals.dates).length) {
-            $("#sln-step-submit").attr("disabled", true);
-            $("#sln_time").attr("disabled", true);
-        } else {
-            $("#sln-step-submit").attr("disabled", false);
-            $("#sln_time").attr("disabled", false);
-        }
+        slnUpdateNoDatesState();
     }
 
     function bindDebugTimeLog(debugLog) {
@@ -2524,13 +2662,7 @@ function sln_stepDate($) {
         });
     }
 
-    if (!Object.keys(items.intervals.dates).length) {
-        $("#sln-step-submit").attr("disabled", true);
-        $("#sln_time").attr("disabled", true);
-    } else {
-        $("#sln-step-submit").attr("disabled", false);
-        $("#sln_time").attr("disabled", false);
-    }
+    slnUpdateNoDatesState();
 
     function putOptions(selectElem, value) {
         selectElem.val(value);
@@ -2712,9 +2844,8 @@ function sln_stepDate($) {
             // Server-rendered intervals are authoritative for the first view; mark
             // valid so the submit handler advances without a pre-submit re-check.
             isValid = true;
-            isInitialLoad = false;
         } else {
-            validate($(".sln_datepicker div"), false);
+            validate($(".sln_datepicker div"), false, true);
         }
     }
 }
@@ -3353,18 +3484,46 @@ function sln_initTimepickers($, data) {
 })(jQuery);
 
 +(function ($) {
+    var tabLinks =
+        ".sln-content__tabs__nav__item a, .sln-account__nav__item a, .sln-summary__tabs__nav__item a";
+
+    // Themes can load another Bootstrap version next to ours. Both keep their tab
+    // object in the same "bs.tab" data, so a click can be handled by the other one.
+    // Bootstrap 4 marks the link as active (we use the li) and, without ".nav-item",
+    // never clears it on the previous link: once each tab had been opened, it took
+    // them all as already open and ignored every click. Set the final state
+    // ourselves, only in this tab group. With our Bootstrap alone nothing changes.
+    function syncTab(link) {
+        var $link = $(link);
+        var $item = $link.closest("li");
+        var $pane = $($link.attr("data-target") || $link.attr("href"));
+
+        if (!$pane.length) {
+            return;
+        }
+
+        $item.siblings().removeClass("active current").children("a").removeClass("active");
+        $item.addClass("active");
+        if ($item.hasClass("sln-content__tabs__nav__item")) {
+            $item.addClass("current");
+        }
+        $pane.siblings(".tab-pane").removeClass("active");
+        $pane.addClass("active");
+    }
+
     // Use event delegation so tab clicks work for both static (container.php)
     // and dynamically AJAX-loaded tabs (e.g. the booking details step).
-    $(document).on(
-        "click",
-        ".sln-content__tabs__nav__item a, .sln-account__nav__item a",
-        function (e) {
-            e.preventDefault();
+    $(document).on("click", tabLinks, function (e) {
+        e.preventDefault();
+        if ($.fn.tab) {
             $(this).tab("show");
-            $(".sln-content__tabs__nav__item").removeClass("current");
-            $(this).parent().addClass("current");
         }
-    );
+        syncTab(this);
+    });
+    // Tabs opened from code, e.g. by the My Account URL hash.
+    $(document).on("shown.bs.tab", tabLinks, function () {
+        syncTab(this);
+    });
 })(jQuery);
 
 function sln_facebookInit() {

@@ -13,7 +13,9 @@ class SLN_AI_Usage
 	const PRO_INCLUDED  = 100;
 
 	/**
-	 * Option A credit packs (Dodo one-time products on the proxy).
+	 * Option A credit packs (Dodo one-time products on the proxy). Prices come from
+	 * the cloud (see packsWithPrices()): a price set here could be out of date or in
+	 * the wrong currency.
 	 *
 	 * @return array<string,array<string,mixed>>
 	 */
@@ -23,27 +25,51 @@ class SLN_AI_Usage
 			'small'  => array(
 				'id'         => 'small',
 				'queries'    => 50,
-				'price_usd'  => 9,
 				'label'      => __('50 queries', 'salon-booking-system'),
-				'price_label'=> __('$9', 'salon-booking-system'),
+				'price_label'=> '',
 			),
 			'medium' => array(
 				'id'         => 'medium',
 				'queries'    => 200,
-				'price_usd'  => 29,
 				'label'      => __('200 queries', 'salon-booking-system'),
-				'price_label'=> __('$29', 'salon-booking-system'),
+				'price_label'=> '',
 			),
 			'large'  => array(
 				'id'         => 'large',
 				'queries'    => 500,
-				'price_usd'  => 59,
 				'label'      => __('500 queries', 'salon-booking-system'),
-				'price_label'=> __('$59', 'salon-booking-system'),
+				'price_label'=> '',
 			),
 		);
 
 		return apply_filters('sln_ai_credit_packs', $packs);
+	}
+
+	/**
+	 * Local packs with the prices sent by the cloud, if there are any.
+	 *
+	 * @param mixed $remote
+	 * @return array[]
+	 */
+	public static function packsWithPrices($remote)
+	{
+		$packs = self::packs();
+		foreach (is_array($remote) ? $remote : array() as $pack) {
+			$id = is_array($pack) && isset($pack['id']) && is_string($pack['id']) ? $pack['id'] : '';
+			if (! isset($packs[ $id ]) || empty($pack['price_label']) || ! is_string($pack['price_label'])) {
+				continue;
+			}
+			$packs[ $id ]['price_label'] = sanitize_text_field($pack['price_label']);
+
+			$queries = isset($pack['queries']) ? absint($pack['queries']) : 0;
+			if ($queries > 0 && $queries !== (int) $packs[ $id ]['queries']) {
+				$packs[ $id ]['queries'] = $queries;
+				/* translators: %d: number of AI queries in a credit pack */
+				$packs[ $id ]['label'] = sprintf(__('%d queries', 'salon-booking-system'), $queries);
+			}
+		}
+
+		return array_values($packs);
 	}
 
 	/**
@@ -196,7 +222,12 @@ class SLN_AI_Usage
 			return $this->normalize($remote);
 		}
 
-		return $this->getBootstrapUsage();
+		$usage                = $this->getBootstrapUsage();
+		$usage['cloud_error'] = is_wp_error($remote) && $remote->get_error_code() === 'sln_ai_site_refused'
+			? 'refused'
+			: 'unavailable';
+
+		return $usage;
 	}
 
 	/**
@@ -312,7 +343,7 @@ class SLN_AI_Usage
 		$data = array(
 			'status' => 402,
 			'usage'  => $usage,
-			'packs'  => array_values(self::packs()),
+			'packs'  => $usage['packs'],
 		);
 
 		if ($isFree) {
@@ -349,6 +380,10 @@ class SLN_AI_Usage
 
 		return array(
 			'source'             => $source,
+			// Why the cloud's balance and prices are missing: '', refused or unavailable
+			'cloud_error'        => isset($raw['cloud_error']) && in_array($raw['cloud_error'], array('refused', 'unavailable'), true)
+				? $raw['cloud_error']
+				: '',
 			'edition'            => isset($raw['edition']) ? (string) $raw['edition'] : SLN_AI_Edition::key(),
 			'period'             => isset($raw['period']) ? (string) $raw['period'] : self::currentPeriod(),
 			'included_limit'     => $limit,
@@ -359,7 +394,7 @@ class SLN_AI_Usage
 			'can_chat'           => $canChat || self::bypass(),
 			'reset_at'           => isset($raw['reset_at']) ? (string) $raw['reset_at'] : self::periodResetAt(),
 			'purchase_available' => $purchase,
-			'packs'              => array_values(self::packs()),
+			'packs'              => self::packsWithPrices(isset($raw['packs']) ? $raw['packs'] : null),
 		);
 	}
 

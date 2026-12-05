@@ -1,45 +1,108 @@
 <template>
-    <section class="upcoming-promo-carousel" aria-labelledby="upcoming-promos-heading">
-        <h2 id="upcoming-promos-heading" class="upcoming-promo-carousel__title">
-            {{ getLabel('upcomingPromosSectionTitle') || 'Features & add-ons' }}
-        </h2>
-        <div class="upcoming-promo-carousel__track" role="list">
-            <article
-                v-for="(slide, index) in slides"
-                :key="slide.href ? `${slide.href}-${index}` : `slide-${index}`"
-                class="upcoming-promo-carousel__card"
-                :class="{
-                    'upcoming-promo-carousel__card--dummy': slide.dummy,
-                    'upcoming-promo-carousel__card--license': slide.licensePromo,
-                }"
-                role="listitem"
-            >
-                <div class="upcoming-promo-carousel__card-top">
-                    <div class="upcoming-promo-carousel__card-icon" aria-hidden="true">
-                        <font-awesome-icon :icon="slide.icon" />
-                    </div>
-                    <span
-                        v-if="slide.category"
-                        class="upcoming-promo-carousel__category-pill"
-                    >{{ slide.category }}</span>
-                </div>
-                <h3 class="upcoming-promo-carousel__card-title">{{ slide.title }}</h3>
-                <p class="upcoming-promo-carousel__card-body">{{ slide.body }}</p>
-                <a
-                    v-if="slide.href"
-                    :href="slide.href"
-                    class="upcoming-promo-carousel__card-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
+    <section v-if="isVisible" class="upcoming-promos" aria-labelledby="upcoming-promos-heading">
+        <div class="upcoming-promos__header">
+            <h2 id="upcoming-promos-heading" class="upcoming-promos__title">
+                {{ getLabel('upcomingPromosSectionTitle') }}
+            </h2>
+            <a
+                v-if="extensionsUrl"
+                :href="extensionsUrl"
+                class="upcoming-promos__see-all"
+                target="_blank"
+                rel="noopener noreferrer"
+            >{{ getLabel('upcomingPromosSeeAllLabel') }}</a>
+            <div v-if="canScrollBack || canScrollForward" class="upcoming-promos__arrows">
+                <!-- aria-disabled, not disabled: a disabled button would lose keyboard focus at either end. -->
+                <button
+                    type="button"
+                    class="upcoming-promos__arrow"
+                    aria-controls="upcoming-promos-track"
+                    :aria-label="getLabel('upcomingPromosPreviousLabel')"
+                    :aria-disabled="!canScrollBack"
+                    @click="scrollCards(-1)"
                 >
-                    {{ slide.cta }}
-                </a>
-            </article>
+                    <font-awesome-icon icon="fa-solid fa-chevron-left" />
+                </button>
+                <button
+                    type="button"
+                    class="upcoming-promos__arrow"
+                    aria-controls="upcoming-promos-track"
+                    :aria-label="getLabel('upcomingPromosNextLabel')"
+                    :aria-disabled="!canScrollForward"
+                    @click="scrollCards(1)"
+                >
+                    <font-awesome-icon icon="fa-solid fa-chevron-right" />
+                </button>
+            </div>
+            <button
+                type="button"
+                class="upcoming-promos__hide"
+                :aria-label="getLabel('upcomingPromosHideLabel')"
+                :title="getLabel('upcomingPromosHideLabel')"
+                @click="hide"
+            >
+                <font-awesome-icon icon="fa-solid fa-xmark" />
+            </button>
         </div>
+        <ul
+            id="upcoming-promos-track"
+            ref="track"
+            class="upcoming-promos__track"
+            role="list"
+            @scroll.passive="updateArrows"
+        >
+            <li v-for="(slide, index) in slides" :key="`${slide.href}-${index}`" class="upcoming-promos__item">
+                <component
+                    :is="slide.href ? 'a' : 'div'"
+                    v-bind="slide.href ? { href: slide.href, target: '_blank', rel: 'noopener noreferrer' } : {}"
+                    class="promo-card"
+                    :class="{
+                        'promo-card--license': slide.licensePromo,
+                        'promo-card--dummy': slide.dummy,
+                    }"
+                >
+                    <!-- Decorative: the title and text below say what the banner says. -->
+                    <span class="promo-card__media" aria-hidden="true">
+                        <img
+                            v-if="imageFor(slide)"
+                            :key="imageFor(slide)"
+                            :src="imageFor(slide)"
+                            class="promo-card__image"
+                            alt=""
+                            width="768"
+                            height="432"
+                            loading="lazy"
+                            decoding="async"
+                            referrerpolicy="no-referrer"
+                            @error="onImageError(imageFor(slide))"
+                        />
+                        <font-awesome-icon v-else :icon="slide.icon" />
+                    </span>
+                    <span class="promo-card__content">
+                        <span v-if="slide.category" class="promo-card__category">{{ slide.category }}</span>
+                        <span class="promo-card__title">{{ slide.title }}</span>
+                        <span v-if="slide.body" class="promo-card__body">{{ slide.body }}</span>
+                        <span v-if="slide.href" class="promo-card__cta">{{ slide.cta }}</span>
+                    </span>
+                </component>
+            </li>
+        </ul>
     </section>
 </template>
 
 <script>
+const HIDDEN_UNTIL_KEY = 'sln_pwa_promos_hidden_until';
+const HIDE_DURATION_MS = 30 * 24 * 60 * 60 * 1000;
+
+function isHiddenOnThisDevice() {
+    try {
+        return Number(localStorage.getItem(HIDDEN_UNTIL_KEY)) > Date.now();
+    } catch (e) {
+        // Storage can be blocked (e.g. private browsing)
+        return false;
+    }
+}
+
 /** Heuristic icons for store-driven add-on titles (Font Awesome solid). */
 function iconForPromoTitle(title) {
     const t = (title || '').toLowerCase();
@@ -70,7 +133,7 @@ function iconForPromoTitle(title) {
     return 'fa-solid fa-puzzle-piece';
 }
 
-/** Placeholder slides when window.slnPWA.dummy_promo_cards is true (dev mock or sln_pwa_dummy_promo_cards filter). */
+/** Placeholder slides when window.slnPWA.dummy_promo_cards is true (sln_pwa_dummy_promo_cards filter). */
 function getDummyPromoSlides(pricingUrl, ctaLabel) {
     return [
         {
@@ -100,29 +163,52 @@ function getDummyPromoSlides(pricingUrl, ctaLabel) {
 
 export default {
     name: 'UpcomingPromoCarousel',
+    data() {
+        return {
+            hidden: isHiddenOnThisDevice(),
+            /** Image URLs that did not load. */
+            failedImages: [],
+            canScrollBack: false,
+            canScrollForward: false,
+        };
+    },
+    mounted() {
+        this.updateArrows();
+        // Also runs when the tab becomes visible: until then the track has no width.
+        if (this.$refs.track && typeof ResizeObserver !== 'undefined') {
+            this._resizeObserver = new ResizeObserver(() => this.updateArrows());
+            this._resizeObserver.observe(this.$refs.track);
+        }
+    },
+    beforeUnmount() {
+        this._resizeObserver?.disconnect();
+    },
     computed: {
+        isVisible() {
+            return window.slnPWA?.can_view_promos === true && !this.hidden && this.slides.length > 0;
+        },
+        extensionsUrl() {
+            return window.slnPWA?.extensions_url || '';
+        },
         slides() {
             const pricingUrl = window.slnPWA?.pro_pricing_url || '#';
             const learnMore = this.getLabel('upcomingPromoCtaLabel') || 'Learn more';
             const licenseLast = this.buildLicenseUpgradeSlide(pricingUrl, learnMore);
 
-            const featured = Array.isArray(window.slnPWA?.featured_addon_promos)
-                ? window.slnPWA.featured_addon_promos
-                : [];
-
-            let rest = [];
-            if (featured.length) {
-                rest = featured.map((item) => ({
+            // An empty list means there is nothing left to promote; anything else that
+            // is not a list means the store catalog is unavailable.
+            const featured = window.slnPWA?.featured_addon_promos;
+            const rest = Array.isArray(featured)
+                ? featured.map((item) => ({
                     icon: iconForPromoTitle(item.title),
                     title: item.title || '',
                     body: item.body || '',
                     href: item.href || '',
                     cta: item.cta || learnMore,
                     category: typeof item.category === 'string' ? item.category.trim() : '',
-                }));
-            } else {
-                rest = this.buildLegacyPromoSlides(pricingUrl, learnMore);
-            }
+                    images: [item.image, item.image_full].filter(Boolean),
+                }))
+                : this.buildLegacyPromoSlides(pricingUrl, learnMore);
 
             if (licenseLast) {
                 return [...rest, licenseLast];
@@ -131,6 +217,46 @@ export default {
         },
     },
     methods: {
+        updateArrows() {
+            const track = this.$refs.track;
+            if (!track) {
+                return;
+            }
+            // Scroll positions can be fractions of a pixel, or past the ends while bouncing
+            const end = track.scrollWidth - track.clientWidth;
+            this.canScrollBack = track.scrollLeft > 1;
+            this.canScrollForward = track.scrollLeft < end - 1;
+        },
+        /** Moves by the number of cards that fit completely, so none is skipped. */
+        scrollCards(direction) {
+            const track = this.$refs.track;
+            const [first, second] = track.children;
+            if (!second) {
+                return;
+            }
+            const step = second.offsetLeft - first.offsetLeft;
+            const count = Math.max(1, Math.floor(track.clientWidth / step));
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            track.scrollBy({
+                left: direction * count * step,
+                behavior: reduceMotion ? 'auto' : 'smooth',
+            });
+        },
+        hide() {
+            this.hidden = true;
+            try {
+                localStorage.setItem(HIDDEN_UNTIL_KEY, String(Date.now() + HIDE_DURATION_MS));
+            } catch (e) {
+                // Storage is blocked: the section stays hidden until this screen is reopened
+            }
+        },
+        /** First image that has not failed: small copy, then full size; the icon shows when none is left. */
+        imageFor(slide) {
+            return (slide.images || []).find((url) => !this.failedImages.includes(url)) || '';
+        },
+        onImageError(url) {
+            this.failedImages.push(url);
+        },
         buildLicenseUpgradeSlide(pricingUrl, fallbackCta) {
             const raw = window.slnPWA?.license_upgrade_promo;
             if (!raw || !raw.kind) {
@@ -180,7 +306,7 @@ export default {
                     cta,
                 },
             ];
-            if (window.slnPWA?.dummy_promo_cards !== false) {
+            if (window.slnPWA?.dummy_promo_cards === true) {
                 return [...base, ...getDummyPromoSlides(pricingUrl, cta)];
             }
             return base;
@@ -190,156 +316,237 @@ export default {
 </script>
 
 <style scoped>
-.upcoming-promo-carousel {
-    --promo-brand: #2171b1;
-    --promo-surface: #eeeeef;
-    --promo-text: #2d2d2d;
-    --promo-border: rgba(45, 45, 45, 0.12);
-
+.upcoming-promos {
     margin-top: 24px;
-    padding: 18px 0 20px;
-    border-top: 1px solid var(--promo-border);
+    padding: 20px 0;
+    border-top: 1px solid var(--color-border);
     flex-shrink: 0;
-    position: relative;
-    z-index: 1;
+    text-align: left;
 }
 
-.upcoming-promo-carousel__title {
-    font-size: 15px;
+.upcoming-promos__header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.upcoming-promos__title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 16px;
     font-weight: 700;
-    color: var(--promo-brand);
-    margin: 0 0 14px;
-    letter-spacing: 0.01em;
+    line-height: 1.3;
+    color: var(--color-text-primary);
 }
 
-.upcoming-promo-carousel__track {
+.upcoming-promos__see-all {
+    padding: 12px 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.upcoming-promos__see-all:hover {
+    text-decoration: underline;
+}
+
+.upcoming-promos__arrows {
+    display: none;
+    flex-shrink: 0;
+    gap: 8px;
+    margin-left: 12px;
+}
+
+.upcoming-promos__arrow {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.upcoming-promos__arrow:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.upcoming-promos__arrow[aria-disabled='true'] {
+    border-color: var(--color-border);
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: default;
+}
+
+.upcoming-promos__hide {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    margin-right: -12px;
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-size: 16px;
+}
+
+.upcoming-promos__hide:hover {
+    color: var(--color-text-primary);
+}
+
+/* The next card is partly visible, to show that there are more. The padding keeps focus rings unclipped. */
+.upcoming-promos__track {
     display: flex;
     gap: 12px;
+    margin: 0 -4px;
+    padding: 4px;
+    list-style: none;
     overflow-x: auto;
-    overflow-y: hidden;
-    padding: 4px 4px 16px 2px;
-    margin: 0 -4px 0 -2px;
-    scroll-snap-type: x mandatory;
-    scroll-padding-left: 2px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
     overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 4px;
+    scrollbar-width: none;
 }
 
-.upcoming-promo-carousel__track::-webkit-scrollbar {
-    height: 4px;
+.upcoming-promos__track::-webkit-scrollbar {
+    display: none;
 }
 
-.upcoming-promo-carousel__track::-webkit-scrollbar-thumb {
-    background: var(--promo-brand);
-    border-radius: 4px;
-}
-
-.upcoming-promo-carousel__card {
-    flex: 0 0 min(82vw, 272px);
-    max-width: 272px;
+.upcoming-promos__item {
+    display: flex;
+    flex: 0 0 min(78%, 280px);
+    min-width: 0;
     scroll-snap-align: start;
-    background: var(--promo-surface);
-    border: 1px solid var(--promo-border);
-    border-radius: var(--radius-lg, 16px);
-    padding: 14px 14px 16px;
+}
+
+.upcoming-promos__item:only-child {
+    flex-basis: min(100%, 360px);
+}
+
+.promo-card {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    min-height: 11rem;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    color: var(--color-text-primary);
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-/* License / upgrade: same flat grey surface, blue outline only */
-.upcoming-promo-carousel__card--license {
-    background: var(--promo-surface);
-    border: 2px solid var(--promo-brand);
+a.promo-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
 }
 
-.upcoming-promo-carousel__card--license.upcoming-promo-carousel__card--dummy {
-    background: var(--promo-surface);
-    border: 2px dashed var(--promo-brand);
+a.promo-card:focus-visible,
+.upcoming-promos__see-all:focus-visible,
+.upcoming-promos__arrow:focus-visible,
+.upcoming-promos__hide:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
 }
 
-.upcoming-promo-carousel__card--dummy {
-    border-style: dashed;
-    border-color: var(--promo-border);
-    background: var(--promo-surface);
-}
-
-.upcoming-promo-carousel__card--dummy .upcoming-promo-carousel__card-icon {
-    background: transparent;
-    color: var(--promo-brand);
-}
-
-.upcoming-promo-carousel__card-top {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 10px;
-}
-
-.upcoming-promo-carousel__card-icon {
-    flex-shrink: 0;
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-    background: transparent;
-    color: var(--promo-brand);
+.promo-card__media {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 18px;
-}
-
-.upcoming-promo-carousel__category-pill {
-    flex-shrink: 1;
-    min-width: 0;
-    align-self: center;
-    max-width: 100%;
-    padding: 4px 10px;
-    border-radius: 999px;
-    font-size: 11px;
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
-    color: var(--promo-text);
-    background: #ffffff;
-    border: 1px solid var(--promo-brand);
-    white-space: nowrap;
+    flex-shrink: 0;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
-    text-overflow: ellipsis;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    font-size: 32px;
 }
 
-.upcoming-promo-carousel__card-title {
+.promo-card__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.promo-card__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    padding: var(--spacing-card);
+}
+
+.promo-card__category {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.promo-card__title,
+.promo-card__body {
+    display: -webkit-box;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+
+.promo-card__title {
     font-size: 15px;
     font-weight: 600;
-    color: var(--promo-brand);
-    margin: 0;
-    line-height: 1.25;
+    line-height: 1.3;
 }
 
-.upcoming-promo-carousel__card-body {
+.promo-card__body {
     font-size: 13px;
     line-height: 1.45;
-    color: var(--promo-text);
-    margin: 0;
-    flex: 1;
+    color: var(--color-text-secondary);
 }
 
-.upcoming-promo-carousel__card-link {
+.promo-card__cta {
+    margin-top: auto;
+    padding-top: 8px;
     font-size: 13px;
     font-weight: 600;
-    color: var(--promo-brand);
-    text-decoration: none;
-    margin-top: auto;
-    padding-top: 4px;
+    color: var(--color-primary);
 }
 
-.upcoming-promo-carousel__card-link:hover,
-.upcoming-promo-carousel__card-link:focus {
-    color: var(--promo-brand);
-    text-decoration: underline;
-    text-underline-offset: 2px;
+/* Plan upgrade: not an add-on, so it must not look like one */
+.promo-card--license {
+    border-color: var(--color-primary);
+    background: var(--color-primary-light);
+}
+
+.promo-card--license .promo-card__media {
+    background: var(--color-surface);
+}
+
+/* The upgrade text is longer than an add-on's one-line benefit */
+.promo-card--license .promo-card__body {
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+}
+
+.promo-card--dummy {
+    border-style: dashed;
+}
+
+/* Wider screens are often used with a mouse, which cannot swipe */
+@media (min-width: 768px) {
+    .upcoming-promos__arrows {
+        display: flex;
+    }
+
+    .upcoming-promos__track {
+        gap: 16px;
+    }
 }
 </style>
