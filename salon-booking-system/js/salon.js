@@ -3624,6 +3624,9 @@ function sln_salonBookingCalendarInit() {
                 action: "salon",
                 method: "salonCalendar",
                 security: salon.ajax_nonce,
+                attrs_token: jQuery(
+                    "#sln-salon-booking-calendar-shortcode .booking-main"
+                ).attr("data-attrs-token"),
                 attrs: JSON.parse(
                     jQuery(
                         "#sln-salon-booking-calendar-shortcode .booking-main"

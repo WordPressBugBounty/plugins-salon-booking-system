@@ -26,9 +26,21 @@ class SLB_RevenueGuard_License {
 	/**
 	 * Attendance resolution is available on all editions when the module is enabled.
 	 *
+	 * Controlled by Settings → Booking → Attendance tracking (on unless the
+	 * admin unticks it); the sln_revenue_guard_enabled filter still overrides it.
+	 *
 	 * @return bool
 	 */
 	public static function isAttendanceEnabled() {
-		return (bool) apply_filters( 'sln_revenue_guard_enabled', true );
+		$enabled = true;
+
+		if ( class_exists( 'SLN_Plugin' ) ) {
+			$value = SLN_Plugin::getInstance()->getSettings()->get( 'attendance_tracking' );
+			if ( null !== $value && '' !== $value ) {
+				$enabled = (bool) (int) $value;
+			}
+		}
+
+		return (bool) apply_filters( 'sln_revenue_guard_enabled', $enabled );
 	}
 }

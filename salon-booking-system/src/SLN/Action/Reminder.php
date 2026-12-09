@@ -38,14 +38,22 @@ class SLN_Action_Reminder
         $remind = $p->getSettings()->get($type.'_remind');
         if($remind){
             $p->addLog($type.'reminder execution');
-            if (self::SMS === $type && SLN_Enum_CheckoutFields::getField('phone')->isHiddenOrNotRequired()) {
-                $p->addLog($type.' phone field is hidden or not required');
+            $phoneField = self::SMS === $type ? SLN_Enum_CheckoutFields::getField('phone') : null;
+            if ($phoneField && $phoneField->isHidden()) {
+                $p->addLog($type.' phone field is hidden');
                 foreach ($this->getBookings() as $booking) {
                     $booking->setMeta($type.'_remind', false);
-                    $booking->setMeta($type.'_remind_error', $type.' phone field is hidden or not required');
+                    $booking->setMeta($type.'_remind_error', $type.' phone field is hidden');
                 }
             }else{
+                // An optional phone field still gets reminders when the customer filled it in.
+                $phoneOptional = $phoneField && !$phoneField->isRequired();
                 foreach($this->getBookings() as $booking){
+                    if ($phoneOptional && empty($booking->getPhone())) {
+                        $booking->setMeta($type.'_remind', false);
+                        $booking->setMeta($type.'_remind_error', $type.' phone number not provided');
+                        continue;
+                    }
                     $booking->setMeta($type.'_remind', true);
                     $booking->setMeta($type. '_remind_utc_time', (new SLN_DateTime())->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s'));
                     try{

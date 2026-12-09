@@ -7,6 +7,7 @@ class SLN_Shortcode_SalonCalendar {
         const VISIBILITY_PUBLIC  = 'public';
         const DEFAULT_SHOW_DAYS  = 7;
         const NAV_PAGES          = 4; // how many pages of dates to pre-render
+        const MAX_SHOW_DAYS      = 31;
 
 	private $plugin;
 	private $attrs;
@@ -14,7 +15,83 @@ class SLN_Shortcode_SalonCalendar {
 	function __construct(SLN_Plugin $plugin, $attrs)
 	{
 		$this->plugin = $plugin;
-		$this->attrs = $attrs;
+		$this->attrs = self::normalizeAttrs($attrs);
+	}
+
+	/**
+	 * Keeps the attributes this shortcode understands, with safe types. Used for
+	 * the shortcode itself and for attributes that come back from the browser.
+	 */
+	public static function normalizeAttrs($attrs)
+	{
+		$ret = array();
+		if (!is_array($attrs)) {
+			return $ret;
+		}
+		foreach ($attrs as $key => $value) {
+			if (!is_string($key) || !is_scalar($value)) {
+				continue;
+			}
+			$key = sanitize_key($key);
+			switch ($key) {
+				case 'visibility':
+					if ($value === self::VISIBILITY_PUBLIC) {
+						$ret[$key] = self::VISIBILITY_PUBLIC;
+					}
+					break;
+				case 'days':
+					$ret[$key] = min(self::MAX_SHOW_DAYS, max(1, (int) $value));
+					break;
+				case 'assistants':
+					$ret[$key] = implode(',', array_filter(array_map('absint', explode(',', (string) $value))));
+					break;
+				case 'shop_id':
+					$ret[$key] = absint($value);
+					break;
+				default:
+					$ret[$key] = sanitize_text_field((string) $value);
+			}
+		}
+		return $ret;
+	}
+
+	/**
+	 * Signed copy of the attributes chosen by the site owner, sent to the browser
+	 * so the auto-refresh can prove that "visibility=public" came from the page
+	 * and not from the request.
+	 */
+	public static function signAttrs($attrs)
+	{
+		$payload = bin2hex((string) wp_json_encode(self::normalizeAttrs($attrs)));
+		return $payload . '.' . hash_hmac('sha256', $payload, wp_salt('nonce') . self::NAME);
+	}
+
+	/**
+	 * @return array|null the signed attributes, or null when the token is missing or forged
+	 */
+	public static function verifySignedAttrs($token)
+	{
+		if (!is_string($token) || strpos($token, '.') === false) {
+			return null;
+		}
+		list($payload, $sig) = explode('.', $token, 2);
+		if (!hash_equals(hash_hmac('sha256', $payload, wp_salt('nonce') . self::NAME), $sig)) {
+			return null;
+		}
+		$json  = ctype_xdigit($payload) && strlen($payload) % 2 === 0 ? hex2bin($payload) : false;
+		$attrs = $json === false ? null : json_decode($json, true);
+		return is_array($attrs) ? self::normalizeAttrs($attrs) : null;
+	}
+
+	/**
+	 * Who may see the calendar: it lists other customers' names. Public only when
+	 * the site owner placed it with visibility="public"; otherwise salon staff.
+	 */
+	public static function canView($attrs)
+	{
+		$public = isset($attrs['visibility']) && $attrs['visibility'] === self::VISIBILITY_PUBLIC;
+		$can    = $public || current_user_can('manage_salon');
+		return (bool) apply_filters('sln_salon_calendar_shortcode_can_view', $can, $attrs);
 	}
 
 	public static function init(SLN_Plugin $plugin)
@@ -35,10 +112,11 @@ class SLN_Shortcode_SalonCalendar {
 
 	public function execute()
 	{
-            $visibility = isset($this->attrs['visibility']) ? $this->attrs['visibility'] : '';
-
-            if (!is_user_logged_in() && $visibility !== self::VISIBILITY_PUBLIC) {
-                return wp_login_form();
+            if (!self::canView($this->attrs)) {
+                if (!is_user_logged_in()) {
+                    return wp_login_form(array('echo' => false));
+                }
+                return '<p class="sln-alert sln-alert--problem">' . esc_html__('You are not allowed to view this calendar.', 'salon-booking-system') . '</p>';
             }
 
             return $this->getContentFull();
@@ -68,7 +146,7 @@ class SLN_Shortcode_SalonCalendar {
         $showDays = self::DEFAULT_SHOW_DAYS;
 
         if (isset($this->attrs['days'])) {
-            $showDays = (int)$this->attrs['days'];
+            $showDays = min(self::MAX_SHOW_DAYS, max(1, (int)$this->attrs['days']));
         }
 
         $totalDays = $showDays * self::NAV_PAGES;
@@ -157,6 +235,7 @@ class SLN_Shortcode_SalonCalendar {
         $ret['attendants'] = $attData;
 
 	$ret['attrs'] = $this->attrs;
+	$ret['attrs_token'] = self::signAttrs($this->attrs);
 
         return $ret;
     }

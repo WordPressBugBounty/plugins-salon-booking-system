@@ -4,8 +4,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 use SLB_API_Mobile\Helper\UserRoleHelper;
 $user_role_helper = new UserRoleHelper();
-$hide_email = $user_role_helper->is_hide_customer_phone_mail();
-$hide_phone = $user_role_helper->is_hide_customer_email_mail();
+$hide_email = $user_role_helper->is_hide_customer_email_mail();
+$hide_phone = $user_role_helper->is_hide_customer_phone_mail();
 
 $has_preferences = false;
 foreach (SLN_Enum_CheckoutFields::forBooking() as $key => $field) {
@@ -39,16 +39,20 @@ $details_float = $has_preferences ? 'float:left' : '';
 							SLN_Enum_CheckoutFields::getField('firstname')->isHidden() ? '' : $booking->getFirstname(),
 							SLN_Enum_CheckoutFields::getField('lastname')->isHidden() ? '' : $booking->getLastname(),
 						))); ?></p>
+						<?php if ( ! $hide_email ) : ?>
 						<p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'source sans pro', 'helvetica neue', helvetica, arial, sans-serif;line-height:24px;color:#525252;font-size:16px">
 							<a href="mailto:<?php echo esc_attr($booking->getEmail()) ?>" target="_blank" style="text-decoration:none;Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'source sans pro', 'helvetica neue', helvetica, arial, sans-serif;line-height:24px;color:#525252;font-size:16px">
-							<?php echo ($hide_email ? '' : esc_attr($booking->getEmail())) ?>
+							<?php echo esc_attr($booking->getEmail()) ?>
 							</a>
 						</p>
+						<?php endif; ?>
+						<?php if ( ! $hide_phone ) : ?>
 						<p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'source sans pro', 'helvetica neue', helvetica, arial, sans-serif;line-height:24px;color:#525252;font-size:16px">
 							<a href="tel:<?php echo esc_attr($booking->getSmsPrefix()). esc_attr($booking->getPhone()) ?>" target="_blank" style="text-decoration:none;Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'source sans pro', 'helvetica neue', helvetica, arial, sans-serif;line-height:24px;color:#525252;font-size:16px">
-							<?php echo ($hide_phone ? '' : esc_attr($booking->getSmsPrefix()). ' '. esc_attr($booking->getPhone())) ?>
+							<?php echo esc_attr($booking->getSmsPrefix()). ' '. esc_attr($booking->getPhone()) ?>
 							</a>
 						</p>
+						<?php endif; ?>
 						<p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'source sans pro', 'helvetica neue', helvetica, arial, sans-serif;line-height:24px;color:#525252;font-size:16px"><?php echo esc_attr($booking->getAddress()) ?></p>
 					</td>
 				</tr>

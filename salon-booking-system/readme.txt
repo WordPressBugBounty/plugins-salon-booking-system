@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4.8
-Stable tag: 10.31.19
+Stable tag: 10.31.21
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -370,8 +370,26 @@ PHP 7.4 and above.
 == Changelog ==
 
 
+09.12.2026 - 10.31.21
+
+* Security fix: a Salon Staff or Salon Worker user could save HTML in an assistant's email or phone with Quick Edit, and it ran in the browser of an administrator opening the Assistants list (CVE-2026-148841). Quick Edit now cleans assistant and service fields the same way as the edit screens, and the Assistants list escapes them
+
+
+09.12.2026 - 10.31.20
+
+* Security: a logged-in customer could make the My Account page run any shortcode on the site, and the booking calendar shortcode could be loaded by anyone with other customers' bookings. My Account now accepts only its own sections; the calendar is public only when the site owner places it with visibility="public", otherwise it needs the manage_salon capability (filter: sln_salon_calendar_shortcode_can_view)
+* Fixed: in the back-end calendar, a booking that broke availability rules could look saved ("Booking Saved") without the confirmation popup, while it was not saved. The editor now closes only after a successful save, shows why a save was refused, and explains when availability can't be checked (since 10.31.16)
+* Fixed: SMS reminders and follow-ups were never sent when the phone field was optional, even to customers who had entered a phone number. Now only a hidden phone field turns them off
+* Fixed: the Extensions page layout could stretch off screen because of long add-on descriptions
+* Fixed: Booking My Account stayed empty and showed an error for every logged-in customer when a discount still listed a deleted service or assistant. Discounts now show only the services and assistants that still exist
+* New: a "Track attendance (no-shows)" setting in Settings > Booking rules. Untick it to turn off attendance tracking: the calendar banner, the review queue, the attended/no-show control on bookings and the attendance reports
+* New: 40-minute option for the booking time range
+
+
 05.12.2026 - 10.31.19
 
+* Fixed: booking emails left out the customer phone number when "Hide customer email address to assistants" was on (and the email address when "Hide customer telephone number to assistant" was on). Each setting now hides only its own field
+* Fixed: a hidden customer email address or phone number could still be read from the link in booking emails. Hidden details are now left out completely
 * Fixed: picking a new day while the booking calendar was still loading could select a closed day, or a day the chosen assistant is unavailable, and let the customer book and pay for it. Availability is now checked again before payment
 * Fixed: customers could get "Your session has expired. Please refresh the page and try again." on the first booking step, or share a booking in progress with other visitors, when a cache plugin stored a page with the booking form in a theme section, widget or page builder. These pages are now kept out of the cache. After updating, clear all caches once
 * Security fix: visitors who were not logged in could turn the plugin's debug setting on or off through the booking form's date check. Only administrators can change it now

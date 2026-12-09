@@ -12,6 +12,7 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 		'cancellation_enabled', // algolplus
 		'hours_before_cancellation', // algolplus
 		'auto_trash_cancelled', // auto-trash cancelled bookings
+		'attendance_tracking', // Revenue Guard attendance / no-show tracking (default on)
 		'disabled',
 		'disabled_message',
 		'confirmation',

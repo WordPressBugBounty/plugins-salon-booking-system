@@ -1,5 +1,4 @@
 <?php
-// phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 class SLN_PostType_Attendant extends SLN_PostType_Abstract {
 
 	public function init() {
@@ -154,27 +153,28 @@ class SLN_PostType_Attendant extends SLN_PostType_Abstract {
 			echo '<span class="sln-list-sort-handle" title="' . esc_attr__( 'Drag to reorder', 'salon-booking-system' ) . '"><span class="sln-list-sort-handle__grip" aria-hidden="true"></span><span class="screen-reader-text">' . esc_html__( 'Drag to reorder', 'salon-booking-system' ) . '</span></span>';
 			break;
 		case 'ID':
-			echo edit_post_link($post_id, '<p>', '</p>', $post_id);
+			edit_post_link((string) (int) $post_id, '<p>', '</p>', $post_id);
 			break;
 		case 'sln_email':
-			echo $obj->getEmail();
+			echo esc_html($obj->getEmail());
 			break;
 		case 'sln_phone':
-			echo $obj->getPhone();
+			echo esc_html($obj->getPhone());
 			break;
 		case 'sln_days_off':
-			echo implode('<br/>', $obj->getAvailabilityItems()->toArray());
+			echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
 			break;
 		case 'sln_services':
 			if ($obj->hasAllServices()) {
 				echo esc_html__("All", 'salon-booking-system');
 			} else {
-				$tmp = array();
 				echo '<div class="sln-service__collapse closed">';
+				$sep = '';
 				foreach ($obj->getServices() as $s) {
-					$tmp[] = sprintf('<a href="%s" class="sln-service" data-id="%s">%s</a>', get_edit_post_link($s->getId()), $s->getId(), $s->getName());
+					echo esc_html($sep);
+					printf('<a href="%s" class="sln-service" data-id="%d">%s</a>', esc_url(get_edit_post_link($s->getId())), (int) $s->getId(), esc_html($s->getName()));
+					$sep = ', ';
 				}
-				echo implode(', ', $tmp);
 				echo '</div><a href="#nogo" class="sln-service__collapsetrigger"><span class="sr-only">more</span></a>';
 			}
 			break;
@@ -362,19 +362,28 @@ class SLN_PostType_Attendant extends SLN_PostType_Abstract {
 			return;
 		}
 
-		if (!wp_verify_nonce($_POST["sln_attendant_edit_nonce"], plugin_basename(__FILE__))) {
+		$nonce = isset($_POST['sln_attendant_edit_nonce']) ? sanitize_text_field(wp_unslash($_POST['sln_attendant_edit_nonce'])) : '';
+		if (!wp_verify_nonce($nonce, plugin_basename(__FILE__))) {
 			return;
 		}
 
 		remove_action('save_post', array($this, 'save_post'), 50);
 
-		update_post_meta($post_id, '_' . $this->getPostType() . '_email', isset($_POST['sln_email']) ? $_POST['sln_email'] : '');
-		update_post_meta($post_id, '_' . $this->getPostType() . '_phone', isset($_POST['sln_phone']) ? $_POST['sln_phone'] : '');
-		update_post_meta($post_id, '_' . $this->getPostType() . '_services', isset($_POST['sln_services']) ? $_POST['sln_services'] : array());
+		// Quick Edit is open to salon staff and workers, so everything is cleaned
+		// here: the values are shown to administrators in the Assistants list.
+		$email    = isset($_POST['sln_email']) ? sanitize_email(wp_unslash($_POST['sln_email'])) : '';
+		$phone    = isset($_POST['sln_phone']) ? sanitize_text_field(wp_unslash($_POST['sln_phone'])) : '';
+		$services = isset($_POST['sln_services']) && is_array($_POST['sln_services']) ? array_map('strval', array_values(array_filter(array_map('absint', wp_unslash($_POST['sln_services']))))) : array();
 
-		wp_update_post(array(
-			'ID' => $post_id,
-			'post_title' => $_POST['sln_post_title'],
-		));
+		update_post_meta($post_id, '_' . $this->getPostType() . '_email', $email);
+		update_post_meta($post_id, '_' . $this->getPostType() . '_phone', $phone);
+		update_post_meta($post_id, '_' . $this->getPostType() . '_services', $services);
+
+		if (isset($_POST['sln_post_title'])) {
+			wp_update_post(array(
+				'ID'         => $post_id,
+				'post_title' => sanitize_text_field(wp_unslash($_POST['sln_post_title'])),
+			));
+		}
 	}
 }

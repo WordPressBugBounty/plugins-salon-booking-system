@@ -25,7 +25,8 @@ $isMultipleAttendants = $isAttendants && ($isMultipleAttendants || (count($booki
 
 ?>
 <?php if (isset($_SESSION['_sln_booking_user_errors'])): ?>
-    <div class="error">
+    <?php // "inline": WordPress would move the notice above the form, out of sight in the calendar editor. ?>
+    <div class="error inline sln-booking-save-errors">
         <?php foreach ($_SESSION['_sln_booking_user_errors'] as $error): ?>
             <p><?php echo esc_attr($error) ?></p>
         <?php endforeach ?>

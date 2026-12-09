@@ -1616,16 +1616,16 @@ if (!String.prototype.formatNum) {
         }
 
         // The editor may first ask to confirm broken availability rules: the
-        // spinner and the closing of the modal wait until it really submits.
+        // spinner waits until it really submits. The modal closes only once the
+        // reloaded editor shows the booking was saved: a refused save (e.g. rules
+        // that changed or weren't confirmed) keeps the editor open with the reason.
         window.sln_onBookingEditorSubmitting = function () {
           window.sln_onBookingEditorSubmitting = null;
           launchLoadingSpinnerSaving();
-          setTimeout(function () {
-            $editor
-              .off("load.hide_modal")
-              .on("load.hide_modal", onLoadAfterSubmit);
-            $("#sln-booking-editor-modal").modal("hide");
-          }, 2000);
+          $editor
+            .off("load.dismiss_spinner")
+            .off("load.hide_modal")
+            .on("load.hide_modal", onLoadAfterSaveSubmit);
         };
         $editor.contents().find("#save-post").trigger("click");
       }
@@ -1851,6 +1851,47 @@ if (!String.prototype.formatNum) {
       $("#sln-booking-editor-modal").modal("hide");
     }
 
+    /**
+     * The editor reloaded after its form was submitted. Saved: show "Booking Saved"
+     * and close. Refused, or not the booking editor at all (expired login, server
+     * error page): keep the modal open on that page, so the user sees why.
+     */
+    function onLoadAfterSaveSubmit() {
+      var $editor = $(".booking-editor");
+      var $contents;
+      try {
+        $contents = $editor.contents();
+      } catch (e) {
+        $contents = $();
+      }
+      var isEditor = $contents.find("#post_ID").length > 0;
+      var $errors = $contents.find(".sln-booking-save-errors");
+
+      if (isEditor && !$errors.length) {
+        $editor.off("load.hide_modal");
+        $("#sln-booking-editor-modal")
+          .find("#sln-modalloading__inner")
+          .addClass("sln-modalloading--saved");
+        setTimeout(function () {
+          $("#sln-booking-editor-modal").modal("hide");
+        }, 800);
+        return;
+      }
+
+      $editor
+        .off("load.hide_modal")
+        .off("load.dismiss_spinner")
+        .on("load.dismiss_spinner", onLoadDismissSpinner);
+      cancelLoadingSpinner();
+      if (isEditor) {
+        calendar._new_post_id = $contents.find("#post_ID").val();
+        try {
+          $contents.scrollTop(0);
+          $errors.get(0).scrollIntoView({ block: "center" });
+        } catch (e) {}
+      }
+    }
+
     function launchLoadingSpinner() {
       var $modal = $("#sln-booking-editor-modal");
       if ($modal.find(".sln-booking-editor--wrapper").length) {
@@ -1875,11 +1916,7 @@ if (!String.prototype.formatNum) {
           .find("#sln-modalloading")
           .removeClass("sln-modalloading--inactive")
           .addClass("sln-modalloading--saving");
-        setTimeout(function () {
-          $modal
-            .find("#sln-modalloading__inner")
-            .addClass("sln-modalloading--saved");
-        }, 500);
+        // "Booking Saved" is shown by onLoadAfterSaveSubmit once the save is confirmed.
       }
     }
     function cancelLoadingSpinner() {

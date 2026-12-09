@@ -1,7 +1,7 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
  // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-<div class="sbc-calendar booking-main" data-attrs="<?php echo esc_attr(json_encode($data['attrs'])); ?>">
+<div class="sbc-calendar booking-main" data-attrs="<?php echo esc_attr(wp_json_encode($data['attrs'])); ?>" data-attrs-token="<?php echo esc_attr($data['attrs_token']); ?>">
 
     <?php /* ── Tab bar: visible on mobile, hidden on desktop ── */ ?>
     <div class="sbc-tabs" role="tablist">

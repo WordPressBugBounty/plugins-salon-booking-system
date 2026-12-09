@@ -373,7 +373,20 @@ function sln_initAvailabilityOverride($) {
 				salon.ajax_nonce,
 		})
 			.done(function (data) {
-				if (!data || !data.success || !data.violations || !data.violations.length) {
+				if (!data || !data.success) {
+					sln_showAvailabilityCheckError(
+						$,
+						cfg,
+						data && data.errors && data.errors.length
+							? data.errors.join(" ")
+							: "",
+						function () {
+							proceed("");
+						}
+					);
+					return;
+				}
+				if (!data.violations || !data.violations.length) {
 					proceed("");
 					return;
 				}
@@ -381,9 +394,15 @@ function sln_initAvailabilityOverride($) {
 					proceed(data.signature);
 				});
 			})
-			.fail(function () {
-				// The server checks again on save and refuses rules nobody confirmed.
-				proceed("");
+			.fail(function (xhr, textStatus) {
+				// Never submit silently: if the booking breaks rules, the server
+				// refuses the save, and the user would think it was saved.
+				var detail = xhr && xhr.status
+					? cfg.check_failed_status.replace("%s", xhr.status)
+					: textStatus || "";
+				sln_showAvailabilityCheckError($, cfg, detail, function () {
+					proceed("");
+				});
 			});
 	});
 }
@@ -477,6 +496,59 @@ function sln_showAvailabilityModal($, data, cfg, onConfirm) {
 		if (e.target === this) {
 			close();
 		}
+	});
+	$(document).on("keydown.slnavo", function (e) {
+		if (e.key === "Escape") {
+			close();
+		}
+	});
+
+	$("body").append($modal);
+	$modal.find('[data-avo="back"]').last().trigger("focus");
+}
+
+/**
+ * The pre-save availability check couldn't run (network or server error, expired
+ * session). The user can go back, or save without the check: the server still
+ * checks on save and refuses rules nobody confirmed, and the calendar then keeps
+ * the editor open with the reason.
+ */
+function sln_showAvailabilityCheckError($, cfg, detail, onSave) {
+	sln_injectAvailabilityModalStyles();
+	$(".sln-avo").remove();
+
+	var $modal = $(
+		'<div class="sln-avo" role="alertdialog" aria-modal="true" aria-labelledby="sln-avo-title">' +
+			'<div class="sln-avo__box">' +
+			'<div class="sln-avo__head"><span class="sln-avo__icon" aria-hidden="true">!</span><div>' +
+			'<h2 class="sln-avo__title" id="sln-avo-title">' +
+			sln_escapeHtml(cfg.check_failed_title) +
+			"</h2>" +
+			'<p class="sln-avo__summary">' +
+			sln_escapeHtml(cfg.check_failed) +
+			"</p>" +
+			(detail
+				? '<p class="sln-avo__summary">' + sln_escapeHtml(detail) + "</p>"
+				: "") +
+			'</div><button type="button" class="sln-avo__close" data-avo="back" aria-label="' +
+			sln_escapeHtml(cfg.close) +
+			'">&times;</button></div>' +
+			'<div class="sln-avo__actions"><button type="button" class="sln-btn sln-btn--nu sln-btn--nu--lowhemph sln-btn--big" data-avo="save">' +
+			sln_escapeHtml(cfg.save_unchecked) +
+			'</button><button type="button" class="sln-btn sln-btn--nu sln-btn--nu--highemph sln-btn--big" data-avo="back">' +
+			sln_escapeHtml(cfg.back) +
+			"</button></div>" +
+			"</div></div>"
+	);
+
+	var close = function () {
+		$(document).off("keydown.slnavo");
+		$modal.remove();
+	};
+	$modal.on("click", '[data-avo="back"]', close);
+	$modal.on("click", '[data-avo="save"]', function () {
+		close();
+		onSave();
 	});
 	$(document).on("keydown.slnavo", function (e) {
 		if (e.key === "Escape") {

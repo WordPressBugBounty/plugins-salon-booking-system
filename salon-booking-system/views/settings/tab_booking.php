@@ -26,6 +26,7 @@ $booking_settings_nav = array_merge(
 		array('.availability-preview-box', __('Opening hours preview', 'salon-booking-system')),
 		array('#sln-holidays_days', __('Holidays days', 'salon-booking-system')),
 		array('#sln-booking_manual_confirmation', __('Booking manual confirmation', 'salon-booking-system')),
+		array('#sln-attendance_tracking', __('Attendance tracking', 'salon-booking-system')),
 		array('#sln-user_booking_cancellation', __('User booking cancellation', 'salon-booking-system')),
 		array('#sln-booking_rescheduling', __('Booking rescheduling', 'salon-booking-system')),
 	)
@@ -115,6 +116,7 @@ echo $plugin->loadView('settings/_tab_booking_timing'); ?>
 </div>
 <?php echo $plugin->loadView('settings/_tab_booking_holiday_rules', array('holidays' => $plugin->getSettings()->get('holidays'), 'base' => 'salon_settings[holidays]'));
 echo $plugin->loadView('settings/_tab_booking_confirmation', array('helper' => $this));
+echo $plugin->loadView('settings/_tab_booking_attendance', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_cancellation', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_rescheduling', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_resources', array('helper' => $this));

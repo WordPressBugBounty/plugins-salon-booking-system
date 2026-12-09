@@ -1,6 +1,4 @@
 <?php // algolplus
-// phpcs:ignoreFile WordPress.Security.NonceVerification.Recommended
-// phpcs:ignoreFile WordPress.Security.ValidatedSanitizedInput.MissingUnslash
 
 class SLN_Action_Ajax_SalonCalendar extends SLN_Action_Ajax_Abstract
 {
@@ -8,12 +6,23 @@ class SLN_Action_Ajax_SalonCalendar extends SLN_Action_Ajax_Abstract
 
 	public function execute()
 	{
-            $atts = isset($_REQUEST['attrs']) ? $_REQUEST['attrs'] : array();
+            $nonce = isset($_REQUEST['security']) ? sanitize_text_field(wp_unslash($_REQUEST['security'])) : '';
+            if ($nonce === '' || !wp_verify_nonce($nonce, 'ajax_post_validation')) {
+                return array('errors' => array(__('Invalid security token. Please refresh the page and try again.', 'salon-booking-system')));
+            }
 
-            $visibility = isset($atts['visibility']) ? $atts['visibility'] : '';
+            // Attributes come from the signed token the shortcode printed. Without a
+            // valid token, the request's own attributes are used but can never make
+            // the calendar public: visibility is the site owner's choice, not the visitor's.
+            $token = isset($_REQUEST['attrs_token']) ? sanitize_text_field(wp_unslash($_REQUEST['attrs_token'])) : '';
+            $atts  = SLN_Shortcode_SalonCalendar::verifySignedAttrs($token);
+            if ($atts === null) {
+                $atts = SLN_Shortcode_SalonCalendar::normalizeAttrs(isset($_REQUEST['attrs']) && is_array($_REQUEST['attrs']) ? map_deep(wp_unslash($_REQUEST['attrs']), 'sanitize_text_field') : array());
+                unset($atts['visibility']);
+            }
 
-            if (!is_user_logged_in() && $visibility !== SLN_Shortcode_SalonCalendar::VISIBILITY_PUBLIC) {
-                return array( 'redirect' => wp_login_url());
+            if (!SLN_Shortcode_SalonCalendar::canView($atts)) {
+                return is_user_logged_in() ? array('errors' => array(__('You are not allowed to view this calendar.', 'salon-booking-system'))) : array( 'redirect' => wp_login_url());
             }
 
             SLN_TimeFunc::startRealTimezone();

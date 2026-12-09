@@ -164,11 +164,11 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
                 break;
             case 'ID' :
                 echo edit_post_link($post_id, '<p>', '</p>', $post_id);
-		echo '<div class="sln-service-unit" data-value="'.$obj->getUnitPerHour().'"></div>';
+		echo '<div class="sln-service-unit" data-value="' . esc_attr($obj->getUnitPerHour()) . '"></div>';
                 break;
             case 'service_duration':
                 $time = SLN_Func::filter($obj->getDuration(), 'time');
-                echo $time ? $time : '-';
+                echo $time ? esc_html($time) : '-';
                 break;
             case 'service_price' :
                 echo '<span data-price="' . esc_attr($obj->getPrice()) . '">' . $this->getPlugin()->format()->money($obj->getPrice()) . '</span>';
@@ -177,7 +177,7 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
                 echo ($obj->isSecondary() ? esc_html__('YES', 'salon-booking-system') : '');
                 break;
             case 'sln_days_off' :
-                echo implode('<br/>',$obj->getAvailabilityItems()->toArray());
+                echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
                 break;
             case 'taxonomy-sln_service_category' :
                 $this->categoryColumn($post_id);
@@ -367,15 +367,17 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
 	    return;
 	}
 
-	if ( ! wp_verify_nonce( $_POST["sln_service_edit_nonce"], plugin_basename( __FILE__ ) ) ) {
+	$nonce = isset($_POST['sln_service_edit_nonce']) ? sanitize_text_field(wp_unslash($_POST['sln_service_edit_nonce'])) : '';
+	if ( ! wp_verify_nonce( $nonce, plugin_basename( __FILE__ ) ) ) {
 	    return;
 	}
 
 	remove_action( 'save_post', array( $this, 'save_post' ), 50 );
 
-	update_post_meta($post_id, '_' . $this->getPostType() . '_unit', isset($_POST['sln_service_unit']) ? $_POST['sln_service_unit'] : '');
-	update_post_meta($post_id, '_' . $this->getPostType() . '_price', isset($_POST['sln_service_price']) ? $_POST['sln_service_price'] : '');
-	update_post_meta($post_id, '_' . $this->getPostType() . '_duration', isset($_POST['sln_service_duration']) ? $_POST['sln_service_duration'] : '');
+	// Same rules as the service edit screen (SLN_Func::filter), not raw request values.
+	update_post_meta($post_id, '_' . $this->getPostType() . '_unit', isset($_POST['sln_service_unit']) ? SLN_Func::filter(sanitize_text_field(wp_unslash($_POST['sln_service_unit'])), 'int') : '');
+	update_post_meta($post_id, '_' . $this->getPostType() . '_price', isset($_POST['sln_service_price']) ? SLN_Func::filter(sanitize_text_field(wp_unslash($_POST['sln_service_price'])), 'float') : '');
+	update_post_meta($post_id, '_' . $this->getPostType() . '_duration', isset($_POST['sln_service_duration']) ? SLN_Func::filter(sanitize_text_field(wp_unslash($_POST['sln_service_duration'])), 'time') : '');
 	update_post_meta($post_id, '_' . $this->getPostType() . '_secondary', isset($_POST['sln_service_secondary']) && $_POST['sln_service_secondary'] ? 1 : 0);
     update_post_meta($post_id, '_' . $this->getPostType() . '_parallel_exec',
         isset($_POST['sln_service_parallel_exec']) && $_POST['sln_service_parallel_exec'] ? 1 : 0);

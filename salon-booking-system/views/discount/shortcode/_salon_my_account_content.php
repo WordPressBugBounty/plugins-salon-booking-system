@@ -75,11 +75,25 @@ $sln_available_count = count(array_filter($sln_discount_cards, function ($card) 
                 <?php endif; ?>
             </div>
 
-            <?php if ($discount->getServicesIds() || $discount->geAttendantsIds()): ?>
+            <?php
+            // Only services and assistants that still exist: a discount may keep the id of one
+            // deleted later (or imported from another site), and one missing post must not break
+            // the whole My Account page.
+            $sln_valid_on = array(SLN_Plugin::POST_TYPE_SERVICE => array(), SLN_Plugin::POST_TYPE_ATTENDANT => array());
+            foreach (array(SLN_Plugin::POST_TYPE_SERVICE => $discount->getServicesIds(), SLN_Plugin::POST_TYPE_ATTENDANT => $discount->geAttendantsIds()) as $sln_type => $sln_ids) {
+                foreach ($sln_ids as $sln_id) {
+                    $sln_post = get_post((int) $sln_id);
+                    if ($sln_post && $sln_post->post_type === $sln_type && $sln_post->post_status !== 'trash') {
+                        $sln_valid_on[$sln_type][] = $plugin->createFromPost($sln_post);
+                    }
+                }
+            }
+            $sln_restricted = $discount->getServicesIds() || $discount->geAttendantsIds();
+            ?>
+            <?php if ($sln_valid_on[SLN_Plugin::POST_TYPE_SERVICE] || $sln_valid_on[SLN_Plugin::POST_TYPE_ATTENDANT]): ?>
                 <p class="sln-account__coupon__label"><?php esc_html_e('Valid on', 'salon-booking-system'); ?></p>
                 <ul class="sln-account__services__list sln-account__coupon__chips">
-                    <?php foreach ($discount->getServicesIds() as $service):
-                        $service = $plugin->createFromPost($service); ?>
+                    <?php foreach ($sln_valid_on[SLN_Plugin::POST_TYPE_SERVICE] as $service): ?>
                         <li class="sln-account__service sln-account__coupon__chip">
                             <span class="sln-account__service__name"><?php echo esc_html($service->getName()); ?></span>
                             <?php if (!$plugin->getSettings()->isHidePrices()): ?>
@@ -88,8 +102,7 @@ $sln_available_count = count(array_filter($sln_discount_cards, function ($card) 
                             <?php endif; ?>
                         </li>
                     <?php endforeach; ?>
-                    <?php foreach ($discount->geAttendantsIds() as $attendant):
-                        $attendant = $plugin->createFromPost($attendant); ?>
+                    <?php foreach ($sln_valid_on[SLN_Plugin::POST_TYPE_ATTENDANT] as $attendant): ?>
                         <li class="sln-account__service sln-account__coupon__chip">
                             <span class="sln-account__service__assistant">
                                 <?php
@@ -100,7 +113,7 @@ $sln_available_count = count(array_filter($sln_discount_cards, function ($card) 
                         </li>
                     <?php endforeach; ?>
                 </ul>
-            <?php else: ?>
+            <?php elseif (!$sln_restricted): ?>
                 <p class="sln-account__coupon__label"><?php esc_html_e('On any service', 'salon-booking-system'); ?></p>
             <?php endif; ?>
 

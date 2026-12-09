@@ -37,11 +37,16 @@ class SLN_Action_FollowUp
         $followup = $p->getSettings()->get('follow_up_'.$type);
         if ($followup) {
             $p->addLog($type.' follow up execution');
-            if (self::SMS === $type && SLN_Enum_CheckoutFields::getField('phone')->isHiddenOrNotRequired()) {
-                $p->addLog($type.' phone field is hidden or not required');
+            if (self::SMS === $type && SLN_Enum_CheckoutFields::getField('phone')->isHidden()) {
+                $p->addLog($type.' phone field is hidden');
             }
             else {
                 foreach ($this->getCustomers() as $customer) {
+                    // An optional phone field still gets follow-ups when the customer filled it in.
+                    if (self::SMS === $type && empty($customer->getMeta('phone'))) {
+                        $p->addLog($type.' follow up skipped for '.$customer->getId().': no phone number');
+                        continue;
+                    }
                     $this->send($customer);
                     $p->addLog($type.' follow up sent to '.$customer->getId());
                 }

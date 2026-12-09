@@ -883,6 +883,11 @@ class SLN_Metabox_Booking extends SLN_Metabox_Abstract
 		    'back'        => __('Go back and edit', 'salon-booking-system'),
 		    'save'        => __('Save anyway', 'salon-booking-system'),
 		    'close'       => __('Close', 'salon-booking-system'),
+		    'check_failed_title' => __('Availability could not be checked', 'salon-booking-system'),
+		    'check_failed'       => __('The booking was not saved. Try again, or save without the check: if the booking breaks availability rules, it will not be saved and the reason will be shown.', 'salon-booking-system'),
+		    // translators: %s HTTP status code, e.g. 500
+		    'check_failed_status'=> __('Server response: error %s.', 'salon-booking-system'),
+		    'save_unchecked'     => __('Save without the check', 'salon-booking-system'),
 		),
 	    )
         );

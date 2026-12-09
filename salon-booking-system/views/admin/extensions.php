@@ -246,8 +246,16 @@ if ( ! function_exists( 'ext_get_semantic_icon' ) ) {
 }
 
 if ( ! function_exists( 'ext_clean_description' ) ) {
-    function ext_clean_description( $content ) {
-        $content = trim( wp_strip_all_tags( preg_replace( '/\[\/?[\w\-]+[^\]]*\]/', '', $content ) ) );
+    function ext_clean_description( $content, $excerpt = '' ) {
+        // Prefer the store's own excerpt: product pages built with page builders
+        // make the full content a poor source for a one-line summary.
+        if ( is_string( $excerpt ) && trim( wp_strip_all_tags( $excerpt ) ) !== '' ) {
+            $content = $excerpt;
+        }
+        // WPBakery stores [vc_raw_html] bodies as one encoded string: drop the
+        // whole block, or that string shows up as the description.
+        $content = preg_replace( '/\[vc_raw_html[^\]]*\].*?\[\/vc_raw_html\]/s', ' ', (string) $content );
+        $content = trim( html_entity_decode( wp_strip_all_tags( preg_replace( '/\[\/?[\w\-]+[^\]]*\]/', '', $content ) ), ENT_QUOTES, 'UTF-8' ) );
         $content = preg_replace( '/\s+/', ' ', $content );
         if ( mb_strlen( $content ) > 120 ) {
             $content = mb_substr( $content, 0, 120 ) . '...';
@@ -474,7 +482,7 @@ foreach ( $products as $product ) {
     $ext_cards[] = [
         'id'                => (int) $info->id,
         'title'             => $info->title,
-        'description'       => ext_clean_description( $info->content ),
+        'description'       => ext_clean_description( $info->content, $info->excerpt ?? '' ),
         'version'           => $version,
         'permalink'         => $info->permalink,
         'category_key'      => $category_key,

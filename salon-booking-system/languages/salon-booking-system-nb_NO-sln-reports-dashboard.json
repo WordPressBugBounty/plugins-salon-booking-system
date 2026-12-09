@@ -1,0 +1,156 @@
+{
+  "translation-revision-date": "2026-12-07 15:09+0100",
+  "generator": "Trondheim Spa 10.31.20 v1",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "salon-booking-system",
+        "lang": "nb_NO",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Today": [
+        "I dag"
+      ],
+      "Yesterday": [
+        "I går"
+      ],
+      "This Week": [
+        "Denne uken"
+      ],
+      "Last 7 Days": [
+        "Siste 7 dager"
+      ],
+      "Last 30 Days": [
+        "Siste 30 dager"
+      ],
+      "This Month": [
+        "Denne måneden"
+      ],
+      "Last Month": [
+        "Siste måned"
+      ],
+      "This Quarter": [
+        "Dette kvartalet"
+      ],
+      "This Year": [
+        "Dette året"
+      ],
+      "Unlock this feature": [
+        "Få tilgang til denne funksjonen"
+      ],
+      "Switch to PRO": [
+        "Bytt til PRO"
+      ],
+      "Please select both start and end dates": [
+        "Velg både startdato og sluttdato"
+      ],
+      "Start date must be before end date": [
+        "Startdatoen må være før sluttdatoen"
+      ],
+      "from %1$s to %2$s": [
+        "fra %1$s til %2$s"
+      ],
+      "Confirmed/Paid": [
+        "Bekreftet/betalt"
+      ],
+      "Pay Later": [
+        "Betal etter behandling"
+      ],
+      "Cancelled": [
+        "Kansellert"
+      ],
+      "No-Shows": [
+        "Ikke møtt"
+      ],
+      "Week %1$s, %2$s": [
+        "Uke %1$s, %2$s"
+      ],
+      "No data available for the selected period": [
+        "Ingen data er tilgjengelige for den valgte perioden"
+      ],
+      "Revenue": [
+        "Inntekter"
+      ],
+      "Bookings": [
+        "Bookinger"
+      ],
+      "Revenue (%s)": [
+        "Omsetning (%s)"
+      ],
+      "No booking pattern data available": [
+        "Ingen data om bookingmønster er tilgjengelige"
+      ],
+      "Time": [
+        "Tid"
+      ],
+      "Monday": [
+        "Mandag"
+      ],
+      "Tuesday": [
+        "Tirsdag"
+      ],
+      "Wednesday": [
+        "Onsdag"
+      ],
+      "Thursday": [
+        "Torsdag"
+      ],
+      "Friday": [
+        "Fredag"
+      ],
+      "Saturday": [
+        "Lørdag"
+      ],
+      "Sunday": [
+        "Søndag"
+      ],
+      "Less busy": [
+        "Mindre travelt"
+      ],
+      "More busy": [
+        "Mer travelt"
+      ],
+      "%1$s: %2$s bookings (%3$s%%)": [
+        "%1$s: %2$s bookinger (%3$s%%)"
+      ],
+      "%1$s: %2$s%3$s (%4$s%%)": [
+        "%1$s: %2$s%3$s (%4$s%%)"
+      ],
+      "%1$s: %2$s hrs (%3$s%%)": [
+        "%1$s: %2$s timer (%3$s%%)"
+      ],
+      "Number of Customers": [
+        "Antall kunder"
+      ],
+      "%s customers": [
+        "%s kunder"
+      ],
+      "Lifetime Value Range": [
+        "Intervall for kundens totalforbruk"
+      ],
+      "Number of Bookings": [
+        "Antall bookinger"
+      ],
+      "Bookings: %s": [
+        "Bookinger: %s"
+      ],
+      "Time of Day": [
+        "Tid på dagen"
+      ],
+      "No no-shows in this period": [
+        "Ingen bookinger med status «Ikke møtt» i denne perioden"
+      ],
+      "No-Show Rate (%)": [
+        "Andel «Ikke møtt» (%)"
+      ],
+      "No-Show Rate: %s%%": [
+        "Andel «Ikke møtt»: %s%%"
+      ],
+      "Period": [
+        "Periode"
+      ]
+    }
+  },
+  "source": "js/admin/reports-dashboard.js"
+}
