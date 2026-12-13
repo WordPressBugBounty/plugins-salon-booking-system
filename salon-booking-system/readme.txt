@@ -1,15 +1,15 @@
 === Salon Booking System – Appointment Booking for Salons, Barbershops & Spas ===
-Contributors: Salon Booking System
+Contributors: wordpresschef
 Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4.8
-Stable tag: 10.31.21
+Stable tag: 10.31.22
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
-Appointment booking built only for salons, barbershops and spas. Set it up in minutes by chatting with the AI assistant.
+Appointment booking for salons, barbershops and spas. Unlimited staff, each with their own hours and services. Free, with AI setup.
 
 == Description ==
 
@@ -30,11 +30,25 @@ https://www.youtube.com/watch?v=MGW0hSZrV5c
 **See it in action:** [Online demo](https://salon.salonbooking.it/) | [Documentation](https://salonbookingsystem.helpscoutdocs.com/)
 
 
+=== One salon, several stylists, each with their own schedule ===
+
+Four stylists with four different timetables? That is the standard setup, and it is included in the free version:
+
+* **Own working hours** — each staff member has their own weekly timetable, breaks and holidays.
+* **Own services** — decide who does cuts, who does color and who does nails. Clients only book a stylist for the services they actually perform.
+* **Clients choose their stylist** — or pick "Choose an assistant for me" and the plugin assigns someone who is available.
+* **More stylists in one visit** — color with one, cut with another, in the same booking.
+* **One calendar for the front desk** — switch to the assistant view to see the day stylist by stylist.
+* **Everyone stays informed** — staff members get an email or SMS when they are booked, and each one can have their own Google Calendar.
+
+No limit on the number of staff members, and no fee per stylist.
+
+
 === Built for the way salons work ===
 
 * **Smart booking form** — your clients pick date, service and stylist in seconds, from any device. Customizable steps order, colors, fields and direct booking links for your social profiles.
 * **Reduce no-shows** — automatic email and SMS reminders and follow-ups (Twilio, Plivo and iP1 supported out of the box).
-* **Staff schedules that match reality** — individual weekly timetables, holidays, services per staff member, and notifications when they get booked.
+* **Salon timetable under control** — seasonal opening hours, closing days, a buffer between bookings and manual approval when you want it.
 * **Salon-specific services** — duration, price, categories, conditional "secondary services" (e.g. color + cut), service breaks for processing time, exclusive services.
 * **Two-way Google Calendar sync** — reservations appear in your Google Calendar; add or cancel appointments from there and the plugin stays in sync.
 * **Grow repeat business** — customer archive with full booking history, review invitations after the appointment, unlimited discount coupons.
@@ -302,13 +316,21 @@ This section describes how to install the plugin and get it working.
 
 Salon Booking System is built specifically for barbershops, hairdressing salons, beauty centres, nail studios and spas. If your business runs on staff members, treatments and repeat appointments, this plugin was designed for you.
 
+= Can I use it in a salon with several stylists, each with their own schedule? =
+
+Yes, and it is free. Add as many staff members as you need and give each one their own weekly timetable, holidays and list of services. The plugin checks the stylist's own availability for every online booking.
+
+= Can clients choose their stylist? =
+
+Yes. They can pick a specific stylist or let the plugin assign an available one. If you prefer, you can hide this step and assign staff automatically. Different prices for each stylist are available in the [PRO version](https://www.salonbookingsystem.com/plugin-pricing-2/).
+
 = Is there a limit on bookings in the free version? =
 
 No. Bookings, services and staff members are unlimited in the free version, forever.
 
 = How is this different from booking marketplaces like Fresha or Booksy? =
 
-Marketplace apps charge commissions on bookings and new clients, and they show competing salons to your customers. Salon Booking System runs on your own website: 0% commission, your client data belongs to you, and your brand is the only one your clients see.
+Marketplaces can charge subscriptions or a commission on the new clients they bring you, and they list competing salons next to yours. Salon Booking System runs on your own website: 0% commission, your client data belongs to you, and your brand is the only one your clients see.
 
 = Is it possible to accept online payments? =
 
@@ -316,7 +338,7 @@ Online payments (Stripe, PayPal and 20+ local gateways) are available with the [
 
 = What is the difference with the FREE version? =
 
-The free version includes unlimited bookings, staff and services, email/SMS notifications and Google Calendar sync. The PRO version adds online payments, deposits, the staff mobile app, priority support and access to 30+ add-ons. [Compare plans](https://www.salonbookingsystem.com/plugin-pricing-2/)
+The free version includes unlimited bookings, staff and services, email/SMS notifications and Google Calendar sync. The PRO version adds online payments, deposits, the staff mobile app, priority support and access to add-ons. Paid plans start at €89 per year (Basic), and the Business plan (€169 per year) includes all official add-ons. [Compare plans](https://www.salonbookingsystem.com/plugin-pricing-2/)
 
 = Is it multi-language ready? =
 
@@ -346,28 +368,39 @@ PHP 7.4 and above.
 
 == Screenshots ==
 
-1. Mobile booking form — your clients pick their services in seconds, with prices and durations at a glance.
+1. One day, four stylists — every stylist has their own column, hours and bookings.
 
-2. Back-end calendar — monthly overview of all your salon's appointments, with one-click CSV export.
+2. Mobile booking form — clients pick their services, with prices and durations at a glance.
 
-3. Daily staff view — each stylist's column with booking details, payments and deposits at a glance.
+3. Clients choose their favorite stylist, or let the plugin assign one, then see only the times that are free.
 
-4. Add or edit a reservation directly from the calendar: date, time, services, attendant and status.
+4. Each staff member has their own weekly timetable, holidays and services.
 
-5. Customer account page — clients can review, cancel or reschedule their appointments on their own.
+5. AI Setup Assistant — describe your salon in plain language and it fills in the settings.
 
-6. Customer account page — active discount coupons and loyalty points, with instant rebooking.
+6. Monthly calendar — spot busy and free days instantly.
 
-7. Booking notification — clean, branded emails with all the reservation details.
+7. Add or edit a booking from the calendar: client, date, services and stylist.
 
-8. Bookings archive — search and filter every reservation by date, status, customer, service or staff member.
-
-9. Back-end calendar — color-coded month view to spot busy and free days instantly.
-
-
-
+8. Customer account — clients review, cancel or reschedule their appointments on their own.
 
 == Changelog ==
+
+
+13.12.2026 - 10.31.22
+
+* New: the AI assistant can assign one assistant to many existing bookings at once (for example "assign all bookings without an assistant to Enrico"). It shows how many bookings will change before saving, skips services the assistant doesn't offer, warns about overlapping appointments, and the change can be undone
+* New: in High-end mode, setting "Hold all assistants for the whole booking" (Booking Rules > Nesting logic options, on by default). When a booking has services with different assistants, it keeps all of them busy from its start to its end; turn it off to keep each assistant busy only during their own services
+* Improved: the assistant view of the back-end calendar and of the app shows the time an assistant is held by such a booking ("Held: customer with Mario"), and the AI assistant explains which booking blocks those times and how to free them
+* Fixed: installing or updating add-ons from the Extensions page always failed with "something went wrong". Add-ons now download through the licence-checked store link, and a failed install shows the reason
+* Improved: the setup wizard can be skipped from its first screen ("Skip setup"), and new sites see a "3 steps to your first booking" checklist on the Calendar until the first booking
+* Improved: the setup wizard suggests common salon services (haircut, beard trim, manicure and more) on its first screen, so only the price is left to type, and ends with "Make a test booking", which opens your booking page
+* Improved: the sample service added by "Skip setup" is now called "Service (sample)", and the checklist stays on the Calendar after a test booking until you replace it
+* Improved: the review request now appears after 5 online bookings and opens the WordPress.org login first, since reviews need an account
+* Fixed: the "Powered by" links in the booking form, My Account and emails pointed to the wrong page
+* Fixed: with "Enable Editors as administrator" on, Editors could not save a booking that breaks availability rules, such as the interval between bookings. They now get "Save anyway" like administrators and salon staff, in the back-end and in the app (since 10.31.16)
+* Fixed: on sites with "Enable assistant selection" on but no assistant added yet (for example after "Skip for now" in the setup wizard), the booking form stopped at "No assistants available" and nobody could book. The assistant step now appears only once an assistant exists
+* Fixed: the answers given in the survey shown when deactivating the plugin were not sent
 
 
 09.12.2026 - 10.31.21
@@ -519,523 +552,8 @@ PHP 7.4 and above.
 * Changed: the break between clients (booking offset) is now applied only after each booking, not before it
 * Minor improvements
 
-03.10.2026 - 10.31.9
 
-* Security fix: API access tokens are now random and stored only as a digest, with a 30-day expiry. Tokens issued by older versions are revoked on update, so staff must open the PWA or log in to the API again
-* Security fix: REST authentication follows the resolved Salon route. A query-string can no longer make a core WordPress endpoint run as a salon user
-* Security fix: new Zapier API keys are random. An existing key is left in place so current Zaps keep working; generate a new one if this site has used Zapier
-* Minor improvements
-
-02.10.2026 - 10.31.8
-
-* New: mobile app — cancel a booking from the reservation card. A confirmation is shown first, and the customer and the salon receive the cancellation notification
-* Fixed: mobile app — a canceled booking now uses the status the rest of the plugin uses, so it is shown as canceled
-* Improved: setup wizard — the steps are now salon details, services, assistants, then opening hours. The time between start slots follows the shortest service, and how many customers can share a start time follows how many assistants you added
-* Fixed: Google Calendar sync is skipped when no calendar is selected, instead of sending a request that fails. A shop without its own calendar no longer clears the main calendar
-* Fixed: a Google Calendar error no longer raises an "Array to string conversion" warning
-* Minor improvements
-
-01.10.2026 - 10.31.7
-
-* Security fix: customer and booking personal notes are now sanitized on save (admin and REST API) and escaped on output, preventing stored HTML/script injection
-* Fixed: services with a mid-appointment break — valid start times that overlap another booking's break are no longer rejected, so the day is no longer wrongly shown as fully booked
-* Fixed: the service break window is now aligned to the booking interval, so a break can no longer start off the time grid
-* Fixed: saving a booking with no services selected no longer wipes the services already on the booking; an error asks you to select at least one service or move the booking to the trash
-* Fixed: Multi-Shops — cached availability is now kept separately per shop, so one location's bookings and holidays no longer affect another location's free slots
-* Fixed: unlocking a day locked from the calendar now refreshes availability immediately and works with Multi-Shops
-* Fixed: the PAY button amount now updates after a tip is applied (both deposit and full payment)
-* Fixed: the booking details box in the admin can no longer get stuck collapsed
-* Improved: license deactivation shows clearer feedback, and a notice explains that deactivating does not cancel your subscription or free trial
-* Improved: AI assistant — can look up settings from a built-in reference and report outdated help articles
-* Minor improvements
-
-16.09.2026 - 10.31.6
-
-* Security fix: allow-listed and escaped the booking editor `mode` parameter so a crafted admin link can no longer inject HTML attributes into the booking metabox (administrator reflected XSS)
-* New: staff can add a booking on a slot they locked from the day calendar; a warning is shown after save. Holiday rules and Google Calendar / external locks still block the booking
-* New: from the back-end booking editor, staff can save a start time that does not snap to the booking interval (for example 14:35 when slots are every 30 minutes). The public booking form is unchanged; this is not available in basic availability mode
-* Fixed: the booking editor now loads available times for the reservation’s own shop (Multi-Shops), so a day closed at one location no longer shows the other location’s slots
-* Fixed: the booking page now opts itself out of full-page caches (WP Rocket, WP Super Cache, W3 Total Cache and others), so two customers no longer share the same in-progress reservation
-* Fixed: staff no longer receive a “new booking” alert while the reservation is still an auto-draft or awaiting payment
-
-08.09.2026 - 10.31.5
-
-* Fixed: booking notification emails now show the live total (and each service price) from the current line items, so a stale stored amount no longer disagrees with the service list
-* Improved: OneSignal push — the mobile PWA registers the device more reliably, and you can save a REST API Key so the server can send to subscribers even when player IDs are missing
-* Improved: the AI assistant can look up official help articles when you ask how to do something
-* Improved: the WordPress.org review reminder now shows how many bookings you have taken, and asks more clearly before sending you to leave a review
-* Fixed: “Add to calendar” links and .ics attachments in booking emails are generated more reliably
-
-27.08.2026 - 10.31.4
-
-* New: multilingual bookings (WPML / Polylang) — each reservation and customer profile now stores a language, so emails, service names, staff names and booking statuses use the correct translation
-* New: SOAP notes in the mobile PWA (when the SOAP Notes add-on is active) — add, edit and review structured visit notes, with voice input and photo attachments
-* Improved: AI calendar assistant — conversation scrolling, awareness of assistant and service hours, and a tool to check availability rules
-* Improved: customer preferences are laid out more clearly in booking notification emails
-* Improved: license status after a Dodo Payments migration no longer treats a cancelled EDD subscription as expired when the license is still valid
-* Fixed: forecasted booking step now works correctly when guest checkout is enabled
-* Minor improvements
-
-19.08.2026 - 10.31.3
-
-* Security fix: required an administrator capability and a nonce on the license AJAX actions, so a logged-in Subscriber can no longer clear or overwrite the stored license and subscription data — thanks to NAWardRox (CVE-2025-32220)
-* Security fix: required a nonce on privileged salon AJAX (calendar locks, booking search, customer lookup, notification resend, extension install, booking totals) and required login, nonce and booking ownership on the My Account reschedule date-check
-
-17.08.2026 - 10.31.2
-
-* Security fix: enforced salon-staff authorization on the upcoming-bookings REST route and the other booking list/analytics routes on the same controller, so a logged-in Subscriber can no longer read every future booking's customer details and private admin notes — thanks to Muni Nitish Kumar Yaddala
-* Security fix: required a capability check and a nonce on the Google Calendar token-revocation and OAuth-start branches, and bound the OAuth state to the user who started the connection — thanks to Daniel Dhaniswara
-
-16.08.2026 - 10.31.1
-
-* Improved: anonymous usage telemetry (activation, weekly heartbeat, first completed booking, review prompt) so we can see whether the free version is working. No personal data and no site URL. Disable with the sln_tracker_enabled filter.
-
-11.08.2026 - 10.31.0
-
-* New: AI Setup Assistant — configure your salon by chatting (or speaking) with an AI assistant from the new "Salon > AI Setup" screen: opening hours, holidays, services, staff members, booking rules, notification schedules, style and more. Available on both Free and PRO
-* New: AI assistant on the booking calendar — look up customers, find or cancel reservations and manage discounts without leaving the calendar
-* New: the free version now invites you to leave a WordPress.org review once your salon has managed enough bookings (fully dismissible)
-* Improved: drag-and-drop reordering of services and categories now works smoothly on phones and tablets
-* Fixed: the services list sorting no longer interferes with the service categories screen
-* Fixed: the IP1SMS migration notice dismissal was not being saved
-* Refreshed WordPress.org listing (name, description, FAQ and screenshots)
-
-07.08.2026 - 10.30.35
-
-*Fixed onboarding wizard
-* New: "Service quantity" (PRO) — customers can book the same service multiple times within a single reservation (e.g. a haircut for a parent and a child). Enable it per service; the maximum is set by the service "Units per session" value
-* Improved consistency of price, duration and attendant availability calculations when a service is booked with a quantity greater than one
-* Minor improvements
-
-30.07.2026 - 10.30.34
-
-* Security fix: enforced booking ownership on the single-booking REST endpoint to prevent authenticated users from reading other customers' booking details (IDOR) — thanks to Muni Nitish Kumar Yaddala
-* Security fix: added nonce and secure per-booking token validation to the tip and discount AJAX actions to prevent unauthenticated tampering with bookings — thanks to Muni Nitish Kumar Yaddala
-* Security fix: enforced the per-booking secure token on the booking wizard confirmation/summary steps to prevent unauthenticated disclosure of booking information — thanks to Usama Arshad
-* Security fix: added OAuth state validation, an admin capability check and removal of the unauthenticated callback on the Google Calendar connection to prevent connection hijacking; removed the shared hardcoded OAuth credentials (each site must now configure its own) — thanks to Daniel Dhaniswara
-
-08.07.2026 - 10.30.33
-
-* Security fix: patched a Cross-Site Request Forgery vulnerability on the custom texts endpoint that could be abused for remote code execution (CVE-2026-15070)
-* Added nonce validation to the "Set custom text" AJAX action
-* Custom texts are now stored safely in the plugin options instead of a generated PHP file
-
-25.06.2026 - 10.30.32
-
-* New booking attendance tracking
-* Minor improvements
-
-12.06.2026 - 10.30.31
-
-* Added "Forecasted booking options" new screen
-* Added "Skip checkout for logged-in customers"
-* Minor improvements
-
-04.06.2026 - 10.30.29
-
-* Fixed issue on first install onboarding wizard
-
-04.06.2026 - 10.30.29
-
-* Improved front-end booking form
-* Minor issues fixed
-
-
-25.05.2026 - 10.30.28
-
-* Minor improvements 
-
-
-
-06.05.2026 - 10.30.27
-
-* Vulnerability fix
-* Improved booking availability check when services have break
-* New weekly report design
-
-21.04.2026 - 10.30.26
-
-
-* Vulnerability fix
-* Minor fixes and improvements 
-
-
-08.04.2026 - 10.30.25
-
-* Front-end booking form optimizations
-
-* Back-end calendar optimizations
-
-* Security fix: booking cancellation link now requires the secure token format (ID-hash) — plain numeric booking IDs are rejected, preventing unauthenticated users from cancelling arbitrary bookings
-
-06.04.2026 - 10.30.24
-
-* Security fix: added capability and nonce checks to AJAX actions SetBookingOnProcess, RemoveNotice, DismissPerformanceIndexesNotice, RememberTab, and AbstractImport to prevent unauthorized access (Broken Access Control)
-
-24.03.2026 - 10.30.23
-
-* Minor issues on front-end booking form discount tab fixed
-* Restored access to back-end calendar on mobile device to free edition
-
-
-13.03.2026 - 10.30.22
-
-* Minor fixes implemented
-
-
-
-06.03.2026 - 10.30.21
-
-* Fixed issue with double request to set a date when create a booking from back-end
-* Booking calendar by assistant shortcode restyled 
-* Fixed minor issues on front-end booking form
-* Fixed email notifications text message for various bookign statuses
-* Implementd the possibility to add more recipient for booking notifcations to salon administrator
-
-02.03.2026 - 10.30.19
-
-* Improved PRO conversion strategy: contextual upgrade CTAs for payment settings on free edition
-* Payments settings tab now shows full PRO feature set with locked sections on free edition
-
-
-28.02.2026 - 10.30.19
-
-* Fixed issue with plugin settings 
-* Hide "manage" button inside email notification when "force guest checkout" is enabled
-* Hide "Discount tab" when "Hide price" is active
-
-17.02.2026 - 10.30.18
-
-* New on-boarding process
-
-15.02.2026 - 10.30.17
-
-* Fixed issue with new booking email notification
-
-13.02.2026 - 10.30.16
-
-* Fixed issues with missing booking data
-
-
-09.02.2026 - 10.30.15
-
-* Fixed PayPal payment tracking issue
-* Improved booking status management during creation
-
-03.02.2026 - 10.30.14
-
-* Fixed availability cache issues
-
-26.01.2026 - 10.30.13
-
-* Minor fixes implemented
-
-24.01.2026 - 10.30.12
-
-* Fix vulnerability issue
-* Minor issues fixed
-
-12.01.2026 - 10.30.11
-
-* Added Google Re-Captcha support
-* Improved front-end booking process
-* Fixed issues with sms notifications on cancelled bookings
-* Minor issues fixed
-
-19.12.2025 10.30.8
-
-* Fixed issue with booking SMS notifications
-* Fixed issue with No-show feature
-* Implemented whatsapp link from booking tooltip
-* Improved "Re-schedule" feature UI
-
-
-11.12.2025 - 10.30.7
-
-* Fixed issue with booking cancellation
-* Improved Reports dashboard
-* fixed minor issues
-
-27.11.2025 - 10.30.6
-
-* Fixed various issues related to cache of front-end booking form
-* Fixed issues on Reports charts
-* Fixed rollback feature (PRO)
-* fixed issue with AM time format on back-end calendar
-
-24.11.2025 - 10.30.5
-
-* Fixed issue with dates and times selection on front-end booking form
-
-
-20.11.2025 - 10.30.4
-
-
-* Fixed issue on PWA - block slot
-* Fixed vulnerability issue
-* Fixed cache issue on booking form date&time step
-* Update Ip1sms API
-* Fixed issue on Reports section
-* Improved back-end calendar UI - pending bookings counter
-
-
-14.11.2025 - 10.30.3
-
-* Implemented a brand new Reports section
-
-13-11.2025 - 10.30.2
-
-* Improved booking form date selection UX
-* Improved back-end calendar block time slots UI/UX
-* Fixed various php compatibility issues
-* Minor fixes and improvements
-
-08-11-2025 10.29.8
-
-* Important changes on booking process (mainly for online payments)
-* Fixe issue with booking generated on user message entered during booking process
-
-
-05-11-2025 10.29.7
-
-* Fixed issue with specific browsers servers that block cookies
-* Improved booking tooltip UI
-* Improved back-end calendar monthly view date tooltip UI
-
-31.10.2025 - 10.29.6
-
-* Fixed service break representation
-* Fixed sms verification step
-* Fixed back-end bookings filters
-* Minor issues fixed
-
-
-
-27.10.2025 - 10.29.5
-
-* Fix variouse php minor issues
-
-25.10.2025 - 10.29.4
-
-* Implemented bookings preview on monthly view
-
-24.10.2025 - 10.29.3
-
-* Upcoming reservations counter
-
-23.10.2025 - 10.29.2
-
-* Fixed error on activation
-
-23.10.2025 - 10.29.1
-
-* Fixed error on activation
-
-23.10.2025 - 10.29
-
-* New back-end calendar style
-
-09.10.2025 - 10.28
-
-* Fixed issue with email notification when booking added from back-end
-* Fixed issue with last step of booking process when discount applied
-
-02.10.2025 - 10.27
-
-* Fixed issue with Manual Booking confirmation option
-
-12.09.2025 - 10.24
-
-- Fixed critical issues
-
-09.09.2025 - 10.23
-
-- Fixed issue with free reservations
-
-01.09.2025 - 10.22
-
-- Fix minor issues
-
-31.07.2025 - 10.21
-
-* New PRO feature: CLONE reservation X times
-
-
-18.07.2025 - 10.20
-
-* Added "Opening hours preview" metabox on "Booking rules" settings
-* Improved "Specific date" availability rule UI
-* Minor issues fix
-
-23.06.2025 - 10.18.1
-
-Fix critical issue.
-
-23.06.2025 - 10.18
-
-* Various fixes
-
-
-29.05.2025 - 10.17
-
-* Fixed vulnerability issue
-* Fixed unconsistent slots representation
-* Fixed issue with PayPal payment booking status
-* Fixed Multi-shops booking form shortcode 
-* Fixed email reminders
-* Fixed transaction fee calculation when deposit is active
-* Added "Exstensions" page on back-end 
-
-02.05.2025 - 10.16
-
-* Minor issues fixed
-
-15.04.2025 - 10.15
-
-* Fixed vulnerability issue
-* Fixed minor issues
-
-27.03.2025
-
-* Improved mobile web app
-* Minor fixes
-
-21.03.2025
-
-* Fixed issue with Google Calendar library
-* Improved PWA
-
-12.02.2025 - 10.11
-
-* Improved UI of Mobile Web App 
-* Fixed issues with assistant view of back-end calendar
-* Restored "Synchronize bookings" and "Delete bookings" buttons on Google Calendar settings
-* Other minor issues
-
-04.02.2025 - 10.10.8
-
-03.02.2025 - 10.10.7
-
-* Fixed compatibility issue with Spectra
-
-23.01.2025 - 10.10.6
-
-* Fixed issue with booking creation process 
-
-20.01.2025 - 10.10.5
-
-* Fixed issue with booking creation process
-* Fixed issue with date picker for Nederlands language
-* Fixed minor issues
-
-01.09.2025 - 10.10.4
-
-* Fixed issue with German language
-
-
-01.08.2025 - 10.10.3
-
-* Fixed issue with German language
-
-
-02.02.2025 - 10.10.2
-
-* Minor fixes
-
-13.12.2024 - 10.10.1
-
-* Fixed vulnerability issue
-
-05.12.2024
-
-* Improved UI on back-end booking creation
-* Added "Discounts details" inside booking export to CSV 
-* Fixed vulnerability issue
-* Fixed minor issues
-* Fixed WPML missing text strings
-
-03.11.2024 - 10.9.7
-
-* Fixed issue with time picker on front-end booking form
-* Minor fixes
-
-
-30.10.2024
-
-* Fixed issue with Add to Home screen of Web App
-* Fixed issue with deposit 
-
-10.10.2024
-
-* Fixed issue with booking form step number
-* Fixed issue with services and assistants shortcodes
-* Other minor issues fixed
-* Minor UI improvements on booking creation on back-end
-* Fixed issues with php warnings on booking form
-
-20.09.2024
-
-* Improved UI
-* Fixed minor issues
-* Fixed vulnerability issue
-
-05.09.2024
-
-* Fixed issue with holidays rules
-
-02.09.2024
-
-* Fixed issue on booking form date&time selection step
-* Improvement with WooCommerce checkout add-on
-* Minor fixes
-
-28.08.2024
-
-	* Fixed issue on booking form on mobile 
-	* Fixed transaction fee calculation
-	* Fixed "Hide price" option on Booking my account
-	* Fixed back-end calendar issue
-	* Fixed vulnerability issue
-
-31.07.2024
-
-* Fixed minor issues on back-end calendar
-* Added a new "Origin" column inside "Bookings" section
-* Fixed minor php issues
-* Fixed vulnerability issue
-
-10.8.1 23.07.2024
-
-* Fixed minor issues on back-end calendar
-
-10.8 12.07.2024
-
-* Fixed various issues on back-end calendar
-* Fixed issue on booking form time-picker when 12h format is enabled
-* Improved the bookings search from back-end calendar
-
-10.7 01.07.2024
-
-* Fixed issue with email notifications to customers
-
-10.6 29.06.2024
-
-* Added a new SMS notification message when "Manual booking confirmation" option is enabled
-* Added an email notification to salon administrator when a booking is modified
-* Fixed issue with back-end calendar loading process when large amount of bookings is present
-
-10.5 22.06.2024
-
-* Fixed issue with assistants columns order on back-end calendar
-
-10.4 20.06.2024
-
-* Fixed various issues on back-end calendar
-
-10.3 - 17.06.2024
-
-* Fixed issues on back-end calendar ( locking slots / bookings order on weekly view / status bar tooltip)
-
+Older versions: see the full changelog in https://plugins.svn.wordpress.org/salon-booking-system/trunk/changelog.txt
 
 == Upgrade Notice ==
 

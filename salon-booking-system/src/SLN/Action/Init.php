@@ -149,6 +149,9 @@ class SLN_Action_Init
         // WP.org review request notice (free and PRO; not CodeCanyon)
         $reviewRequest = new SLN_Admin_ReviewRequest($p);
         add_action('admin_notices', array($reviewRequest, 'showNotice'));
+
+        // "3 steps to your first booking" on the Calendar (sites with no booking yet)
+        new SLN_Admin_FirstBookingChecklist($p);
         
         // Cache Warmer Setup Notice
         // Cache warmer is now in Tools section, no admin notice needed
@@ -652,6 +655,7 @@ class SLN_Action_Init
         add_action('wp_ajax_sln_preview_bulk_feedback', array(new SLN_Action_Ajax_PreviewBulkFeedback($this->plugin), 'execute'));
         add_action('wp_ajax_sln_ajax_noshow', array(new SLN_Action_Ajax_OnNoShow($this->plugin), 'execute'));
         add_action('wp_ajax_sln_review_request_dismiss', array(new SLN_Admin_ReviewRequest($this->plugin), 'handleDismiss'));
+        add_action('wp_ajax_sln_first_booking_checklist', array(new SLN_Admin_FirstBookingChecklist($this->plugin), 'handleAjax'));
 
         // IP1SMS migration notice: dismiss handler and expiry cron callback must be
         // registered here (runs on every request) because initAdmin() is skipped
@@ -679,6 +683,9 @@ class SLN_Action_Init
         // constructs the class).
         if (wp_doing_ajax()) {
             new SLN_Admin_Onboarding($this->plugin);
+            // Same reason: without this the deactivation survey answers are never saved
+            // and every deactivation is reported to the tracker as "skipped".
+            new SLN_Admin_DeactivationSurvey($this->plugin);
         }
     }
 

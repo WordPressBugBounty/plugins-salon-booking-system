@@ -33,6 +33,7 @@ class SLN_AI_ToolRegistry
 		require_once $dir . 'FindCatalog.php';
 		require_once $dir . 'InspectAvailabilities.php';
 		require_once $dir . 'BookingWrite.php';
+		require_once $dir . 'BulkAssignAssistant.php';
 		require_once $dir . 'WaveSettings.php';
 		require_once $dir . 'ExtendedSettings.php';
 		require_once $dir . 'Catalog.php';
@@ -486,6 +487,28 @@ class SLN_AI_ToolRegistry
 						'status'              => array('type' => 'string'),
 						'note'                => array('type' => 'string'),
 						'admin_note'          => array('type' => 'string'),
+					),
+				),
+			),
+			array(
+				'name'        => 'assign_bookings_assistant',
+				'tier'        => 'confirm',
+				'class'       => 'SLN_AI_Tools_BulkAssignAssistant',
+				'description' => 'Assign one assistant to many existing reservations at once (confirm-first; the preview counts them, undo is available). Only the assistant changes. Default scope=unassigned: services with no assistant. scope=all also replaces other assistants; from_assistant_* moves one assistant\'s bookings to another. Optional filters: period (future|past|all), from_date/to_date (Y-m-d), service. Services the assistant does not offer are skipped unless include_unoffered=true (only when the merchant asks). For one booking use update_booking.',
+				'parameters'  => array(
+					'type'       => 'object',
+					'properties' => array(
+						'assistant_id'        => array('type' => 'integer', 'description' => 'Assistant to assign'),
+						'assistant_name'      => array('type' => 'string', 'description' => 'Assistant to assign'),
+						'scope'               => array('type' => 'string', 'enum' => array('unassigned', 'all'), 'description' => 'unassigned (default) or all'),
+						'from_assistant_id'   => array('type' => 'integer', 'description' => 'Only services now assigned to this assistant'),
+						'from_assistant_name' => array('type' => 'string', 'description' => 'Only services now assigned to this assistant'),
+						'period'              => array('type' => 'string', 'enum' => array('all', 'future', 'past'), 'description' => 'Default all'),
+						'from_date'           => array('type' => 'string', 'description' => 'Y-m-d'),
+						'to_date'             => array('type' => 'string', 'description' => 'Y-m-d'),
+						'service_id'          => array('type' => 'integer'),
+						'service_name'        => array('type' => 'string'),
+						'include_unoffered'   => array('type' => 'boolean', 'description' => 'Also services the assistant does not offer'),
 					),
 				),
 			),
@@ -1041,7 +1064,7 @@ class SLN_AI_ToolRegistry
 			'Holidays: prefer append; full_day true; dates Y-m-d. '
 			. 'Unavailable slot → explain_unavailable_slot (use its summary; if it asks for details, relay those questions). '
 			. 'Find booking → find_booking (includes draft/ERROR). Totals → count_bookings. '
-			. 'Create → create_booking / create_bookings (max 10); collect the customer fields required by checkout settings (email by default) before calling — ask, never invent emails/phones. Edit → update_booking. '
+			. 'Create → create_booking / create_bookings (max 10); collect the customer fields required by checkout settings (email by default) before calling — ask, never invent emails/phones. Edit → update_booking. Many bookings to one assistant (“assign all bookings without an assistant to X”, “move Marco’s bookings to Enrico”) → assign_bookings_assistant, never repeated update_booking. '
 			. 'List discounts/customers/services/assistants → find_*; create/update coupons → upsert_discount. '
 			. 'Calendar UI → explain_setting topic=calendar. Changelog/what\'s new → recent_changelog context or topic=changelog; never invent features. '
 			. 'When the merchant describes a goal a product feature/add-on solves (no-shows→waitlist, walk-in tablet→kiosk, second location→multishop, email campaigns→communicator, import bookings→migrator, “what can I do”→capabilities), call suggest_capability; for a known topic deep-link use explain_setting. '

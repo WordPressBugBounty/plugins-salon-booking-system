@@ -1,0 +1,125 @@
+/* "3 steps to your first booking" on the Calendar. Same palette as the review banner. */
+.sln-fbc {
+  --fbc-navy: rgb(0, 53, 83);
+  --fbc-blue: rgb(9, 120, 189);
+  --fbc-text: rgb(83, 106, 119);
+  --fbc-line: rgb(199, 223, 243);
+  --fbc-green: #1e8a4c;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 1.25rem;
+  padding: 1.15rem 2.75rem 1.15rem 1.15rem;
+  background: #fff;
+  border: 1px solid var(--fbc-line);
+  border-left: 4px solid var(--fbc-blue);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 53, 83, 0.06);
+  color: var(--fbc-navy);
+}
+.sln-fbc__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.65rem;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  background: none;
+  color: var(--fbc-text);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.sln-fbc__close:hover { color: var(--fbc-navy); }
+.sln-fbc__head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
+}
+.sln-fbc__title {
+  margin: 0;
+  padding: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--fbc-navy);
+}
+.sln-fbc__count {
+  font-size: 0.85rem;
+  color: var(--fbc-text);
+}
+.sln-fbc__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (max-width: 960px) {
+  .sln-fbc__steps { grid-template-columns: 1fr; }
+}
+.sln-fbc__step {
+  display: flex;
+  gap: 0.65rem;
+  margin: 0;
+}
+.sln-fbc__mark {
+  flex: 0 0 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  border: 2px solid var(--fbc-blue);
+  color: var(--fbc-blue);
+  font-weight: 600;
+  font-size: 0.85rem;
+  line-height: 1.45rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+.sln-fbc__step.is-done .sln-fbc__mark {
+  background: var(--fbc-green);
+  border-color: var(--fbc-green);
+  color: #fff;
+}
+.sln-fbc__step.is-done .sln-fbc__step-title { color: var(--fbc-text); }
+.sln-fbc__step-title {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--fbc-navy);
+}
+.sln-fbc__text {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--fbc-text);
+}
+.sln-fbc__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.6rem 0 0;
+}
+.sln-fbc__btn,
+.sln-fbc__btn:visited {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  background: var(--fbc-blue);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.sln-fbc__btn:hover,
+.sln-fbc__btn:focus { background: var(--fbc-navy); color: #fff; }
+.sln-fbc__link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--fbc-blue);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}

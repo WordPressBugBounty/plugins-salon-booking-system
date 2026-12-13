@@ -177,7 +177,7 @@ a[x-apple-data-detectors] {
              <tr>
               <td align="left" style="padding:0;Margin:0;padding-top:20px;padding-left:20px;padding-right:20px;height: 40px;">
              <?php if(defined('SLN_SPECIAL_EDITION') && SLN_SPECIAL_EDITION): ?>
-                     <h3 align="center" valign="top" height="21" style="color:#7d7d7d;font-size:0.87em;padding:10px;"><?php esc_html_e('Proudly powered by', 'salon-booking-system') ?> <a target="_blanck" style="color:#127dc0;font-size: 1.03em;font-weight: 800;" href="https://www.salonbookingsystem.com/plugin-pricing/#utm_source=plugin-credits&utm_medium=email-notification&utm_campaign=email-notification&utm_id=plugin-credits"><?php esc_html_e('Salon Booking System', 'salon-booking-system'); ?></a></h3>
+                     <h3 align="center" valign="top" height="21" style="color:#7d7d7d;font-size:0.87em;padding:10px;"><?php esc_html_e('Proudly powered by', 'salon-booking-system') ?> <a target="_blanck" style="color:#127dc0;font-size: 1.03em;font-weight: 800;" href="https://www.salonbookingsystem.com/?utm_source=plugin-credits&amp;utm_medium=email-notification&amp;utm_campaign=email-notification&amp;utm_id=plugin-credits"><?php esc_html_e('Salon Booking System', 'salon-booking-system'); ?></a></h3>
                      <?php endif; ?>
                </td>
              </tr>

@@ -178,6 +178,15 @@ class SLN_Helper_Tracker
             if (isset($survey['days_active'])) {
                 $payload['days_active'] = (int) $survey['days_active'];
             }
+        } else {
+            // Most owners skip the survey: still report how far the site got. When another
+            // edition replaces this one its classes may be gone, so keep the defaults then.
+            try {
+                $payload['setup_progress']          = (int) SLN_Admin_DeactivationSurvey::setup_progress_static();
+                $payload['completed_first_booking'] = SLN_Admin_DeactivationSurvey::has_first_booking_static();
+            } catch (\Throwable $e) {
+                unset($e);
+            }
         }
 
         self::ping('deactivation', $payload);
@@ -194,6 +203,35 @@ class SLN_Helper_Tracker
         }
 
         self::ping('business-type', array('business_type' => $business_type));
+    }
+
+    /**
+     * Setup wizard progress, so we can see where new sites stop.
+     *
+     * @since 10.31.22
+     *
+     * @param string               $action screen|skipped|completed
+     * @param int                  $screen Wizard screen 1-5 (1 Services, 2 Assistants, 3 Opening days, 4 Salon info, 5 Payments).
+     * @param array<string, mixed> $extra  Small scalar details (counts, flags).
+     */
+    public static function sendOnboardingProgress($action, $screen = 0, $extra = array())
+    {
+        $action = sanitize_key($action);
+        if (!in_array($action, array('screen', 'skipped', 'completed'), true)) {
+            return;
+        }
+
+        $body = array(
+            'action_type' => $action,
+            'screen'      => max(0, min(5, (int) $screen)),
+        );
+        foreach ((array) $extra as $key => $value) {
+            if (is_scalar($value)) {
+                $body[sanitize_key((string) $key)] = is_bool($value) ? (int) $value : $value;
+            }
+        }
+
+        self::ping('onboarding', $body);
     }
 
     public static function sendHeartbeat()

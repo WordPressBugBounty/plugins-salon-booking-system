@@ -85,6 +85,6 @@ $currentTab = $_SESSION['currentTab'] ?? 'services';
     <div id="sln-plugin-credits" class="sln-credits <?php echo esc_attr($class . '-credits'); ?>">
         <?php esc_html_e('Proudly powered by', 'salon-booking-system') ?>
         <a target="_blanck"
-           href="https://www.salonbookingsystem.com/plugin-pricing/#utm_source=plugin-credits&utm_medium=booking-form&utm_campaign=booking-form&utm_id=plugin-credits"><?php esc_html_e('Salon Booking System', 'salon-booking-system'); ?></a>
+           href="https://www.salonbookingsystem.com/?utm_source=plugin-credits&amp;utm_medium=booking-form&amp;utm_campaign=booking-form&amp;utm_id=plugin-credits"><?php esc_html_e('Salon Booking System', 'salon-booking-system'); ?></a>
     </div>
 <?php endif; ?>

@@ -6727,7 +6727,7 @@ msgstr ""
 
 #: views/admin/extensions.php:390
 msgid "Update"
-msgstr "User actualizat"
+msgstr "Actualizează"
 
 #: views/admin/extensions.php:398
 msgid "Activate"

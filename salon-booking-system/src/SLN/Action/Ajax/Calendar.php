@@ -612,6 +612,58 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
     return $time;
   }
 
+  /**
+   * Assistant view: "held" blocks for assistants kept busy by a
+   * multi-assistant booking while a colleague works (same rule as the
+   * availability engine, see SLN_Helper_Availability_MultiAttendantHold).
+   *
+   * @return SLN_Helper_CalendarEvent[]
+   */
+  private function buildHoldEvents($dayStart, $interval, $lines)
+  {
+    $events = array();
+    if (!SLN_Helper_Availability_MultiAttendantHold::isEnabled()) {
+      return $events;
+    }
+    foreach ($this->bookings as $booking) {
+      $holds = SLN_Helper_Availability_MultiAttendantHold::getHoldIntervals($booking);
+      if (!$holds) {
+        continue;
+      }
+      $items = $booking->getBookingServices()->getItems();
+      $first = reset($items);
+      if (!$first || !$first->getService()) {
+        continue;
+      }
+      foreach ($holds as $attId => $intervals) {
+        foreach ($intervals as $hold) {
+          $event = SLN_Helper_CalendarEvent::buildForDay(
+            $booking,
+            $this,
+            $first,
+            $dayStart->diff($hold['start']),
+            $hold['start']->diff($hold['end']),
+            false,
+            $interval,
+            $lines,
+            'block',
+            ' sln-cal-hold no-border-top'
+          );
+          $event->attendant = array($attId);
+          $event->calendar_day = $this->plugin->loadView('admin/_calendar_day_assistant_hold', array(
+            'booking'  => $booking,
+            'others'   => implode(', ', $hold['with']),
+            'holdFrom' => $hold['start'],
+            'holdTo'   => $hold['end'],
+          ));
+          $events[] = $event;
+        }
+      }
+    }
+
+    return $events;
+  }
+
   protected function renderDay()
   {
     $format = $this->plugin->format();
@@ -752,6 +804,10 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
         }
       }
       $by_hour = array_merge($by_hour, $currBsServices);
+    }
+
+    if ($this->attendantMode) {
+      $by_hour = array_merge($by_hour, $this->buildHoldEvents($start, $interval, $lines));
     }
 
     // TEMP DIAGNOSTIC (therapist-missing-appointments): dump the built day events so

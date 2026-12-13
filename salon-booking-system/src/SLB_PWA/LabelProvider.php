@@ -55,6 +55,9 @@ class LabelProvider
             'dateTitle' => __('date', 'salon-booking-system'),
             'timeTitle' => __('time', 'salon-booking-system'),
             'durationTitle' => __('duration', 'salon-booking-system'),
+            /* translators: %s: names of the assistants working on the booking meanwhile */
+            'assistantHoldWithLabel' => __('Held: customer with %s', 'salon-booking-system'),
+            'assistantHoldLabel' => __('Held by this booking', 'salon-booking-system'),
             'resizeBookingConfirmTitle' => __('Change duration?', 'salon-booking-system'),
             /* translators: 1: old duration, 2: new duration, 3: start time, 4: new end time */
             'resizeBookingConfirmText' => __('This booking will change from %s to %s (%s – %s).', 'salon-booking-system'),

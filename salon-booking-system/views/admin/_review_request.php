@@ -35,8 +35,8 @@ $wrap_class      = 'banner' === $variant
                         sprintf(
                             /* translators: %s: number of successful bookings, already wrapped in <strong>. */
                             _n(
-                                'You\'ve taken %s booking with Salon Booking System',
-                                'You\'ve taken %s bookings with Salon Booking System',
+                                'Your clients have booked %s appointment online with Salon Booking System',
+                                'Your clients have booked %s appointments online with Salon Booking System',
                                 $bookings_count,
                                 'salon-booking-system'
                             ),
@@ -64,11 +64,11 @@ $wrap_class      = 'banner' === $variant
                     <?php esc_html_e('Would you rate it on WordPress.org?', 'salon-booking-system'); ?>
                 </h2>
                 <p class="sln-review-request__text">
-                    <?php esc_html_e('About a minute. Reviews from salon owners are how other salons find the free plugin.', 'salon-booking-system'); ?>
+                    <?php esc_html_e('Reviews from salon owners are how other salons find the free plugin. WordPress.org asks you to log in first: if you don\'t have an account yet, signing up is free and takes a minute.', 'salon-booking-system'); ?>
                 </p>
                 <div class="sln-review-request__actions">
                     <a href="<?php echo esc_url($review_url); ?>" target="_blank" rel="noopener" class="sln-review-request__btn sln-review-request__btn--primary" onclick="slnReviewRequestDismiss('reviewed')">
-                        <?php esc_html_e('Rate it on WordPress.org', 'salon-booking-system'); ?>
+                        <?php esc_html_e('Log in and rate it on WordPress.org', 'salon-booking-system'); ?>
                         <span class="sln-review-request__stars" aria-hidden="true">★★★★★</span>
                     </a>
                     <button type="button" class="sln-review-request__btn sln-review-request__btn--ghost" onclick="slnReviewRequestDismiss('later')">

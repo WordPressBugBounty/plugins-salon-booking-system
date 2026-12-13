@@ -161,7 +161,7 @@ class SLN_AI_ContextPack
 			self::str($context, 'today', '')
 		);
 		$lines[] = 'Reply language: always match the latest user message language (not site/admin locale). Site locale is for formats/settings only.';
-		$lines[] = 'Reservations: create_booking (one), create_bookings (2–10 dates or next-N weekday recurrence), update_booking (confirm-first), find_booking (lookup), count_bookings (how many / totals / up to today). Prefer service/assistant ids from the catalog below.';
+		$lines[] = 'Reservations: create_booking (one), create_bookings (2–10 dates or next-N weekday recurrence), update_booking (confirm-first), assign_bookings_assistant (one assistant to many bookings), find_booking (lookup), count_bookings (how many / totals / up to today). Prefer service/assistant ids from the catalog below.';
 		$lines[] = sprintf(
 			'Discount system enabled: %s | discounts on site: %s (use find_discount to list/check; upsert_discount to create/update)',
 			! empty($context['enable_discount_system']) ? 'yes' : 'no',

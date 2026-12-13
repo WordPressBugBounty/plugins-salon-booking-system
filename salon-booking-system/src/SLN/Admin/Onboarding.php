@@ -162,6 +162,8 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         $is_pro = defined('SLN_VERSION_PAY') || defined('SLN_VERSION_CODECANYON');
         $pay_page_id = $this->plugin->getSettings()->getPayPageId();
         $booking_form_url = ($pay_page_id && get_post_status($pay_page_id)) ? get_permalink($pay_page_id) : home_url('/');
+        // Empty when the page is missing or not published: the final screen then leads to the calendar.
+        $test_booking_url = ($pay_page_id && 'publish' === get_post_status($pay_page_id)) ? get_permalink($pay_page_id) : '';
         $locale = $this->getLocaleFromTimezone();
         wp_localize_script('salon-onboarding', 'slnOnboarding', array(
             'ajaxUrl' => admin_url('admin-ajax.php'),
@@ -170,6 +172,8 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
             'settingsUrl' => admin_url('admin.php?page=salon-settings'),
             'calendarUrl' => admin_url('admin.php?page=salon'),
             'bookingFormUrl' => $booking_form_url,
+            'testBookingUrl' => $test_booking_url,
+            'serviceSuggestions' => $this->getServiceSuggestions(),
             'isPro' => $is_pro,
             'detectedCountryCode' => $locale['countryCode'],
             'detectedCurrency' => $locale['currency'],
@@ -188,6 +192,25 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
                 'openInSettings' => __('Open in Settings', 'salon-booking-system'),
             ),
         ));
+    }
+
+    /**
+     * Common salon services offered as one-click fills in the first wizard screen.
+     * Names are translated because they become the salon's own service names.
+     *
+     * @return array<int, array{name: string, duration: int}>
+     */
+    private function getServiceSuggestions()
+    {
+        return array(
+            array('name' => __('Haircut', 'salon-booking-system'), 'duration' => 30),
+            array('name' => __('Haircut and blow-dry', 'salon-booking-system'), 'duration' => 60),
+            array('name' => __('Hair color', 'salon-booking-system'), 'duration' => 90),
+            array('name' => __('Beard trim', 'salon-booking-system'), 'duration' => 20),
+            array('name' => __('Manicure', 'salon-booking-system'), 'duration' => 45),
+            array('name' => __('Facial', 'salon-booking-system'), 'duration' => 60),
+            array('name' => __('Massage', 'salon-booking-system'), 'duration' => 60),
+        );
     }
 
     /**
@@ -317,6 +340,11 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
                 wp_send_json_error(array('message' => 'Forbidden'));
             }
             $step = isset($_POST['step']) ? absint($_POST['step']) : 0;
+            // Save steps are numbered by the old wizard order; map them to the screens shown today.
+            $screens = array(4 => 1, 3 => 2, 2 => 3, 1 => 4);
+            if (isset($screens[$step])) {
+                SLN_Helper_Tracker::sendOnboardingProgress('screen', $screens[$step]);
+            }
             $raw = isset($_POST['data']) ? wp_unslash($_POST['data']) : '';
             $data = is_array($raw) ? $raw : (is_string($raw) ? json_decode($raw, true) : array());
             $data = is_array($data) ? $data : array();
@@ -643,6 +671,13 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         update_option('_sln_onboarding_completed', 1);
         delete_option('_sln_onboarding_pending_assistants');
         delete_option('_sln_onboarding_pending_services');
+
+        SLN_Helper_Tracker::sendOnboardingProgress('completed', 5, array(
+            'services'      => (int) wp_count_posts(SLN_Plugin::POST_TYPE_SERVICE)->publish,
+            'assistants'    => (int) wp_count_posts(SLN_Plugin::POST_TYPE_ATTENDANT)->publish,
+            'details_saved' => '' !== trim((string) get_option('_sln_usage_goal', '')) && 'skipped' !== get_option('_sln_usage_goal'),
+        ));
+
         wp_send_json_success(array('redirect' => admin_url('admin.php?page=salon')));
     }
 
@@ -659,6 +694,9 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         }
 
         $this->applySkipDefaults();
+
+        $screen = isset($_POST['screen']) ? absint($_POST['screen']) : 0;
+        SLN_Helper_Tracker::sendOnboardingProgress('skipped', $screen);
 
         update_option('_sln_onboarding_completed', 1);
         delete_option('_sln_onboarding_pending_assistants');
@@ -677,8 +715,9 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         $dirty = false;
 
         if (trim((string) get_option('_sln_usage_goal', '')) === '') {
+            // Not sent as a business type: the store counted "skipped" as "other".
+            // The skip is reported by sendOnboardingProgress() instead.
             update_option('_sln_usage_goal', 'skipped');
-            SLN_Helper_Tracker::sendOnboarding('skipped');
         }
 
         if (trim((string) $settings->get('gen_name')) === '') {
@@ -695,6 +734,21 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
     }
 
     /**
+     * True while the opening hours are still the ones written by _install_data.php,
+     * which the owner has never seen. Hours saved from a form carry more keys.
+     */
+    private function hasInstallDefaultHours()
+    {
+        return $this->plugin->getSettings()->get('availabilities') == array(
+            array(
+                'days' => array(2 => 1, 3 => 1, 4 => 1, 5 => 1, 6 => 1),
+                'from' => array('08:00', '13:00'),
+                'to'   => array('13:00', '20:00'),
+            ),
+        );
+    }
+
+    /**
      * Minimal bookable salon so Skip does not land on an empty frontend form.
      */
     private function applySkipDefaults()
@@ -703,9 +757,10 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         $settings = $this->plugin->getSettings();
 
         $errors = $this->getOnboardingMinimumErrors();
-        if (in_array('availability', $errors, true)) {
+        $untouched = $this->hasInstallDefaultHours();
+        if ($untouched || in_array('availability', $errors, true)) {
             $availabilities = $settings->get('availabilities');
-            if (!is_array($availabilities)) {
+            if ($untouched || !is_array($availabilities)) {
                 $availabilities = array();
             }
             $availabilities[0] = array(
@@ -715,9 +770,14 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
                 'always' => true,
             );
             $settings->set('availabilities', SLN_Helper_AvailabilityItems::processSubmission($availabilities));
+            $sampleHours = true;
         }
 
         $settings->save();
+        if (!empty($sampleHours)) {
+            // Lets the first-booking checklist tell sample hours from hours the owner chose.
+            update_option(SLN_Admin_FirstBookingChecklist::OPTION_SAMPLE_HOURS, SLN_Admin_FirstBookingChecklist::hoursFingerprint());
+        }
 
         $existing = get_posts(array(
             'post_type'      => SLN_Plugin::POST_TYPE_SERVICE,
@@ -727,7 +787,7 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
         ));
         if (empty($existing)) {
             $post_id = wp_insert_post(array(
-                'post_title'  => __('Service', 'salon-booking-system'),
+                'post_title'  => __('Service (sample)', 'salon-booking-system'),
                 'post_status' => 'publish',
                 'post_type'   => SLN_Plugin::POST_TYPE_SERVICE,
             ));
@@ -736,6 +796,8 @@ class SLN_Admin_Onboarding extends SLN_Admin_AbstractPage
                 update_post_meta($post_id, '_sln_service_duration', '00:30');
                 update_post_meta($post_id, '_sln_service_unit', '1');
                 update_post_meta($post_id, '_sln_service_order', '0');
+                // Original title: the checklist treats the service as real once it is renamed.
+                update_post_meta($post_id, '_sln_onboarding_sample', get_the_title($post_id)); // SLN_Admin_FirstBookingChecklist::META_SAMPLE
             }
         }
 

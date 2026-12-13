@@ -287,7 +287,23 @@ class SLN_Settings {
 	 * @return bool
 	 */
 	public function isAttendantsEnabled() {
-		return $this->get('attendant_enabled') ? true : false;
+		return $this->get('attendant_enabled') && $this->hasAttendants();
+	}
+
+	/**
+	 * Assistant selection is on by default, also on sites that never added an
+	 * assistant (e.g. "Skip for now" in the setup wizard): the booking form then
+	 * stopped at "No assistants available". It counts only once an assistant exists.
+	 *
+	 * @return bool
+	 */
+	private function hasAttendants() {
+		if (!post_type_exists(SLN_Plugin::POST_TYPE_ATTENDANT)) {
+			return true; // Too early to know: trust the setting.
+		}
+		$counts = wp_count_posts(SLN_Plugin::POST_TYPE_ATTENDANT);
+
+		return !empty($counts->publish) || !empty($counts->private);
 	}
 
 	public function isAttendantsEnabledOnlyBackend() {

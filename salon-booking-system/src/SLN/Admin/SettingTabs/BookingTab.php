@@ -9,6 +9,7 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 		'availability_mode',
 		'do_not_nest_same_booking_services', // sequential multi-service bookings: no start-during-break chaining
 		'nested_bookings_enabled', // nested bookings feature
+		'multi_attendant_hold', // hold all assistants of a booking for its whole duration (default on)
 		'cancellation_enabled', // algolplus
 		'hours_before_cancellation', // algolplus
 		'auto_trash_cancelled', // auto-trash cancelled bookings
@@ -42,6 +43,14 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 			$this->submitted['do_not_nest_same_booking_services'] = 0;
 		} elseif (!isset($this->submitted['do_not_nest_same_booking_services'])) {
 			$this->submitted['do_not_nest_same_booking_services'] = 0;
+		}
+
+		// Unset means ON (see SLN_Helper_Availability_MultiAttendantHold::isEnabled()):
+		// only a High-end save with the switch off stores 0.
+		if ($availability_mode !== 'highend') {
+			$this->submitted['multi_attendant_hold'] = $this->settings->get('multi_attendant_hold');
+		} elseif (!isset($this->submitted['multi_attendant_hold'])) {
+			$this->submitted['multi_attendant_hold'] = 0;
 		}
 
 		if (!defined('SLN_VERSION_PAY') || $availability_mode !== 'highend') {

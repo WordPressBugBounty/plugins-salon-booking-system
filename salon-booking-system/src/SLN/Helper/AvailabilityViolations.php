@@ -162,7 +162,8 @@ class SLN_Helper_AvailabilityViolations
 
     /**
      * Administrators, salon staff and Multi-Shops shop managers can save a booking
-     * over availability rules.
+     * over availability rules, and so can Editors when the "Enable Editors as
+     * administrator" setting lets them manage the salon.
      *
      * @return bool
      */
@@ -174,6 +175,10 @@ class SLN_Helper_AvailabilityViolations
             || in_array('administrator', (array) $user->roles, true)
             || in_array(SLN_Plugin::USER_ROLE_STAFF, (array) $user->roles, true)
             || in_array('sln_shop_manager', (array) $user->roles, true) // Multi-Shops add-on role.
+            || (
+                in_array('editor', (array) $user->roles, true)
+                && SLN_Plugin::getInstance()->getSettings()->get('editors_manage_cap')
+            )
         );
 
         return (bool) apply_filters('sln.availability_override.can_force', $can, $user);

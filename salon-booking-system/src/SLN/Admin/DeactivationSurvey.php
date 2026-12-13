@@ -78,6 +78,17 @@ class SLN_Admin_DeactivationSurvey
      */
     private function calculate_setup_progress()
     {
+        return self::setup_progress_static();
+    }
+
+    /**
+     * Setup progress percentage (0-100), usable without an instance (deactivation hook).
+     *
+     * @since 10.31.22
+     */
+    public static function setup_progress_static()
+    {
+        $settings = SLN_Plugin::getInstance()->getSettings();
         $progress = 0;
         $total_steps = 6;
         $completed = 0;
@@ -93,20 +104,20 @@ class SLN_Admin_DeactivationSurvey
         }
 
         // 2. Has availability rules?
-        $availability = $this->plugin->getSettings()->get('availabilities');
+        $availability = $settings->get('availabilities');
         if (!empty($availability)) {
             $completed++;
         }
 
         // 3. Has business info configured?
-        $salon_name = $this->plugin->getSettings()->get('gen_name');
-        $salon_email = $this->plugin->getSettings()->get('gen_email');
+        $salon_name = $settings->get('gen_name');
+        $salon_email = $settings->get('gen_email');
         if (!empty($salon_name) || !empty($salon_email)) {
             $completed++;
         }
 
         // 4. Has staff/attendants (if enabled)?
-        $attendants_enabled = $this->plugin->getSettings()->get('attendant_enabled');
+        $attendants_enabled = $settings->get('attendant_enabled');
         if (!$attendants_enabled) {
             $completed++; // Not required, count as completed
         } else {
@@ -121,13 +132,13 @@ class SLN_Admin_DeactivationSurvey
         }
 
         // 5. Has configured payment method?
-        $payment_methods = $this->plugin->getSettings()->get('pay_enabled');
+        $payment_methods = $settings->get('pay_enabled');
         if (!empty($payment_methods)) {
             $completed++;
         }
 
         // 6. Has booking page configured?
-        $booking_page = $this->plugin->getSettings()->get('booking');
+        $booking_page = $settings->get('booking');
         if (!empty($booking_page)) {
             $completed++;
         }
@@ -141,21 +152,22 @@ class SLN_Admin_DeactivationSurvey
      */
     private function has_completed_first_booking()
     {
-        // Check for any non-sample booking
-        $bookings = get_posts(array(
-            'post_type' => SLN_Plugin::POST_TYPE_BOOKING,
-            'posts_per_page' => 1,
-            'post_status' => array('publish', 'sln-b-confirmed', 'sln-b-paid'),
-            'meta_query' => array(
-                array(
-                    'key' => '_sln_booking_status',
-                    'value' => 'confirmed',
-                    'compare' => 'EXISTS'
-                )
-            )
-        ));
+        return self::has_first_booking_static();
+    }
 
-        return !empty($bookings);
+    /**
+     * True once the site has at least one successful booking. The previous check
+     * (post_status publish/confirmed/paid + an `_sln_booking_status` meta) never
+     * matched real bookings, so every deactivation reported "no booking".
+     *
+     * @since 10.31.22
+     */
+    public static function has_first_booking_static()
+    {
+        if (get_option(SLN_Helper_Tracker::OPTION_FIRST_BOOKING)) {
+            return true;
+        }
+        return SLN_Helper_Tracker::getSuccessfulBookingsCount() > 0;
     }
 
     /**
@@ -401,48 +413,5 @@ class SLN_Admin_DeactivationSurvey
             100% { transform: rotate(360deg); }
         }
         ";
-    }
-
-    /**
-     * Send survey data to tracking API
-     * This is called from the modified deactivation hook in salon.php
-     */
-    public static function send_survey_to_tracker()
-    {
-        // Get stored survey data
-        $survey_data = get_transient('sln_deactivation_survey_data');
-        
-        if (!$survey_data) {
-            // No survey data - user skipped or survey not shown
-            $survey_data = array(
-                'reason' => 'skipped',
-                'feedback' => '',
-                'rating' => 0,
-                'days_active' => self::get_days_active_static(),
-                'setup_progress' => 0,
-                'completed_first_booking' => false
-            );
-        }
-
-        try {
-            SLN_Helper_Tracker::sendDeactivation($survey_data);
-        } catch (Exception $e) {
-            // Fail silently - don't break deactivation
-        }
-
-        // Clean up transient
-        delete_transient('sln_deactivation_survey_data');
-    }
-
-    /**
-     * Static version of get_days_active for deactivation hook
-     */
-    private static function get_days_active_static()
-    {
-        $activation_time = get_option('sln_activation_time');
-        if (!$activation_time) {
-            return 0;
-        }
-        return floor((current_time('timestamp') - $activation_time) / DAY_IN_SECONDS);
     }
 }

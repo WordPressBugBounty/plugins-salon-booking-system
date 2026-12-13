@@ -15,10 +15,27 @@
  */
 class SLN_Admin_ReviewRequest
 {
-    const REVIEW_URL = 'https://wordpress.org/support/plugin/salon-booking-system/reviews/#new-post';
+    /**
+     * WordPress.org only accepts reviews from logged-in users, and most salon
+     * owners have no account: logged-out visitors land on "You must be logged
+     * in to submit a review". Start from the login page, which sends people
+     * back to the review form after logging in or signing up.
+     */
+    const REVIEW_URL = 'https://login.wordpress.org/?redirect_to=https%3A%2F%2Fwordpress.org%2Fsupport%2Fplugin%2Fsalon-booking-system%2Freviews%2F%23new-post';
 
-    /** Minimum successful bookings before asking (also the "established site" signal) */
-    const MIN_BOOKINGS = 10;
+    /**
+     * Minimum successful bookings made by customers online (booking form or
+     * AI phone) before asking. Bookings typed in by staff do not count: the
+     * moment to ask is when the plugin has brought in appointments by itself.
+     *
+     * @since 10.31.22
+     */
+    const MIN_BOOKINGS = 5;
+
+    /** Booking origins that count as "the customer booked online" (old and new labels) */
+    const ONLINE_ORIGINS = array('Front-end', 'Direct', 'AI phone');
+
+    const TRANSIENT_ONLINE_COUNT = 'sln_review_request_online_bookings';
 
     /** Snooze duration when the user picks "Maybe later" or closes the notice */
     const SNOOZE_DAYS = 30;
@@ -146,10 +163,45 @@ class SLN_Admin_ReviewRequest
             update_option(self::OPTION_FIRST_SEEN, time());
         }
 
-        // 10+ bookings already means this is not a day-one install (including
-        // long-time PRO sites that never stamped first_seen while the prompt
-        // was free-only). Skip the 14-day wait in that case.
-        return SLN_Helper_Tracker::getSuccessfulBookingsCount() >= self::MIN_BOOKINGS;
+        return self::getOnlineBookingsCount() >= self::MIN_BOOKINGS;
+    }
+
+    /**
+     * Successful bookings made by customers online. Cached for 12 hours: the
+     * check runs on every Salon admin screen and only needs to cross a threshold.
+     *
+     * @return int
+     */
+    public static function getOnlineBookingsCount()
+    {
+        $cached = get_transient(self::TRANSIENT_ONLINE_COUNT);
+        if (false !== $cached) {
+            return (int) $cached;
+        }
+
+        global $wpdb;
+
+        $statuses = array(
+            SLN_Enum_BookingStatus::CONFIRMED,
+            SLN_Enum_BookingStatus::PAID,
+            SLN_Enum_BookingStatus::PAY_LATER,
+        );
+        $origins = self::ONLINE_ORIGINS;
+
+        $count = (int) $wpdb->get_var(
+            $wpdb->prepare(
+                "SELECT COUNT(DISTINCT p.ID) FROM {$wpdb->posts} p
+                INNER JOIN {$wpdb->postmeta} m ON m.post_id = p.ID AND m.meta_key = '_sln_booking_origin_source'
+                WHERE p.post_type = %s AND p.post_status IN (%s, %s, %s) AND m.meta_value IN (%s, %s, %s)",
+                SLN_Plugin::POST_TYPE_BOOKING,
+                $statuses[0], $statuses[1], $statuses[2],
+                $origins[0], $origins[1], $origins[2]
+            )
+        );
+
+        set_transient(self::TRANSIENT_ONLINE_COUNT, $count, 12 * HOUR_IN_SECONDS);
+
+        return $count;
     }
 
     private function isCalendarScreen()
@@ -204,7 +256,7 @@ class SLN_Admin_ReviewRequest
             SLN_Helper_Tracker::sendReviewPromptShown();
         }
 
-        $bookings_count = SLN_Helper_Tracker::getSuccessfulBookingsCount();
+        $bookings_count = self::getOnlineBookingsCount();
         if ($this->isPreview() && $bookings_count < self::MIN_BOOKINGS) {
             $bookings_count = self::MIN_BOOKINGS;
         }

@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07 10:38+0000\n"
+"POT-Creation-Date: 2026-12-13 15:02+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -78,7 +78,7 @@ msgstr ""
 msgid "Pending payment"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:25, views/admin/calendar.php:1001, views/admin/_booking_status_summary.php:31, src/SLN/Enum/BookingStatus.php:113
+#: src/SLB_PWA/LabelProvider.php:25, views/admin/calendar.php:1005, views/admin/_booking_status_summary.php:31, src/SLN/Enum/BookingStatus.php:113
 msgid "Pending"
 msgstr ""
 
@@ -178,7 +178,7 @@ msgstr ""
 msgid "1 week"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:50, views/admin/extensions.php:578, src/SLN/PostType/Attendant.php:170
+#: src/SLB_PWA/LabelProvider.php:50, views/admin/extensions.php:586, src/SLN/PostType/Attendant.php:169
 msgid "All"
 msgstr ""
 
@@ -190,7 +190,7 @@ msgstr ""
 msgid "Yes, delete"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:53, src/SLB_PWA/LabelProvider.php:141, src/SLB_PWA/LabelProvider.php:144
+#: src/SLB_PWA/LabelProvider.php:53, src/SLB_PWA/LabelProvider.php:144, src/SLB_PWA/LabelProvider.php:147
 msgid "Go back"
 msgstr ""
 
@@ -198,11 +198,11 @@ msgstr ""
 msgid "Edit the reservation"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:55, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1325
+#: src/SLB_PWA/LabelProvider.php:55, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1335
 msgid "date"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:56, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1328
+#: src/SLB_PWA/LabelProvider.php:56, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1338
 msgid "time"
 msgstr ""
 
@@ -210,613 +210,622 @@ msgstr ""
 msgid "duration"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:58
+#. translators: %s: names of the assistants working on the booking meanwhile
+#: src/SLB_PWA/LabelProvider.php:59, views/admin/_calendar_day_assistant_hold.php:24
+msgid "Held: customer with %s"
+msgstr ""
+
+#: src/SLB_PWA/LabelProvider.php:60, views/admin/_calendar_day_assistant_hold.php:26
+msgid "Held by this booking"
+msgstr ""
+
+#: src/SLB_PWA/LabelProvider.php:61
 msgid "Change duration?"
 msgstr ""
 
 #. translators: 1: old duration, 2: new duration, 3: start time, 4: new end time
-#: src/SLB_PWA/LabelProvider.php:60
+#: src/SLB_PWA/LabelProvider.php:63
 msgid "This booking will change from %s to %s (%s – %s)."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:61
+#: src/SLB_PWA/LabelProvider.php:64
 msgid "Change duration"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:62, src/SLB_PWA/LabelProvider.php:68, src/SLB_PWA/LabelProvider.php:214, views/admin/calendar.php:222, views/admin/tools.php:259, views/admin/_calendar_tooltip_data_attributes.php:443, views/metabox/_clone_popover.php:53, src/SLN/Admin/AISetup.php:73, views/shortcode/salon_my_account/salon_my_account_details.php:162, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:165, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:243
+#: src/SLB_PWA/LabelProvider.php:65, src/SLB_PWA/LabelProvider.php:71, src/SLB_PWA/LabelProvider.php:217, views/admin/calendar.php:222, views/admin/tools.php:259, views/admin/_calendar_tooltip_data_attributes.php:443, views/metabox/_clone_popover.php:53, src/SLN/Admin/AISetup.php:73, views/shortcode/salon_my_account/salon_my_account_details.php:162, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:165, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:243
 msgid "Cancel"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:63
+#: src/SLB_PWA/LabelProvider.php:66
 msgid "This device is no longer connected, so the data shown may be out of date."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:64
+#: src/SLB_PWA/LabelProvider.php:67
 msgid "Reload"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:65
+#: src/SLB_PWA/LabelProvider.php:68
 msgid "Possible conflict"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:66
+#: src/SLB_PWA/LabelProvider.php:69
 msgid "Do you want to save the booking anyway?"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:67, src/SLN/Metabox/Booking.php:884
+#: src/SLB_PWA/LabelProvider.php:70, src/SLN/Metabox/Booking.php:884
 msgid "Save anyway"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:69, src/SLN/Metabox/Booking.php:878
+#: src/SLB_PWA/LabelProvider.php:72, src/SLN/Metabox/Booking.php:878
 msgid "This booking breaks 1 availability rule"
 msgstr ""
 
 #. translators: %d number of broken rules
-#: src/SLB_PWA/LabelProvider.php:71, src/SLN/Metabox/Booking.php:880
+#: src/SLB_PWA/LabelProvider.php:74, src/SLN/Metabox/Booking.php:880
 msgid "This booking breaks %d availability rules"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:72, src/SLN/Metabox/Booking.php:881
+#: src/SLB_PWA/LabelProvider.php:75, src/SLN/Metabox/Booking.php:881
 msgid "If you save, these exceptions are recorded in the booking history with your name."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:73, src/SLN/Metabox/Booking.php:882
+#: src/SLB_PWA/LabelProvider.php:76, src/SLN/Metabox/Booking.php:882
 msgid "You can't save a booking that breaks these rules. Change the booking or ask an administrator."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:74, src/SLN/Metabox/Booking.php:883
+#: src/SLB_PWA/LabelProvider.php:77, src/SLN/Metabox/Booking.php:883
 msgid "Go back and edit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:75, views/admin/_calendar_forced_badge.php:12
+#: src/SLB_PWA/LabelProvider.php:78, views/admin/_calendar_forced_badge.php:12
 msgid "Saved over availability rules"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:76
+#: src/SLB_PWA/LabelProvider.php:79
 msgid "firstname"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:77
+#: src/SLB_PWA/LabelProvider.php:80
 msgid "lastname"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:78
+#: src/SLB_PWA/LabelProvider.php:81
 msgid "email"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:79
+#: src/SLB_PWA/LabelProvider.php:82
 msgid "address"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:80
+#: src/SLB_PWA/LabelProvider.php:83
 msgid "phone"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:81
+#: src/SLB_PWA/LabelProvider.php:84
 msgid "notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:82
+#: src/SLB_PWA/LabelProvider.php:85
 msgid "customer personal notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:83
+#: src/SLB_PWA/LabelProvider.php:86
 msgid "Customer personal notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:84
+#: src/SLB_PWA/LabelProvider.php:87
 msgid "Email language"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:85
+#: src/SLB_PWA/LabelProvider.php:88
 msgid "Language used for this customer's confirmation and reminder emails"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:86
+#: src/SLB_PWA/LabelProvider.php:89
 msgid "Save this customer"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:87
+#: src/SLB_PWA/LabelProvider.php:90
 msgid "Extra info"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:88
+#: src/SLB_PWA/LabelProvider.php:91
 msgid "Add and manage discount"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:89
+#: src/SLB_PWA/LabelProvider.php:92
 msgid "Select a discount"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:90
+#: src/SLB_PWA/LabelProvider.php:93
 msgid "Add a discount"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:91
+#: src/SLB_PWA/LabelProvider.php:94
 msgid "Save booking"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:92
+#: src/SLB_PWA/LabelProvider.php:95
 msgid "Saved"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:93
+#: src/SLB_PWA/LabelProvider.php:96
 msgid "Please fill the required fields"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:94
+#: src/SLB_PWA/LabelProvider.php:97
 msgid "Select services"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:95, views/metabox/_booking_services.php:388
+#: src/SLB_PWA/LabelProvider.php:98, views/metabox/_booking_services.php:388
 msgid "Select an assistant"
 msgstr ""
 
 #. translators: %s: number of assistants the service needs
-#: src/SLB_PWA/LabelProvider.php:97
+#: src/SLB_PWA/LabelProvider.php:100
 msgid "Select %s assistants"
 msgstr ""
 
 #. translators: 1: assistants selected so far, 2: assistants needed
-#: src/SLB_PWA/LabelProvider.php:99
+#: src/SLB_PWA/LabelProvider.php:102
 msgid "%1$s of %2$s selected"
 msgstr ""
 
 #. translators: %s: number of assistants the service needs
-#: src/SLB_PWA/LabelProvider.php:101
+#: src/SLB_PWA/LabelProvider.php:104
 msgid "This service needs %s assistants at the same time."
 msgstr ""
 
 #. translators: %s: how many more assistants must be selected
-#: src/SLB_PWA/LabelProvider.php:103
+#: src/SLB_PWA/LabelProvider.php:106
 msgid "Assistants still to select for this service: %s"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:104
+#: src/SLB_PWA/LabelProvider.php:107
 msgid "Choose for me"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:105, views/metabox/_attendant_availability_row.php:163, views/metabox/_booking_services.php:63
+#: src/SLB_PWA/LabelProvider.php:108, views/metabox/_attendant_availability_row.php:163, views/metabox/_booking_services.php:63
 msgid "Select a resource"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:106
+#: src/SLB_PWA/LabelProvider.php:109
 msgid "Type service name"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:107
+#: src/SLB_PWA/LabelProvider.php:110
 msgid "Type assistant name"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:108
+#: src/SLB_PWA/LabelProvider.php:111
 msgid "Type resource name"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:109
+#: src/SLB_PWA/LabelProvider.php:112
 msgid "Type discount name"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:110, views/metabox/_booking_services.php:383
+#: src/SLB_PWA/LabelProvider.php:113, views/metabox/_booking_services.php:383, src/SLN/Admin/FirstBookingChecklist.php:160
 msgid "Add a service"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:111
+#: src/SLB_PWA/LabelProvider.php:114
 msgid "Please add services"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:112
+#: src/SLB_PWA/LabelProvider.php:115
 msgid "Select existing client"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:113, src/SLN/Metabox/Booking.php:39
+#: src/SLB_PWA/LabelProvider.php:116, src/SLN/Metabox/Booking.php:39
 msgid "Booking details"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:114, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:118, src/SLN/Admin/Reports/RevenuesReport.php:89
+#: src/SLB_PWA/LabelProvider.php:117, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:118, src/SLN/Admin/Reports/RevenuesReport.php:89
 msgid "Total"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:115, views/metabox/booking.php:845
+#: src/SLB_PWA/LabelProvider.php:118, views/metabox/booking.php:846
 msgid "Transaction ID"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:116, views/admin/_calendar_render_day.php:142, views/admin/_calendar_tooltip_data_attributes.php:420, views/metabox/booking.php:987, src/SLB_Discount/PostType/Discount.php:372, views/discount/shortcode/_salon_summary_before_total_amount.php:18, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:113
+#: src/SLB_PWA/LabelProvider.php:119, views/admin/_calendar_render_day.php:142, views/admin/_calendar_tooltip_data_attributes.php:420, views/metabox/booking.php:988, src/SLB_Discount/PostType/Discount.php:372, views/discount/shortcode/_salon_summary_before_total_amount.php:18, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:113
 msgid "Discount"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:117, views/admin/_calendar_render_day.php:146, views/metabox/booking.php:892, views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:93
+#: src/SLB_PWA/LabelProvider.php:120, views/admin/_calendar_render_day.php:146, views/metabox/booking.php:893, views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:93
 msgid "Deposit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:118, views/admin/_calendar_render_day.php:150
+#: src/SLB_PWA/LabelProvider.php:121, views/admin/_calendar_render_day.php:150
 msgid "Due"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:119, views/admin/_calendar_tooltip_data_attributes.php:427
+#: src/SLB_PWA/LabelProvider.php:122, views/admin/_calendar_tooltip_data_attributes.php:427
 msgid "Edit booking"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:120
+#: src/SLB_PWA/LabelProvider.php:123
 msgid "Reservations calendar"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:121
+#: src/SLB_PWA/LabelProvider.php:124
 msgid "No timeslots ..."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:122
+#: src/SLB_PWA/LabelProvider.php:125
 msgid "Add the reservation"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:123, views/admin/customers.php:7, src/SLN/Admin/Customers.php:16, src/SLN/AI/Tools/ExplainSetting.php:139
+#: src/SLB_PWA/LabelProvider.php:126, views/admin/customers.php:7, src/SLN/Admin/Customers.php:16, src/SLN/AI/Tools/ExplainSetting.php:139
 msgid "Customers"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:124
+#: src/SLB_PWA/LabelProvider.php:127
 msgid "GO BACK"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:125
+#: src/SLB_PWA/LabelProvider.php:128
 msgid "No customers found ..."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:126
+#: src/SLB_PWA/LabelProvider.php:129
 msgid "Add to home screen ?"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:128
+#: src/SLB_PWA/LabelProvider.php:131
 msgid "Install!"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:129
+#: src/SLB_PWA/LabelProvider.php:132
 msgid "No, thanks"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:130
+#: src/SLB_PWA/LabelProvider.php:133
 msgid "Install this app on your IPhone=> __( tap menu and then Add to homescreen"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:132
+#: src/SLB_PWA/LabelProvider.php:135
 msgid "Select a shop"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:133
+#: src/SLB_PWA/LabelProvider.php:136
 msgid "No shops ..."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:134, views/admin/_calendar_tooltip_data_attributes.php:419
+#: src/SLB_PWA/LabelProvider.php:137, views/admin/_calendar_tooltip_data_attributes.php:419
 msgid "Shop"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:135
+#: src/SLB_PWA/LabelProvider.php:138
 msgid "Please select a shop first to edit booking"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:136
+#: src/SLB_PWA/LabelProvider.php:139
 msgid "Select shop"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:137
+#: src/SLB_PWA/LabelProvider.php:140
 msgid "Email sent"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:138
+#: src/SLB_PWA/LabelProvider.php:141
 msgid "Error, email not sent"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:139
+#: src/SLB_PWA/LabelProvider.php:142
 msgid "Take Photo"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:140
+#: src/SLB_PWA/LabelProvider.php:143
 msgid "Select from phone"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:142
+#: src/SLB_PWA/LabelProvider.php:145
 msgid "Photo"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:143
+#: src/SLB_PWA/LabelProvider.php:146
 msgid "Update customer"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:145
+#: src/SLB_PWA/LabelProvider.php:148
 msgid "Assistant is busy"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:146
+#: src/SLB_PWA/LabelProvider.php:149
 msgid "is busy from %s to %s. Please select another time or assistant."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:147, views/admin/calendar.php:928
+#: src/SLB_PWA/LabelProvider.php:150, views/admin/calendar.php:932
 msgid "Assistants view"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:148, views/admin/calendar.php:221, src/SLN/Admin/Customers/List.php:222
+#: src/SLB_PWA/LabelProvider.php:151, views/admin/calendar.php:221, src/SLN/Admin/Customers/List.php:222
 msgid "Edit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:149, src/SLN/Form.php:298, views/admin/calendar.php:1083, views/metabox/booking.php:1410
+#: src/SLB_PWA/LabelProvider.php:152, src/SLN/Form.php:298, views/admin/calendar.php:1087, views/metabox/booking.php:1411
 msgid "Delete"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:150
+#: src/SLB_PWA/LabelProvider.php:153
 msgid "Cancel booking"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:151
+#: src/SLB_PWA/LabelProvider.php:154
 msgid "Cancel this booking? The customer and the salon will receive a cancellation notification."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:152
+#: src/SLB_PWA/LabelProvider.php:155
 msgid "Call customer"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:153
+#: src/SLB_PWA/LabelProvider.php:156
 msgid "Whatsapp customer"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:154
+#: src/SLB_PWA/LabelProvider.php:157
 msgid "Open customer profile"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:155
+#: src/SLB_PWA/LabelProvider.php:158
 msgid "PRO feature"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:156
+#: src/SLB_PWA/LabelProvider.php:159
 msgid "The calendar and customers directory are available in Salon Booking System PRO. Upgrade to unlock them in the mobile app."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:157, src/SLB_PWA/LabelProvider.php:162, src/SLN/Admin/AISetup.php:131
+#: src/SLB_PWA/LabelProvider.php:160, src/SLB_PWA/LabelProvider.php:165, src/SLN/Admin/AISetup.php:131
 msgid "View PRO plans"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:158, views/admin/calendar.php:827
+#: src/SLB_PWA/LabelProvider.php:161, views/admin/calendar.php:827
 msgid "Not now"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:159
+#: src/SLB_PWA/LabelProvider.php:162
 msgid "Opening a booking to view or edit details is available in Salon Booking System PRO. Upgrade to unlock full mobile booking management."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:160
+#: src/SLB_PWA/LabelProvider.php:163
 msgid "Unlock Salon Booking PRO"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:161
+#: src/SLB_PWA/LabelProvider.php:164
 msgid "Payments, deposits, SMS, advanced calendar, and the full mobile app workflow — upgrade to a PRO license on our website."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:163
+#: src/SLB_PWA/LabelProvider.php:166
 msgid "Upgrade to Business Plan"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:164
+#: src/SLB_PWA/LabelProvider.php:167
 msgid "Your Basic plan is active. Move up to Business for more included add-ons, higher limits, and advanced features for growing salons."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:165
+#: src/SLB_PWA/LabelProvider.php:168
 msgid "Compare plans"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:166, views/metabox/booking.php:184
+#: src/SLB_PWA/LabelProvider.php:169, views/metabox/booking.php:185
 msgid "SOAP Notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:167
+#: src/SLB_PWA/LabelProvider.php:170
 msgid "No SOAP notes yet"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:168
+#: src/SLB_PWA/LabelProvider.php:171
 msgid "Fill SOAP notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:169
+#: src/SLB_PWA/LabelProvider.php:172
 msgid "Edit SOAP notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:170
+#: src/SLB_PWA/LabelProvider.php:173
 msgid "Save notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:171
+#: src/SLB_PWA/LabelProvider.php:174
 msgid "SOAP notes saved"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:172
+#: src/SLB_PWA/LabelProvider.php:175
 msgid "Could not save SOAP notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:173
+#: src/SLB_PWA/LabelProvider.php:176
 msgid "Could not load SOAP notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:174
+#: src/SLB_PWA/LabelProvider.php:177
 msgid "Add note"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:175
+#: src/SLB_PWA/LabelProvider.php:178
 msgid "Clear all notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:176
+#: src/SLB_PWA/LabelProvider.php:179
 msgid "New note"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:177, src/SLN/WeeklySchedule/Elementor/Widget.php:121
+#: src/SLB_PWA/LabelProvider.php:180, src/SLN/WeeklySchedule/Elementor/Widget.php:121
 msgid "Note"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:178
+#: src/SLB_PWA/LabelProvider.php:181
 msgid "SOAP notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:179
+#: src/SLB_PWA/LabelProvider.php:182
 msgid "Speak"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:180
+#: src/SLB_PWA/LabelProvider.php:183
 msgid "Stop"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:181
+#: src/SLB_PWA/LabelProvider.php:184
 msgid "Listening… tap Stop when you are done"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:182
+#: src/SLB_PWA/LabelProvider.php:185
 msgid "Voice input is not supported in this browser. Try Chrome or Safari."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:183, src/SLB_PWA/LabelProvider.php:222
+#: src/SLB_PWA/LabelProvider.php:186, src/SLB_PWA/LabelProvider.php:225
 msgid "Microphone permission was denied."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:184
+#: src/SLB_PWA/LabelProvider.php:187
 msgid "Voice input needs a network connection in this browser."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:185, src/SLB_PWA/LabelProvider.php:223
+#: src/SLB_PWA/LabelProvider.php:188, src/SLB_PWA/LabelProvider.php:226
 msgid "Could not start voice input."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:186
+#: src/SLB_PWA/LabelProvider.php:189
 msgid "Visit photos"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:187
+#: src/SLB_PWA/LabelProvider.php:190
 msgid "Saved immediately — you do not need to tap Save notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:188
+#: src/SLB_PWA/LabelProvider.php:191
 msgid "Take photo"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:189
+#: src/SLB_PWA/LabelProvider.php:192
 msgid "Choose from library"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:190
+#: src/SLB_PWA/LabelProvider.php:193
 msgid "Caption"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:191
+#: src/SLB_PWA/LabelProvider.php:194
 msgid "Delete photo"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:192
+#: src/SLB_PWA/LabelProvider.php:195
 msgid "Could not upload photo"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:193
+#: src/SLB_PWA/LabelProvider.php:196
 msgid "No photos yet"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:194
+#: src/SLB_PWA/LabelProvider.php:197
 msgid "Standing notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:195
+#: src/SLB_PWA/LabelProvider.php:198
 msgid "Saved on this customer and shown on every visit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:196
+#: src/SLB_PWA/LabelProvider.php:199
 msgid "Every visit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:197
+#: src/SLB_PWA/LabelProvider.php:200
 msgid "Allergies, contraindications, ongoing plan…"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:198
+#: src/SLB_PWA/LabelProvider.php:201
 msgid "Standing notes saved"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:199
+#: src/SLB_PWA/LabelProvider.php:202
 msgid "Copy from last visit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:200
+#: src/SLB_PWA/LabelProvider.php:203
 msgid "Copy from last visit ({date})"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:201
+#: src/SLB_PWA/LabelProvider.php:204
 msgid "Fills this visit only. Does not copy photos or standing notes."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:202
+#: src/SLB_PWA/LabelProvider.php:205
 msgid "Replace this visit’s SOAP notes with the notes from {date}?"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:203
+#: src/SLB_PWA/LabelProvider.php:206
 msgid "Could not copy previous notes"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:204, views/admin/_ai_calendar_assistant.php:26, src/SLN/Admin/AISetup.php:86
+#: src/SLB_PWA/LabelProvider.php:207, views/admin/_ai_calendar_assistant.php:26, src/SLN/Admin/AISetup.php:86
 msgid "AI Assistant"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:205, views/admin/_ai_calendar_assistant.php:94, src/SLN/Admin/AISetup.php:94
+#: src/SLB_PWA/LabelProvider.php:208, views/admin/_ai_calendar_assistant.php:94, src/SLN/Admin/AISetup.php:94
 msgid "Open AI assistant"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:206, views/admin/_ai_calendar_assistant.php:32, src/SLN/Admin/AISetup.php:95
+#: src/SLB_PWA/LabelProvider.php:209, views/admin/_ai_calendar_assistant.php:32, src/SLN/Admin/AISetup.php:95
 msgid "Close AI assistant"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:207, src/SLN/Admin/AISetup.php:69
+#: src/SLB_PWA/LabelProvider.php:210, src/SLN/Admin/AISetup.php:69
 msgid "Ask about this calendar..."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:208, views/metabox/booking_actions.php:20, views/metabox/booking_actions.php:29, src/SLN/Admin/AISetup.php:71
+#: src/SLB_PWA/LabelProvider.php:211, views/metabox/booking_actions.php:20, views/metabox/booking_actions.php:29, src/SLN/Admin/AISetup.php:71
 msgid "Send"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:209, src/SLN/Admin/AISetup.php:77
+#: src/SLB_PWA/LabelProvider.php:212, src/SLN/Admin/AISetup.php:77
 msgid "Thinking…"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:210, src/SLN/Admin/AISetup.php:78, src/SLN/Admin/Onboarding.php:185
+#: src/SLB_PWA/LabelProvider.php:213, src/SLN/Admin/AISetup.php:78, src/SLN/Admin/Onboarding.php:189
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:211
+#: src/SLB_PWA/LabelProvider.php:214
 msgid "You are offline. The AI assistant needs a connection."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:212, src/SLN/Admin/AISetup.php:79
+#: src/SLB_PWA/LabelProvider.php:215, src/SLN/Admin/AISetup.php:79
 msgid "Proposed change"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:213, src/SLN/Admin/AISetup.php:72
+#: src/SLB_PWA/LabelProvider.php:216, src/SLN/Admin/AISetup.php:72
 msgid "Confirm & apply"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:215, src/SLN/Admin/AISetup.php:75
+#: src/SLB_PWA/LabelProvider.php:218, src/SLN/Admin/AISetup.php:75
 msgid "Undo this change"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:216
+#: src/SLB_PWA/LabelProvider.php:219
 msgid "No AI queries left this month. Buy credits from the AI Setup page in your WordPress admin."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:217, views/admin/_ai_calendar_assistant.php:82
+#: src/SLB_PWA/LabelProvider.php:220, views/admin/_ai_calendar_assistant.php:82
 msgid "Open full AI Setup"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:218
+#: src/SLB_PWA/LabelProvider.php:221
 msgid "Open AI Setup"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:219, src/SLN/Admin/AISetup.php:132, src/SLN/AI/Tools/ContactSupport.php:62
+#: src/SLB_PWA/LabelProvider.php:222, src/SLN/Admin/AISetup.php:132, src/SLN/AI/Tools/ContactSupport.php:62
 msgid "Contact support"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:220, views/admin/ai_setup.php:109, views/admin/_ai_calendar_assistant.php:71, src/SLN/Admin/AISetup.php:96
+#: src/SLB_PWA/LabelProvider.php:223, views/admin/ai_setup.php:109, views/admin/_ai_calendar_assistant.php:71, src/SLN/Admin/AISetup.php:96
 msgid "Start voice input"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:221, src/SLN/Admin/AISetup.php:97
+#: src/SLB_PWA/LabelProvider.php:224, src/SLN/Admin/AISetup.php:97
 msgid "Stop voice input"
 msgstr ""
 
@@ -860,7 +869,7 @@ msgstr ""
 msgid "Drag and drop files here"
 msgstr ""
 
-#: src/SLN/Form.php:289, views/admin/calendar.php:1183
+#: src/SLN/Form.php:289, views/admin/calendar.php:1187
 msgid "or"
 msgstr ""
 
@@ -888,11 +897,11 @@ msgid_plural "mns"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Func.php:162, src/SLN/Func.php:182, views/metabox/service.php:271
+#: src/SLN/Func.php:162, src/SLN/Func.php:183, views/metabox/service.php:271
 msgid "hour"
 msgstr ""
 
-#: src/SLN/Func.php:163, src/SLN/Func.php:164, src/SLN/Func.php:165, src/SLN/Func.php:166, src/SLN/Func.php:167, src/SLN/Func.php:168, src/SLN/Func.php:169, src/SLN/Func.php:170, src/SLN/Func.php:183, src/SLN/Func.php:184, src/SLN/Func.php:185, src/SLN/Func.php:186, src/SLN/Func.php:187, views/metabox/service.php:272, views/metabox/service.php:273, views/metabox/service.php:274, views/metabox/service.php:275, views/metabox/service.php:276, views/metabox/service.php:277, views/metabox/service.php:278, views/metabox/service.php:279, views/metabox/service.php:314, views/metabox/service.php:315, views/metabox/service.php:316, views/metabox/service.php:317, views/metabox/service.php:318, views/metabox/service.php:319, views/metabox/service.php:320, views/settings/_tab_booking_rescheduling.php:35, views/settings/_tab_booking_rescheduling.php:36
+#: src/SLN/Func.php:163, src/SLN/Func.php:164, src/SLN/Func.php:165, src/SLN/Func.php:166, src/SLN/Func.php:167, src/SLN/Func.php:168, src/SLN/Func.php:169, src/SLN/Func.php:170, src/SLN/Func.php:184, src/SLN/Func.php:185, src/SLN/Func.php:186, src/SLN/Func.php:187, src/SLN/Func.php:188, views/metabox/service.php:272, views/metabox/service.php:273, views/metabox/service.php:274, views/metabox/service.php:275, views/metabox/service.php:276, views/metabox/service.php:277, views/metabox/service.php:278, views/metabox/service.php:279, views/metabox/service.php:314, views/metabox/service.php:315, views/metabox/service.php:316, views/metabox/service.php:317, views/metabox/service.php:318, views/metabox/service.php:319, views/metabox/service.php:320, views/settings/_tab_booking_rescheduling.php:35, views/settings/_tab_booking_rescheduling.php:36
 msgid "hours"
 msgstr ""
 
@@ -916,33 +925,37 @@ msgstr ""
 msgid "half hour"
 msgstr ""
 
-#: src/SLN/Func.php:188, views/settings/tab_general.php:379, views/settings/_tab_booking_rescheduling.php:37, src/SLN/Update/Manager.php:1528, src/SLN/Update/Manager.php:1523, src/SLN/Update/Page.php:324, src/SLN/Update/Page.php:318
+#: src/SLN/Func.php:182, views/settings/_tab_booking_cancellation.php:41
+msgid "40 minutes"
+msgstr ""
+
+#: src/SLN/Func.php:189, views/settings/tab_general.php:379, views/settings/_tab_booking_rescheduling.php:37, src/SLN/Update/Manager.php:1568, src/SLN/Update/Manager.php:1563, src/SLN/Update/Page.php:324, src/SLN/Update/Page.php:318
 msgid "day"
 msgid_plural "days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Func.php:189, src/SLN/Func.php:190, src/SLN/Func.php:191, views/settings/tab_general.php:380, views/settings/tab_general.php:381, views/settings/tab_general.php:382, views/settings/tab_general.php:383, views/settings/_tab_booking_rescheduling.php:38, views/settings/_tab_booking_rescheduling.php:39, src/SLN/Action/InitEnvatoAutomaticPluginUpdate.php:396, src/SLN/Wrapper/Booking.php:1015
+#: src/SLN/Func.php:190, src/SLN/Func.php:191, src/SLN/Func.php:192, views/settings/tab_general.php:380, views/settings/tab_general.php:381, views/settings/tab_general.php:382, views/settings/tab_general.php:383, views/settings/_tab_booking_rescheduling.php:38, views/settings/_tab_booking_rescheduling.php:39, src/SLN/Action/InitEnvatoAutomaticPluginUpdate.php:396, src/SLN/Wrapper/Booking.php:1015
 msgid "days"
 msgstr ""
 
-#: src/SLN/Func.php:192, views/settings/tab_general.php:384, views/settings/_tab_booking_rescheduling.php:40
+#: src/SLN/Func.php:193, views/settings/tab_general.php:384, views/settings/_tab_booking_rescheduling.php:40
 msgid "week"
 msgstr ""
 
-#: src/SLN/Func.php:193, src/SLN/Func.php:194, views/settings/tab_general.php:385, views/settings/tab_general.php:386, views/settings/_tab_booking_rescheduling.php:41
+#: src/SLN/Func.php:194, src/SLN/Func.php:195, views/settings/tab_general.php:385, views/settings/tab_general.php:386, views/settings/_tab_booking_rescheduling.php:41
 msgid "weeks"
 msgstr ""
 
-#: src/SLN/Func.php:195, views/settings/tab_general.php:387
+#: src/SLN/Func.php:196, views/settings/tab_general.php:387
 msgid "month"
 msgstr ""
 
-#: src/SLN/Func.php:196, src/SLN/Func.php:197, src/SLN/Func.php:198, views/settings/tab_general.php:388, views/settings/tab_general.php:389, views/settings/tab_general.php:390, views/settings/tab_general.php:391, views/settings/tab_general.php:392
+#: src/SLN/Func.php:197, src/SLN/Func.php:198, src/SLN/Func.php:199, views/settings/tab_general.php:388, views/settings/tab_general.php:389, views/settings/tab_general.php:390, views/settings/tab_general.php:391, views/settings/tab_general.php:392
 msgid "months"
 msgstr ""
 
-#: src/SLN/Func.php:199, src/SLN/Func.php:200
+#: src/SLN/Func.php:200, src/SLN/Func.php:201
 msgid "years"
 msgstr ""
 
@@ -1174,7 +1187,7 @@ msgstr ""
 msgid "Assistant users are users with the Salon staff role. With restricted customer data they cannot search customers or see customer email and phone."
 msgstr ""
 
-#: views/admin/ai_setup.php:142, views/admin/calendar.php:1069, views/admin/_customer.php:447, views/metabox/booking.php:1403
+#: views/admin/ai_setup.php:142, views/admin/calendar.php:1073, views/admin/_customer.php:447, views/metabox/booking.php:1404
 msgid "Save"
 msgstr ""
 
@@ -1286,7 +1299,7 @@ msgstr ""
 msgid "Premium features carousel"
 msgstr ""
 
-#: views/admin/calendar.php:255, views/admin/calendar.php:818, views/admin/calendar.php:820, views/admin/calendar.php:791, views/admin/calendar.php:793, views/admin/calendar.php:1084, views/admin/extensions.php:513, views/admin/tools.php:229, views/admin/tools.php:274, views/metabox/booking.php:1413, views/metabox/_clone_popover.php:17, views/shortcode/_salon_date_pickers.php:33, src/SLN/Action/InitScripts.php:100, src/SLN/Metabox/Booking.php:885, views/revenue_guard/admin/queue-modal.php:209, views/shortcode/salon_my_account/salon_my_account_details.php:138
+#: views/admin/calendar.php:255, views/admin/calendar.php:818, views/admin/calendar.php:820, views/admin/calendar.php:791, views/admin/calendar.php:793, views/admin/calendar.php:1088, views/admin/extensions.php:521, views/admin/tools.php:229, views/admin/tools.php:274, views/metabox/booking.php:1414, views/metabox/_clone_popover.php:17, views/shortcode/_salon_date_pickers.php:33, src/SLN/Action/InitScripts.php:100, src/SLN/Metabox/Booking.php:885, views/revenue_guard/admin/queue-modal.php:209, views/shortcode/salon_my_account/salon_my_account_details.php:138
 msgid "Close"
 msgstr ""
 
@@ -1534,83 +1547,83 @@ msgstr ""
 msgid "Year"
 msgstr ""
 
-#: views/admin/calendar.php:922
+#: views/admin/calendar.php:926
 msgid "Free locked slots"
 msgstr ""
 
-#: views/admin/calendar.php:955, views/admin/calendar.php:972
+#: views/admin/calendar.php:959, views/admin/calendar.php:976
 msgid "Start typing customer name or booking ID"
 msgstr ""
 
-#: views/admin/calendar.php:995, views/admin/_booking_status_summary.php:25
+#: views/admin/calendar.php:999, views/admin/_booking_status_summary.php:25
 msgid "Paid/Confirmed"
 msgstr ""
 
-#: views/admin/calendar.php:998, views/admin/_booking_status_summary.php:28, views/mail/weekly_report/template.php:157
+#: views/admin/calendar.php:1002, views/admin/_booking_status_summary.php:28, views/mail/weekly_report/template.php:157
 msgid "Pay Later"
 msgstr ""
 
-#: views/admin/calendar.php:1004, views/admin/_booking_status_summary.php:34, src/SLN/Update/Manager.php:1007, views/mail/weekly_report/template.php:167
+#: views/admin/calendar.php:1008, views/admin/_booking_status_summary.php:34, src/SLN/Update/Manager.php:1047, views/mail/weekly_report/template.php:167
 msgid "Cancelled"
 msgstr ""
 
-#: views/admin/calendar.php:1007, views/admin/_booking_status_summary.php:37
+#: views/admin/calendar.php:1011, views/admin/_booking_status_summary.php:37
 msgid "No Show"
 msgstr ""
 
-#: views/admin/calendar.php:1013
+#: views/admin/calendar.php:1017
 msgid "Booking Status Chart"
 msgstr ""
 
-#: views/admin/calendar.php:1034
+#: views/admin/calendar.php:1038
 msgid "We are loading your appointments.."
 msgstr ""
 
-#: views/admin/calendar.php:1047
+#: views/admin/calendar.php:1051
 msgid "We are processing your request.."
 msgstr ""
 
-#: views/admin/calendar.php:1052
+#: views/admin/calendar.php:1056
 msgid "Booking Saved"
 msgstr ""
 
-#: views/admin/calendar.php:1079, views/metabox/booking.php:1406, views/metabox/_clone_popover.php:54
+#: views/admin/calendar.php:1083, views/metabox/booking.php:1407, views/metabox/_clone_popover.php:54
 msgid "Clone"
 msgstr ""
 
-#: views/admin/calendar.php:1095
+#: views/admin/calendar.php:1099
 msgid "Refer a friend and get a 30% discount"
 msgstr ""
 
-#: views/admin/calendar.php:1123
+#: views/admin/calendar.php:1127
 msgid "Export reservations into a CSV file"
 msgstr ""
 
-#: views/admin/calendar.php:1131, views/admin/_calendar_render_day.php:130, views/shortcode/_services_item_400.php:38, views/shortcode/_services_item_600.php:38, views/shortcode/_services_item_900.php:38, src/SLN/Admin/Tools.php:239, src/SLN/Helper/Availability.php:564
+#: views/admin/calendar.php:1135, views/admin/_calendar_render_day.php:130, views/shortcode/_services_item_400.php:38, views/shortcode/_services_item_600.php:38, views/shortcode/_services_item_900.php:38, src/SLN/Admin/Tools.php:239, src/SLN/Helper/Availability.php:564
 msgid "from"
 msgstr ""
 
-#: views/admin/calendar.php:1141, views/admin/_calendar_render_day.php:131, src/SLN/Admin/Tools.php:240, src/SLN/Helper/Availability.php:565, src/SLN/Helper/Availability.php:582
+#: views/admin/calendar.php:1145, views/admin/_calendar_render_day.php:131, src/SLN/Admin/Tools.php:240, src/SLN/Helper/Availability.php:565, src/SLN/Helper/Availability.php:582
 msgid "to"
 msgstr ""
 
-#: views/admin/calendar.php:1160
+#: views/admin/calendar.php:1164
 msgid "All assistants"
 msgstr ""
 
-#: views/admin/calendar.php:1165
+#: views/admin/calendar.php:1169
 msgid "assistant"
 msgstr ""
 
-#: views/admin/calendar.php:1171
+#: views/admin/calendar.php:1175
 msgid "Export bookings to a CSV file"
 msgstr ""
 
-#: views/admin/calendar.php:1180
+#: views/admin/calendar.php:1184
 msgid "Bookings status legend"
 msgstr ""
 
-#: views/admin/calendar.php:1193, views/admin/calendar.php:1194, views/admin/utilities/settings-sidebar.php:34, views/admin/utilities/settings-sidebar.php:35
+#: views/admin/calendar.php:1197, views/admin/calendar.php:1198, views/admin/utilities/settings-sidebar.php:34, views/admin/utilities/settings-sidebar.php:35
 msgid "Do you need help ?"
 msgstr ""
 
@@ -1618,123 +1631,123 @@ msgstr ""
 msgid "Add Customer"
 msgstr ""
 
-#: views/admin/extensions.php:445, src/SLN/Update/Page.php:441
+#: views/admin/extensions.php:453, src/SLN/Update/Page.php:441
 msgid "Activate License"
 msgstr ""
 
-#: views/admin/extensions.php:449
+#: views/admin/extensions.php:457
 msgid "Requires active license"
 msgstr ""
 
-#: views/admin/extensions.php:437
+#: views/admin/extensions.php:445
 msgid "Install"
 msgstr ""
 
-#: views/admin/extensions.php:440, views/admin/extensions.php:406
+#: views/admin/extensions.php:448, views/admin/extensions.php:414
 msgid "Included in your plan"
 msgstr ""
 
-#: views/admin/extensions.php:429, views/admin/extensions.php:412
+#: views/admin/extensions.php:437, views/admin/extensions.php:420
 msgid "Purchase"
 msgstr ""
 
-#: views/admin/extensions.php:432
+#: views/admin/extensions.php:440
 msgid "Not included in your plan"
 msgstr ""
 
-#: views/admin/extensions.php:420, views/mail/weekly_report/template.php:565
+#: views/admin/extensions.php:428, views/mail/weekly_report/template.php:565
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: views/admin/extensions.php:424
+#: views/admin/extensions.php:432
 msgid "Requires Pro plan"
 msgstr ""
 
-#: views/admin/extensions.php:415
+#: views/admin/extensions.php:423
 msgid "Available as add-on"
 msgstr ""
 
-#: views/admin/extensions.php:400
+#: views/admin/extensions.php:408
 msgid "Activate"
 msgstr ""
 
-#: views/admin/extensions.php:396, views/metabox/service.php:503, views/settings/tab_payments_pro.php:353, src/SLB_Discount/Admin/ExportDiscountsCsv.php:88, src/SLB_Discount/PostType/Discount.php:256
+#: views/admin/extensions.php:404, views/metabox/service.php:503, views/settings/tab_payments_pro.php:353, src/SLB_Discount/Admin/ExportDiscountsCsv.php:88, src/SLB_Discount/PostType/Discount.php:256
 msgid "Active"
 msgstr ""
 
-#: views/admin/extensions.php:392
+#: views/admin/extensions.php:400
 msgid "Update"
 msgstr ""
 
-#: views/admin/extensions.php:407
+#: views/admin/extensions.php:415
 msgid "Installed"
 msgstr ""
 
-#: views/admin/extensions.php:511
+#: views/admin/extensions.php:519
 msgid "Upgrade to unlock premium extensions"
 msgstr ""
 
-#: views/admin/extensions.php:517
+#: views/admin/extensions.php:525
 msgid "Get access to premium payment gateways, SMS notifications, advanced reports, and more with our professional plans."
 msgstr ""
 
-#: views/admin/extensions.php:522
+#: views/admin/extensions.php:530
 msgid "Basic"
 msgstr ""
 
-#: views/admin/extensions.php:523
+#: views/admin/extensions.php:531
 msgid "Perfect for small salons and individual stylists"
 msgstr ""
 
-#: views/admin/extensions.php:527, views/admin/extensions.php:543
+#: views/admin/extensions.php:535, views/admin/extensions.php:551
 msgid "/year"
 msgstr ""
 
-#: views/admin/extensions.php:532
+#: views/admin/extensions.php:540
 msgid "Select Basic"
 msgstr ""
 
-#: views/admin/extensions.php:538
+#: views/admin/extensions.php:546
 msgid "Business Plan"
 msgstr ""
 
-#: views/admin/extensions.php:539
+#: views/admin/extensions.php:547
 msgid "Advanced features for growing salon businesses"
 msgstr ""
 
-#: views/admin/extensions.php:548
+#: views/admin/extensions.php:556
 msgid "Select Business Plan"
 msgstr ""
 
-#: views/admin/extensions.php:558, src/SLN/Admin/Extensions.php:23
+#: views/admin/extensions.php:566, src/SLN/Admin/Extensions.php:23
 msgid "Extensions"
 msgstr ""
 
-#: views/admin/extensions.php:560
+#: views/admin/extensions.php:568
 msgid "Enhance your booking system with powerful add-ons"
 msgstr ""
 
-#: views/admin/extensions.php:561
+#: views/admin/extensions.php:569
 msgid "extensions"
 msgstr ""
 
-#: views/admin/extensions.php:564
+#: views/admin/extensions.php:572
 msgid "Refresh catalog from store"
 msgstr ""
 
-#: views/admin/extensions.php:566
+#: views/admin/extensions.php:574
 msgid "Refresh catalog"
 msgstr ""
 
-#: views/admin/extensions.php:575
+#: views/admin/extensions.php:583
 msgid "Search extensions…"
 msgstr ""
 
-#: views/admin/extensions.php:647
+#: views/admin/extensions.php:655
 msgid "No extensions found or an error occurred while fetching data."
 msgstr ""
 
-#: views/admin/extensions.php:637
+#: views/admin/extensions.php:645
 msgid "More details"
 msgstr ""
 
@@ -1774,7 +1787,7 @@ msgstr ""
 msgid "General Settings"
 msgstr ""
 
-#: views/admin/onboarding.php:19, src/SLN/PostType/Attendant.php:140, src/SLN/PostType/Service.php:152
+#: views/admin/onboarding.php:19, src/SLN/PostType/Attendant.php:139, src/SLN/PostType/Service.php:152
 msgid "Availability"
 msgstr ""
 
@@ -1810,7 +1823,7 @@ msgstr ""
 msgid "Select the category that best describes your business"
 msgstr ""
 
-#: views/admin/onboarding.php:113, views/admin/onboarding.php:155, views/admin/onboarding.php:177, views/admin/onboarding.php:199, src/SLN/Admin/Onboarding.php:180
+#: views/admin/onboarding.php:113, views/admin/onboarding.php:155, views/admin/onboarding.php:177, views/admin/onboarding.php:199, src/SLN/Admin/Onboarding.php:184
 msgid "Continue"
 msgstr ""
 
@@ -1834,7 +1847,7 @@ msgstr ""
 msgid "Afternoon Shift"
 msgstr ""
 
-#: views/admin/onboarding.php:154, views/admin/onboarding.php:175, views/admin/onboarding.php:197, views/admin/onboarding.php:232, views/shortcode/_form_actions.php:138, views/shortcode/_services_data_empty.php:32, views/shortcode/_unavailable.php:30, src/SLN/Admin/Onboarding.php:181
+#: views/admin/onboarding.php:154, views/admin/onboarding.php:175, views/admin/onboarding.php:197, views/admin/onboarding.php:232, views/shortcode/_form_actions.php:138, views/shortcode/_services_data_empty.php:32, views/shortcode/_unavailable.php:30, src/SLN/Admin/Onboarding.php:185
 msgid "Back"
 msgstr ""
 
@@ -1858,7 +1871,7 @@ msgstr ""
 msgid "Add assistant"
 msgstr ""
 
-#: views/admin/onboarding.php:176, views/admin/onboarding.php:198, src/SLN/Admin/Onboarding.php:182
+#: views/admin/onboarding.php:176, views/admin/onboarding.php:198, src/SLN/Admin/Onboarding.php:186
 msgid "Skip"
 msgstr ""
 
@@ -1938,7 +1951,7 @@ msgstr ""
 msgid "Open payment settings"
 msgstr ""
 
-#: views/admin/onboarding.php:233, src/SLN/Admin/Onboarding.php:183
+#: views/admin/onboarding.php:233, src/SLN/Admin/Onboarding.php:187
 msgid "Go to Calendar"
 msgstr ""
 
@@ -2218,7 +2231,7 @@ msgstr ""
 msgid "Performance by Revenue"
 msgstr ""
 
-#: views/admin/reports-dashboard.php:465, views/metabox/booking.php:167, views/metabox/booking.php:165, views/metabox/booking.php:759, views/metabox/_booking_services.php:105, views/metabox/_booking_services.php:252, src/SLN/Admin/Onboarding.php:730, src/SLN/PostType/Service.php:256
+#: views/admin/reports-dashboard.php:465, views/metabox/booking.php:168, views/metabox/booking.php:166, views/metabox/booking.php:760, views/metabox/_booking_services.php:105, views/metabox/_booking_services.php:252, src/SLN/PostType/Service.php:256
 msgid "Service"
 msgstr ""
 
@@ -2471,7 +2484,7 @@ msgstr ""
 msgid "Import finished — some rows were skipped"
 msgstr ""
 
-#: views/admin/tools.php:276, src/SLN/Admin/Onboarding.php:179
+#: views/admin/tools.php:276, src/SLN/Admin/Onboarding.php:183
 msgid "of"
 msgstr ""
 
@@ -2495,7 +2508,7 @@ msgstr ""
 msgid "Last name"
 msgstr ""
 
-#: views/admin/tools.php:285, views/admin/_calendar_tooltip_data_attributes.php:416, views/admin/_tools_import_matching.php:20, views/shortcode/_forecast_login.php:61, views/shortcode/_services_login_tab.php:41, src/SLN/PostType/Attendant.php:138
+#: views/admin/tools.php:285, views/admin/_calendar_tooltip_data_attributes.php:416, views/admin/_tools_import_matching.php:20, views/shortcode/_forecast_login.php:61, views/shortcode/_services_login_tab.php:41, src/SLN/PostType/Attendant.php:137
 msgid "Email"
 msgstr ""
 
@@ -2575,7 +2588,7 @@ msgstr ""
 msgid "Details"
 msgstr ""
 
-#: views/admin/_calendar_title.php:32, views/admin/_calendar_tooltip_data_attributes.php:436, views/mail/_booking_info.php:15, views/metabox/booking.php:69, src/SLN/PostType/Booking.php:326, views/shortcode/salon_my_account/_salon_my_account_details_table.php:18, src/SLN/Admin/Customers/BookingsList.php:31
+#: views/admin/_calendar_title.php:32, views/admin/_calendar_tooltip_data_attributes.php:436, views/mail/_booking_info.php:15, views/metabox/booking.php:70, src/SLN/PostType/Booking.php:326, views/shortcode/salon_my_account/_salon_my_account_details_table.php:18, src/SLN/Admin/Customers/BookingsList.php:31
 msgid "Status"
 msgstr ""
 
@@ -2621,7 +2634,7 @@ msgstr ""
 msgid "Transaction fee"
 msgstr ""
 
-#: views/admin/_calendar_tooltip_data_attributes.php:428, views/metabox/booking.php:542
+#: views/admin/_calendar_tooltip_data_attributes.php:428, views/metabox/booking.php:543
 msgid "Toggle no-show status"
 msgstr ""
 
@@ -2641,7 +2654,7 @@ msgstr ""
 msgid "Duplicate booking (Pro feature)"
 msgstr ""
 
-#: views/admin/_calendar_tooltip_data_attributes.php:435, views/admin/_tools_import_matching.php:29, views/metabox/booking.php:813, views/metabox/service.php:34, views/shortcode/salon_booking_services.php:44, src/SLN/PostType/Booking.php:329, src/SLN/PostType/Service.php:148
+#: views/admin/_calendar_tooltip_data_attributes.php:435, views/admin/_tools_import_matching.php:29, views/metabox/booking.php:814, views/metabox/service.php:34, views/shortcode/salon_booking_services.php:44, src/SLN/PostType/Booking.php:329, src/SLN/PostType/Service.php:148
 msgid "Duration"
 msgstr ""
 
@@ -2737,12 +2750,33 @@ msgstr ""
 msgid "Marked on:"
 msgstr ""
 
-#: views/admin/_customer.php:369, views/metabox/booking.php:684
+#: views/admin/_customer.php:369, views/metabox/booking.php:685
 msgid "by"
 msgstr ""
 
 #: views/admin/_customer.php:390
 msgid "Booking history"
+msgstr ""
+
+#: views/admin/_first_booking_checklist.php:11
+msgid "Hide this checklist"
+msgstr ""
+
+#: views/admin/_first_booking_checklist.php:15
+msgid "Your booking form works. Now finish your setup"
+msgstr ""
+
+#: views/admin/_first_booking_checklist.php:16
+msgid "3 steps to your first booking"
+msgstr ""
+
+#. translators: 1: steps completed, 2: total steps
+#: views/admin/_first_booking_checklist.php:21
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: views/admin/_first_booking_checklist.php:32
+msgid "(done)"
 msgstr ""
 
 #: views/admin/_review_request.php:20, src/SLN/Admin/MigrationTools/Ip1SmsMigration.php:125
@@ -2751,8 +2785,8 @@ msgstr ""
 
 #. translators: %s: number of successful bookings, already wrapped in <strong>.
 #: views/admin/_review_request.php:37
-msgid "You've taken %s booking with Salon Booking System"
-msgid_plural "You've taken %s bookings with Salon Booking System"
+msgid "Your clients have booked %s appointment online with Salon Booking System"
+msgid_plural "Your clients have booked %s appointments online with Salon Booking System"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -2773,11 +2807,11 @@ msgid "Would you rate it on WordPress.org?"
 msgstr ""
 
 #: views/admin/_review_request.php:67
-msgid "About a minute. Reviews from salon owners are how other salons find the free plugin."
+msgid "Reviews from salon owners are how other salons find the free plugin. WordPress.org asks you to log in first: if you don't have an account yet, signing up is free and takes a minute."
 msgstr ""
 
 #: views/admin/_review_request.php:71
-msgid "Rate it on WordPress.org"
+msgid "Log in and rate it on WordPress.org"
 msgstr ""
 
 #: views/admin/_review_request.php:75
@@ -3214,7 +3248,7 @@ msgstr ""
 msgid "Booking"
 msgstr ""
 
-#: views/admin/_tools_staff_bookings_repair.php:60, views/admin/_tools_staff_bookings_repair.php:102, views/metabox/booking.php:159, views/metabox/booking.php:680
+#: views/admin/_tools_staff_bookings_repair.php:60, views/admin/_tools_staff_bookings_repair.php:102, views/metabox/booking.php:160, views/metabox/booking.php:681
 msgid "Date"
 msgstr ""
 
@@ -3520,7 +3554,7 @@ msgstr ""
 msgid "E-mail"
 msgstr ""
 
-#: views/metabox/attendant.php:30, views/metabox/booking.php:237
+#: views/metabox/attendant.php:30, views/metabox/booking.php:238
 msgid "no users found"
 msgstr ""
 
@@ -3544,7 +3578,7 @@ msgstr ""
 msgid "Use this option only if this assistant is able to provide specific services. If not leave it blank"
 msgstr ""
 
-#: views/metabox/attendant.php:73, src/SLN/AI/Tools/ExplainUnavailableSlot.php:888, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1014
+#: views/metabox/attendant.php:73, src/SLN/AI/Tools/ExplainUnavailableSlot.php:895, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1021
 msgid "Multiple Customers per Session"
 msgstr ""
 
@@ -3592,280 +3626,280 @@ msgstr ""
 msgid "Calendars"
 msgstr ""
 
-#: views/metabox/booking.php:55
+#: views/metabox/booking.php:56
 msgid "Approve this booking"
 msgstr ""
 
-#: views/metabox/booking.php:58, src/SLN/PostType/Booking.php:562
+#: views/metabox/booking.php:59, src/SLN/PostType/Booking.php:562
 msgid "Accept"
 msgstr ""
 
-#: views/metabox/booking.php:62, src/SLN/PostType/Booking.php:563
+#: views/metabox/booking.php:63, src/SLN/PostType/Booking.php:563
 msgid "Refuse"
 msgstr ""
 
-#: views/metabox/booking.php:97
+#: views/metabox/booking.php:98
 msgid "Set as default status"
 msgstr ""
 
-#: views/metabox/booking.php:99
+#: views/metabox/booking.php:100
 msgid "Default status"
 msgstr ""
 
-#: views/metabox/booking.php:101
+#: views/metabox/booking.php:102
 msgid "Done !"
 msgstr ""
 
-#: views/metabox/booking.php:92
+#: views/metabox/booking.php:93
 msgid "Please set a new date and time"
 msgstr ""
 
-#: views/metabox/booking.php:119
+#: views/metabox/booking.php:120
 msgid "This booking was saved over availability rules"
 msgstr ""
 
-#: views/metabox/booking.php:120
+#: views/metabox/booking.php:121
 msgid "This booking was saved over availability rules in the past"
 msgstr ""
 
 #. translators: %1$s date and time, %2$s user name
-#: views/metabox/booking.php:128
+#: views/metabox/booking.php:129
 msgid "%1$s by %2$s"
 msgstr ""
 
-#: views/metabox/booking.php:130
+#: views/metabox/booking.php:131
 msgid "unknown user"
 msgstr ""
 
-#: views/metabox/booking.php:154, views/metabox/booking.php:232
+#: views/metabox/booking.php:155, views/metabox/booking.php:233
 msgid "Client"
 msgstr ""
 
-#: views/metabox/booking.php:173, views/metabox/booking.php:764
+#: views/metabox/booking.php:174, views/metabox/booking.php:765
 msgid "Totals"
 msgstr ""
 
-#: views/metabox/booking.php:178, views/metabox/booking.php:1122
+#: views/metabox/booking.php:179, views/metabox/booking.php:1123
 msgid "Notes"
 msgstr ""
 
-#: views/metabox/booking.php:195
+#: views/metabox/booking.php:196
 msgid "List view on"
 msgstr ""
 
-#: views/metabox/booking.php:196
+#: views/metabox/booking.php:197
 msgid "List view off"
 msgstr ""
 
-#: views/metabox/booking.php:238
+#: views/metabox/booking.php:239
 msgid "Search for a user"
 msgstr ""
 
-#: views/metabox/booking.php:241
+#: views/metabox/booking.php:242
 msgid "Just start typing a name, email, or phone number in the search field to quickly find the user you need!"
 msgstr ""
 
-#: views/metabox/booking.php:246
+#: views/metabox/booking.php:247
 msgid "Open customer file"
 msgstr ""
 
-#: views/metabox/booking.php:250
+#: views/metabox/booking.php:251
 msgid "Reset"
 msgstr ""
 
-#: views/metabox/booking.php:374
+#: views/metabox/booking.php:375
 msgid "Fidelity score"
 msgstr ""
 
-#: views/metabox/booking.php:386, src/SLN/Action/InitComments.php:32
+#: views/metabox/booking.php:387, src/SLN/Action/InitComments.php:32
 msgid "Rating"
 msgstr ""
 
 #. translators: 1: customer name, 2: date time
-#: views/metabox/booking.php:456
+#: views/metabox/booking.php:457
 msgid "Rated by %1$s on %2$s"
 msgstr ""
 
-#: views/metabox/booking.php:410
+#: views/metabox/booking.php:411
 msgid "Upgrade to PRO edition to use this feature"
 msgstr ""
 
-#: views/metabox/booking.php:411, views/metabox/booking.php:408
+#: views/metabox/booking.php:412, views/metabox/booking.php:409
 msgid "Request a feedback from customer by email"
 msgstr ""
 
-#: views/metabox/booking.php:426
+#: views/metabox/booking.php:427
 msgid "Feedback request sent."
 msgstr ""
 
-#: views/metabox/booking.php:428
+#: views/metabox/booking.php:429
 msgid "Could not send feedback request."
 msgstr ""
 
-#: views/metabox/booking.php:528
+#: views/metabox/booking.php:529
 msgid "No-show count"
 msgstr ""
 
-#: views/metabox/booking.php:633
+#: views/metabox/booking.php:634
 msgid "Save as new customer"
 msgstr ""
 
-#: views/metabox/booking.php:651
+#: views/metabox/booking.php:652
 msgid "Do not notify customer"
 msgstr ""
 
-#: views/metabox/booking.php:684
+#: views/metabox/booking.php:685
 msgid "Last edit"
 msgstr ""
 
-#: views/metabox/booking.php:697
+#: views/metabox/booking.php:698
 msgid "Select a day"
 msgstr ""
 
-#: views/metabox/booking.php:710
+#: views/metabox/booking.php:711
 msgid "Select an hour"
 msgstr ""
 
-#: views/metabox/booking.php:737
+#: views/metabox/booking.php:738
 msgid "OK! the date and time slot you selected is available"
 msgstr ""
 
-#: views/metabox/booking.php:783
+#: views/metabox/booking.php:784
 msgid "Payment Gateway"
 msgstr ""
 
-#: views/metabox/booking.php:797
+#: views/metabox/booking.php:798
 msgid "Open session in Stripe Dashboard"
 msgstr ""
 
-#: views/metabox/booking.php:798
+#: views/metabox/booking.php:799
 msgid "View Session ↗"
 msgstr ""
 
-#: views/metabox/booking.php:820, views/settings/tab_payments_pro.php:216, views/settings/tab_payments_pro.php:278, views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:78, src/SLB_Discount/PostType/Discount.php:255, views/discount/metabox/_discount_details.php:21
+#: views/metabox/booking.php:821, views/settings/tab_payments_pro.php:216, views/settings/tab_payments_pro.php:278, views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:78, src/SLB_Discount/PostType/Discount.php:255, views/discount/metabox/_discount_details.php:21
 msgid "Amount"
 msgstr ""
 
-#: views/metabox/booking.php:848
+#: views/metabox/booking.php:849
 msgid "Open in payment dashboard"
 msgstr ""
 
-#: views/metabox/booking.php:865
+#: views/metabox/booking.php:866
 msgid "Booking Device"
 msgstr ""
 
-#: views/metabox/booking.php:875
+#: views/metabox/booking.php:876
 msgid "Customer IP at booking time"
 msgstr ""
 
-#: views/metabox/booking.php:884
+#: views/metabox/booking.php:885
 msgid "Tip"
 msgstr ""
 
-#: views/metabox/booking.php:902, views/shortcode/_salon_thankyou_okbox.php:30
+#: views/metabox/booking.php:903, views/shortcode/_salon_thankyou_okbox.php:30
 msgid "Amount to be paid"
 msgstr ""
 
 #. translators: %d: discount coupon post ID
-#: views/metabox/booking.php:976
+#: views/metabox/booking.php:977
 msgid "Discount #%d"
 msgstr ""
 
 #. translators: %s will be replaced by the "Update booking"
-#: views/metabox/booking.php:999
+#: views/metabox/booking.php:1000
 msgid "Please click on \"%s\" button to see the updated prices"
 msgstr ""
 
-#: views/metabox/booking.php:1000
+#: views/metabox/booking.php:1001
 msgid "Update booking"
 msgstr ""
 
-#: views/metabox/booking.php:1008
+#: views/metabox/booking.php:1009
 msgid "Update totals"
 msgstr ""
 
-#: views/metabox/booking.php:1013
+#: views/metabox/booking.php:1014
 msgid "Stripe"
 msgstr ""
 
-#: views/metabox/booking.php:1013
+#: views/metabox/booking.php:1014
 msgid "PayPal"
 msgstr ""
 
 #. translators: %s: Payment gateway name
-#: views/metabox/booking.php:1025
+#: views/metabox/booking.php:1026
 msgid "Refresh %s Payment Status"
 msgstr ""
 
-#: views/metabox/booking.php:1056
+#: views/metabox/booking.php:1057
 msgid "Payment Details"
 msgstr ""
 
-#: views/metabox/booking.php:1060
+#: views/metabox/booking.php:1061
 msgid "Card"
 msgstr ""
 
-#: views/metabox/booking.php:1071
+#: views/metabox/booking.php:1072
 msgid "Paid via"
 msgstr ""
 
-#: views/metabox/booking.php:1077
+#: views/metabox/booking.php:1078
 msgid "Card Country"
 msgstr ""
 
-#: views/metabox/booking.php:1083
+#: views/metabox/booking.php:1084
 msgid "Charged On"
 msgstr ""
 
-#: views/metabox/booking.php:1089
+#: views/metabox/booking.php:1090
 msgid "Refund"
 msgstr ""
 
-#: views/metabox/booking.php:1095, src/SLN/Helper/CalendarLink.php:203, src/SLN/Third/GoogleScope.php:1169
+#: views/metabox/booking.php:1096, src/SLN/Helper/CalendarLink.php:203, src/SLN/Third/GoogleScope.php:1169
 msgid "None"
 msgstr ""
 
-#: views/metabox/booking.php:1093
+#: views/metabox/booking.php:1094
 msgid "Refunded (%s)"
 msgstr ""
 
-#: views/metabox/booking.php:1093
+#: views/metabox/booking.php:1094
 msgid "Refunded"
 msgstr ""
 
-#: views/metabox/booking.php:1102
+#: views/metabox/booking.php:1103
 msgid "Receipt"
 msgstr ""
 
-#: views/metabox/booking.php:1105
+#: views/metabox/booking.php:1106
 msgid "View Receipt ↗"
 msgstr ""
 
-#: views/metabox/booking.php:1129
+#: views/metabox/booking.php:1130
 msgid "Current booking - customer message"
 msgstr ""
 
-#: views/metabox/booking.php:1138
+#: views/metabox/booking.php:1139
 msgid "Current booking - administration note"
 msgstr ""
 
-#: views/metabox/booking.php:1167
+#: views/metabox/booking.php:1168
 msgid "Customer record - personal note"
 msgstr ""
 
-#: views/metabox/booking.php:1170, views/metabox/booking.php:1186
+#: views/metabox/booking.php:1171, views/metabox/booking.php:1187
 msgid "edit this field"
 msgstr ""
 
-#: views/metabox/booking.php:1176, views/metabox/booking.php:1192
+#: views/metabox/booking.php:1177, views/metabox/booking.php:1193
 msgid "Read only field"
 msgstr ""
 
-#: views/metabox/booking.php:1183
+#: views/metabox/booking.php:1184
 msgid "Customer record - administration note"
 msgstr ""
 
-#: views/metabox/booking.php:1220
+#: views/metabox/booking.php:1221
 msgid "Show more details"
 msgstr ""
 
@@ -3881,7 +3915,7 @@ msgstr ""
 msgid "Re-send payment link"
 msgstr ""
 
-#: views/metabox/resource.php:12, views/metabox/service.php:27, src/SLN/PostType/Resource.php:116, src/SLN/AI/Tools/ExplainUnavailableSlot.php:886, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1012
+#: views/metabox/resource.php:12, views/metabox/service.php:27, src/SLN/PostType/Resource.php:116, src/SLN/AI/Tools/ExplainUnavailableSlot.php:893, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1019
 msgid "Units per session"
 msgstr ""
 
@@ -4374,11 +4408,11 @@ msgstr ""
 msgid "Availability mode"
 msgstr ""
 
-#: views/settings/tab_booking.php:14, views/settings/_tab_booking_nested_bookings.php:14
+#: views/settings/tab_booking.php:14, views/settings/_tab_booking_nested_bookings.php:15
 msgid "Nesting logic options"
 msgstr ""
 
-#: views/settings/tab_booking.php:19, views/settings/tab_booking.php:46, views/settings/tab_booking.php:61, src/SLN/Data/FeatureIndex.php:28, src/SLN/AI/Tools/ExplainUnavailableSlot.php:887, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1013
+#: views/settings/tab_booking.php:19, views/settings/tab_booking.php:46, views/settings/tab_booking.php:61, src/SLN/Data/FeatureIndex.php:28, src/SLN/AI/Tools/ExplainUnavailableSlot.php:894, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1020
 msgid "Customers per session"
 msgstr ""
 
@@ -5648,10 +5682,6 @@ msgstr ""
 msgid "30 minutes"
 msgstr ""
 
-#: views/settings/_tab_booking_cancellation.php:41
-msgid "40 minutes"
-msgstr ""
-
 #: views/settings/_tab_booking_cancellation.php:55
 msgid "How much time before the appointment the cancellation is still allowed"
 msgstr ""
@@ -5688,60 +5718,80 @@ msgstr ""
 msgid "Add new"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:15
+#: views/settings/_tab_booking_nested_bookings.php:16
 msgid "High-end mode: control how breaks interact with other bookings and with multiple services in one booking."
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:20
+#: views/settings/_tab_booking_nested_bookings.php:21
 msgid "Other customers (nested bookings)"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:33
+#: views/settings/_tab_booking_nested_bookings.php:34
 msgid "Nested bookings using service break"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:38
+#: views/settings/_tab_booking_nested_bookings.php:39
 msgid "Nested bookings ON"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:39
+#: views/settings/_tab_booking_nested_bookings.php:40
 msgid "Nested bookings OFF"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:46
+#: views/settings/_tab_booking_nested_bookings.php:47
 msgid "When enabled, customers can book services that start during another service's break period. This applies to all services that have a break time configured."
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:49
+#: views/settings/_tab_booking_nested_bookings.php:50, views/settings/_tab_booking_nested_bookings.php:99
 msgid "Example:"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:50
+#: views/settings/_tab_booking_nested_bookings.php:51
 msgid "Service A: 16:00-18:00 with break at 17:00-17:30. With nested bookings enabled, Service B can start at 17:00 or 17:10, etc."
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:58
+#: views/settings/_tab_booking_nested_bookings.php:59
 msgid "Same booking (multiple services)"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:61
+#: views/settings/_tab_booking_nested_bookings.php:62
 msgid "Do not nest same booking services"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:66
+#: views/settings/_tab_booking_nested_bookings.php:67
 msgid "Do not nest same booking services ON"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:67
+#: views/settings/_tab_booking_nested_bookings.php:68
 msgid "Do not nest same booking services OFF"
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:73
+#: views/settings/_tab_booking_nested_bookings.php:74
 msgid "When ON, each service in the same booking starts only after the previous service’s full duration and break. A custom break position will no longer move the next service to start during the previous service’s break."
 msgstr ""
 
-#: views/settings/_tab_booking_nested_bookings.php:76
+#: views/settings/_tab_booking_nested_bookings.php:77
 msgid "Use parallel execution on a service if two lines must share the same start time."
+msgstr ""
+
+#: views/settings/_tab_booking_nested_bookings.php:84
+msgid "Hold all assistants for the whole booking"
+msgstr ""
+
+#: views/settings/_tab_booking_nested_bookings.php:89
+msgid "Hold all assistants ON"
+msgstr ""
+
+#: views/settings/_tab_booking_nested_bookings.php:90
+msgid "Hold all assistants OFF"
+msgstr ""
+
+#: views/settings/_tab_booking_nested_bookings.php:96
+msgid "When a booking has services with different assistants, ON keeps every one of them busy from the start to the end of the booking. OFF keeps each assistant busy only during their own services, so they can take other customers in between."
+msgstr ""
+
+#: views/settings/_tab_booking_nested_bookings.php:100
+msgid "Haircut with Mario 16:00-17:30, then toner with Emanuela 17:30-17:50. ON: Emanuela is busy from 16:00 to 17:50. OFF: Emanuela is free until 17:30."
 msgstr ""
 
 #: views/settings/_tab_booking_offset.php:18
@@ -6248,7 +6298,7 @@ msgstr ""
 msgid "Book an appointment"
 msgstr ""
 
-#: views/shortcode/salon_assistant.php:41, src/SLN/PostType/Attendant.php:137
+#: views/shortcode/salon_assistant.php:41, src/SLN/PostType/Attendant.php:136
 msgid "Skills"
 msgstr ""
 
@@ -6507,7 +6557,7 @@ msgstr ""
 msgid "Hide included services"
 msgstr ""
 
-#: views/shortcode/_progbar.php:15, src/SLN/Admin/Onboarding.php:178
+#: views/shortcode/_progbar.php:15, src/SLN/Admin/Onboarding.php:182
 msgid "Step"
 msgstr ""
 
@@ -6687,7 +6737,7 @@ msgstr ""
 msgid "don't forget your reservation at"
 msgstr ""
 
-#: views/sms/remind.php:50, src/SLN/AI/Tools/ExplainUnavailableSlot.php:969, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1054
+#: views/sms/remind.php:50, src/SLN/AI/Tools/ExplainUnavailableSlot.php:976, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1061
 msgid "on"
 msgstr ""
 
@@ -6751,7 +6801,7 @@ msgstr ""
 msgid "Offset."
 msgstr ""
 
-#: src/SLB_API/Controller/Assistants_Controller.php:72, src/SLB_API/Controller/Assistants_Controller.php:464, src/SLB_API/Controller/Bookings_Controller.php:336, src/SLB_API/Controller/Bookings_Controller.php:366, src/SLB_API/Controller/Bookings_Controller.php:1718, src/SLB_API/Controller/Customers_Controller.php:64, src/SLB_API/Controller/Customers_Controller.php:666, src/SLB_API/Controller/Discounts_Controller.php:44, src/SLB_API/Controller/Discounts_Controller.php:342, src/SLB_API/Controller/ServicesCategories_Controller.php:42, src/SLB_API/Controller/ServicesCategories_Controller.php:299, src/SLB_API/Controller/Services_Controller.php:79, src/SLB_API/Controller/Services_Controller.php:514, src/SLB_API_Mobile/Controller/Assistants_Controller.php:112, src/SLB_API_Mobile/Controller/Assistants_Controller.php:531, src/SLB_API_Mobile/Controller/Bookings_Controller.php:242, src/SLB_API_Mobile/Controller/Bookings_Controller.php:272, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2078, src/SLB_API_Mobile/Controller/Customers_Controller.php:66, src/SLB_API_Mobile/Controller/Customers_Controller.php:96, src/SLB_API_Mobile/Controller/Customers_Controller.php:118, src/SLB_API_Mobile/Controller/Customers_Controller.php:152, src/SLB_API_Mobile/Controller/Customers_Controller.php:774, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:100, src/SLB_API_Mobile/Controller/Discounts_Controller.php:44, src/SLB_API_Mobile/Controller/Discounts_Controller.php:361, src/SLB_API_Mobile/Controller/Resources_Controller.php:70, src/SLB_API_Mobile/Controller/Resources_Controller.php:322, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:42, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:297, src/SLB_API_Mobile/Controller/Services_Controller.php:78, src/SLB_API_Mobile/Controller/Services_Controller.php:469
+#: src/SLB_API/Controller/Assistants_Controller.php:72, src/SLB_API/Controller/Assistants_Controller.php:464, src/SLB_API/Controller/Bookings_Controller.php:336, src/SLB_API/Controller/Bookings_Controller.php:366, src/SLB_API/Controller/Bookings_Controller.php:1718, src/SLB_API/Controller/Customers_Controller.php:64, src/SLB_API/Controller/Customers_Controller.php:666, src/SLB_API/Controller/Discounts_Controller.php:44, src/SLB_API/Controller/Discounts_Controller.php:342, src/SLB_API/Controller/ServicesCategories_Controller.php:42, src/SLB_API/Controller/ServicesCategories_Controller.php:299, src/SLB_API/Controller/Services_Controller.php:79, src/SLB_API/Controller/Services_Controller.php:514, src/SLB_API_Mobile/Controller/Assistants_Controller.php:112, src/SLB_API_Mobile/Controller/Assistants_Controller.php:531, src/SLB_API_Mobile/Controller/Bookings_Controller.php:242, src/SLB_API_Mobile/Controller/Bookings_Controller.php:272, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2079, src/SLB_API_Mobile/Controller/Customers_Controller.php:66, src/SLB_API_Mobile/Controller/Customers_Controller.php:96, src/SLB_API_Mobile/Controller/Customers_Controller.php:118, src/SLB_API_Mobile/Controller/Customers_Controller.php:152, src/SLB_API_Mobile/Controller/Customers_Controller.php:774, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:100, src/SLB_API_Mobile/Controller/Discounts_Controller.php:44, src/SLB_API_Mobile/Controller/Discounts_Controller.php:361, src/SLB_API_Mobile/Controller/Resources_Controller.php:70, src/SLB_API_Mobile/Controller/Resources_Controller.php:322, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:42, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:297, src/SLB_API_Mobile/Controller/Services_Controller.php:78, src/SLB_API_Mobile/Controller/Services_Controller.php:469
 msgid "Unique identifier for the resource."
 msgstr ""
 
@@ -6767,15 +6817,15 @@ msgstr ""
 msgid "Shop ID for multi-shop filtering (0 = all shops)."
 msgstr ""
 
-#: src/SLB_API/Controller/Assistants_Controller.php:300, src/SLB_API/Controller/Bookings_Controller.php:990, src/SLB_API/Controller/Customers_Controller.php:514, src/SLB_API/Controller/Discounts_Controller.php:202, src/SLB_API/Controller/ServicesCategories_Controller.php:205, src/SLB_API/Controller/Services_Controller.php:349, src/SLB_API_Mobile/Controller/Assistants_Controller.php:367, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1131, src/SLB_API_Mobile/Controller/Customers_Controller.php:473, src/SLB_API_Mobile/Controller/Discounts_Controller.php:221, src/SLB_API_Mobile/Controller/Resources_Controller.php:208, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:203, src/SLB_API_Mobile/Controller/Services_Controller.php:304
+#: src/SLB_API/Controller/Assistants_Controller.php:300, src/SLB_API/Controller/Bookings_Controller.php:990, src/SLB_API/Controller/Customers_Controller.php:514, src/SLB_API/Controller/Discounts_Controller.php:202, src/SLB_API/Controller/ServicesCategories_Controller.php:205, src/SLB_API/Controller/Services_Controller.php:349, src/SLB_API_Mobile/Controller/Assistants_Controller.php:367, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1132, src/SLB_API_Mobile/Controller/Customers_Controller.php:473, src/SLB_API_Mobile/Controller/Discounts_Controller.php:221, src/SLB_API_Mobile/Controller/Resources_Controller.php:208, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:203, src/SLB_API_Mobile/Controller/Services_Controller.php:304
 msgid "Sorry, resource already exists."
 msgstr ""
 
-#: src/SLB_API/Controller/Assistants_Controller.php:325, src/SLB_API/Controller/Assistants_Controller.php:342, src/SLB_API/Controller/Assistants_Controller.php:367, src/SLB_API/Controller/Bookings_Controller.php:1204, src/SLB_API/Controller/Bookings_Controller.php:1230, src/SLB_API/Controller/Bookings_Controller.php:1290, src/SLB_API/Controller/Bookings_Controller.php:1309, src/SLB_API/Controller/Customers_Controller.php:556, src/SLB_API/Controller/Customers_Controller.php:578, src/SLB_API/Controller/Customers_Controller.php:608, src/SLB_API/Controller/Discounts_Controller.php:227, src/SLB_API/Controller/Discounts_Controller.php:248, src/SLB_API/Controller/Discounts_Controller.php:277, src/SLB_API/Controller/ServicesCategories_Controller.php:227, src/SLB_API/Controller/ServicesCategories_Controller.php:240, src/SLB_API/Controller/ServicesCategories_Controller.php:261, src/SLB_API/Controller/Services_Controller.php:374, src/SLB_API/Controller/Services_Controller.php:395, src/SLB_API/Controller/Services_Controller.php:420, src/SLB_API_Mobile/Controller/Assistants_Controller.php:392, src/SLB_API_Mobile/Controller/Assistants_Controller.php:409, src/SLB_API_Mobile/Controller/Assistants_Controller.php:434, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1268, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1287, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1306, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1364, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1381, src/SLB_API_Mobile/Controller/Customers_Controller.php:499, src/SLB_API_Mobile/Controller/Customers_Controller.php:521, src/SLB_API_Mobile/Controller/Customers_Controller.php:551, src/SLB_API_Mobile/Controller/Customers_Controller.php:618, src/SLB_API_Mobile/Controller/Customers_Controller.php:700, src/SLB_API_Mobile/Controller/Customers_Controller.php:736, src/SLB_API_Mobile/Controller/Discounts_Controller.php:246, src/SLB_API_Mobile/Controller/Discounts_Controller.php:267, src/SLB_API_Mobile/Controller/Discounts_Controller.php:296, src/SLB_API_Mobile/Controller/Resources_Controller.php:235, src/SLB_API_Mobile/Controller/Resources_Controller.php:253, src/SLB_API_Mobile/Controller/Resources_Controller.php:281, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:225, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:238, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:259, src/SLB_API_Mobile/Controller/Services_Controller.php:329, src/SLB_API_Mobile/Controller/Services_Controller.php:350, src/SLB_API_Mobile/Controller/Services_Controller.php:375
+#: src/SLB_API/Controller/Assistants_Controller.php:325, src/SLB_API/Controller/Assistants_Controller.php:342, src/SLB_API/Controller/Assistants_Controller.php:367, src/SLB_API/Controller/Bookings_Controller.php:1204, src/SLB_API/Controller/Bookings_Controller.php:1230, src/SLB_API/Controller/Bookings_Controller.php:1290, src/SLB_API/Controller/Bookings_Controller.php:1309, src/SLB_API/Controller/Customers_Controller.php:556, src/SLB_API/Controller/Customers_Controller.php:578, src/SLB_API/Controller/Customers_Controller.php:608, src/SLB_API/Controller/Discounts_Controller.php:227, src/SLB_API/Controller/Discounts_Controller.php:248, src/SLB_API/Controller/Discounts_Controller.php:277, src/SLB_API/Controller/ServicesCategories_Controller.php:227, src/SLB_API/Controller/ServicesCategories_Controller.php:240, src/SLB_API/Controller/ServicesCategories_Controller.php:261, src/SLB_API/Controller/Services_Controller.php:374, src/SLB_API/Controller/Services_Controller.php:395, src/SLB_API/Controller/Services_Controller.php:420, src/SLB_API_Mobile/Controller/Assistants_Controller.php:392, src/SLB_API_Mobile/Controller/Assistants_Controller.php:409, src/SLB_API_Mobile/Controller/Assistants_Controller.php:434, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1269, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1288, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1307, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1365, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1382, src/SLB_API_Mobile/Controller/Customers_Controller.php:499, src/SLB_API_Mobile/Controller/Customers_Controller.php:521, src/SLB_API_Mobile/Controller/Customers_Controller.php:551, src/SLB_API_Mobile/Controller/Customers_Controller.php:618, src/SLB_API_Mobile/Controller/Customers_Controller.php:700, src/SLB_API_Mobile/Controller/Customers_Controller.php:736, src/SLB_API_Mobile/Controller/Discounts_Controller.php:246, src/SLB_API_Mobile/Controller/Discounts_Controller.php:267, src/SLB_API_Mobile/Controller/Discounts_Controller.php:296, src/SLB_API_Mobile/Controller/Resources_Controller.php:235, src/SLB_API_Mobile/Controller/Resources_Controller.php:253, src/SLB_API_Mobile/Controller/Resources_Controller.php:281, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:225, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:238, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:259, src/SLB_API_Mobile/Controller/Services_Controller.php:329, src/SLB_API_Mobile/Controller/Services_Controller.php:350, src/SLB_API_Mobile/Controller/Services_Controller.php:375
 msgid "Sorry, resource not found."
 msgstr ""
 
-#: src/SLB_API/Controller/Assistants_Controller.php:446, src/SLB_API/Controller/Bookings_Controller.php:1531, src/SLB_API/Controller/Discounts_Controller.php:328, src/SLB_API/Controller/Services_Controller.php:496, src/SLB_API_Mobile/Controller/Assistants_Controller.php:513, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1649, src/SLB_API_Mobile/Controller/Discounts_Controller.php:347, src/SLB_API_Mobile/Controller/Resources_Controller.php:306, src/SLB_API_Mobile/Controller/Services_Controller.php:451
+#: src/SLB_API/Controller/Assistants_Controller.php:446, src/SLB_API/Controller/Bookings_Controller.php:1531, src/SLB_API/Controller/Discounts_Controller.php:328, src/SLB_API/Controller/Services_Controller.php:496, src/SLB_API_Mobile/Controller/Assistants_Controller.php:513, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1650, src/SLB_API_Mobile/Controller/Discounts_Controller.php:347, src/SLB_API_Mobile/Controller/Resources_Controller.php:306, src/SLB_API_Mobile/Controller/Services_Controller.php:451
 msgid "Save post error."
 msgstr ""
 
@@ -6795,7 +6845,7 @@ msgstr ""
 msgid "The phone number for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Assistants_Controller.php:510, src/SLB_API/Controller/Bookings_Controller.php:1979, src/SLB_API/Controller/ServicesCategories_Controller.php:327, src/SLB_API/Controller/Services_Controller.php:629, src/SLB_API_Mobile/Controller/Assistants_Controller.php:577, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2388, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:325, src/SLB_API_Mobile/Controller/Services_Controller.php:590
+#: src/SLB_API/Controller/Assistants_Controller.php:510, src/SLB_API/Controller/Bookings_Controller.php:1979, src/SLB_API/Controller/ServicesCategories_Controller.php:327, src/SLB_API/Controller/Services_Controller.php:629, src/SLB_API_Mobile/Controller/Assistants_Controller.php:577, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2389, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:325, src/SLB_API_Mobile/Controller/Services_Controller.php:590
 msgid "The description for the resource."
 msgstr ""
 
@@ -6984,168 +7034,168 @@ msgstr ""
 msgid "Sorry, you cannot view resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:955, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1096, src/SLN/Action/Ajax/SalonStep.php:36
+#: src/SLB_API/Controller/Bookings_Controller.php:955, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1097, src/SLN/Action/Ajax/SalonStep.php:36
 msgid "Too many booking attempts. Please try again in a few minutes."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:969, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1110, src/SLN/Helper/RecaptchaVerifier.php:220
+#: src/SLB_API/Controller/Bookings_Controller.php:969, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1111, src/SLN/Helper/RecaptchaVerifier.php:220
 msgid "Bot verification failed. Please try again."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1057, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1187
+#: src/SLB_API/Controller/Bookings_Controller.php:1057, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1188
 msgid "A staff account cannot be set as the booking customer."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1066, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1196
+#: src/SLB_API/Controller/Bookings_Controller.php:1066, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1197
 msgid "Customer doesn't exists."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1084, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1215
+#: src/SLB_API/Controller/Bookings_Controller.php:1084, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1216
 msgid "Customer email empty."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1096, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1227
+#: src/SLB_API/Controller/Bookings_Controller.php:1096, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1228
 msgid "Create new customer error."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1108, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1239
+#: src/SLB_API/Controller/Bookings_Controller.php:1108, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1240
 msgid "Save new customer error."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1240, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1312
+#: src/SLB_API/Controller/Bookings_Controller.php:1240, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1313
 msgid "Sorry, you cannot edit resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1296, src/SLB_API/Controller/Customers_Controller.php:270, src/SLB_API/Controller/REST_Controller.php:209, src/SLB_API/Controller/ServicesCategories_Controller.php:99, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1368, src/SLB_API_Mobile/Controller/Customers_Controller.php:202, src/SLB_API_Mobile/Controller/REST_Controller.php:176, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:99
+#: src/SLB_API/Controller/Bookings_Controller.php:1296, src/SLB_API/Controller/Customers_Controller.php:270, src/SLB_API/Controller/REST_Controller.php:209, src/SLB_API/Controller/ServicesCategories_Controller.php:99, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1369, src/SLB_API_Mobile/Controller/Customers_Controller.php:202, src/SLB_API_Mobile/Controller/REST_Controller.php:176, src/SLB_API_Mobile/Controller/ServicesCategories_Controller.php:99
 msgid "Sorry, you cannot delete resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1315, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1385
+#: src/SLB_API/Controller/Bookings_Controller.php:1315, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1386
 msgid "Sorry, you cannot access resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1327, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1397, src/SLN/Action/Ajax/ResendNotification.php:22, src/SLN/Action/Ajax/ResendPaymentNotification.php:20
+#: src/SLB_API/Controller/Bookings_Controller.php:1327, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1398, src/SLN/Action/Ajax/ResendNotification.php:22, src/SLN/Action/Ajax/ResendPaymentNotification.php:20
 msgid "Please specify an email"
 msgstr ""
 
 #. translators: 1: number of assistants, 2: service name
-#: src/SLB_API/Controller/Bookings_Controller.php:1437, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1822
+#: src/SLB_API/Controller/Bookings_Controller.php:1437, src/SLB_API_Mobile/Controller/Bookings_Controller.php:1823
 msgid "Select %1$d assistants for \"%2$s\"."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1726, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2086
+#: src/SLB_API/Controller/Bookings_Controller.php:1726, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2087
 msgid "Created timestamp for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1734, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2094
+#: src/SLB_API/Controller/Bookings_Controller.php:1734, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2095
 msgid "The date for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1745, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2104
+#: src/SLB_API/Controller/Bookings_Controller.php:1745, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2105
 msgid "The time for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1756, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2114
+#: src/SLB_API/Controller/Bookings_Controller.php:1756, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2115
 msgid "The status for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1767, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2125
+#: src/SLB_API/Controller/Bookings_Controller.php:1767, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2126
 msgid "The customer id for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1775, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2133
+#: src/SLB_API/Controller/Bookings_Controller.php:1775, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2134
 msgid "The customer first name for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1784, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2142
+#: src/SLB_API/Controller/Bookings_Controller.php:1784, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2143
 msgid "The customer last name for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1793, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2151
+#: src/SLB_API/Controller/Bookings_Controller.php:1793, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2152
 msgid "The customer email for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1804, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2162
+#: src/SLB_API/Controller/Bookings_Controller.php:1804, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2163
 msgid "The customer phone for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1813, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2171
+#: src/SLB_API/Controller/Bookings_Controller.php:1813, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2172
 msgid "The customer phone country code for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1822, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2180
+#: src/SLB_API/Controller/Bookings_Controller.php:1822, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2181
 msgid "The customer address for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1831, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2242
+#: src/SLB_API/Controller/Bookings_Controller.php:1831, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2243
 msgid "The services for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1835, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2246
+#: src/SLB_API/Controller/Bookings_Controller.php:1835, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2247
 msgid "The service item."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1841, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2252
+#: src/SLB_API/Controller/Bookings_Controller.php:1841, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2253
 msgid "The start at."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1851, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2262
+#: src/SLB_API/Controller/Bookings_Controller.php:1851, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2263
 msgid "The end at."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1861, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2272
+#: src/SLB_API/Controller/Bookings_Controller.php:1861, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2273
 msgid "The service id."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1869, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2280
+#: src/SLB_API/Controller/Bookings_Controller.php:1869, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2281
 msgid "The service name."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1874, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2285
+#: src/SLB_API/Controller/Bookings_Controller.php:1874, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2286
 msgid "The service price."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1879, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2290
+#: src/SLB_API/Controller/Bookings_Controller.php:1879, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2291
 msgid "The assistant id."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1888, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2299
+#: src/SLB_API/Controller/Bookings_Controller.php:1888, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2300
 msgid "The assistant name."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1893, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2304
+#: src/SLB_API/Controller/Bookings_Controller.php:1893, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2305
 msgid "The resource id."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1901, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2312
+#: src/SLB_API/Controller/Bookings_Controller.php:1901, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2313
 msgid "The resource name."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1913, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2324
+#: src/SLB_API/Controller/Bookings_Controller.php:1913, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2325
 msgid "The discounts ids for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1924, src/SLB_API/Controller/Services_Controller.php:556, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2335, src/SLB_API_Mobile/Controller/Services_Controller.php:511
+#: src/SLB_API/Controller/Bookings_Controller.php:1924, src/SLB_API/Controller/Services_Controller.php:556, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2336, src/SLB_API_Mobile/Controller/Services_Controller.php:511
 msgid "The duration for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1934, src/SLB_API/Controller/Discounts_Controller.php:359, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2345, src/SLB_API_Mobile/Controller/Discounts_Controller.php:378
+#: src/SLB_API/Controller/Bookings_Controller.php:1934, src/SLB_API/Controller/Discounts_Controller.php:359, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2346, src/SLB_API_Mobile/Controller/Discounts_Controller.php:378
 msgid "The amount for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1942, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2353
+#: src/SLB_API/Controller/Bookings_Controller.php:1942, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2354
 msgid "The deposit for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1950, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2361
+#: src/SLB_API/Controller/Bookings_Controller.php:1950, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2362
 msgid "The paid remained amount for the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1958, src/SLB_API/Controller/Discounts_Controller.php:376, src/SLB_API/Controller/Services_Controller.php:539, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2369, src/SLB_API_Mobile/Controller/Discounts_Controller.php:395, src/SLB_API_Mobile/Controller/Services_Controller.php:494
+#: src/SLB_API/Controller/Bookings_Controller.php:1958, src/SLB_API/Controller/Discounts_Controller.php:376, src/SLB_API/Controller/Services_Controller.php:539, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2370, src/SLB_API_Mobile/Controller/Discounts_Controller.php:395, src/SLB_API_Mobile/Controller/Services_Controller.php:494
 msgid "The currency symbol the resource."
 msgstr ""
 
-#: src/SLB_API/Controller/Bookings_Controller.php:1966, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2377
+#: src/SLB_API/Controller/Bookings_Controller.php:1966, src/SLB_API_Mobile/Controller/Bookings_Controller.php:2378
 msgid "The transaction id for the resource."
 msgstr ""
 
@@ -7417,79 +7467,79 @@ msgstr ""
 msgid "No-show status (0 or 1)."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1417
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1418
 msgid "Date and time are required for the booking."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1467
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1468
 msgid "At least one service is required for the booking."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1484
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1485
 msgid "At least one service with a valid service ID is required."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1863
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:1864
 msgid "Another booking for this time is being saved right now. Please try again."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2189
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2190
 msgid "Customer notification language (WPML/Polylang code)."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2197
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2198
 msgid "Photos of the customer."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2203, src/SLB_API_Mobile/Controller/Customers_Controller.php:863
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2204, src/SLB_API_Mobile/Controller/Customers_Controller.php:863
 msgid "Unique identifier for the photo."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2211, src/SLB_API_Mobile/Controller/Customers_Controller.php:871
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2212, src/SLB_API_Mobile/Controller/Customers_Controller.php:871
 msgid "Url file for the photo."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2219, src/SLB_API_Mobile/Controller/Customers_Controller.php:879
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2220, src/SLB_API_Mobile/Controller/Customers_Controller.php:879
 msgid "Is default of the photo."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2227, src/SLB_API_Mobile/Controller/Customers_Controller.php:887
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2228, src/SLB_API_Mobile/Controller/Customers_Controller.php:887
 msgid "Created timestamp of the photo."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2397
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2398
 msgid "The admin note for the booking."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2406
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2407
 msgid "The custom fields for the resource."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2410
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2411
 msgid "The custom field item."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2416
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2417
 msgid "The key"
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2424, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:155
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2425, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:155
 msgid "The value"
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2432, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:163
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2433, src/SLB_API_Mobile/Controller/CustomFields_Controller.php:163
 msgid "The label"
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2437
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2438
 msgid "The type"
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2465
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2466
 msgid "This feature requires Salon Booking System PRO."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2479, src/SLN/Action/Ajax/OnNoShow.php:39
+#: src/SLB_API_Mobile/Controller/Bookings_Controller.php:2480, src/SLN/Action/Ajax/OnNoShow.php:39
 msgid "Booking not found"
 msgstr ""
 
@@ -7882,7 +7932,7 @@ msgstr ""
 msgid "Invalid booking ID."
 msgstr ""
 
-#: src/SLN/Action/CancelBookingLink.php:92, src/SLN/Update/Page.php:50, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:18, src/SLB_Discount/Action/Ajax/ApplyDiscountIdOnStart.php:12, src/SLN/Action/Ajax/AddHolydayRule.php:18, src/SLN/Action/Ajax/ApplyTipsAmount.php:18, src/SLN/Action/Ajax/CancelBooking.php:16, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:15, src/SLN/Action/Ajax/DuplicateClone.php:25, src/SLN/Action/Ajax/MyAccountDetails.php:14, src/SLN/Action/Ajax/RemoveDailyHolydays.php:19, src/SLN/Action/Ajax/RemoveHolydayRule.php:19, src/SLN/Action/Ajax/RescheduleBooking.php:13, src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:173, src/SLN/Action/Ajax/SetBookingOnProcess.php:12, src/SLN/Action/Ajax/SetBookingRating.php:15, src/SLN/Action/Ajax/SetBookingStatus.php:14, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:14, src/SLN/Action/Ajax/UpdateProfile.php:14
+#: src/SLN/Action/CancelBookingLink.php:92, src/SLN/Update/Page.php:50, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:18, src/SLB_Discount/Action/Ajax/ApplyDiscountIdOnStart.php:12, src/SLN/Action/Ajax/AddHolydayRule.php:18, src/SLN/Action/Ajax/ApplyTipsAmount.php:18, src/SLN/Action/Ajax/CancelBooking.php:16, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:15, src/SLN/Action/Ajax/DuplicateClone.php:25, src/SLN/Action/Ajax/MyAccountDetails.php:21, src/SLN/Action/Ajax/RemoveDailyHolydays.php:19, src/SLN/Action/Ajax/RemoveHolydayRule.php:19, src/SLN/Action/Ajax/RescheduleBooking.php:13, src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:173, src/SLN/Action/Ajax/SalonCalendar.php:11, src/SLN/Action/Ajax/SetBookingOnProcess.php:12, src/SLN/Action/Ajax/SetBookingRating.php:15, src/SLN/Action/Ajax/SetBookingStatus.php:14, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:14, src/SLN/Action/Ajax/UpdateProfile.php:14
 msgid "Invalid security token. Please refresh the page and try again."
 msgstr ""
 
@@ -7907,30 +7957,30 @@ msgid "Unsubscribed"
 msgstr ""
 
 #. translators: %s: booking status label
-#: src/SLN/Action/Init.php:307
+#: src/SLN/Action/Init.php:310
 msgid "Set status: %s"
 msgstr ""
 
 #. translators: 1: number of bookings, 2: status label
-#: src/SLN/Action/Init.php:375
+#: src/SLN/Action/Init.php:378
 msgid "%1$d booking updated to \"%2$s\". No notifications were sent to customers."
 msgid_plural "%1$d bookings updated to \"%2$s\". No notifications were sent to customers."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Action/Init.php:898, src/SLN/Action/Init.php:900
+#: src/SLN/Action/Init.php:905, src/SLN/Action/Init.php:907
 msgid "Access Denied"
 msgstr ""
 
-#: src/SLN/Action/Init.php:899
+#: src/SLN/Action/Init.php:906
 msgid "Too many login attempts. Please try again later."
 msgstr ""
 
-#: src/SLN/Action/Init.php:1004
+#: src/SLN/Action/Init.php:1011
 msgid "Weekly"
 msgstr ""
 
-#: src/SLN/Action/Init.php:1010
+#: src/SLN/Action/Init.php:1017
 msgid "Every 25 Minutes"
 msgstr ""
 
@@ -8548,28 +8598,128 @@ msgstr ""
 msgid "Insufficient permissions."
 msgstr ""
 
+#: src/SLN/Admin/FirstBookingChecklist.php:157, src/SLN/Admin/FirstBookingChecklist.php:145
+msgid "Add your services"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:158
+msgid "Add at least one service so customers have something to book."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:150
+msgid "Replace the sample service"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:151
+msgid "Customers currently see a sample service at price 0. Rename it and set its real price and duration, or add your own services."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:153
+msgid "Edit the sample service"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:146
+msgid "Your services are ready for customers to book."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:172
+msgid "Check your opening hours"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:174
+msgid "We set sample hours: Monday to Friday, 9:00–13:00 and 14:00–18:00. Change them or keep them."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:176
+msgid "Customers can book within your opening hours."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:177
+msgid "Set the days and hours when customers can book."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:179
+msgid "Set opening hours"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:182
+msgid "Keep these hours"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:190
+msgid "Make a test booking"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:191
+msgid "Your first booking is in the calendar."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:191
+msgid "Book an appointment on your booking page, like a customer would. It will appear here in the calendar."
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:193
+msgid "Open your booking page"
+msgstr ""
+
+#: src/SLN/Admin/FirstBookingChecklist.php:193
+msgid "Choose your booking page"
+msgstr ""
+
 #: src/SLN/Admin/Onboarding.php:51, src/SLN/Admin/Onboarding.php:52
 msgid "Setup Wizard"
 msgstr ""
 
-#: src/SLN/Admin/Onboarding.php:184
+#: src/SLN/Admin/Onboarding.php:188
 msgid "Saving..."
 msgstr ""
 
-#: src/SLN/Admin/Onboarding.php:186
+#: src/SLN/Admin/Onboarding.php:190
 msgid "Search for a feature..."
 msgstr ""
 
-#: src/SLN/Admin/Onboarding.php:187
+#: src/SLN/Admin/Onboarding.php:191
 msgid "No features found."
 msgstr ""
 
-#: src/SLN/Admin/Onboarding.php:188
+#: src/SLN/Admin/Onboarding.php:192
 msgid "Open in Settings"
 msgstr ""
 
-#: src/SLN/Admin/Onboarding.php:584
+#: src/SLN/Admin/Onboarding.php:206
+msgid "Haircut"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:207
+msgid "Haircut and blow-dry"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:208
+msgid "Hair color"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:209
+msgid "Beard trim"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:210
+msgid "Manicure"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:211
+msgid "Facial"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:212
+msgid "Massage"
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:612
 msgid "Please complete the required setup steps before finishing."
+msgstr ""
+
+#: src/SLN/Admin/Onboarding.php:790
+msgid "Service (sample)"
 msgstr ""
 
 #: src/SLN/Admin/Reports.php:18
@@ -9190,11 +9340,11 @@ msgstr ""
 msgid "%1$s to %2$s"
 msgstr ""
 
-#: src/SLN/AI/ToolRegistry.php:958
+#: src/SLN/AI/ToolRegistry.php:981
 msgid "Unknown AI tool."
 msgstr ""
 
-#: src/SLN/AI/ToolRegistry.php:962
+#: src/SLN/AI/ToolRegistry.php:985
 msgid "Tool class missing."
 msgstr ""
 
@@ -9500,171 +9650,171 @@ msgstr ""
 msgid "All days"
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:274, src/SLN/Helper/AvailabilityViolations.php:319
+#: src/SLN/Helper/AvailabilityViolations.php:279, src/SLN/Helper/AvailabilityViolations.php:324
 msgid "Salon closed"
 msgstr ""
 
 #. translators: %1$s weekday, %2$s date
-#: src/SLN/Helper/AvailabilityViolations.php:277
+#: src/SLN/Helper/AvailabilityViolations.php:282
 msgid "The salon is closed on %1$s %2$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:303
+#: src/SLN/Helper/AvailabilityViolations.php:308
 msgid "Not enough time"
 msgstr ""
 
 #. translators: %1$s total duration, %2$s booking end time, %3$s minutes after closing, %4$s closing time
-#: src/SLN/Helper/AvailabilityViolations.php:306
+#: src/SLN/Helper/AvailabilityViolations.php:311
 msgid "The services take %1$s, so the booking ends at %2$s, %3$s after closing time (%4$s)."
 msgstr ""
 
 #. translators: %1$s time, %2$s weekday, %3$s opening hours list
-#: src/SLN/Helper/AvailabilityViolations.php:322
+#: src/SLN/Helper/AvailabilityViolations.php:327
 msgid "The salon is closed at %1$s on %2$s. Opening hours that day: %3$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:342
+#: src/SLN/Helper/AvailabilityViolations.php:347
 msgid "Salon holiday"
 msgstr ""
 
 #. translators: %s holiday period
-#: src/SLN/Helper/AvailabilityViolations.php:345
+#: src/SLN/Helper/AvailabilityViolations.php:350
 msgid "The salon is closed for a holiday rule: %s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:419, src/SLN/Helper/AvailabilityViolations.php:408
+#: src/SLN/Helper/AvailabilityViolations.php:424, src/SLN/Helper/AvailabilityViolations.php:413
 msgid "Locked time"
 msgstr ""
 
 #. translators: %s time range
-#: src/SLN/Helper/AvailabilityViolations.php:422
+#: src/SLN/Helper/AvailabilityViolations.php:427
 msgid "%s is locked in the salon calendar."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:411
+#: src/SLN/Helper/AvailabilityViolations.php:416
 msgid "%1$s is locked in %2$s's calendar."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:398
+#: src/SLN/Helper/AvailabilityViolations.php:403
 msgid "Google Calendar event"
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:401
+#: src/SLN/Helper/AvailabilityViolations.php:406
 msgid "A Google Calendar event blocks %s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:437
+#: src/SLN/Helper/AvailabilityViolations.php:442
 msgid "Daily booking limit"
 msgstr ""
 
 #. translators: %1$d max bookings per day, %2$s date
-#: src/SLN/Helper/AvailabilityViolations.php:440
+#: src/SLN/Helper/AvailabilityViolations.php:445
 msgid "The limit of %1$d bookings per day is already reached on %2$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:460
+#: src/SLN/Helper/AvailabilityViolations.php:465
 msgid "Too many bookings at the same time"
 msgstr ""
 
 #. translators: %1$d max parallel bookings, %2$d bookings already there, %3$s time
-#: src/SLN/Helper/AvailabilityViolations.php:463
+#: src/SLN/Helper/AvailabilityViolations.php:468
 msgid "Only %1$d bookings at the same time are allowed and %2$d are already booked at %3$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:486
+#: src/SLN/Helper/AvailabilityViolations.php:491
 msgid "Assistant can't do this service"
 msgstr ""
 
 #. translators: %1$s service name, %2$s assistant name
-#: src/SLN/Helper/AvailabilityViolations.php:489
+#: src/SLN/Helper/AvailabilityViolations.php:494
 msgid "%1$s isn't one of %2$s's services."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:518, src/SLN/Helper/AvailabilityViolations.php:504
+#: src/SLN/Helper/AvailabilityViolations.php:523, src/SLN/Helper/AvailabilityViolations.php:509
 msgid "Assistant not working"
 msgstr ""
 
 #. translators: %1$s assistant name, %2$s working hours, %3$s weekday
-#: src/SLN/Helper/AvailabilityViolations.php:521
+#: src/SLN/Helper/AvailabilityViolations.php:526
 msgid "%1$s works %2$s on %3$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:507
+#: src/SLN/Helper/AvailabilityViolations.php:512
 msgid "%1$s doesn't work on %2$s %3$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:539
+#: src/SLN/Helper/AvailabilityViolations.php:544
 msgid "Assistant on holiday"
 msgstr ""
 
 #. translators: %1$s assistant name, %2$s holiday period
-#: src/SLN/Helper/AvailabilityViolations.php:542
+#: src/SLN/Helper/AvailabilityViolations.php:547
 msgid "%1$s is on holiday: %2$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:572
+#: src/SLN/Helper/AvailabilityViolations.php:577
 msgid "Assistant already booked"
 msgstr ""
 
 #. translators: %1$s assistant name, %2$s booking id, %3$s customer name, %4$s service name, %5$s start time, %6$s end time
-#: src/SLN/Helper/AvailabilityViolations.php:575
+#: src/SLN/Helper/AvailabilityViolations.php:580
 msgid "%1$s already has booking #%2$s (%3$s, %4$s) from %5$s to %6$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:595
+#: src/SLN/Helper/AvailabilityViolations.php:600
 msgid "Service not available"
 msgstr ""
 
 #. translators: %1$s service name, %2$s weekday, %3$s time, %4$s service availability
-#: src/SLN/Helper/AvailabilityViolations.php:599
+#: src/SLN/Helper/AvailabilityViolations.php:604
 msgid "%1$s isn't available on %2$s at %3$s. Its availability: %4$s."
 msgstr ""
 
 #. translators: %1$s service name, %2$s weekday, %3$s time
-#: src/SLN/Helper/AvailabilityViolations.php:607
+#: src/SLN/Helper/AvailabilityViolations.php:612
 msgid "%1$s isn't available on %2$s at %3$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:624
+#: src/SLN/Helper/AvailabilityViolations.php:629
 msgid "Service fully booked"
 msgstr ""
 
 #. translators: %1$s service name, %2$s time, %3$d max bookings at the same time
-#: src/SLN/Helper/AvailabilityViolations.php:627
+#: src/SLN/Helper/AvailabilityViolations.php:632
 msgid "%1$s is fully booked at %2$s (maximum %3$d at the same time)."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:651
+#: src/SLN/Helper/AvailabilityViolations.php:656
 msgid "Resource in use"
 msgstr ""
 
 #. translators: %1$s resource name, %2$s time
-#: src/SLN/Helper/AvailabilityViolations.php:654
+#: src/SLN/Helper/AvailabilityViolations.php:659
 msgid "%1$s is already in use at %2$s."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:780
+#: src/SLN/Helper/AvailabilityViolations.php:785
 msgid "all day"
 msgstr ""
 
 #. translators: %1$s start date, %2$s end date
 #. translators: %1$s start date and time, %2$s end date and time
-#: src/SLN/Helper/AvailabilityViolations.php:840, src/SLN/Helper/AvailabilityViolations.php:848, src/SLN/AI/Tools/CountBookings.php:363
+#: src/SLN/Helper/AvailabilityViolations.php:845, src/SLN/Helper/AvailabilityViolations.php:853, src/SLN/AI/Tools/CountBookings.php:363
 msgid "from %1$s to %2$s"
 msgstr ""
 
 #. translators: %1$d hours, %2$d minutes
-#: src/SLN/Helper/AvailabilityViolations.php:894
+#: src/SLN/Helper/AvailabilityViolations.php:899
 msgid "%1$dh %2$dm"
 msgstr ""
 
 #. translators: %d hours
-#: src/SLN/Helper/AvailabilityViolations.php:898
+#: src/SLN/Helper/AvailabilityViolations.php:903
 msgid "%dh"
 msgstr ""
 
 #. translators: %d minutes
-#: src/SLN/Helper/AvailabilityViolations.php:902
+#: src/SLN/Helper/AvailabilityViolations.php:907
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
@@ -9804,12 +9954,29 @@ msgstr ""
 msgid "e-mail can't be empty"
 msgstr ""
 
+#: src/SLN/Metabox/Booking.php:886
+msgid "Availability could not be checked"
+msgstr ""
+
+#: src/SLN/Metabox/Booking.php:887
+msgid "The booking was not saved. Try again, or save without the check: if the booking breaks availability rules, it will not be saved and the reason will be shown."
+msgstr ""
+
+#. translators: %s HTTP status code, e.g. 500
+#: src/SLN/Metabox/Booking.php:889
+msgid "Server response: error %s."
+msgstr ""
+
+#: src/SLN/Metabox/Booking.php:890
+msgid "Save without the check"
+msgstr ""
+
 #. translators: %s is the booking customer name
-#: src/SLN/Metabox/Booking.php:933
+#: src/SLN/Metabox/Booking.php:938
 msgid "Booking for %s has been moved to trash."
 msgstr ""
 
-#: src/SLN/Metabox/Booking.php:937
+#: src/SLN/Metabox/Booking.php:942
 msgid "Restore booking"
 msgstr ""
 
@@ -9877,23 +10044,23 @@ msgstr ""
 msgid "Current user is not allowed to copy posts."
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:133, src/SLN/PostType/Service.php:145, src/SLN/TaxonomyType/ServiceCategory.php:200
+#: src/SLN/PostType/Attendant.php:132, src/SLN/PostType/Service.php:145, src/SLN/TaxonomyType/ServiceCategory.php:200
 msgid "Reorder"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:134
+#: src/SLN/PostType/Attendant.php:133
 msgid "Attendant ID"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:135
+#: src/SLN/PostType/Attendant.php:134
 msgid "Thumbnail"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:139, src/SLN/Admin/Customers/List.php:36
+#: src/SLN/PostType/Attendant.php:138, src/SLN/Admin/Customers/List.php:36
 msgid "Telephone"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:154, src/SLN/PostType/Attendant.php:154, src/SLN/PostType/Service.php:163, src/SLN/PostType/Service.php:163, src/SLN/TaxonomyType/ServiceCategory.php:211, src/SLN/TaxonomyType/ServiceCategory.php:211
+#: src/SLN/PostType/Attendant.php:153, src/SLN/PostType/Attendant.php:153, src/SLN/PostType/Service.php:163, src/SLN/PostType/Service.php:163, src/SLN/TaxonomyType/ServiceCategory.php:211, src/SLN/TaxonomyType/ServiceCategory.php:211
 msgid "Drag to reorder"
 msgstr ""
 
@@ -10302,6 +10469,10 @@ msgstr ""
 msgid "Removed customer \"%s\""
 msgstr ""
 
+#: src/SLN/Shortcode/SalonCalendar.php:119, src/SLN/Action/Ajax/SalonCalendar.php:25
+msgid "You are not allowed to view this calendar."
+msgstr ""
+
 #: src/SLN/TaxonomyType/ServiceCategory.php:36
 msgctxt "taxonomy general name"
 msgid "Service Categories"
@@ -10438,195 +10609,207 @@ msgstr ""
 msgid "The license server did not deactivate the license (response: %s), so it is still active on this site."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:349, src/SLN/Action/Ajax/CalcBookingTotal.php:11, src/SLN/Action/Ajax/CheckBookingAvailability.php:21, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:11, src/SLN/Action/Ajax/DuplicateClone.php:29, src/SLN/Action/Ajax/InstallPerformanceIndexes.php:13, src/SLN/Action/Ajax/SetBookingOnProcess.php:8, src/SLN/Action/Ajax/SetBookingStatus.php:18, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:18
+#: src/SLN/Update/Manager.php:334
+msgid "Activate your license to install add-ons."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:349
+msgid "The store cannot be reached. Please try again later."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:354
+msgid "The store did not return a download for this add-on."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:389, src/SLN/Action/Ajax/CalcBookingTotal.php:11, src/SLN/Action/Ajax/CheckBookingAvailability.php:21, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:11, src/SLN/Action/Ajax/DuplicateClone.php:29, src/SLN/Action/Ajax/InstallPerformanceIndexes.php:13, src/SLN/Action/Ajax/SetBookingOnProcess.php:8, src/SLN/Action/Ajax/SetBookingStatus.php:18, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:18
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:402
+#: src/SLN/Update/Manager.php:442
 msgid "Subscription status refreshed successfully"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:493
+#: src/SLN/Update/Manager.php:533
 msgid "No license data available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:507
+#: src/SLN/Update/Manager.php:547
 msgid "No customer email or payment ID available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:534
+#: src/SLN/Update/Manager.php:574
 msgid "Cache cleared and fresh data fetched"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:596, src/SLN/Update/Page.php:241
+#: src/SLN/Update/Manager.php:636, src/SLN/Update/Page.php:241
 msgid "error"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:632, src/SLN/Update/Page.php:223
+#: src/SLN/Update/Manager.php:672, src/SLN/Update/Page.php:223
 msgid "invalid"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:621, src/SLN/Update/Page.php:217
+#: src/SLN/Update/Manager.php:661, src/SLN/Update/Page.php:217
 msgid "active"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:984, src/SLN/Update/Page.php:258, src/SLN/Update/Page.php:266, src/SLN/Update/Page.php:274, src/SLN/Update/Page.php:286
+#: src/SLN/Update/Manager.php:1024, src/SLN/Update/Page.php:258, src/SLN/Update/Page.php:266, src/SLN/Update/Page.php:274, src/SLN/Update/Page.php:286
 msgid "Not available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1010
+#: src/SLN/Update/Manager.php:1050
 msgid "Expired"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1005
+#: src/SLN/Update/Manager.php:1045
 msgid "Cancelled (expires %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:999
+#: src/SLN/Update/Manager.php:1039
 msgid "Active via Dodo Payments (renews %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1000
+#: src/SLN/Update/Manager.php:1040
 msgid "Active (expires %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:994
+#: src/SLN/Update/Manager.php:1034
 msgid "Active via Dodo Payments (lifetime)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:995
+#: src/SLN/Update/Manager.php:1035
 msgid "Active (lifetime)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1359
+#: src/SLN/Update/Manager.php:1399
 msgid "No diagnostic data yet"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1360
+#: src/SLN/Update/Manager.php:1400
 msgid "Try activating or refreshing the license to generate a diagnostic report."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1371
+#: src/SLN/Update/Manager.php:1411
 msgid "Could not reach the license server"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1373
+#: src/SLN/Update/Manager.php:1413
 msgid "The plugin could not contact salonbookingsystem.com. This is a connectivity/firewall issue on the hosting server, not a problem with your license. Technical detail: %s"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1386
+#: src/SLN/Update/Manager.php:1426
 msgid "License is valid and active on this site"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1387
+#: src/SLN/Update/Manager.php:1427
 msgid "The store confirmed the license and it is activated on this URL."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1393
+#: src/SLN/Update/Manager.php:1433
 msgid "License is valid but not activated on this site"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1394
+#: src/SLN/Update/Manager.php:1434
 msgid "The key is genuine and has free activations. Click \"Activate License\" to register this URL."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1399
+#: src/SLN/Update/Manager.php:1439
 msgid "Product name mismatch (the key is genuine)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1401
+#: src/SLN/Update/Manager.php:1441
 msgid "The license exists on the store but is registered to a different product than the name this plugin sends (\"%s\"). This is NOT a fake/expired key — it is a product/item-name mismatch. The license usually belongs to a different Salon plan/download."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1408
+#: src/SLN/Update/Manager.php:1448
 msgid "Product/download-ID mismatch (the key is genuine)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1409
+#: src/SLN/Update/Manager.php:1449
 msgid "The store recognised the license but it is registered to a different EDD download than the item_id this build sends. This is NOT an expired or fake key. The plugin automatically retries validating on the license key alone, which resolves it."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1414
+#: src/SLN/Update/Manager.php:1454
 msgid "Activation limit reached"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1415
+#: src/SLN/Update/Manager.php:1455
 msgid "The license is valid but every allowed site slot is already in use. Deactivate it on another site first."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1420
+#: src/SLN/Update/Manager.php:1460
 msgid "License expired"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1421
+#: src/SLN/Update/Manager.php:1461
 msgid "The store reports this license as expired. Renew it to reactivate."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1427
+#: src/SLN/Update/Manager.php:1467
 msgid "License disabled/revoked"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1428
+#: src/SLN/Update/Manager.php:1468
 msgid "This license has been disabled on the store. Contact support."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1433
+#: src/SLN/Update/Manager.php:1473
 msgid "Key/URL mismatch"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1434
+#: src/SLN/Update/Manager.php:1474
 msgid "The license key does not match the site it is being validated against."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1440
+#: src/SLN/Update/Manager.php:1480
 msgid "License key not found on the store"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1441
+#: src/SLN/Update/Manager.php:1481
 msgid "The store did not recognise this key at all (typo, wrong key, or not issued for this product)."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1446
+#: src/SLN/Update/Manager.php:1486
 msgid "Store returned status: %s"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1447
+#: src/SLN/Update/Manager.php:1487
 msgid "See the raw response below for details."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1500, src/SLN/Update/Page.php:953
+#: src/SLN/Update/Manager.php:1540, src/SLN/Update/Page.php:953
 msgid "Unknown Product"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1511, src/SLN/Update/Page.php:328, views/discount/shortcode/_salon_my_account_content.php:153
+#: src/SLN/Update/Manager.php:1551, src/SLN/Update/Page.php:328, views/discount/shortcode/_salon_my_account_content.php:153
 msgid "No expiration date"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1528, src/SLN/Update/Page.php:325
+#: src/SLN/Update/Manager.php:1568, src/SLN/Update/Page.php:325
 msgid "overdue"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1526, src/SLN/Update/Page.php:321
+#: src/SLN/Update/Manager.php:1566, src/SLN/Update/Page.php:321
 msgid "Expires today"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1523, src/SLN/Update/Page.php:319
+#: src/SLN/Update/Manager.php:1563, src/SLN/Update/Page.php:319
 msgid "remaining"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1586, src/SLN/Update/Manager.php:1688, src/SLN/Update/Manager.php:1721, src/SLN/Update/Manager.php:1822
+#: src/SLN/Update/Manager.php:1626, src/SLN/Update/Manager.php:1728, src/SLN/Update/Manager.php:1761, src/SLN/Update/Manager.php:1862
 msgid "Date not available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2078
+#: src/SLN/Update/Manager.php:2118
 msgid "⚠️ Slow License API Response"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2081
+#: src/SLN/Update/Manager.php:2121
 msgid "The license validation API is responding slowly (took %s seconds). This may cause admin pages to load slowly."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2087
+#: src/SLN/Update/Manager.php:2127
 msgid "This is usually caused by slow network connectivity or high load on the license server. The plugin will continue to work normally using cached license data."
 msgstr ""
 
@@ -12016,6 +12199,10 @@ msgstr ""
 msgid "Undefined shop"
 msgstr ""
 
+#: src/SLN/Action/Ajax/MyAccountDetails.php:37
+msgid "Invalid request."
+msgstr ""
+
 #: src/SLN/Action/Ajax/PreviewBulkFeedback.php:9, src/SLN/Action/Ajax/SendBulkFeedback.php:10, src/SLN/Action/Ajax/SendFeedback.php:8
 msgid "Not authorized"
 msgstr ""
@@ -12841,6 +13028,96 @@ msgstr ""
 msgid "Assistant “%s” not found."
 msgstr ""
 
+#. translators: 1: bookings found, 2: maximum
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:47
+msgid "%1$d bookings match, more than the %2$d allowed at once. Narrow it with a date range."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:84
+msgid "The preview is missing its booking list. Ask again."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:106
+msgid "Nothing left to change: those bookings were already updated."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:119
+msgid "%1$s assigned to %2$d bookings."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:132
+msgid "Cannot undo the bulk assistant change."
+msgstr ""
+
+#. translators: %d: number of bookings
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:166
+msgid "Bulk assistant change undone on %d bookings."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:223
+msgid "Which assistant should get the bookings? Give a name or id."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:239
+msgid "The two assistants are the same."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:267
+msgid "The start date is after the end date."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:563
+msgid "Assign %1$s to %2$d bookings (%3$d services)."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:572
+msgid "Only services without an assistant."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:570
+msgid "Services without an assistant and services assigned to someone else."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:568
+msgid "Replaces %s on those services."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:575
+msgid "Service: %s."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:581
+msgid "Booking dates: %1$s – %2$s."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:589
+msgid "%1$d services skipped because %2$s does not offer them. Ask to include them anyway if that is wrong."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:597
+msgid "%d services skipped because they do not use assistants."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:605
+msgid "%d services already have another assistant and stay as they are."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:614
+msgid "Warning: %1$d upcoming bookings would overlap with other appointments of %2$s."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:621
+msgid "For example:"
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:627
+msgid "Only the assistant changes. You can undo it afterwards."
+msgstr ""
+
+#: src/SLN/AI/Tools/BulkAssignAssistant.php:643
+msgid "No bookings to change for %s with these filters."
+msgstr ""
+
 #. translators: %s: service name
 #: src/SLN/AI/Tools/Catalog.php:150
 msgid "Service “%s” saved."
@@ -12928,7 +13205,7 @@ msgstr ""
 msgid "Assistant holidays restored."
 msgstr ""
 
-#: src/SLN/AI/Tools/Catalog.php:823, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1934
+#: src/SLN/AI/Tools/Catalog.php:823, src/SLN/AI/Tools/ExplainUnavailableSlot.php:2062
 msgid "Assistant not found."
 msgstr ""
 
@@ -13323,496 +13600,518 @@ msgid "Guidance replies cannot be undone."
 msgstr ""
 
 #. translators: %s: date
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:287
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:291
 msgid "date: %s"
 msgstr ""
 
 #. translators: %s: time
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:294
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:298
 msgid "time: %s"
 msgstr ""
 
 #. translators: %s: service name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:301
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:305
 msgid "service: %s"
 msgstr ""
 
 #. translators: %s: assistant name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:308
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:312
 msgid "assistant: %s"
 msgstr ""
 
 #. translators: %s: shop name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:315
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:319
 msgid "shop: %s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:324
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:328
 msgid "I can check this properly, but I still need a few details:"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:328
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:332
 msgid "Which date? (Y-m-d or e.g. 27 August 2026)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:334
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:338
 msgid "Which service? (name or id)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:337
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:341
 msgid "Which assistant/operator? (if the issue is for a specific one)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:331
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:335
 msgid "Which service and/or assistant is affected?"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:341
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:345
 msgid "Which start time did you expect to be available? (e.g. 14:30)"
 msgstr ""
 
 #. translators: %s: field name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:348
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:352
 msgid "Please share the %s."
 msgstr ""
 
 #. translators: %s: already known facts
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:361
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:365
 msgid "I already have: %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:511
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:518
 msgid "Here’s why %s isn’t available:"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:517
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:524
 msgid "Here’s why that isn’t available:"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:497
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:504
 msgid "Here’s why %1$s isn’t available. %2$s Also, %3$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:503
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:510
 msgid "Here’s why that isn’t available. %1$s Also, %2$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:483
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:490
 msgid "Here’s why %1$s isn’t available: %2$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:489
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:496
 msgid "Here’s why that isn’t available: %s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:456
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:463
 msgid "I looked at %s, and nothing in your current rules clearly blocks it."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:462
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:469
 msgid "Nothing in your current rules clearly blocks this with the details you gave."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:467
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:474
 msgid "If customers still can’t see it on the booking form, try a refresh or update Settings once to clear the booking cache."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:449
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:456
 msgid "Could you share a bit more — for example the date, time, and service — so I can check properly?"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:529
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:536
 msgid "To confirm further, please also share: %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:569, src/SLN/AI/Tools/ExplainUnavailableSlot.php:562
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:576, src/SLN/AI/Tools/ExplainUnavailableSlot.php:569
 msgid "%1$s on %2$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:555
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:562
 msgid "%1$s on %2$s with %3$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:616
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:623
 msgid "j F Y \a\t H:i"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:622, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1146
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:629, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1153
 msgid "j F Y"
 msgstr ""
 
 #. translators: %s: time
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:753
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:760
 msgid "Capacity is already full at %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:745
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:752
 msgid "It can’t start at %1$s because during that appointment capacity is already full at %2$s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:766, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1202
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:773, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1212
 msgid "The booking engine rejects this slot (capacity, duration, or a conflict)."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:796, src/SLN/AI/Tools/ExplainUnavailableSlot.php:840, src/SLN/AI/Tools/ExplainUnavailableSlot.php:864, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1105
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:803, src/SLN/AI/Tools/ExplainUnavailableSlot.php:847, src/SLN/AI/Tools/ExplainUnavailableSlot.php:871, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1112
 msgid "Open Customers per session"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:806, src/SLN/AI/Tools/ExplainUnavailableSlot.php:826
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:813, src/SLN/AI/Tools/ExplainUnavailableSlot.php:833
 msgid "Open Units per session (service)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:816
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:823
 msgid "Open Multiple Customers per Session (assistant)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:833, src/SLN/AI/Tools/ExplainUnavailableSlot.php:857, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1102, src/SLN/AI/Tools/FindCatalog.php:180
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:840, src/SLN/AI/Tools/ExplainUnavailableSlot.php:864, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1109, src/SLN/AI/Tools/FindCatalog.php:180
 msgid "Open assistant"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:850, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1099, src/SLN/AI/Tools/FindCatalog.php:179
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:857, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1106, src/SLN/AI/Tools/FindCatalog.php:179
 msgid "Open service"
 msgstr ""
 
 #. translators: 1: setting label, 2: current value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:896
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:903
 msgid "This comes from Settings → Booking → “%1$s” (currently %2$d). Raise it if more overlapping bookings are allowed salon-wide."
 msgstr ""
 
 #. translators: 1: service name, 2: setting label, 3: current value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:905
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:912
 msgid "This comes from the service%1$s setting “%2$s” (currently %3$d) — concurrent capacity for that service. Open the service to raise it if more clients can book the same slot."
 msgstr ""
 
 #. translators: 1: assistant name, 2: checkbox label
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:918
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:925
 msgid "This comes from assistant%1$s: “%2$s” is off, so one booking occupies that assistant for the whole duration. Enable it only if they can serve multiple customers at once."
 msgstr ""
 
 #. translators: 1: assistant, 2: multiple-customers label, 3: limit setting label, 4: limit value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:933
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:940
 msgid "Assistant%1$s has “%2$s” on, so the limit is “%3$s” (currently %4$d) on the service / booking settings — that many overlapping bookings already fill the slot."
 msgstr ""
 
 #. translators: 1: setting label, 2: value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:949
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:956
 msgid "Service “%1$s” = %2$d"
 msgstr ""
 
 #. translators: 1: setting label, 2: value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:957
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:964
 msgid "Salon “%1$s” = %2$d"
 msgstr ""
 
 #. translators: 1: checkbox label, 2: on/off
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:965
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:972
 msgid "Assistant “%1$s” = %2$s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:970, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1056
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:977, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1063
 msgid "off"
 msgstr ""
 
 #. translators: %s: settings summary
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:979
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:986
 msgid "Relevant capacity settings: %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1020
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1027
 msgid "“Full” / “at capacity” means an overlapping-bookings limit was already reached for part of the appointment. That limit comes from service “Units per session”, salon “Customers per session”, and/or the assistant “Multiple Customers per Session” checkbox."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1030
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1037
 msgid "Settings that control this:"
 msgstr ""
 
 #. translators: 1: setting label, 2: service name, 3: value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1036
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1043
 msgid "“%1$s” on the service%2$s → currently %3$d (concurrent bookings allowed for that service)."
 msgstr ""
 
 #. translators: 1: setting label, 2: value
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1048
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1055
 msgid "“%1$s” in Settings → Booking → currently %2$d (salon-wide overlapping bookings per slot)."
 msgstr ""
 
 #. translators: 1: setting label, 2: assistant name, 3: on/off
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1062
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1069
 msgid "“%1$s” on the assistant%2$s → %3$s. Off = one booking fills the assistant; On = limited by Units/Customers per session."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1093
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1100
 msgid "In this case the assistant allows multiple customers, but the Units/Customers per session limit is already reached."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1087
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1094
 msgid "In this case the blocker is the assistant: “Multiple Customers per Session” is off, so they are exclusive for that slot."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1081
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1088
 msgid "In this case the blocker is salon “Customers per session” (Settings → Booking)."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1075
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1082
 msgid "In this case the blocker is the service “Units per session”. Raise it on the service edit screen if more clients can take that service at the same time."
 msgstr ""
 
 #. translators: %s: service / assistant / date-time
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1117
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1124
 msgid "Also check the calendar around %s for overlapping bookings that consume that capacity."
 msgstr ""
 
 #. translators: %s: end of booking window
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1150
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1157
 msgid "It’s outside your booking window — customers can only book up to %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1156
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1163
 msgid "It’s too soon to book — that time is still inside your “hours before” minimum."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1158
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1165
 msgid "It’s outside your allowed booking window."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1162
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1169
 msgid "Your salon opening hours don’t cover that day or time (including the service duration)."
 msgstr ""
 
 #. translators: %s: hours summary
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1166
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1173
 msgid "Right now you’re set to: %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1173
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1180
 msgid "That date/time is blocked by a salon holiday or lock."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1177
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1184
 msgid "This service has its own availability rules that exclude that slot."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1181
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1188
 msgid "That assistant’s working hours don’t cover this date/time."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1184
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1191
 msgid "That assistant has a holiday or lock covering this date/time."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1187
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1197
 msgid "That assistant isn’t assigned to this service."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1191
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1201
 msgid "The booking form isn’t offering that start time for that day with your current rules."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1206
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1216
 msgid "Online booking is currently disabled in Settings."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1209
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1219
 msgid "Assistant selection is turned off in Settings, so picking a specific assistant may not apply."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1244
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1254
 msgid "Diagnostic replies cannot be undone."
 msgstr ""
 
 #. translators: %s: name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1304
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1314
 msgid "No service or assistant named “%s” was found."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1331
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1341
 msgid "service name"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1334
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1344
 msgid "assistant name"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1373
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1383
 msgid "Service follows salon hours on this date (no custom service schedule)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1382
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1392
 msgid "Service availability rules include this date"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1384
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1394
 msgid "This service’s own availability rules do not cover that date."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1396
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1406
 msgid "Service can be delivered (assistants disabled — not required)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1418
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1428
 msgid "At least one assistant can perform this service"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1421
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1431
 msgid "No assistant is assigned to this service (or all are hidden on the front-end)."
 msgstr ""
 
 #. translators: %s: assistant names
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1424
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1434
 msgid "Eligible assistants include: %s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1448
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1458
 msgid "Passes booking engine service validation (capacity / duration)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1472
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1482
 msgid "Assistant follows salon hours on this date (no custom assistant schedule)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1481
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1491
 msgid "Assistant working rules include this date"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1483
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1493
 msgid "This assistant’s working-hour rules do not cover that date (weekday / period)."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1499
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1509
 msgid "Salon is open on this date"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1501
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1511
 msgid "Salon opening rules do not include this weekday/date."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1522
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1532
 msgid "Day has at least one bookable start time"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1525, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1790
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1535, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1918
 msgid "No bookable times were found for that date."
 msgstr ""
 
 #. translators: %s: times
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1528
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1538
 msgid "Example offered times: %s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1539
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1549
 msgid "Online booking is enabled"
 msgstr ""
 
 #. translators: %s: datetime
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1566
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1576
 msgid "Too far ahead — bookings only until %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1560
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1570
 msgid "Too soon — bookings open from %s."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1573
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1583
 msgid "Inside the bookable time window (hours before)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1596
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1606
 msgid "Covered by salon opening hours (including service duration)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1598
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1608
 msgid "Salon opening rules do not cover this date/time for the service duration."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1613
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1623
 msgid "Not blocked by a salon holiday / lock"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1615
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1625
 msgid "A salon holiday or lock rule covers this date/time."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1630
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1640
 msgid "Service is allowed on this date/time"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1633
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1643
 msgid "This service has its own availability rules that exclude this slot."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1644
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1654
 msgid "Assistants are enabled in settings"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1646
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1656
 msgid "Assistant selection is disabled — the front-end may ignore a specific assistant choice."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1659, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1667
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1669, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1677
 msgid "Assistant can perform this service"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1669
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1679
 msgid "This assistant is not assigned to that service (services list on the assistant)."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1687, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1696
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1697, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1706
 msgid "Covered by assistant working hours"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1689
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1699
 msgid "No custom assistant hours — uses salon schedule."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1698
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1708
 msgid "Assistant working hours do not cover this date/time for the service duration."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1712
+#. translators: 1: assistant, 2: from, 3: to, 4: booking id, 5: customer, 6: services with assistants and times
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1786
+msgid "%1$s’s own schedule is free, but from %2$s to %3$s %1$s can’t be booked: that time belongs to booking #%4$s (%5$s): %6$s. When a booking has services with more than one assistant, all of them stay busy from the start to the end of the booking."
+msgstr ""
+
+#. translators: 1: service, 2: minutes, 3: asked start
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1801
+msgid "%1$s takes %2$s minutes: starting at %3$s it would overlap that period."
+msgstr ""
+
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1820
+msgid "To free that time, split the booking into separate bookings, or turn off “Hold all assistants for the whole booking” in Settings → Booking Rules → Nesting logic options."
+msgstr ""
+
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1822
+msgid "Open the setting"
+msgstr ""
+
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1827
+msgid "Not held by a booking with several assistants"
+msgstr ""
+
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1840
 msgid "Not blocked by an assistant holiday / lock"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1714
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1842
 msgid "An assistant holiday or lock rule covers this date/time."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1746
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1874
 msgid "Passes booking engine validation (capacity, busy, duration, resources)"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1782
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1910
 msgid "This start time is not in the bookable times list for that day (with current rules)."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1786
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1914
 msgid "Nearby offered times: %s"
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1796
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1924
 msgid "Start time appears in the front-end offered times for that day"
 msgstr ""
 
 #. translators: 1: requested name, 2: available names
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1860
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1988
 msgid "I couldn’t find service “%1$s”. Available: %2$s."
 msgstr ""
 
 #. translators: %s: requested name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1871
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1999
 msgid "I couldn’t find service “%s”."
 msgstr ""
 
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1877
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:2005
 msgid "Service not found."
 msgstr ""
 
 #. translators: 1: requested name, 2: available names
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1917
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:2045
 msgid "I couldn’t find assistant “%1$s”. Available: %2$s."
 msgstr ""
 
 #. translators: %s: requested name
-#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:1928
+#: src/SLN/AI/Tools/ExplainUnavailableSlot.php:2056
 msgid "I couldn’t find assistant “%s”, and no assistants are set up yet."
 msgstr ""
 

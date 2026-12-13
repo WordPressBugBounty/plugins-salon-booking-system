@@ -117,14 +117,29 @@ class SLN_Action_Ajax_InstallPlugin extends SLN_Action_Ajax_Abstract {
                     return ['success' => false, 'message' => 'License is not valid. Please activate or check your license.'];
             }
 
-            $upgrader = new Plugin_Upgrader(new WP_Ajax_Upgrader_Skin());
+            // The file URL from the catalog points into the store's protected EDD folder (403 for
+            // add-ons): download through the licence-checked link instead. Core zips stay direct.
+            if ($productID && method_exists($sln_license, 'getPackageUrl') && !preg_match('/salon-booking-plugin-pro-(pay|se)-/', $zipUrl)) {
+                $package = $sln_license->getPackageUrl($productID);
+                if (is_wp_error($package))
+                    return ['success' => false, 'message' => esc_html($package->get_error_message())];
+                $zipUrl = $package;
+            }
+
+            $skin     = new WP_Ajax_Upgrader_Skin();
+            $upgrader = new Plugin_Upgrader($skin);
             $result = $upgrader->install($zipUrl);
 
             if (is_wp_error($result))
                 return ['success' => false, 'message' => 'Error installing plugin: ' . esc_html($result->get_error_message())];
 
-            if (!$result)
-                return ['success' => false, 'message' => 'Plugin installation failed, something went wrong.'];
+            if (!$result) {
+                // WordPress keeps the reason (download refused, folder not writable, ...) in the skin.
+                $why = $skin->get_error_messages();
+                if (!$why && is_wp_error($upgrader->skin->result))
+                    $why = $upgrader->skin->result->get_error_message();
+                return ['success' => false, 'message' => $why ? 'Plugin installation failed: ' . esc_html(wp_strip_all_tags($why)) : 'Plugin installation failed, something went wrong.'];
+            }
 
             $map        = get_option('installed_plugin_map', []);
             $pluginSlug = self::get_plugin_slug($file->name);

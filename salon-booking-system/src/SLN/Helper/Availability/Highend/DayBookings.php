@@ -172,94 +172,33 @@ class SLN_Helper_Availability_Highend_DayBookings extends SLN_Helper_Availabilit
 
         $bookings = $this->allBookings;
         
-        // FIX: For multi-attendant bookings, mark ALL attendants as busy for the ENTIRE booking duration
-        // UPDATED: Now respects break periods (matches version 10.29.6 behavior)
-        // This prevents availability conflicts when different services in the same booking have different attendants
-        // Example: Booking with Service A (08:30-09:00, Attendant A) and Service B (09:00-09:30, Attendant B)
-        // Both attendants should be marked as busy from 08:30-09:30 to prevent double-booking the same customer
-        // BUT: Break periods are NEVER marked as busy for attendants (backward compatible with 10.29.6)
-        // In 10.29.6: Break times were excluded from resource/attendant busy marking
-        // This fix maintains that behavior while adding multi-attendant protection
-        foreach ($bookings as $booking) {
-            // Collect all unique attendants assigned to this booking.
-            // An assistant who only works a partner-scoped parallel line stays busy
-            // for that line alone, so a 30 min service frees its assistant while the
-            // paired 60 min service continues. Empty partner lists keep the previous
-            // behaviour: every assistant stays busy for the whole booking.
-            $allBookingAttendants = array();
-            $attendantOnOpenLine = array();
-            $bookingServices = $booking->getBookingServices();
-            foreach ($bookingServices->getItems() as $bookingService) {
-                $partnerScopedLine = $bookingService->getParallelExec() && $bookingService->isParallelPartnerScoped();
-                $lineAttendants = array();
-                $serviceAttendant = $bookingService->getAttendant();
-                if ($serviceAttendant && !is_array($serviceAttendant)) {
-                    $lineAttendants[$serviceAttendant->getId()] = $serviceAttendant;
-                } elseif (is_array($serviceAttendant)) {
-                    foreach ($serviceAttendant as $att) {
-                        if ($att) {
-                            $lineAttendants[$att->getId()] = $att;
-                        }
-                    }
-                }
-                foreach ($lineAttendants as $attendantId => $attendant) {
-                    $allBookingAttendants[$attendantId] = $attendant;
-                    if (!$partnerScopedLine) {
-                        $attendantOnOpenLine[$attendantId] = true;
-                    }
-                }
+        // Multi-assistant hold: when one booking has two or more assistants, all of
+        // them stay busy for the whole booking (breaks excluded, as in 10.29.6), so a
+        // customer moving from one assistant to the next is never double-booked.
+        // Optional since 10.31.x ("Hold all assistants for the whole booking", on by
+        // default); the calendar and the AI read the same rule from
+        // SLN_Helper_Availability_MultiAttendantHold.
+        $holdEnabled = SLN_Helper_Availability_MultiAttendantHold::isEnabled();
+        foreach ($holdEnabled ? $bookings : array() as $booking) {
+            $markAllAttendants = SLN_Helper_Availability_MultiAttendantHold::getHeldAttendants($booking);
+            if (!$markAllAttendants) {
+                continue;
             }
-            $markAllAttendants = array();
-            foreach ($allBookingAttendants as $attendantId => $attendant) {
-                if (empty($attendantOnOpenLine[$attendantId])) {
-                    continue;
-                }
-                $markAllAttendants[$attendantId] = $attendant;
-            }
-            
-            // If this booking has multiple attendants, mark ALL of them as busy for the entire booking duration
-            if (count($markAllAttendants) > 1) {
-                // Process each service separately to respect break periods
-                foreach ($bookingServices->getItems() as $bookingService) {
-                    if ($bookingService->getParallelExec() && $bookingService->isParallelPartnerScoped()) {
-                        continue;
+            foreach (SLN_Helper_Availability_MultiAttendantHold::getBusySegments($booking) as $segment) {
+                foreach (SLN_Func::filterTimes($this->minutesIntervals, $segment[0], $segment[1]) as $time) {
+                    $key = $time->format('H:i');
+                    if (!isset($ret[$key])) {
+                        $ret[$key] = array(
+                            'booking'   => array(),
+                            'service'   => array(),
+                            'attendant' => array(),
+                            'holidays'  => array(),
+                            'break'     => array(),
+                        );
                     }
-                    $breakStart = $bookingService->getBreakStartsAt();
-                    $breakEnd = $bookingService->getBreakEndsAt();
-                    $hasBreak = $breakStart && $breakEnd && $breakStart != $breakEnd;
-                    
-                    $bookingTimes = SLN_Func::filterTimes(
-                        $this->minutesIntervals,
-                        $bookingService->getStartsAt(),
-                        $bookingService->getEndsAt()
-                    );
-                    
-                    foreach ($bookingTimes as $time) {
-                        $key = $time->format('H:i');
-                        
-                        // CRITICAL FIX: Skip break periods (regardless of nested bookings setting)
-                        // In version 10.29.6, break periods were NEVER marked as busy for resources/attendants
-                        // This maintains backward compatibility while respecting the nested bookings feature
-                        $isDuringBreak = $hasBreak && $time >= $breakStart && $time < $breakEnd;
-                        if ($isDuringBreak) {
-                            continue; // Don't mark as busy during breaks (matches 10.29.6 behavior)
-                        }
-                        
-                        if (!isset($ret[$key])) {
-                            $ret[$key] = array(
-                                'booking'   => array(),
-                                'service'   => array(),
-                                'attendant' => array(),
-                                'holidays'  => array(),
-                                'break'     => array(),
-                            );
-                        }
-                        
-                        // Mark all attendants as busy (except during breaks)
-                        foreach ($markAllAttendants as $attendantId => $attendant) {
-                            $previousCount = isset($ret[$key]['attendant'][$attendantId]) ? $ret[$key]['attendant'][$attendantId] : 0;
-                            $ret[$key]['attendant'][$attendantId] = $previousCount + 1;
-                        }
+                    foreach ($markAllAttendants as $attendantId => $attendant) {
+                        $previousCount = isset($ret[$key]['attendant'][$attendantId]) ? $ret[$key]['attendant'][$attendantId] : 0;
+                        $ret[$key]['attendant'][$attendantId] = $previousCount + 1;
                     }
                 }
             }

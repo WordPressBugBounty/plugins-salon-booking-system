@@ -6715,7 +6715,7 @@ msgstr "お客様を追加"
 
 #: views/admin/extensions.php:390
 msgid "Update"
-msgstr "ユーザーを更新しました"
+msgstr "更新"
 
 #: views/admin/extensions.php:398
 msgid "Activate"

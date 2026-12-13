@@ -1495,7 +1495,7 @@ class SLN_AI_Tools_BookingWriteHelper
 	 * @param array      $row
 	 * @return SLN_Wrapper_ServiceInterface|WP_Error
 	 */
-	private static function resolveService(SLN_Plugin $plugin, array $row)
+	public static function resolveService(SLN_Plugin $plugin, array $row)
 	{
 		if (! empty($row['service_id'])) {
 			$svc = $plugin->createService((int) $row['service_id']);
@@ -1551,7 +1551,7 @@ class SLN_AI_Tools_BookingWriteHelper
 	 * @param array      $row
 	 * @return SLN_Wrapper_AttendantInterface|null|WP_Error
 	 */
-	private static function resolveAssistant(SLN_Plugin $plugin, array $row)
+	public static function resolveAssistant(SLN_Plugin $plugin, array $row)
 	{
 		$aid = 0;
 		if (! empty($row['assistant_id'])) {

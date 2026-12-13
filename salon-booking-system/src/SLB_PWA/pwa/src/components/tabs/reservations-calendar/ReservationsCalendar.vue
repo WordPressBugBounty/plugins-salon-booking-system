@@ -93,6 +93,21 @@
                 :shop="shop"
                 @add="addBookingForAttendant"
               />
+              <!-- Assistants held by a multi-assistant booking while a colleague works -->
+              <div
+                v-for="hold in assistantHolds"
+                :key="hold.key"
+                class="assistant-hold"
+                :style="getHoldStyle(hold)"
+                :title="getHoldText(hold)"
+              >
+                <span class="assistant-hold__head" @click="showDetails(hold.booking)">
+                  <span class="assistant-hold__id">{{ hold.booking.id }}</span>
+                  <span class="assistant-hold__customer">{{ hold.booking.customer_first_name }} {{ hold.booking.customer_last_name }}</span>
+                </span>
+                <span class="assistant-hold__text">{{ getHoldText(hold) }}</span>
+                <span class="assistant-hold__time">{{ timeFormat(hold.start) }} → {{ timeFormat(hold.end) }}</span>
+              </div>
               <!-- Bookings display -->
               <template v-for="booking in processedBookings"
                         :key="booking.id + (booking._serviceTime?.start || '')">
@@ -391,6 +406,27 @@ export default {
         width: `${dynamicWidth}px`,
         minWidth: 'calc(100% + 245px)'
       };
+    },
+    /**
+     * Periods an assistant is kept busy by a multi-assistant booking while a
+     * colleague works (API field assistant_holds, setting "Hold all assistants
+     * for the whole booking"). Drawn as hatched blocks, not booking cards.
+     */
+    assistantHolds() {
+      if (!this.isAttendantView) return [];
+      const visible = new Set(this.sortedAttendants.map(a => a.id));
+      return this.bookingsList.flatMap(booking =>
+        (booking.assistant_holds || [])
+          .filter(h => visible.has(h.assistant_id))
+          .map(h => ({
+            key: `hold-${booking.id}-${h.assistant_id}-${h.start}`,
+            booking,
+            assistantId: h.assistant_id,
+            start: h.start,
+            end: h.end,
+            with: h.with || '',
+          }))
+      );
     },
     processedBookings() {
       if (!this.isAttendantView) {
@@ -2134,6 +2170,27 @@ export default {
         height: `${heightPx}px`,
       };
     },
+    getHoldStyle(hold) {
+      const openMin = this.getMinutes(this.timeslots[0]);
+      const pxPerMin = this.slotHeight / this.calcSlotStep();
+      const startMin = this.getMinutes(hold.start);
+      const endMin = this.getMinutes(hold.end);
+      const columnIndex = this.sortedAttendants.findIndex(a => a.id === hold.assistantId);
+      const width = this.columnWidths?.[hold.assistantId] ?? this.attendantColumnWidth;
+      return {
+        position: "absolute",
+        top: `${(startMin - openMin) * pxPerMin}px`,
+        left: `${columnIndex >= 0 ? this.getAssistantColumnLeft(columnIndex) : 0}px`,
+        width: `${width}px`,
+        height: `${Math.max((endMin - startMin) * pxPerMin, 1)}px`,
+      };
+    },
+    getHoldText(hold) {
+      if (hold.with) {
+        return (this.getLabel('assistantHoldWithLabel') || 'Held: customer with %s').replace('%s', hold.with);
+      }
+      return this.getLabel('assistantHoldLabel') || 'Held by this booking';
+    },
     getTimeSlotLineStyle(index) {
       const topPx = index * this.slotHeight;
       return {
@@ -2516,6 +2573,47 @@ export default {
   width: auto;
   height: auto;
   overflow: visible;
+}
+
+.assistant-hold {
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  overflow: hidden;
+  border: 1px dashed #9AA5B4;
+  border-radius: 8px;
+  background: repeating-linear-gradient(-45deg, #F1F3F6, #F1F3F6 8px, #E2E6EC 8px, #E2E6EC 16px);
+  color: #3C4858;
+  font-size: 12px;
+  line-height: 1.3;
+  /* Slots underneath stay usable (e.g. to force a booking); only the header opens the booking */
+  pointer-events: none;
+}
+
+.assistant-hold__head {
+  pointer-events: auto;
+  cursor: pointer;
+  display: flex;
+  gap: 6px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.assistant-hold__id {
+  color: #64748B;
+}
+
+.assistant-hold__text {
+  font-style: italic;
+}
+
+.assistant-hold__time {
+  color: #64748B;
 }
 
 .booking-card {

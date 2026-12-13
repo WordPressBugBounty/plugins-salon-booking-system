@@ -912,8 +912,12 @@ echo expirePopup();
         </div>
 
         <?php
-        $reviewRequest = new SLN_Admin_ReviewRequest($plugin);
-        $reviewRequest->showCalendarBanner();
+        $firstBookingChecklist = new SLN_Admin_FirstBookingChecklist($plugin);
+        // One banner at a time: the checklist can outlive the first bookings while only the sample service exists.
+        if (!$firstBookingChecklist->showCalendarBanner()) {
+            $reviewRequest = new SLN_Admin_ReviewRequest($plugin);
+            $reviewRequest->showCalendarBanner();
+        }
         ?>
         <div class="row">
             <div class="col-xs-12 sln-calendar-view-topbar--secondary">

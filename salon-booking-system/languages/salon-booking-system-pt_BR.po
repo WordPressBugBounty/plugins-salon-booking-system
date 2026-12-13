@@ -6762,7 +6762,7 @@ msgstr "Adicionar Cliente"
 
 #: views/admin/extensions.php:390
 msgid "Update"
-msgstr "carregar"
+msgstr "Atualizar"
 
 #: views/admin/extensions.php:398
 msgid "Activate"

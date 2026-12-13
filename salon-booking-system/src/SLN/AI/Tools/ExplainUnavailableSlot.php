@@ -148,6 +148,10 @@ class SLN_AI_Tools_ExplainUnavailableSlot extends SLN_AI_Tools_Abstract
 			}
 			$checks[] = $this->checkAssistantHours($assistant, $dt, $duration, $service);
 			$checks[] = $this->checkAssistantHolidays($assistant, $dt);
+			$hold = $this->checkAssistantHold($assistant, $service, $dt, $duration, $timeStr);
+			if ($hold) {
+				$checks[] = $hold;
+			}
 		}
 		if ($service && $assistant && $dt && $timeStr) {
 			$checks[] = $this->checkEngine($service, $assistant, $dt, $duration);
@@ -402,10 +406,13 @@ class SLN_AI_Tools_ExplainUnavailableSlot extends SLN_AI_Tools_Abstract
 			'engine_service' => true,
 		);
 
+		// A multi-assistant hold is the root cause the engine only reports as "full".
+		$heldByBooking = ! empty($ids['assistant_hold']);
+
 		$out = array();
 		foreach ($failed as $c) {
 			$id = isset($c['id']) ? $c['id'] : '';
-			if ($scheduleBlocked && isset($symptomIds[ $id ])) {
+			if (( $scheduleBlocked || $heldByBooking ) && isset($symptomIds[ $id ])) {
 				continue;
 			}
 			$out[] = $c;
@@ -1183,6 +1190,9 @@ class SLN_AI_Tools_ExplainUnavailableSlot extends SLN_AI_Tools_Abstract
 			case 'assistant_holidays':
 				return __('That assistant has a holiday or lock covering this date/time.', 'salon-booking-system');
 
+			case 'assistant_hold':
+				return $detail;
+
 			case 'assistant_assigned':
 				return __('That assistant isn’t assigned to this service.', 'salon-booking-system');
 
@@ -1703,6 +1713,124 @@ class SLN_AI_Tools_ExplainUnavailableSlot extends SLN_AI_Tools_Abstract
 	 * @param SLN_Wrapper_AttendantInterface $assistant
 	 * @param DateTimeInterface              $dt
 	 */
+	/**
+	 * Multi-assistant hold: the assistant is free in their own schedule but a
+	 * booking with services by more than one assistant keeps them busy for its
+	 * whole duration (SLN_Helper_Availability_MultiAttendantHold).
+	 *
+	 * @param SLN_Wrapper_AttendantInterface    $assistant
+	 * @param SLN_Wrapper_ServiceInterface|null $service
+	 * @param DateTimeInterface                 $dt
+	 * @param DateTime                          $duration
+	 * @param string                            $timeStr
+	 * @return array|null Null when the rule is off or nothing holds the assistant.
+	 */
+	private function checkAssistantHold($assistant, $service, $dt, DateTime $duration, $timeStr)
+	{
+		if (! SLN_Helper_Availability_MultiAttendantHold::isEnabled()) {
+			return null;
+		}
+		$attId = (int) $assistant->getId();
+		$day   = new SLN_DateTime($dt->format('Y-m-d'), SLN_DateTime::getWpTimezone());
+		$repo  = $this->plugin->getRepository(SLN_Plugin::POST_TYPE_BOOKING);
+		$minutes = SLN_Func::getMinutesFromDuration($duration);
+		$askFrom = null;
+		$askTo   = null;
+		if ($timeStr) {
+			$askFrom = new SLN_DateTime($dt->format('Y-m-d H:i:s'), SLN_DateTime::getWpTimezone());
+			$askTo   = clone $askFrom;
+			$askTo->modify('+' . max(1, (int) $minutes) . ' minutes');
+		}
+
+		$format = $this->plugin->format();
+		$lang   = $this->replyLang ? $this->replyLang : 'en';
+		$found  = array();
+		foreach ($repo->getForAvailabilityAllBookings($day) as $booking) {
+			$holds = SLN_Helper_Availability_MultiAttendantHold::getHoldIntervals($booking);
+			if (empty($holds[ $attId ])) {
+				continue;
+			}
+			$from = $booking->getStartsAt();
+			$to   = $booking->getEndsAt();
+			if ($askFrom) {
+				$overlaps = false;
+				foreach ($holds[ $attId ] as $hold) {
+					if ($askFrom < $hold['end'] && $askTo > $hold['start']) {
+						$overlaps = true;
+						break;
+					}
+				}
+				if (! $overlaps) {
+					continue;
+				}
+			}
+			$lines = array();
+			foreach ($booking->getBookingServices()->getItems() as $bs) {
+				$names = array();
+				foreach (SLN_Helper_Availability_MultiAttendantHold::lineAttendants($bs) as $att) {
+					$names[] = $att->getName();
+				}
+				$svc     = $bs->getService();
+				$lines[] = sprintf(
+					'%s%s %s–%s',
+					$names ? implode(', ', $names) . ': ' : '',
+					$svc ? $svc->getName() : '',
+					$format->time($bs->getStartsAt()),
+					$format->time($bs->getEndsAt())
+				);
+			}
+			$text = SLN_AI_Language::phrase(
+				$lang,
+				'unavailable_assistant_hold',
+				/* translators: 1: assistant, 2: from, 3: to, 4: booking id, 5: customer, 6: services with assistants and times */
+				__('%1$s’s own schedule is free, but from %2$s to %3$s %1$s can’t be booked: that time belongs to booking #%4$s (%5$s): %6$s. When a booking has services with more than one assistant, all of them stay busy from the start to the end of the booking.', 'salon-booking-system'),
+				array(
+					$assistant->getName(),
+					$format->time($from),
+					$format->time($to),
+					$booking->getId(),
+					$booking->getDisplayName(),
+					implode('; ', $lines),
+				)
+			);
+			if ($askFrom && $service) {
+				$text .= ' ' . SLN_AI_Language::phrase(
+					$lang,
+					'unavailable_assistant_hold_overlap',
+					/* translators: 1: service, 2: minutes, 3: asked start */
+					__('%1$s takes %2$s minutes: starting at %3$s it would overlap that period.', 'salon-booking-system'),
+					array($service->getName(), (int) $minutes, $format->time($askFrom))
+				);
+			}
+			$found[] = array(
+				'booking_id' => (int) $booking->getId(),
+				'from'       => $format->time($from),
+				'to'         => $format->time($to),
+				'text'       => $text,
+			);
+		}
+		if (! $found) {
+			return null;
+		}
+
+		$detail = implode("\n", wp_list_pluck($found, 'text'));
+		$detail .= "\n\n" . SLN_AI_Language::phrase(
+			$lang,
+			'unavailable_assistant_hold_fix',
+			__('To free that time, split the booking into separate bookings, or turn off “Hold all assistants for the whole booking” in Settings → Booking Rules → Nesting logic options.', 'salon-booking-system')
+		);
+		$detail .= ' [' . SLN_AI_Language::phrase($lang, 'open_hold_setting', __('Open the setting', 'salon-booking-system')) . ']('
+			. admin_url('admin.php?page=salon-settings&tab=booking#sln-nesting_logic_options') . ')';
+
+		return array(
+			'id'       => 'assistant_hold',
+			'label'    => __('Not held by a booking with several assistants', 'salon-booking-system'),
+			'pass'     => false,
+			'detail'   => $detail,
+			'bookings' => $found,
+		);
+	}
+
 	private function checkAssistantHolidays($assistant, $dt)
 	{
 		$pass = $assistant->getHolidayItems()->isValidDatetime($dt);

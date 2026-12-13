@@ -6748,7 +6748,7 @@ msgstr "Pridať zakazníka"
 
 #: views/admin/extensions.php:390
 msgid "Update"
-msgstr "Používateľ aktualizovaný."
+msgstr "Aktualizovať"
 
 #: views/admin/extensions.php:398
 msgid "Activate"

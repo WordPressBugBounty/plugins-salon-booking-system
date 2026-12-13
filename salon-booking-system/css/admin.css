@@ -33676,3 +33676,15 @@ div#beacon-container .Beacon .BeaconContainer {
 html.sln-hide-free-pwa-calendar-promo #sln-free-pwa-calendar-promo-wrap {
   display: none !important;
 }
+
+/* Multi-assistant hold: assistant kept busy by a booking while a colleague works */
+#cal-day-box .day-event.sln-cal-hold,
+#cal-day-box .day-event.sln-cal-hold .event-item {
+  background: repeating-linear-gradient(-45deg, #f1f3f6, #f1f3f6 8px, #e2e6ec 8px, #e2e6ec 16px) !important;
+  border-color: #9aa5b4 !important;
+  border-style: dashed !important;
+  color: #3c4858 !important;
+}
+#cal-day-box .day-event.sln-cal-hold .day-event-item__service {
+  font-style: italic;
+}

@@ -1050,6 +1050,7 @@ class Bookings_Controller extends REST_Controller
             'rating'              => $booking->getRating(),
             'feedback'            => $this->get_booking_feedback($booking->getId()),
             'custom_fields'       => $custom_fields,
+            'assistant_holds'     => \SLN_Helper_Availability_MultiAttendantHold::toApiArray($booking),
         );
 
         if ( ! $this->current_user_can_list_bookings() ) {

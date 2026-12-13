@@ -9,6 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  */
 $nested_enabled    = $plugin->getSettings()->get('nested_bookings_enabled');
 $sequential_strict = $plugin->getSettings()->get('do_not_nest_same_booking_services');
+$hold_assistants   = SLN_Helper_Availability_MultiAttendantHold::isEnabled();
 ?>
 <div id="sln-nesting_logic_options" class="sln-box sln-box--main sln-box--haspanel">
 	<h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Nesting logic options', 'salon-booking-system'); ?>
@@ -74,6 +75,29 @@ $sequential_strict = $plugin->getSettings()->get('do_not_nest_same_booking_servi
 				</p>
 				<p class="sln-box-info">
 					<?php esc_html_e('Use parallel execution on a service if two lines must share the same start time.', 'salon-booking-system'); ?>
+				</p>
+			</div>
+		</div>
+
+		<div class="row">
+			<div class="col-xs-12 col-sm-6 sln-switch sln-moremargin--bottom">
+				<h6 class="sln-fake-label"><?php esc_html_e('Hold all assistants for the whole booking', 'salon-booking-system'); ?></h6>
+				<?php
+				SLN_Form::fieldCheckboxSwitch(
+					'salon_settings[multi_attendant_hold]',
+					$hold_assistants,
+					__('Hold all assistants ON', 'salon-booking-system'),
+					__('Hold all assistants OFF', 'salon-booking-system')
+				);
+				?>
+			</div>
+			<div class="col-xs-12 col-sm-6 form-group sln-box-maininfo">
+				<p class="sln-box-info">
+					<?php esc_html_e('When a booking has services with different assistants, ON keeps every one of them busy from the start to the end of the booking. OFF keeps each assistant busy only during their own services, so they can take other customers in between.', 'salon-booking-system'); ?>
+				</p>
+				<p class="sln-box-info">
+					<strong><?php esc_html_e('Example:', 'salon-booking-system'); ?></strong><br>
+					<?php esc_html_e('Haircut with Mario 16:00-17:30, then toner with Emanuela 17:30-17:50. ON: Emanuela is busy from 16:00 to 17:50. OFF: Emanuela is free until 17:30.', 'salon-booking-system'); ?>
 				</p>
 			</div>
 		</div>
