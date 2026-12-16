@@ -216,7 +216,7 @@ if (!isset($rulenumber)) {
 if (!isset($row)) {
 	$row = array();
 }
-$interval = SLN_Plugin::getInstance()->getSettings()->get('interval');
+$interval = SLN_Plugin::getInstance()->getSettings()->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL;
 try {
 	$dateFrom = new SLN_DateTime(isset($row['from_date']) ? $row['from_date'] : null);
 	$dateTo = new SLN_DateTime(isset($row['to_date']) ? $row['to_date'] : null);

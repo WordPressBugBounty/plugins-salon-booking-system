@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Lor"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Malubo"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Gwoki"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Ngo ma nyen"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking tye ki kit manyen"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Tic gi pud aye ma con, ento yot me nongo. Man aye ngo ma olokke:"
+
+msgid "Clearer pages"
+msgstr "Potbuk ma nen maber"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tic, lukony, luwil ki ter gipoko i bute ma itwero yabone ki lorone, ma acel acel tye ki lok cuk macek."
+
+msgid "Search on every list"
+msgstr "Yeny i rek ducu"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Adwogi lokke ka itye ka coyo. Kit me yenyo booking tiyo cutcut ka iyero gi."
+
+msgid "Save without scrolling"
+msgstr "Gwoki labongo ywayo potbuk"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Ka ilok gin mo, jami me Gwoki bedo piny i wang nyuta."
+
+msgid "Old names are still shown"
+msgstr "Nying macon pud nen"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Kabedo ma kiloko nyinge nyuto nyinge macon, calo %s"
+
+msgid "Was “Hide prices”."
+msgstr "Onongo obedo “Kan wel”."
+
+msgid "Can’t find a setting?"
+msgstr "Pe inongo ter mo?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Peny lakony me AI ma tye i tung potbuk me ter mo keken. Nyuti ka ma ter tye iye, onyo loko pi in."
+
+msgid "Take a 1-minute tour"
+msgstr "Cak wot me dakika 1"
+
+msgid "Got it"
+msgstr "Aniang"
+
+msgid "Prefer the old layout for now?"
+msgstr "Imito kit macon pi kombedi?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Dok cen i Ter → Kit"
+
+msgid "New"
+msgstr "Manyen"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%1$d me %2$d"
+
+msgid "Skip tour"
+msgstr "Kal wot"
+
+msgid "Done"
+msgstr "Otum"
+
+msgid "Close the tour"
+msgstr "Lor wot"
+
+msgid "Pages are now in sections"
+msgstr "Potbuk dong tye i bute"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Dii wiye mo me yabo onyo loro but. I tic, lukony ki luwil, but ma kilorro nyuto lok cuk macek me gin ma tye iye."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Cutcut ka ilok gin mo, latin bao man nen piny i wang nyuta. Bedo kunnu nio ka igwoko onyo ipwe alokaloka."
+
+msgid "You have unsaved changes"
+msgstr "Itye ki alokaloka ma pe kigwoko"
+
+msgid "Discard"
+msgstr "Pwe"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Peny lakony me AI kany. Nyuti ka ma ter tye iye, onyo loko pi in."

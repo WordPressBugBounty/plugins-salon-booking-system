@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Seterusnya"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Simpan"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Apa yang baharu"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking mempunyai rupa baharu"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Ciri yang sama, lebih mudah ditemui. Ini perubahannya:"
+
+msgid "Clearer pages"
+msgstr "Halaman lebih jelas"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Perkhidmatan, kakitangan, pelanggan dan tetapan dibahagikan kepada bahagian yang boleh anda buka dan tutup, setiap satu dengan ringkasan pendek."
+
+msgid "Search on every list"
+msgstr "Carian pada setiap senarai"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Keputusan dikemas kini semasa anda menaip. Penapis tempahan digunakan sebaik sahaja anda memilihnya."
+
+msgid "Save without scrolling"
+msgstr "Simpan tanpa menatal"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Apabila anda mengubah sesuatu, butang \"Simpan\" kekal di bahagian bawah skrin."
+
+msgid "Old names are still shown"
+msgstr "Nama lama masih dipaparkan"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Medan yang dinamakan semula memaparkan label lamanya, seperti %s"
+
+msgid "Was “Hide prices”."
+msgstr "Dahulunya \"Sembunyikan harga\"."
+
+msgid "Can’t find a setting?"
+msgstr "Tidak menemui tetapan?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Tanya pembantu AI di sudut mana-mana halaman tetapan. Ia menunjukkan di mana tetapan itu berada, atau mengubahnya untuk anda."
+
+msgid "Take a 1-minute tour"
+msgstr "Ikuti lawatan 1 minit"
+
+msgid "Got it"
+msgstr "Faham"
+
+msgid "Prefer the old layout for now?"
+msgstr "Lebih suka susun atur lama buat masa ini?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Tukar kembali dalam Tetapan → Gaya"
+
+msgid "New"
+msgstr "Baharu"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Langkah %1$d daripada %2$d"
+
+msgid "Skip tour"
+msgstr "Langkau lawatan"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Close the tour"
+msgstr "Tutup lawatan"
+
+msgid "Pages are now in sections"
+msgstr "Halaman kini dibahagikan kepada bahagian"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik tajuk untuk membuka atau menutupnya. Pada perkhidmatan, kakitangan dan pelanggan, bahagian yang ditutup memaparkan ringkasan pendek kandungannya."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sebaik sahaja anda mengubah sesuatu, bar ini muncul di bahagian bawah skrin. Ia kekal di situ sehingga anda menyimpan atau membuang perubahan."
+
+msgid "You have unsaved changes"
+msgstr "Anda mempunyai perubahan yang belum disimpan"
+
+msgid "Discard"
+msgstr "Buang"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Tanya pembantu AI di sini. Ia menunjukkan di mana tetapan itu berada, atau mengubahnya untuk anda."

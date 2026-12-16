@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Cerrar"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Siguiente"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Guardar"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Novedades"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking tiene un nuevo diseño"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Las mismas funciones, más fáciles de encontrar. Esto es lo que cambió:"
+
+msgid "Clearer pages"
+msgstr "Páginas más claras"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Servicios, asistentes, clientes y opciones están divididos en secciones que puedes abrir y cerrar, cada una con un breve resumen."
+
+msgid "Search on every list"
+msgstr "Búsqueda en cada lista"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Los resultados se actualizan mientras escribes. Los filtros de reservas se aplican en cuanto los eliges."
+
+msgid "Save without scrolling"
+msgstr "Guarda sin desplazarte"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Cuando cambias algo, el botón Guardar permanece en la parte inferior de la pantalla."
+
+msgid "Old names are still shown"
+msgstr "Los nombres anteriores siguen visibles"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un campo renombrado muestra su etiqueta anterior, por ejemplo %s"
+
+msgid "Was “Hide prices”."
+msgstr "Antes “Ocultar precios”."
+
+msgid "Can’t find a setting?"
+msgstr "¿No encuentras una opción?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Pregúntale al asistente de IA en la esquina de cualquier página de opciones. Te muestra dónde está la opción o la cambia por ti."
+
+msgid "Take a 1-minute tour"
+msgstr "Haz un recorrido de 1 minuto"
+
+msgid "Got it"
+msgstr "Entendido"
+
+msgid "Prefer the old layout for now?"
+msgstr "¿Prefieres el diseño anterior por ahora?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Vuelve al anterior en Opciones → Estilo"
+
+msgid "New"
+msgstr "Nuevo"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Paso %1$d de %2$d"
+
+msgid "Skip tour"
+msgstr "Omitir recorrido"
+
+msgid "Done"
+msgstr "Listo"
+
+msgid "Close the tour"
+msgstr "Cerrar el recorrido"
+
+msgid "Pages are now in sections"
+msgstr "Las páginas ahora están en secciones"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Haz clic en un título para abrir o cerrar la sección. En servicios, asistentes y clientes, una sección cerrada muestra un breve resumen de su contenido."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "En cuanto cambias algo, esta barra aparece en la parte inferior de la pantalla. Permanece ahí hasta que guardes o descartes los cambios."
+
+msgid "You have unsaved changes"
+msgstr "Tienes cambios sin guardar"
+
+msgid "Discard"
+msgstr "Descartar"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Pregúntale aquí al asistente de IA. Te muestra dónde está la opción o la cambia por ti."

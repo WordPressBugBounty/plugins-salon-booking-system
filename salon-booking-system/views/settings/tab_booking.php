@@ -31,6 +31,10 @@ $booking_settings_nav = array_merge(
 		array('#sln-booking_rescheduling', __('Booking rescheduling', 'salon-booking-system')),
 	)
 );
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+	$booking_settings_nav[] = array('#sln-booking_resources', __('Resources', 'salon-booking-system'));
+	$booking_settings_nav[] = array('#sln-one_click_booking', __('One-click booking', 'salon-booking-system'));
+}
 sum(...$booking_settings_nav);
 ?>
 <?php
@@ -39,6 +43,9 @@ echo $plugin->loadView('settings/_tab_booking_availability');
 if ($include_nested_bookings_ui) {
 	echo $plugin->loadView('settings/_tab_booking_nested_bookings');
 }
+if (SLN_Action_InitScripts::isAdminUiV2()) :
+	include $plugin->getViewFile('settings/_booking_sessions');
+else :
 ?>
 <div class="row">
     <div id="sln-customers_per_session" class="col-xs-12 col-sm-6 col-md-6">
@@ -55,7 +62,7 @@ if ($include_nested_bookings_ui) {
                             <?php echo SLN_Form::fieldNumeric(
                                 "salon_settings[parallels_hour]",
                                 $this->getOpt('parallels_hour'),
-                                array('min' => 1, 'max' => 1000)
+                                array('min' => 1, 'max' => 1000, 'attrs' => array('data-sbs-control' => 'stepper'))
                             ) ?>
                         </div>
                         <div class="col-xs-8 sln-label--big"><label for="salon_settings_sms_remind_interval"><?php esc_html_e('Customers per session', 'salon-booking-system'); ?></label></div>
@@ -106,13 +113,14 @@ if ($include_nested_bookings_ui) {
     </div>
 </div>
 <?php
+endif;
 echo $plugin->loadView('settings/_tab_booking_auto_align_slots', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_form_steps_alt_order', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_offset', array('helper' => $this));
 echo $plugin->loadView('settings/_tab_booking_timing'); ?>
 <div class="booking-wrapper">
-    <?php echo $plugin->loadView('settings/_tab_booking_rules', array('availabilities' => $plugin->getSettings()->get('availabilities'), 'base' => 'salon_settings[availabilities]'));
-    echo $plugin->loadView('settings/_availability_preview', array('availabilities' => $plugin->getSettings()->get('availabilities'), 'base' => 'salon_settings[availabilities]')); ?>
+    <?php echo $plugin->loadView('settings/_tab_booking_rules', array('rule_editor' => true, 'availabilities' => $plugin->getSettings()->get('availabilities'), 'base' => 'salon_settings[availabilities]'));
+    echo $plugin->loadView('settings/_availability_preview', array('week_preview' => array('type' => 'salon', 'fields' => array('availabilities' => 'salon_settings[availabilities]', 'holidays' => 'salon_settings[holidays]', 'interval' => 'salon_settings[interval]')), 'availabilities' => $plugin->getSettings()->get('availabilities'), 'base' => 'salon_settings[availabilities]')); ?>
 </div>
 <?php echo $plugin->loadView('settings/_tab_booking_holiday_rules', array('holidays' => $plugin->getSettings()->get('holidays'), 'base' => 'salon_settings[holidays]'));
 echo $plugin->loadView('settings/_tab_booking_confirmation', array('helper' => $this));

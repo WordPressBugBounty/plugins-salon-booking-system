@@ -3127,7 +3127,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Dùin"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6590,7 +6590,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Air adhart"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6666,7 +6666,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Sàbhail"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12199,3 +12199,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Na tha ùr"
+
+msgid "Salon Booking has a new look"
+msgstr "Tha coltas ùr air Salon Booking"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Na h-aon ghleusan, nas fhasa an lorg. Seo na dh'atharraich:"
+
+msgid "Clearer pages"
+msgstr "Duilleagan nas soilleire"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tha seirbheisean, cuidichean, custamairean is roghainnean air an roinneadh ann an earrannan a dh'fhosglas is a dhùineas sibh, gach tè le geàrr-chunntas goirid."
+
+msgid "Search on every list"
+msgstr "Lorg air gach liosta"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Thèid na toraidhean ùrachadh fhad 's a sgrìobhas sibh. Thèid criathragan nan glèidheadh a chur an sàs cho luath 's a thaghas sibh iad."
+
+msgid "Save without scrolling"
+msgstr "Sàbhail gun sgroladh"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Nuair a dh'atharraicheas sibh rudeigin, fanaidh am putan Sàbhail aig bonn na sgrìn."
+
+msgid "Old names are still shown"
+msgstr "Tha na seann ainmean gan sealltainn fhathast"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Seallaidh raon air an deach ainm ùr a chur a sheann leubail, mar %s"
+
+msgid "Was “Hide prices”."
+msgstr "B' e “Falaich na prìsean” a bh' ann."
+
+msgid "Can’t find a setting?"
+msgstr "Nach lorg sibh roghainn?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Faighnichibh dhan chuidiche AI ann an oisean duilleag roghainnean sam bith. Seallaidh e dhuibh càit a bheil an roghainn, no atharraichidh e dhuibh i."
+
+msgid "Take a 1-minute tour"
+msgstr "Gabhaibh cuairt 1 mionaid"
+
+msgid "Got it"
+msgstr "Ceart ma-thà"
+
+msgid "Prefer the old layout for now?"
+msgstr "Am b' fheàrr leibh an seann cho-dhealbhachd an-dràsta?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Tillibh air ais ann an Roghainnean → Stoidhle"
+
+msgid "New"
+msgstr "Ùr"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Ceum %1$d de %2$d"
+
+msgid "Skip tour"
+msgstr "Leum thairis air a' chuairt"
+
+msgid "Done"
+msgstr "Deiseil"
+
+msgid "Close the tour"
+msgstr "Dùin a' chuairt"
+
+msgid "Pages are now in sections"
+msgstr "Tha na duilleagan ann an earrannan a-nis"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Briogaibh air tiotal gus earrann fhosgladh no a dhùnadh. Air seirbheisean, cuidichean is custamairean, seallaidh earrann dhùinte geàrr-chunntas air na tha na broinn."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Cho luath 's a dh'atharraicheas sibh rudeigin, nochdaidh am bàr seo aig bonn na sgrìn. Fanaidh e ann gus an sàbhail no an tilg sibh air falbh na h-atharraichean."
+
+msgid "You have unsaved changes"
+msgstr "Tha atharraichean gun sàbhaladh agaibh"
+
+msgid "Discard"
+msgstr "Tilg air falbh"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Faighnichibh dhan chuidiche AI an-seo. Seallaidh e dhuibh càit a bheil an roghainn, no atharraichidh e dhuibh i."

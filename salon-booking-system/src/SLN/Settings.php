@@ -75,7 +75,8 @@ class SLN_Settings {
 		$val = $this->get('interval');
 		$val = apply_filters('sln.settings.interval', $val);
 
-		return isset($val) ? $val : SLN_Constants::DEFAULT_INTERVAL;
+		// Stored empty on some sites: no time grid can be made with it.
+		return (int) $val > 0 ? $val : SLN_Constants::DEFAULT_INTERVAL;
 	}
 
 	public function getNoticesDisabled() {
@@ -236,7 +237,9 @@ class SLN_Settings {
 
     public function getPaymentDepositAdvancedRules(): array
     {
-        return (array) $this->get('pay_deposit_advanced_rules');
+        $rules = $this->get('pay_deposit_advanced_rules');
+
+        return is_array($rules) ? array_filter($rules, 'is_array') : array();
     }
 
 	public function getPaymentDepositAmount() {
@@ -262,7 +265,7 @@ class SLN_Settings {
 	public function getStyleShortcode() {
 		$val = $this->get('style_shortcode');
 
-		return isset($val) ? $val : SLN_Enum_ShortcodeStyle::_DEFAULT;
+		return $val ? $val : SLN_Enum_ShortcodeStyle::_DEFAULT;
 	}
 
 	public function getGoogleAccessToken(){

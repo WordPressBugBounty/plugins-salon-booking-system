@@ -263,7 +263,7 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
   private function getAjaxDayWeekStart(Date $day, $weekStart = null)
   {
     if (empty($weekStart)) {
-      $weekStart = $this->plugin->getSettings()->get('week_start');
+      $weekStart = (int) $this->plugin->getSettings()->get('week_start');
     }
     $ret = ($day->getWeekday() - $weekStart) % 7;
     if (0 > $ret) $ret = 7 + $ret;
@@ -473,7 +473,7 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
   {
     $settings = $this->plugin->getSettings();
 
-    $weekStart = $settings->get('week_start');
+    $weekStart = (int) $settings->get('week_start');
     $firstDayOfMonthWeekday = (int)$this->from->format('w'); // 0 (Sun) .. 6 (Sat)
     $offset = ($firstDayOfMonthWeekday - $weekStart + 7) % 7;
     $dayIndex = $day - $offset;
@@ -533,7 +533,7 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
     $bookingStartAt = new DateTime($booking->getStartsAt('UTC'));
     $bookingEndAt = new DateTime($booking->getEndsAt('UTC'));
 
-    foreach ($settings->get('availabilities') as $date) {
+    foreach ($settings->get('availabilities') ?: array() as $date) {
       if (!isset($date['days'][$this->getAvailabilityIndex((int)$bookingStartAt->format('w'))])) {
         continue;
       }
@@ -673,7 +673,7 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
     $dtInterval = new DateTime('@' . $interval * 60);
     $msPerLine = 60000 * $interval;
     $ai = $settings->getAvailabilityItems();
-    $on_page = $settings->get('parallels_hour') * 2 + 1;
+    $on_page = (int) $settings->get('parallels_hour') * 2 + 1;
     list($start, $end) = $ai->getTimeMinMax();
     $start = explode(':', $start);
     $end = explode(':', $end);
@@ -1152,7 +1152,7 @@ class SLN_Action_Ajax_Calendar extends SLN_Action_Ajax_Abstract
     $interval = $settings->getInterval();
     $time = (clone $this->startTime)->modify($line * $interval . ' minutes');
 
-    foreach ($settings->get('availabilities') as $rule) {
+    foreach ($settings->get('availabilities') ?: array() as $rule) {
       $weekday = $this->getAvailabilityIndex((int)$time->format('w'));
       if (empty($rule['days'][$weekday])) {
         continue;

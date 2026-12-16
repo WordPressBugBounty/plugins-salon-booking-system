@@ -4,19 +4,24 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /**
  * @var $this SLN_Plugin
  */
+$sln_v2 = SLN_Action_InitScripts::isAdminUiV2();
 $enum = new SLN_Enum_ShortcodeStyle();
 $curr = $this->settings->getStyleShortcode();
 $colors = $this->settings->get('style_colors') ? $this->settings->get('style_colors') : array();
 include $this->plugin->getViewFile('admin/utilities/settings_inpage_navbar');
 sum(
 	// link anchor, link text
-	array('#sln-booking_form_layout', __('Select booking form layout', 'salon-booking-system')),
-	array('#sln-custom_colors', __('Custom colors', 'salon-booking-system')),
+	array('#sln-booking_form_layout', $sln_v2 ? __('Booking form size', 'salon-booking-system') : __('Select booking form layout', 'salon-booking-system')),
+	array('#sln-custom_colors', $sln_v2 ? __('Booking form colors', 'salon-booking-system') : __('Custom colors', 'salon-booking-system')),
 	array('#sln-booking_flow', __('Booking flow & display', 'salon-booking-system')),
-	array('#sln-theme_compatibility', __('Theme compatibility & privacy', 'salon-booking-system'))
+	array('#sln-theme_compatibility', __('Theme compatibility & privacy', 'salon-booking-system')),
+	array('#sln-admin_design', __('Admin design', 'salon-booking-system'))
 );
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 ?>
+<?php if ($sln_v2): ?>
+<?php include __DIR__ . '/_booking_form_style.php'; ?>
+<?php else: ?>
     <div id="sln-booking_form_layout" class="sln-box sln-box--main sln-box--haspanel sln-box--haspanel--open">
         <h2 class="sln-box-title sln-box__paneltitle sln-box__paneltitle--open">
             <?php esc_html_e('Select your favorite booking form layout', 'salon-booking-system');?>
@@ -133,6 +138,7 @@ sum(
         </div>
     </div>
 </div>
+<?php endif; ?>
     <div id="sln-booking_flow" class="sln-box sln-box--main sln-box--haspanel">
         <h2 class="sln-box-title sln-box__paneltitle">
             <?php esc_html_e('Booking flow & display', 'salon-booking-system');?>
@@ -205,6 +211,25 @@ sum(
                     </div>
                     <div class="sln-box-maininfo">
                         <p class="sln-box-info"><?php esc_html_e('Disable all Google fonts according to the standard GDPR.', 'salon-booking-system')?></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sln-admin_design" class="sln-box sln-box--main sln-box--haspanel">
+        <h2 class="sln-box-title sln-box__paneltitle">
+            <?php esc_html_e('Admin design', 'salon-booking-system');?>
+            <span><?php esc_html_e('How the plugin pages look in the WordPress dashboard', 'salon-booking-system');?></span>
+        </h2>
+        <div class="collapse sln-box__panelcollapse">
+            <div class="row">
+                <div class="col-xs-12 col-sm-6 col-md-4">
+                    <div class="sln-checkbox">
+                        <?php $this->row_input_checkbox('admin_ui_classic', __('Use the classic admin design', 'salon-booking-system'));?>
+                    </div>
+                    <div class="sln-box-maininfo">
+                        <p class="sln-box-info"><?php esc_html_e('Switch back to the previous look of the settings and list pages. The classic design will be removed in a future release.', 'salon-booking-system')?></p>
                     </div>
                 </div>
             </div>

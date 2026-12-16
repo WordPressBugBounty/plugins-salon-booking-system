@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Fermi"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Sekva"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Konservi"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Kio novas"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking havas novan aspekton"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Samaj funkcioj, pli facile troveblaj. Jen kio ŝanĝiĝis:"
+
+msgid "Clearer pages"
+msgstr "Pli klaraj paĝoj"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Servoj, asistantoj, klientoj kaj agordoj estas dividitaj en sekciojn, kiujn vi malfermas kaj fermas, ĉiu kun mallonga resumo."
+
+msgid "Search on every list"
+msgstr "Serĉo en ĉiu listo"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "La rezultoj ĝisdatiĝas dum vi tajpas. Rezervaj filtriloj efikas tuj kiam vi elektas ilin."
+
+msgid "Save without scrolling"
+msgstr "Konservi sen rulumi"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Kiam vi ŝanĝas ion, la butono Konservi restas ĉe la malsupro de la ekrano."
+
+msgid "Old names are still shown"
+msgstr "Malnovaj nomoj ankoraŭ montriĝas"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Renomita kampo montras sian malnovan etikedon, ekzemple %s"
+
+msgid "Was “Hide prices”."
+msgstr "Antaŭe: “Kaŝi prezojn”."
+
+msgid "Can’t find a setting?"
+msgstr "Ĉu vi ne trovas agordon?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Demandu la AI-asistanton en la angulo de iu ajn agorda paĝo. Ĝi montras al vi, kie la agordo troviĝas, aŭ ŝanĝas ĝin por vi."
+
+msgid "Take a 1-minute tour"
+msgstr "Faru 1-minutan gvidvojaĝon"
+
+msgid "Got it"
+msgstr "Komprenite"
+
+msgid "Prefer the old layout for now?"
+msgstr "Ĉu vi nun preferas la malnovan aranĝon?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Reŝaltu en Agordoj → Stilo"
+
+msgid "New"
+msgstr "Nova"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Paŝo %1$d el %2$d"
+
+msgid "Skip tour"
+msgstr "Preterlasi gvidvojaĝon"
+
+msgid "Done"
+msgstr "Farite"
+
+msgid "Close the tour"
+msgstr "Fermi la gvidvojaĝon"
+
+msgid "Pages are now in sections"
+msgstr "Paĝoj nun estas en sekcioj"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Alklaku titolon por malfermi aŭ fermi ĝin. Ĉe servoj, asistantoj kaj klientoj, fermita sekcio montras mallongan resumon de sia enhavo."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Tuj kiam vi ŝanĝas ion, ĉi tiu breto aperas ĉe la malsupro de la ekrano. Ĝi restas tie ĝis vi konservas aŭ forĵetas."
+
+msgid "You have unsaved changes"
+msgstr "Vi havas nekonservitajn ŝanĝojn"
+
+msgid "Discard"
+msgstr "Forĵeti"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Demandu la AI-asistanton ĉi tie. Ĝi montras al vi, kie la agordo troviĝas, aŭ ŝanĝas ĝin por vi."

@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Yopish"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Keyingi"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Saqlash"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Yangiliklar"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking yangi koʻrinishga ega"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Imkoniyatlar oʻsha-oʻsha, faqat topish osonroq. Mana nimalar oʻzgardi:"
+
+msgid "Clearer pages"
+msgstr "Tushunarliroq sahifalar"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Xizmatlar, yordamchilar, mijozlar va sozlamalar ochib-yopiladigan boʻlimlarga ajratilgan, har birida qisqa xulosa bor."
+
+msgid "Search on every list"
+msgstr "Har bir roʻyxatda qidiruv"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Natijalar yozayotganingizda yangilanadi. Bron filtrlari tanlashingiz bilanoq qoʻllaniladi."
+
+msgid "Save without scrolling"
+msgstr "Aylantirmasdan saqlash"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Biror narsani oʻzgartirganingizda, Saqlash tugmasi ekranning pastida turadi."
+
+msgid "Old names are still shown"
+msgstr "Eski nomlar hali ham koʻrsatiladi"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Nomi oʻzgartirilgan maydon oʻzining eski nomini koʻrsatadi, masalan, %s"
+
+msgid "Was “Hide prices”."
+msgstr "Avval: «Narxlarni yashirish»."
+
+msgid "Can’t find a setting?"
+msgstr "Sozlamani topa olmayapsizmi?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Istalgan sozlamalar sahifasining burchagidagi SI yordamchisidan soʻrang. U sozlama qayerdaligini koʻrsatadi yoki uni siz uchun oʻzgartiradi."
+
+msgid "Take a 1-minute tour"
+msgstr "1 daqiqalik tanishtiruvni boshlash"
+
+msgid "Got it"
+msgstr "Tushunarli"
+
+msgid "Prefer the old layout for now?"
+msgstr "Hozircha eski koʻrinish maʼqulmi?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Sozlamalar → Uslub orqali qaytish"
+
+msgid "New"
+msgstr "Yangi"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Qadam %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Tanishtiruvni oʻtkazib yuborish"
+
+msgid "Done"
+msgstr "Tayyor"
+
+msgid "Close the tour"
+msgstr "Tanishtiruvni yopish"
+
+msgid "Pages are now in sections"
+msgstr "Sahifalar endi boʻlimlarga ajratilgan"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Boʻlimni ochish yoki yopish uchun uning sarlavhasini bosing. Xizmatlar, yordamchilar va mijozlar sahifalarida yopiq boʻlim ichidagi narsalarning qisqa xulosasini koʻrsatadi."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Biror narsani oʻzgartirishingiz bilanoq bu panel ekranning pastida paydo boʻladi. U siz oʻzgarishlarni saqlamaguningizcha yoki bekor qilmaguningizcha oʻsha yerda turadi."
+
+msgid "You have unsaved changes"
+msgstr "Saqlanmagan oʻzgarishlar bor"
+
+msgid "Discard"
+msgstr "Bekor qilish"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Shu yerda SI yordamchisidan soʻrang. U sozlama qayerdaligini koʻrsatadi yoki uni siz uchun oʻzgartiradi."

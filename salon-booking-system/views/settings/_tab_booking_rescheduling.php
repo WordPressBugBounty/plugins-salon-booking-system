@@ -13,6 +13,42 @@ if (isset($sln_legacy_to_hours[$hoursBeforeRescheduling])) {
 	$hoursBeforeRescheduling = $sln_legacy_to_hours[$hoursBeforeRescheduling];
 }
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	$sln_times = array();
+	foreach (array(6, 12, 24, 48, 72, 168, 336) as $sln_hour) {
+		$sln_times[(string) $sln_hour] = SLN_Admin_SettingsSection::hoursLabel($sln_hour);
+	}
+	SLN_Admin_SettingsSection::open('sln-booking_rescheduling', __('Booking rescheduling', 'salon-booking-system'), __('Let customers move a booking to another time, and choose until when.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<div class="sbs-sms__sets is-first">
+		<?php
+		SLN_Admin_EntityForm::toggle(array(
+			'name' => 'salon_settings[rescheduling_disabled]',
+			'on' => $helper->getOpt('rescheduling_disabled'),
+			'reverse' => true,
+			'label' => __('Customers can move their bookings', 'salon-booking-system'),
+			'help' => __('From their account page, for confirmed or paid bookings. You and the customer get an email.', 'salon-booking-system'),
+			'was' => __('Disable reschedule', 'salon-booking-system'),
+		));
+		?>
+	</div>
+	<div class="sbs-rules-set__more" data-when="rescheduling_disabled_on">
+		<?php
+		if (!$plugin->getSettings()->getBookingmyaccountPageId()) {
+			include $plugin->getViewFile('settings/_booking_no_account_page');
+		}
+		SLN_Admin_SettingsSection::select('days_before_rescheduling', SLN_Admin_SettingsSection::withHours($sln_times, $hoursBeforeRescheduling), $hoursBeforeRescheduling, array(
+			'label' => __('Until how long before the appointment', 'salon-booking-system'),
+			'help' => __('After that, customers have to contact you. Was “Time in advance”.', 'salon-booking-system'),
+		));
+		?>
+	</div>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
 <div id="sln-booking_rescheduling" class="sln-box sln-box--main sln-box--haspanel">
 <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Booking rescheduling', 'salon-booking-system');?></h2>
 <div class="collapse sln-box__panelcollapse">

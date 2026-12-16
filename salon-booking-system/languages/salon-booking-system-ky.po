@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Жабуу"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Кийинки"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Сактоо"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Эмне жаңы"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking жаңы көрүнүшкө ээ болду"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Ошол эле мүмкүнчүлүктөр, бирок табуу оңой. Эмне өзгөргөнү:"
+
+msgid "Clearer pages"
+msgstr "Түшүнүктүүрөөк барактар"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Кызматтар, жардамчылар, кардарлар жана жөндөөлөр ачылып-жабылуучу бөлүмдөргө бөлүнгөн, ар биринде кыскача мазмуну бар."
+
+msgid "Search on every list"
+msgstr "Ар бир тизмеде издөө"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Жыйынтыктар терип жатканда эле жаңыланат. Брондоо чыпкалары тандалаар замат колдонулат."
+
+msgid "Save without scrolling"
+msgstr "Сыдырбай сактоо"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Бир нерсени өзгөртсөңүз, «Сактоо» баскычы экрандын ылдый жагында турат."
+
+msgid "Old names are still shown"
+msgstr "Эски аталыштар дагы эле көрсөтүлөт"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Аты өзгөртүлгөн талаа эски аталышын көрсөтөт, мисалы %s"
+
+msgid "Was “Hide prices”."
+msgstr "Мурда: «Бааларды жашыруу»."
+
+msgid "Can’t find a setting?"
+msgstr "Жөндөөнү таба албай жатасызбы?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Каалаган жөндөөлөр барагынын бурчундагы ЖИ жардамчысынан сураңыз. Ал жөндөө кайда экенин көрсөтөт же аны сиз үчүн өзгөртөт."
+
+msgid "Take a 1-minute tour"
+msgstr "1 мүнөттүк турду көрүңүз"
+
+msgid "Got it"
+msgstr "Түшүндүм"
+
+msgid "Prefer the old layout for now?"
+msgstr "Азырынча эски көрүнүштү каалайсызбы?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Жөндөөлөр → Стиль бөлүмүнөн кайтарыңыз"
+
+msgid "New"
+msgstr "Жаңы"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%2$d кадамдын %1$d-кадамы"
+
+msgid "Skip tour"
+msgstr "Турду өткөрүп жиберүү"
+
+msgid "Done"
+msgstr "Даяр"
+
+msgid "Close the tour"
+msgstr "Турду жабуу"
+
+msgid "Pages are now in sections"
+msgstr "Барактар эми бөлүмдөргө бөлүнгөн"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Бөлүмдү ачуу же жабуу үчүн анын аталышын басыңыз. Кызматтар, жардамчылар жана кардарлар барактарында жабык бөлүм ичиндегисинин кыскача мазмунун көрсөтөт."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Бир нерсени өзгөртөөрүңүз менен бул тилке экрандын ылдый жагында пайда болот. Сиз сактамайынча же жокко чыгармайынча ал ошол жерде турат."
+
+msgid "You have unsaved changes"
+msgstr "Сакталбаган өзгөртүүлөр бар"
+
+msgid "Discard"
+msgstr "Жокко чыгаруу"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ЖИ жардамчысынан ушул жерден сураңыз. Ал жөндөө кайда экенин көрсөтөт же аны сиз үчүн өзгөртөт."

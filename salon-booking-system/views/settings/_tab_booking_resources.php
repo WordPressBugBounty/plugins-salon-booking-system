@@ -8,6 +8,15 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  */
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+    SLN_Admin_SettingsSection::open('sln-booking_resources', __('Resources', 'salon-booking-system'), __('Rooms, chairs or machines your services need.', 'salon-booking-system'), array('pro' => true, 'tooltip' => true));
+    SLN_Admin_SettingsSection::toggle('enable_resources', $helper->getOpt('enable_resources'), array(
+        'label' => __('Use resources', 'salon-booking-system'),
+        'help'  => __('A time is offered only when the resource of the service is free.', 'salon-booking-system'),
+        'was'   => __('Enable “Resources based reservations”', 'salon-booking-system'),
+    ));
+    SLN_Admin_SettingsSection::close();
+else : ?>
 <div id="sln-booking_resources" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Resources', 'salon-booking-system'); ?></h2>
     <div class="collapse sln-box__panelcollapse">
@@ -36,3 +45,4 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
         </div>
     </div>
 </div>
+<?php endif; ?>

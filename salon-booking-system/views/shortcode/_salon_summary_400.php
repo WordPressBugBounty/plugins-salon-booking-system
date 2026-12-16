@@ -241,7 +241,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
     </div>
     <div class="sln-summary__terms">
          <h5><?php esc_html_e('Terms & Conditions','salon-booking-system')?></h5>
-        <p><?php echo wp_kses_post($plugin->getSettings()->get('gen_timetable'))
+        <p><?php echo wp_kses_post(SLN_Func::textWithBreaks($plugin->getSettings()->get('gen_timetable')))
             /*_e(
                 'In case of delay of arrival. we will wait a maximum of 10 minutes from booking time. Then we will release your reservation',
                 'salon-booking-system'

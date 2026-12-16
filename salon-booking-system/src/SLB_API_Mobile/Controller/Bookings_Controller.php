@@ -3,6 +3,8 @@
 
 namespace SLB_API_Mobile\Controller;
 
+use SLN_Helper_HiddenContacts;
+use SLB_API_Mobile\Helper\HiddenContacts;
 use SLN_Enum_BookingOrigin;
 use WP_REST_Server;
 use WP_Error;
@@ -619,7 +621,7 @@ class Bookings_Controller extends REST_Controller
                 $prepared_args['meta_query'] = array();
             }
 
-            $prepared_args['meta_query'][] = array(
+            $search_query = array(
                 'relation' => 'OR',
                 array(
                     'key'     => '_sln_booking_firstname',
@@ -631,17 +633,18 @@ class Bookings_Controller extends REST_Controller
                     'value'   => $s,
                     'compare' => 'LIKE',
                 ),
-                array(
-                    'key'     => '_sln_booking_email',
-                    'value'   => $s,
-                    'compare' => 'LIKE',
-                ),
-                array(
-                    'key'     => '_sln_booking_phone',
-                    'value'   => $s,
-                    'compare' => 'LIKE',
-                ),
             );
+            // Finding a booking by a hidden contact would reveal it.
+            foreach (array('email', 'phone') as $contact) {
+                if (!SLN_Helper_HiddenContacts::isHidden($contact)) {
+                    $search_query[] = array(
+                        'key'     => '_sln_booking_' . $contact,
+                        'value'   => $s,
+                        'compare' => 'LIKE',
+                    );
+                }
+            }
+            $prepared_args['meta_query'][] = $search_query;
         }
 
         $bookings = array();
@@ -2017,6 +2020,10 @@ class Bookings_Controller extends REST_Controller
     {
         if (!$customer_id || SLN_Wrapper_Customer::isStaff((int)$customer_id)) {
             return;
+        }
+
+        if ($request->get_param(HiddenContacts::KEEP_PHONE)) {
+            return; // The user can't see the phone and didn't type one.
         }
 
         $phone = $request->get_param('customer_phone');

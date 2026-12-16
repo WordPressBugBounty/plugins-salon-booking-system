@@ -8,6 +8,40 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 $minutesBetweenReservation = $plugin->getSettings()->get('minutes_between_reservation');
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	$sln_minutes = array();
+	foreach (range(5, 120, 5) as $sln_minute) {
+		$sln_minutes[$sln_minute] = SLN_Admin_SettingsSection::minutesLabel($sln_minute);
+	}
+	if ((int) $minutesBetweenReservation > 0) {
+		$sln_minutes += array((int) $minutesBetweenReservation => SLN_Admin_SettingsSection::minutesLabel((int) $minutesBetweenReservation));
+		ksort($sln_minutes);
+	}
+	SLN_Admin_SettingsSection::open('sln-offset_between_reservations', __('Offset between reservations', 'salon-booking-system'), __('Free time after each booking, for example to clean up.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<div class="sbs-sms__sets is-first">
+		<?php
+		SLN_Admin_SettingsSection::set('reservation_interval_enabled', $helper->getOpt('reservation_interval_enabled'), array(
+			'label' => __('Leave some time between bookings', 'salon-booking-system'),
+			'help' => __('Nobody can book during this time.', 'salon-booking-system'),
+			'was' => __('Enable offset', 'salon-booking-system'),
+		));
+		?>
+	</div>
+	<div class="sbs-rules-set__more" data-when="reservation_interval_enabled">
+		<?php
+		SLN_Admin_SettingsSection::select('minutes_between_reservation', $sln_minutes, $minutesBetweenReservation, array(
+			'label' => __('How long', 'salon-booking-system'),
+			'help' => __('Counted from the end of each booking.', 'salon-booking-system'),
+		));
+		?>
+	</div>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
     <div id="sln-offset_between_reservations" class="sln-box sln-box--main sln-box--haspanel">
         <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Offset between reservations', 'salon-booking-system');?></h2>
         <div class="collapse sln-box__panelcollapse">

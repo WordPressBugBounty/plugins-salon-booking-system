@@ -24,6 +24,9 @@ class SLN_Action_Sms_Twilio extends SLN_Action_Sms_Abstract
         );
 
         $response = wp_remote_post($url, $args);
+        if (is_wp_error($response)) {
+            $this->createException('Twilio: ' . $response->get_error_message(), 1000);
+        }
         $body     = json_decode(wp_remote_retrieve_body($response));
 
         if (!empty($body->code)) {

@@ -316,7 +316,8 @@ function sln_settingsGeneral($) {
         })
         .trigger("change");
 
-    $("#salon_settings_sms_provider")
+    // Admin UI v2 has its own script for this section (js/admin/sms-settings.js).
+    $("#salon_settings_sms_provider:not([data-sms-provider])")
         .on("change", function() {
             // First, re-enable all fields in all sections (in case they were disabled)
             $(".sms-provider-data").find("input, select, textarea").prop("disabled", false);

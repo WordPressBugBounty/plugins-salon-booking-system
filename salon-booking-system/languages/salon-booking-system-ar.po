@@ -3149,7 +3149,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "إغلاق"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6698,7 +6698,7 @@ msgstr "تاريخ الحجز"
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "حفظ"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12267,3 +12267,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "إخفاء "
+
+msgid "What’s new"
+msgstr "ما الجديد"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking بمظهر جديد"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "الميزات نفسها، لكن أسهل في الوصول إليها. إليك ما تغيّر:"
+
+msgid "Clearer pages"
+msgstr "صفحات أوضح"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "أصبحت الخدمات والمساعدون والعملاء والإعدادات مقسّمة إلى أقسام يمكنك فتحها وإغلاقها، ولكل منها ملخص قصير."
+
+msgid "Search on every list"
+msgstr "بحث في كل قائمة"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "تتحدّث النتائج أثناء الكتابة، وتُطبَّق فلاتر الحجوزات بمجرد اختيارها."
+
+msgid "Save without scrolling"
+msgstr "الحفظ دون تمرير"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "عند تغيير أي شيء، يبقى زر «حفظ» ظاهرًا أسفل الشاشة."
+
+msgid "Old names are still shown"
+msgstr "الأسماء القديمة لا تزال ظاهرة"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "يعرض الحقل الذي تغيّر اسمه تسميته القديمة، مثل %s"
+
+msgid "Was “Hide prices”."
+msgstr "كان «إخفاء الأسعار»."
+
+msgid "Can’t find a setting?"
+msgstr "لا تجد إعدادًا ما؟"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "اسأل مساعد الذكاء الاصطناعي في زاوية أي صفحة إعدادات. سيُريك مكان الإعداد، أو يغيّره نيابةً عنك."
+
+msgid "Take a 1-minute tour"
+msgstr "جولة سريعة لمدة دقيقة"
+
+msgid "Got it"
+msgstr "فهمت"
+
+msgid "Prefer the old layout for now?"
+msgstr "هل تفضّل التصميم القديم حاليًا؟"
+
+msgid "Switch back in Settings → Style"
+msgstr "يمكنك العودة إليه من الإعدادات → النمط"
+
+msgid "New"
+msgstr "جديد"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "الخطوة %1$d من %2$d"
+
+msgid "Skip tour"
+msgstr "تخطي الجولة"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Close the tour"
+msgstr "إغلاق الجولة"
+
+msgid "Pages are now in sections"
+msgstr "الصفحات الآن مقسّمة إلى أقسام"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "انقر على العنوان لفتح القسم أو إغلاقه. في صفحات الخدمات والمساعدين والعملاء، يعرض القسم المغلق ملخصًا قصيرًا لمحتواه."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "بمجرد تغيير أي شيء، يظهر هذا الشريط أسفل الشاشة، ويبقى هناك حتى تحفظ التغييرات أو تتجاهلها."
+
+msgid "You have unsaved changes"
+msgstr "لديك تغييرات غير محفوظة"
+
+msgid "Discard"
+msgstr "تجاهل"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "اسأل مساعد الذكاء الاصطناعي هنا. سيُريك مكان الإعداد، أو يغيّره نيابةً عنك."

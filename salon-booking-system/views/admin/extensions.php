@@ -264,8 +264,11 @@ if ( ! function_exists( 'ext_clean_description' ) ) {
     }
 }
 
-// Top-level / parent taxonomy slugs — products tagged ONLY with these are NOT add-ons.
+// Generic taxonomy slugs: they never give a card its badge or filter tab.
 $ext_parent_slugs = [ 'add-ons', 'featured', 'focus-on', 'subscription', 'bundles', 'growth', 'bundle' ];
+
+// Plans and bundles: not add-ons, even when also filed under "add-ons".
+$ext_plan_slugs = [ 'subscription', 'bundles', 'bundle' ];
 
 // Populated while building cards: slug → display label (for filter tabs)
 $ext_filter_terms = [];
@@ -340,18 +343,18 @@ foreach ( $products as $product ) {
 
     if ( ! $is_excluded && empty( $files ) ) continue;
 
-    // Only show products that have at least one taxonomy term that is a
-    // child of the "add-ons" parent — i.e. a specific non-generic category.
-    $cats_check = isset( $info->category ) && is_array( $info->category ) ? $info->category : [];
-    $has_child_term = false;
-    foreach ( $cats_check as $cat ) {
-        $slug = isset( $cat->slug ) ? strtolower( $cat->slug ) : '';
-        if ( $slug && ! in_array( $slug, $ext_parent_slugs, true ) ) {
-            $has_child_term = true;
-            break;
+    // Show products with a specific (non-generic) category, or filed under "add-ons"
+    // and not a plan or bundle (e.g. SOAP Notes). Same rule as
+    // SLB_PWA\FeaturedAddonPromos::is_addon().
+    $cat_slugs = [];
+    foreach ( isset( $info->category ) && is_array( $info->category ) ? $info->category : [] as $cat ) {
+        if ( ! empty( $cat->slug ) ) {
+            $cat_slugs[] = strtolower( $cat->slug );
         }
     }
-    if ( ! $has_child_term ) continue;
+    $is_addon = array_diff( $cat_slugs, $ext_parent_slugs )
+        || ( in_array( 'add-ons', $cat_slugs, true ) && ! array_intersect( $cat_slugs, $ext_plan_slugs ) );
+    if ( ! $is_addon ) continue;
 
     // Determine install/activation state.
     // Strategy: try EDD product-ID lookup first (reliable for system-installed add-ons),

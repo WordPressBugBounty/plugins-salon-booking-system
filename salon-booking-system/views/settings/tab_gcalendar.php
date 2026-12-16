@@ -3,6 +3,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.UnsafePrintingFunction
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+	include $this->plugin->getViewFile('settings/_gcalendar_settings');
+	return;
+}
 $page = sanitize_text_field(wp_unslash($_GET['page']));
 $tab = sanitize_text_field(wp_unslash($_GET['tab']));
 $gcal_oauth_start_url = wp_nonce_url(

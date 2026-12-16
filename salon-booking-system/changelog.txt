@@ -1,5 +1,38 @@
 Salon Booking System – full changelog
 
+15.12.2026 - 10.32.0
+
+* New: a redesigned admin. Settings, services, assistants, customers and discounts are grouped into sections you can open and close, each with a short summary line. Renamed fields show their old name, and the Save button stays at the bottom of the screen. For this release you can still switch back in Settings > Style > "Use the classic admin design"
+* New: General settings open as shorter pages from the settings menu: Email & SMS, Follow-ups & reviews, Pages, Integrations and Security
+* New: the AI assistant is on every settings page and on the service and assistant pages. It answers from the fields on the page, shows a before/after card for each change, saves through the page's own Save button, and the change can be undone. Salon staff can no longer change settings through the AI assistant
+* New: the Bookings list shows today's figures (today, to confirm, this week's revenue, no-shows), status badges, customer and assistant avatars, and Confirm / Decline buttons for pending bookings
+* New: search as you type on the Bookings, Services, Assistants and Discounts lists. Booking filters apply as soon as you pick them, and searching for digits finds the booking number or part of the customer's phone
+* New: the Customers list shows last visit, next booking and total spent, with filters and sorting. Each customer has a page with figures, all their bookings (no-shows included), notes and contact details
+* New: a clearer editor for availability rules, and a weekly preview of opening hours that follows unsaved changes, on the salon, service and assistant pages
+* New: Booking Rules shows the start times a service gets on a chosen day, with the reason each missing time is hidden
+* New: Settings > Checkout shows one line per form field with its options below it, drag to reorder, undo after deleting and a preview
+* New: Settings > Style shows each booking form size as a drawing, and the three colors with a live preview and readability warnings
+* New: SMS texts, booking emails, follow-ups and review requests have a text editor with detail buttons and a live preview
+* New: the discount edit page is grouped into sections: the discount, when it applies, limits, exclusions, visibility and usage history
+* New: sites that update see a one-time welcome card with a short tour. Salon > What's new opens it again
+* Improved: the new admin is translated into 27 languages. Wrong translations of Close, Save, Next and "Opening hours" are corrected in many languages
+* Security fix: with the options that hide customer email and telephone from assistants turned on, the real details still reached assistants' browsers (booking page, customer search, calendar) and the mobile app. They now get a placeholder, and the stored details are kept when saving
+* Fixed: the rescheduling time limit in My Account was counted the wrong way, and the rescheduling on/off switch and the booking status were not checked
+* Fixed: in the mobile app, the discount list failed when the booking had a service, saving a booking again removed a used-up coupon, coupon use was counted more than once, and an automatic discount added the service twice
+* Fixed: an empty value in some settings (slot interval, week start, booking form size, deposit rules, reminder interval) stopped the calendar, the bookings list, edit pages or the payment settings, or made a page hang
+* Fixed: saving a service or assistant erased or changed options that the form did not show, in the free version or in another availability mode
+* Fixed: the one-click booking on/off switch and its minimum bookings were never saved, and "Hold all assistants for the whole booking" was lost when switching to High-end mode
+* Fixed: after "delete all events" in Google Calendar, the next import from Google cancelled the bookings
+* Fixed: the test SMS ignored the provider details on the screen, SMS texts and email subjects contained HTML codes, SMS were cut by bytes instead of characters, and long follow-up or review texts with accents made the settings save fail
+* Fixed: the booking-changed email showed "<br/>" instead of line breaks, manual review requests marked bookings as asked when both email and SMS were off, and guests got no name in the review SMS
+* Fixed: logged-in customers could not finish a booking when a required checkout field was hidden for bookings, and a checkout field named only in non-Latin letters was saved broken
+* Fixed: an empty booking form color saved broken lighter shades, and the AI assistant replaced all the colors when asked to change one
+* Fixed: in the Customers list, the options that hide customer email and telephone from assistants were swapped, monthly and weekly averages counted from 1970, the Multi-Shops shop was not saved, and users who are not customers were listed. Deleting customers now asks first
+* Fixed: line breaks typed in Booking notes and Last step note now show on the booking pages and in emails
+* Fixed: add-ons filed only under general store categories (such as SOAP Notes and Smart Waitlist) were missing from the Extensions page
+* Improved: the admin no longer loads the Open Sans font from Google when "Disable Google fonts" is on
+
+
 13.12.2026 - 10.31.22
 
 * New: the AI assistant can assign one assistant to many existing bookings at once (for example "assign all bookings without an assistant to Enrico"). It shows how many bookings will change before saving, skips services the assistant doesn't offer, warns about overlapping appointments, and the change can be undone

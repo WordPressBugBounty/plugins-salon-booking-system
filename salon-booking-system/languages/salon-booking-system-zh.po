@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "下一步"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "新功能"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking 焕然一新"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "功能不变，查找更方便。以下是主要变化："
+
+msgid "Clearer pages"
+msgstr "页面更清晰"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "服务、助理、顾客和设置页面被分成可展开和收起的区块，每个区块都附有简短摘要。"
+
+msgid "Search on every list"
+msgstr "所有列表均可搜索"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "输入时结果即时更新。预订筛选条件选中后立即生效。"
+
+msgid "Save without scrolling"
+msgstr "无需滚动即可保存"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "当您做出更改时，“保存”按钮会一直停留在屏幕底部。"
+
+msgid "Old names are still shown"
+msgstr "仍会显示旧名称"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "已重命名的字段会显示其旧标签，例如 %s"
+
+msgid "Was “Hide prices”."
+msgstr "原为“隐藏价格”。"
+
+msgid "Can’t find a setting?"
+msgstr "找不到某项设置？"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "在任意设置页面的角落询问 AI 助手。它会告诉您该设置在哪里，或直接为您更改。"
+
+msgid "Take a 1-minute tour"
+msgstr "开始 1 分钟导览"
+
+msgid "Got it"
+msgstr "知道了"
+
+msgid "Prefer the old layout for now?"
+msgstr "暂时更喜欢旧版布局？"
+
+msgid "Switch back in Settings → Style"
+msgstr "可在“设置 → 风格”中切换回旧版"
+
+msgid "New"
+msgstr "新"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "第 %1$d 步，共 %2$d 步"
+
+msgid "Skip tour"
+msgstr "跳过导览"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Close the tour"
+msgstr "关闭导览"
+
+msgid "Pages are now in sections"
+msgstr "页面现已分为多个区块"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "点击标题即可展开或收起该区块。在服务、助理和顾客页面中，收起的区块会显示其内容的简短摘要。"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "一旦您做出更改，此栏就会出现在屏幕底部，并一直保留，直到您保存或放弃更改。"
+
+msgid "You have unsaved changes"
+msgstr "您有未保存的更改"
+
+msgid "Discard"
+msgstr "放弃"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "在这里询问 AI 助手。它会告诉您该设置在哪里，或直接为您更改。"

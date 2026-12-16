@@ -3127,7 +3127,7 @@ msgstr "こちらにご入力ください"
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr "閉店"
+msgstr "閉じる"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -4099,7 +4099,7 @@ msgstr "同時間帯に何人のお客様に対応できますか？"
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr "レビューを送信"
+msgstr "営業時間"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -12279,6 +12279,5093 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "新着情報"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking のデザインが新しくなりました"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "機能はそのままで、見つけやすくなりました。主な変更点："
+
+msgid "Clearer pages"
+msgstr "わかりやすいページ"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"サービス、スタッフ、お客様、設定の各ページは開閉できるセクションに分かれ、そ"
+"れぞれに短い概要が表示されます。"
+
+msgid "Search on every list"
+msgstr "すべての一覧で検索"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"入力に合わせて結果が更新されます。予約のフィルターは選択するとすぐに適用され"
+"ます。"
+
+msgid "Save without scrolling"
+msgstr "スクロールせずに保存"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr "何かを変更すると、「保存」ボタンが画面下部に表示され続けます。"
+
+msgid "Old names are still shown"
+msgstr "旧名称も表示されます"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "名前が変更された項目には旧ラベルが表示されます。例：%s"
+
+msgid "Was “Hide prices”."
+msgstr "旧名称「価格を非表示」。"
+
+msgid "Can’t find a setting?"
+msgstr "設定が見つかりませんか？"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"設定ページの隅にある AI アシスタントに聞いてください。設定の場所を案内した"
+"り、代わりに変更したりします。"
+
+msgid "Take a 1-minute tour"
+msgstr "1分間のツアーを見る"
+
+msgid "Got it"
+msgstr "了解"
+
+msgid "Prefer the old layout for now?"
+msgstr "しばらくは以前のレイアウトを使いますか？"
+
+msgid "Switch back in Settings → Style"
+msgstr "設定 → スタイル で元に戻せます"
+
+msgid "New"
+msgstr "新機能"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ステップ %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "ツアーをスキップ"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Close the tour"
+msgstr "ツアーを閉じる"
+
+msgid "Pages are now in sections"
+msgstr "ページがセクションに分かれました"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"タイトルをクリックするとセクションを開閉できます。サービス、スタッフ、お客様"
+"のページでは、閉じたセクションに内容の短い概要が表示されます。"
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"何かを変更するとすぐに、このバーが画面下部に表示されます。保存するか破棄する"
+"まで表示されたままです。"
+
+msgid "You have unsaved changes"
+msgstr "未保存の変更があります"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"ここで AI アシスタントに聞いてください。設定の場所を案内したり、代わりに変更"
+"したりします。"
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d 件のお客様を削除しました。"
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d 件のお客様は削除されませんでした：別の役割も持つアカウントは削除できませ"
+"ん。"
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "非表示"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "（必須）"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "ファイルがアップロードされていません。"
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr "サロンの設定で非表示になっています。保存してもそのまま残ります。"
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "新しいお客様"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "名前なし"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "すべてのお客様"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "お客様を保存しました。"
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "何も保存されませんでした。入力内容はそのまま残っています。"
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "%s からのお客様"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "通常は %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "電話"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "新しい予約"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "次回の予約"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "月 %s"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "利用金額"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "1回の予約あたり %s"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "無断キャンセル"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "過去の予約 %s 件中"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "未保存の変更 %d 件"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "未保存の変更 %d 件"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "未保存の変更があります。このページを離れますか？"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "予約を絞り込む"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "5つ星中 %d"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "デポジット %s"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "予約のページ"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "%2$s ページ中 %1$s ページ目"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "まだ予約はありません。"
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "今後の予約はありません。"
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "無断キャンセルの予約はありません。"
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "その他の数値"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "毎月"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "毎週"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "1回の予約あたりのサービス数"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "連絡先"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "お客様を追加"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "メールアドレスとユーザーアカウント"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "短い説明"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "任意。お客様がスタッフを選ぶときに表示されます。"
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "このスタッフが担当できるサービス"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"後から追加するものも含めてすべてのサービスを担当できる場合は、何も選択しない"
+"でください。"
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr "休日や長期の不在。この期間はお客様がこのスタッフを予約できません。"
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "オンライン予約に表示"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"オフにすると、お客様にはこのスタッフが表示されず、自動で割り当てられることも"
+"ありません。管理画面からは引き続き選択できます。"
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "複数のお客様を同時に担当できる"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr "各サービスの「同時予約数」までの範囲で、予約が重なっても構いません。"
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "予約メールに電話番号を表示"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "お客様にはスタッフ名の横に電話番号が表示されます。"
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"このスタッフがログイン後に見られる内容を制限するには、まず「プロフィール」で"
+"ユーザーアカウントのメールアドレスを選択してください。"
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "自分の予約のみ表示"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "カレンダー、予約一覧、モバイルアプリで適用されます。"
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "カレンダーのみ表示"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"他のページはメニューから削除されます。「Salon staff」の役割を持つユーザーが対"
+"象です。"
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "名前を入力してお客様を検索してください。"
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr ""
+"ルールはまだありません：サロンの営業中はいつでもこのサービスを予約できます。"
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "空き状況の方式が「ベーシック」の間は使用されません。"
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr "担当したスタッフも予約できません。"
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"他のスタッフやサービスには影響せず、その間スタッフは別のサービスを担当できま"
+"す。"
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "基本情報"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"空き状況の方式が「ベーシック」です：所要時間は保持されますが使用されません。"
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "今すぐ変更"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "時間と分。"
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "任意。お客様がサービスを選ぶときに表示されます。"
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "お客様の予約方法"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr "オフにすると、あなたとスタッフだけが管理画面から予約できます。"
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "お客様が長めのセッションを予約できる"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "所要時間の1倍、2倍、3倍…から選べます。料金もそれに応じて増えます。"
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "最長セッション"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "以前は「%s」。"
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "お客様が複数予約できる"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr "例えば親子でのヘアカット。時間と料金が掛け算されます。"
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "追加サービス"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"お客様がメインサービスを選んだ後に提案されます。例えばマニキュアの後のネイル"
+"デザイン。"
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "提案するタイミング"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "すべてのメインサービスと一緒に"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "同じカテゴリーのメインサービスと一緒に"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "選択したメインサービスと一緒に"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "メインサービス"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "単独で予約する必要がある"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr "同じ予約に別のサービスを追加できません。"
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "チーム"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "スタッフが必要"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr "オフにすると、空いているスタッフがいなくても予約できます。"
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "同時に複数のスタッフが必要"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "例えば4ハンドマッサージ。"
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "複数のスタッフ"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "スタッフの人数"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "毎回ちょうどこの人数が予約されます。"
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "スタッフごとに異なる料金"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "下の一覧で料金を設定してください。"
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "このサービスを担当できる人"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "各スタッフのページで選択します。"
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "メインの料金を使う場合は料金を空欄にしてください。"
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "まだ誰もいません。"
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "スタッフを開く"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "すべてのサービスを担当"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "%1$s の料金（%2$s）"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "時間と受付数"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "同時予約数"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"このサービスの予約がいくつまで重なってよいか。空いているスタッフが十分に必要"
+"です。"
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "サービス中の休憩"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "「ハイエンド」の空き状況方式で利用できます。"
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"%d 分の休憩が保存されており、予約が長くなります。変更するには「ハイエンド」の"
+"空き状況方式を使用してください。"
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "空き状況の方式を見る"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr "例えばカラーが定着するまでの時間。休憩の分だけ予約が長くなります。"
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "サービス後の空き時間"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "この時間中はサービスを再度予約できません。"
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "長さ"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "各予約の前後にこのサービスをブロック"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr "長い間隔用：予約の前後の時間は誰もこのサービスを予約できません。"
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "前後それぞれの長さ"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "他のサービスと一緒に予約された場合"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "順番"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr ""
+"1 が最初に行われます。順番によって各スタッフが必要になるタイミングが決まりま"
+"す。"
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "他のサービスと同時に行える"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"両方が同時に始まるので、来店時間が短くなります。それぞれに専用のスタッフが必"
+"要です。"
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "これらのサービスとのみ"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"すべてのサービスの場合は空欄にしてください。もう一方のサービスにも同じ組み合"
+"わせを設定してください。"
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "直接予約リンク"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "リンクをコピー"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr "このサービスが選択された状態で予約ページを開きます。"
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "スライダーをドラッグして休憩の位置を設定"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr ""
+"ルールはまだありません：サロンの営業中はいつでもこのスタッフを予約できます。"
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "新規予約メール"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "リマインダーメール"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "レビュー依頼"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "プッシュ通知"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "予約試行回数の上限"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "予約時にお客様が支払えるようにします。"
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "オンライン決済を受け付ける"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "下の支払い方法のいずれかも設定する必要があります。"
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "料金の表記方法。"
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr "一覧にない場合は support@salonbookingsystem.com までご連絡ください。"
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "記号の位置"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "予約フォームのサイズ"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "予約フォームの色"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "管理画面のデザイン"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "WordPress ダッシュボードでのプラグインページの見た目"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "クラシックな管理画面デザインを使用"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"設定ページと一覧ページを以前の見た目に戻します。クラシックデザインは今後のリ"
+"リースで削除されます。"
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "1列。サイドバーや幅の狭い列向け。"
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr "1列で、連絡先は横並び。ほとんどのページに合います。"
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr "パソコンではボタンがフォームの横に表示されます。全幅のページ向け。"
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "タイトル、ボタン、アイコン、選択した日付。"
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "メインカラーを選択"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "説明、詳細、その他のテキスト。"
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "テキストの色を選択"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "フォームの背景。ボタンのテキストにも使われます。"
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "背景色を選択"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"ページのスペースに合うサイズを選んでください。スマートフォンではどのサイズも1"
+"列になります。"
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "最大 %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"1つのページだけ別のサイズにすることもできます：ショートコードに追加してくださ"
+"い。例"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "予約フォームをウェブサイトに合わせます。"
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "独自の色を使用"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr "予約フォーム、マイアカウントページ、週間スケジュールで使用されます。"
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "#0277BD のように色を入力してください。"
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr "半透明の色にするには、コードの末尾に不透明度を入力してください。例"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "標準の色を使用"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"フォームは標準の色を使用します。独自の色は、再びオンにしたときのために保存さ"
+"れます。"
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "ブロー"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr ""
+"お客様のアカウントページがまだ選択されていません。%s で設定してください。"
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "ページ"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "同時に予約できるお客様の数"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "同じ時間に予約できるお客様の最大数。"
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr "予約フォームでの開始時間の間隔。"
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "最も短いサービスの長さを選んでください。"
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"お客様が予約時に入力する項目です。項目を開いて変更するか、ドラッグして順番を"
+"変更してください。"
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "元に戻す"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "項目を追加"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"未保存の変更を含む簡易表示です。スマートフォンではすべての項目が全幅になりま"
+"す。"
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "短いテキスト"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "長いテキスト"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "選択肢リスト"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "ファイルのアップロード"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "案内テキスト（HTML）"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "まだ保存されていません"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "お会計時に表示しない"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "項目"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "項目に名前を付けてください。"
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "標準項目：種類は変更できません。"
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "選択肢"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "選択肢を追加"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "お客様がアップロードできるファイル"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "一般的なファイル形式をすべて受け付けるには、何も選択しないでください。"
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "あらかじめ入力されている値"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "任意。お客様が変更できます。"
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "あらかじめ選択済み"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "表示するテキスト"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"お客様はフォーム上でこれを読みます。入力する項目はありません。HTML が使えま"
+"す。"
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "あらかじめチェック済み"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "フォーム上の幅"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "住所は常に全幅で表示されます。"
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "パソコンとタブレットで使用されます。"
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "お会計時"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "お会計時に表示"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "お客様が予約するときにこの項目が表示されます。"
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"お客様が予約するときにこの項目が表示されます。オフにすると、回答は予約メール"
+"にも含まれません。"
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "常に表示：予約はメールで確認されます。"
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "この項目ではこのオプションを変更できません。"
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "これがないとお客様は予約できません。"
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"入力しないとお客様は予約できません。予約ページとお客様のプロフィールでも必須"
+"になります。"
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "常に必須：予約はメールで確認されます。"
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "回答の使用先"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "予約に表示"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "あなたとスタッフが予約ページで確認できます。"
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"あなたとスタッフが予約ページとモバイルアプリで回答を確認できます。予約メール"
+"にも含まれます。"
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "予約に常に表示されます。"
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "お客様のプロフィールに保存"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"次回以降の予約のために保持されます。お客様のページで変更でき、お客様もマイア"
+"カウントで変更できます。"
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "標準項目ではこのオプションを変更できません。"
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "予約のエクスポートに含める"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "CSV ファイルに列を追加します。"
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "上へ移動"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "下へ移動"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "項目を削除"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "標準項目は削除できません。"
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "お客様向けの割引やクーポンコードを作成します。"
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "ディスカウントを使用"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "サロンメニューにディスカウントページを追加します。"
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "1回の予約でお客様が選べるサービスの数。"
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "追加サービス"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr ""
+"メインサービスの後に提案されます。以前はセカンダリーサービスと呼ばれていまし"
+"た。"
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "追加サービスは必須"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr "お客様は上で設定した数の追加サービスをちょうど選ぶ必要があります。"
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "利用規約。お客様が確定する前に表示されます。"
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "確認ステップのテキスト"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"遅れた場合は15分間お席をお取りします。それ以降は他の方にお譲りする場合があり"
+"ます。"
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "例文を使う"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr "テキストなし：お客様には「利用規約」というタイトルのみ表示されます。"
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "「利用規約」というタイトルの下"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "予約メールにも「重要なお知らせ」として追加されます。"
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "予約後にお客様が読む内容。"
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"現在、お客様にはこのテキストは表示されません。各予約をご自身で承認している間"
+"は、代わりに標準メッセージが表示されます。%s で変更できます。"
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "「ありがとうございました」ページのテキスト"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"予約確認メールをお送りします。5分以内に届かない場合は、迷惑メールフォルダをご"
+"確認ください。\n"
+"\n"
+"予約を変更するには、[SALON PHONE] までお電話いただくか、[SALON EMAIL] までご"
+"連絡ください。"
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"サロンの電話番号がまだ登録されていないため、テキストに空白があります。「一"
+"般」で追加してください。"
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "連絡先付き"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "予約のたびに増えるスコア。"
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "お客様にスコアを付ける"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr "利用金額、来店頻度、お客様としての期間に基づきます。"
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr "お客様が「ありがとうございました」ページに移動する前の15秒間。"
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "カウントダウンをオフにする"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr ""
+"お客様は確認ステップに留まり、「ありがとうございました」ページには移動しませ"
+"ん。"
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "メールの件名"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "詳細を追加："
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "標準の件名を使用"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "メール本文"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "標準のテキストを使用"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "例の詳細付き"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr "ロゴ、予約の詳細、予約を管理するボタンがテキストの周りに追加されます。"
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "お客様が予約した直後に届くメール。"
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr "予約があなたの承認待ちの場合は、テキストの下にその旨が記載されます。"
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "新規アカウント"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "新しいお客様にウェルカムメールを送信"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"アカウントが作成されると、お客様にはパスワード設定用のリンクが届き、サイト管"
+"理者には通知が届きます。"
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "%s 前"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "予約をメールでお客様にリマインドします。"
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "送信タイミング"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "メールでリマインダーを送信"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "確定済み、支払い済み、後払いの予約が対象です。"
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "リマインダーの送信"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr "これより後に予約した方には、予約直後にリマインダーが届きます。"
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"同じテキストは、予約が変更されたときにお客様に届くメールにも使われます（リマ"
+"インダーがオフでも）。"
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "最後の来店から %d か月後"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "最後の来店から %d 週間後"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "最後の来店から %d 日後"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "次回来店予定日の2日前"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "メールで送信"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "SMS で送信"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS はテストモードです：お客様にはこれらのメッセージは届きません。"
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "SMS を設定"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr ""
+"この長さのテキストは複数の SMS として送信されるため、費用が高くなる場合があり"
+"ます。"
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr "最後の来店からしばらく経ったお客様に再予約をお勧めします。"
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "方法とタイミング"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "サロン名がメールの件名になります。"
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "電話番号のあるお客様のみ。"
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "メッセージは1日1回送信されます。"
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr "次回の来店は、各お客様の普段の来店頻度から算出されます。"
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "メールと SMS に同じテキストが使われます。"
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "フォローアップのテキスト"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "SMS の末尾にはサイトへのリンクが付きます。"
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "来店の翌日にお客様にレビューをお願いします。"
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "依頼方法"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"各予約につき1回依頼します。確定済み、支払い済み、後払いの予約のみが対象です。"
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "レビューページを開くボタン付き。"
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr "レビューページへのリンク付き。電話番号のあるお客様のみ。"
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "レビューページのリンク"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"例えば Google のレビューページ。このサイトでレビューを集める場合は空欄にして"
+"ください。"
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "サロン名を使う場合は空欄にしてください。"
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"リンクがない場合、ゲストとして予約したお客様には依頼されません：このサイトで"
+"レビューを書けるのは登録済みのお客様のみです。"
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "レビュー依頼のテキスト"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "レビューページへのリンクはテキストの後に追加されます。"
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "最近のお客様に今すぐ依頼"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"過去30日間の予約のうち、まだ依頼していないものが対象です。確認するまで何も送"
+"信されません。"
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "件数を確認"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar に接続済み"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "予約は「%s」に追加されます。"
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "カレンダーを選択"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr "Google には接続済みですが、追加先を選ぶまで予約は追加されません。"
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Google アカウントを接続"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"詳細は保存されました。次に、このサイトがカレンダーを使用できるよう Google に"
+"許可してください。"
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendar に接続できません"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"新しい予約が追加されない可能性があります。このページを再読み込みし、問題が続"
+"く場合は再接続してください。"
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Google Calendar の設定を完了"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr ""
+"Google から取得した Client ID と Client Secret を入力して保存してください。"
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar はオフです"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "オンにすると Google Calendar で予約を確認できます。"
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr "スマートフォンやパソコンの Google Calendar で予約を確認できます。"
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "技術的な詳細"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Google Calendar を使用"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"オフにすると Google アカウントの接続が解除されます。カレンダーにすでにある予"
+"定はそのまま残ります。"
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Google アカウント"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"これらの詳細は Google のウェブサイトで一度だけ作成します。無料で、約10分かか"
+"ります。"
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "取得方法（ステップごと）"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "%s を開いてプロジェクトを作成します。"
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "Google Cloud コンソール"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr "API ライブラリで「Google Calendar API」を探して有効にします。"
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"サロン名とメールアドレスで同意画面を設定します。その後アプリを公開してくださ"
+"い：テスト中のままだと、Google は7日後に接続を解除します。"
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"「認証情報」で「ウェブ アプリケーション」の「OAuth クライアント ID」を作成し"
+"ます。このページのリダイレクトアドレスを「承認済みのリダイレクト URI」に貼り"
+"付けます。"
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Client ID と Client Secret を下の項目にコピーし、「Google Calendar を使用」を"
+"オンにして保存します。"
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"このページで「Google に接続」を押してアクセスを許可します。その後カレンダーを"
+"選んで再度保存します。"
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "リダイレクトアドレス"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr ""
+"ステップ4で Google から求められます。以前は「Redirect URI」と呼ばれていまし"
+"た。"
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "末尾は「.apps.googleusercontent.com」です。"
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Client ID の隣に表示されています。"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "再接続"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Google に接続"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"この変更を保存すると Google との接続が解除されます。保存後にもう一度「Google "
+"に接続」を押してください。"
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr "先に変更を保存してください。その後 Google に接続できます。"
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "予約の追加先と対象。"
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Google に接続するとカレンダーを選択できます。"
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "予約の追加先"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "支払い待ちの予約も追加"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"オフにすると、予約は支払い済みまたは確定済みになった時点でカレンダーに表示さ"
+"れます。"
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "Google で予定がある時間をブロック"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"このカレンダーに別の予定（例えばプライベートな予定）がある間は、お客様は予約"
+"できません。"
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "サロンにすでにある予約"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"新しい予約は自動的に追加されます。カレンダーを接続または変更した後にこれらの"
+"ボタンを使用してください。"
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"別のカレンダーを選択しました。保存して使用を開始し、その後予約を追加してくだ"
+"さい。すでに追加された予定は古いカレンダーに残ります：削除する場合は新しいカ"
+"レンダーを保存する前に行ってください。"
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "今後の予約を追加"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Google から削除…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"上のカレンダーから、今日以降の予約の予定を削除します。予約はサロンに残り、ご"
+"自身の予定には影響しません。"
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "予定を削除"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"新しい予約をスタッフのスマートフォンに通知します。以前は「電子メール通知サー"
+"ビス」でした。"
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "新しい予約をチームに通知"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr "モバイルウェブアプリで通知を許可したすべてのチームメンバーに届きます。"
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "OneSignal アプリ"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal は通知を配信するサービスです。ここでこのサイト用のアプリを作成する"
+"か、既存のアプリの詳細を貼り付けてください。"
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "OneSignal で：Settings から「Keys & IDs」へ。"
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "API キー"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "同じページの「App API Key」。以前は「REST API Key」でした。"
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "アプリを自動作成"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "新しいアプリを作成…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"新しいアプリは App ID と API キーをすぐに置き換えます。チームはスマートフォン"
+"で通知を再度許可する必要があります。"
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "アプリを置き換える"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "チームがスマートフォンで読む内容。"
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "通知"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "お客様が住所を入力する際に Google が候補を表示します。"
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "Google Places API キー"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "候補表示をオフにするには空欄にしてください。"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"%s でキーを作成します：「Maps JavaScript API」と「Places API」を有効にし、"
+"キーをウェブサイトに制限してください。検索回数が多いと Google の料金が発生す"
+"る場合があります。"
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr "新しい予約を Google Sheets や Mailchimp などの他のアプリに送信します。"
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr "サロンを接続する際に Zapier からこの2つの詳細を求められます。"
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "サイトのアドレス"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "以前は「Site Url」でした。"
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr "非公開にしてください。変更した場合は Zapier でも更新してください。"
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "オンラインではなくサロンでの支払いを可能にします。"
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "「後で支払う」を提供"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr "お客様は今予約して、サロンで支払うことができます。"
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "料金の一部をオンラインで、残りをサロンで支払ってもらいます。"
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "予約合計に対する割合、または固定金額。"
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "固定金額（%s）"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "デポジットが「固定」に設定されている場合に使用されます。"
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "詳細ルールを使用"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"予約合計や日付に応じてデポジットを変更します。オンにすると下に表示される「詳"
+"細ルール」セクションでルールを設定してください。"
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "お客様が予約にチップを追加できるようにします。"
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "チップを依頼"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr "お客様が確定する前に、確認画面にチップの項目を追加します。"
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "料金のあるすべての予約に追加料金を加えます。"
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "手数料の金額"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "数字のみ、記号なし。手数料なしの場合は空欄にしてください。"
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "手数料の種類"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "合計に対する割合、または毎回同じ金額。"
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "予約フォームで料金を表示または非表示にします。"
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "料金を非表示"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"お客様には料金が一切表示されません。料金を非表示にする場合は、オンライン決済"
+"もオフにしてください。"
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr "予約が未払いの間に送信されるメール。"
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "最初のメールを送信しない"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr "予約直後に「支払い待ち」メールがお客様に送信されません。"
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "一定の合計金額未満のオンライン予約を受け付けません。"
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "最低金額（%s）"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "数字のみ、記号なし。最低金額なしの場合は空欄にしてください。"
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr "期限内に支払われない予約の枠を解放します。"
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "未払いの予約を自動でキャンセル"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "あなたの承認待ちの予約もキャンセルされます。"
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "キャンセルまでの時間"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr "保留中の予約は、作成時からこの時間が経過するとキャンセルされます。"
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "予約に税額を表示します。"
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "税額を計算"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "すべてのサービスに使用されます。"
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "料金設定"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "税率（%）"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s～%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "毎日"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "営業日なし"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s と %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "通年"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "%1$s から %2$s まで"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "5分ごとに表示"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "午前0時"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "2つ目のシフトが1つ目の終了前に始まっています。"
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "このシフトは開始前に終了しています。"
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "終了日が開始日より前です。"
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "両方の日付を選択してください。"
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "ルール %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "ルール %1$d を削除しました：%2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "ルールはまだありません：お客様はいつでも予約できます。"
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "これらの日付のみ"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "日付が選択されていません"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s 他 %2$d 件"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "%s を削除"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "すべてのサービス"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "すべてのリソース"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "利用できなくなりました"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr "通年ルールのいずれかが営業中であれば、お客様は予約できます。"
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"これらのルールの日付以外は、お客様は予約できません。通常の営業時間用に通年"
+"ルールを追加してください。"
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr "各ルールで、お客様が予約できる曜日と時間を設定します。"
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "ルールを複製"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "毎週"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "前の月"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "次の月"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "日付を1つ以上選択してください。"
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "月～金"
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "このルールには営業日がありません。"
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "営業時間"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "1つ目のシフト開始"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "1つ目のシフト終了"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "2つ目のシフト開始"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "2つ目のシフト終了"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "2つ目のシフトを削除"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "休憩を追加"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "2つ目のシフトを追加"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"サービスも選択してください：リソースはサービスの一覧を絞り込むだけで、この"
+"ルールを制限しません。"
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "有効期間"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "期間指定"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"この期間中は通年ルールが一時停止され、日付指定のあるルールのみが適用されま"
+"す。"
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr ""
+"Google reCAPTCHA が、予約が人間によるものかをバックグラウンドで確認します。"
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "reCAPTCHA で予約を確認"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "お客様がパズルを解く必要はありません。"
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"API 経由で送信された疑わしい予約は拒否されます。予約フォームではログに記録さ"
+"れるだけで、予約は受け付けられます。"
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "キー"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s で「スコアベース（v3）」を選んでください。無料です。"
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Google からキーを取得"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "サイトキー"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "判定の厳しさ"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr "Google は各予約に 0（ボット）から 1（人間）までのスコアを付けます。"
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "受け付ける最低スコア"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"ほとんどのサロンには 0.5 が適しています。スコアが高いほど厳しくなります。以前"
+"は「Score Threshold」でした。"
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "確認できない予約を受け付ける"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"例えば Google から応答がない場合。意図的に確認を回避するボットもいるため、オ"
+"フにしておく方が安全です。"
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr "連続して大量の予約が送信されるのを防ぎます。以前は「評価」でした。"
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "予約試行回数を制限"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"同じインターネット接続から %1$d 回試行すると、次の試行まで %2$d 分待つ必要が"
+"あります。あなたとチームは制限されません。推奨。"
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "テストモード（メッセージはメールに届きます）"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS（旧接続、SOAP）"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS（旧接続、HTTP）"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "Twilio Console の Account Info にあります。"
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Account SID の隣にあります。"
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "国番号付きの Twilio の電話番号。"
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "Plivo コンソールの最初のページにあります。"
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Auth ID の隣にあります。"
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "国番号付きの Plivo の電話番号。"
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr ""
+"IP1SMS ポータルで登録されている必要があります。国番号を先頭に、+ なしで入力し"
+"てください。"
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "パスワードまたはトークン"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "プロバイダーから付与された番号または名前。"
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "作成された直後"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "変更された予約"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "詳細が変更されたとき"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "キャンセルされた予約"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "キャンセルされたとき"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "リマインダー"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "お客様とチームへのテキストメッセージ。"
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "SMS プロバイダー"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"メッセージを配信する会社です。アカウントが必要で、メッセージごとに料金がかか"
+"る場合があります。"
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "プロバイダー"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"テストモードでは誰にも SMS は届きません。すべてのメッセージはサロンのメールア"
+"ドレスに送信されるので、先にテキストを確認できます。"
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "この IP1SMS 接続は古くなっています。"
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"一覧から「IP1SMS」を選び、新しい API キーを追加してください。送信者と国番号は"
+"保持されます。"
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr ""
+"%1$s で %2$s、%3$s の順に開き、%4$s を選択します。新しいキーをここに貼り付け"
+"てください。"
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "IP1SMS ポータル"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "表示"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "IP1SMS ポータルで作成します。"
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "送信者"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "国番号なしで保存された電話番号に追加されます。"
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "電話番号の先頭の 0 を削除"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "SMS の代わりに WhatsApp で送信"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"すべてのメッセージが WhatsApp で送信されます。事前に Twilio で送信者が "
+"WhatsApp 用に承認されている必要があります。"
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "テスト送信"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "保存前でも上の詳細を使用します。"
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "電話番号"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "%s からこんにちは"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "テスト送信"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "メッセージの受信者"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr "各イベントの通知先を選んでください。行を開くとテキストを変更できます。"
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "お客様とサロンの番号"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s：お客様にメッセージ"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s：お客様とサロンの番号にメッセージ"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "スタッフには送信しない"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s：スタッフにメッセージ"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "テキストを編集"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "テキスト：%s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr "予約があなたの承認待ちのお客様には、代わりに固定のテキストが届きます。"
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "サロンの番号"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"新規、変更、キャンセルされた予約のコピーを受け取ります。お客様にのみ送信する"
+"場合は空欄にしてください。"
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"お客様に電話番号がない場合やメッセージを希望していない場合は、サロンの番号に"
+"リマインダーが届きます。"
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr ""
+"スタッフには、各自のページに保存された携帯電話番号にメッセージが届きます。"
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "アクセント付き文字を置き換える"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr ""
+"「è」は「e」になります。アクセント付き文字があるとメッセージの料金が高くなる"
+"場合があります。"
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "新しいお客様の電話番号確認"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "新しいお客様にコードを要求"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"初回登録時に、お客様はメッセージで受け取ったコードを入力します。偽の予約を防"
+"げます。"
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"テストモードではお客様にコードが届かないため、新しいお客様は予約を完了できま"
+"せん。"
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "すべての機能をステップごとに。"
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "やり方を見る。"
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "よくある問題への回答。"
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "うまくいかないときはここから始めてください。"
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "ガイド"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "新しいタブで開きます。"
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "ヘルプを受ける・不具合を報告する"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "PRO 版"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "連絡先"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "無料版"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "投稿先"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "wordpress.org フォーラム"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "サポートオプション"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr "サポートチームから依頼があった場合のみオンにしてください。"
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "予約フォームに詳細を表示"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr "日付や時間が利用できない理由を説明します。管理者にのみ表示されます。"
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "詳細なログを記録"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr "wp-content/plugins/salon-booking-system/log.txt に保存されます。"
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr "サロンで働く人のための WordPress ユーザー権限グループを追加します。"
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "その他"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "セットアップウィザード"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "最初のステップをもう一度行います。"
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Salon Booking System にご満足いただけましたか？wordpress.org でのレビューは、"
+"他のサロンが見つける助けになります。"
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "来店したお客様と来店しなかったお客様を記録します。"
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "お客様が来店したか確認する"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"予約の後、来店または無断キャンセルとして記録できます。カレンダーでのリマイン"
+"ダーや、失った売上のレポートも利用できます。"
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr "サービスの長さに合わせた開始時間を提示します。"
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "時間枠を揃える"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"2時間のサービスは15分ごとではなく、09:00、11:00、13:00 に提示されます。予約間"
+"の空き時間が少なくなります。"
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "09:00 に開店する場合の開始時間"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "複数のサービスの場合は合計の長さが使われます。"
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"予約は開始時間のみを占有します。長さは考慮されないため、2つの予約が重なること"
+"があります。"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "アドバンスド"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "予約は開始から終了までの全体の長さを占有します。"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "ハイエンド"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr "予約内の各サービスを、長さ、順番、休憩ごとに個別に確認します。"
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "プラグインがある時間がまだ空いているかを判断する方法。"
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "時間はいつ埋まりますか？"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"保存するとハイエンドのオプションが表示されます：下の新しいセクション「入れ子"
+"ロジックのオプション」に表示されます。"
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d 件のサービスに休憩があります。このモードを保存すると休憩は削除され、元に戻"
+"せません。"
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "お客様が自分でキャンセルできるようにし、その期限を選びます。"
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "お客様が予約をキャンセルできる"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr ""
+"ログイン後、アカウントページから行えます。あなたとお客様にメールが届きます。"
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "予約の何時間前まで"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr ""
+"それ以降は、お客様はあなたに連絡する必要があります。以前は「Time in advance」"
+"でした。"
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "キャンセルされた予約をゴミ箱に移動"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"あなたがキャンセルしたものも含みます。カレンダーから消えますが、ゴミ箱から復"
+"元できます。"
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "各予約をご自身で承認するかどうかを決めます。"
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "各予約を自分で承認する"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "新しいオンライン予約は、あなたが承認するまで保留されます。"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "予約フォームでお客様が最初に選ぶ項目。"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "日時を最後に選ぶ"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"オン：サービス、スタッフ、日時の順。オフ：日時、サービス、スタッフの順。"
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "誰も予約できない日と時間。"
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr "休業日、または1日のうち一部の時間を追加してください。"
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "休日を追加"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr "休憩中、および複数のサービスを含む予約で起こること。"
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "他のお客様"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "休憩中に他の予約を受け付ける"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"休憩のあるすべてのサービスが対象です。例：16:00～18:00 のサービスに 17:00 の"
+"休憩がある場合、17:00 に別のお客様が開始できます。"
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "1つの予約に複数のサービス"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "休憩が終わるまで待つ"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"次のサービスは、前のサービスとその休憩が終わってから始まります。2つのサービス"
+"を同時に始める必要がある場合は、サービスページで同時実行を使用してください。"
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "予約全体の間、すべてのスタッフを確保する"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"オフにすると、各スタッフは自分のサービスの間だけ予約済みになります。例："
+"Mario による 16:00～17:30 のヘアカット、その後 Emanuela による 17:50 までのト"
+"ナー。オン：Emanuela は 16:00 から予約済み。オフ：Emanuela は 17:30 まで空い"
+"ています。"
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "各予約の後の空き時間（例えば片付け用）。"
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "予約の間に時間を空ける"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "この時間中は誰も予約できません。"
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "各予約の終了時から数えます。"
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "リピーターのお客様に、いつもと同じような予約を提案します。"
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"%s で予約予測画面がオフになっているため、現在お客様には表示されません。"
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "リピーターのお客様に予約を提案"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"予約フォームが提案されたサービスと時間で開き、お客様はワンクリックで確定でき"
+"ます。再予約の時期にリマインダーメールを依頼することもできます。"
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "必要な過去の予約数"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"提案が表示されるまでにお客様に必要な完了済み予約の数。以前は「Minimum past "
+"bookings required」でした。"
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr "お客様が予約を別の時間に変更できるようにし、その期限を選びます。"
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "お客様が予約を変更できる"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"確定済みまたは支払い済みの予約について、アカウントページから行えます。あなた"
+"とお客様にメールが届きます。"
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "サービスに必要な部屋、椅子、機器。"
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "リソースを使用"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr "サービスのリソースが空いている場合のみ、時間が提示されます。"
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "休暇中など、一時的にオンライン予約を停止します。"
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "オンライン予約を一時停止"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "お客様には予約フォームの代わりにメッセージが表示されます。"
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "お客様へのメッセージ"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "予約フォームの代わりに"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "お客様が予約できる最短・最長の時期。"
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "最短の受付期限"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"現在から数えて、お客様が予約できる最も近い時間。以前は「受付開始時間」でし"
+"た。"
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "何日先まで"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"現在から数えて、お客様が予約できる最も先の時間。以前は「受付終了時間」でし"
+"た。"
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"この値ではお客様はどの時間も予約できません。「何日先まで」は「最短の受付期"
+"限」より長くする必要があります。"
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"プレビューを更新できませんでした。最新の変更が反映されていない可能性がありま"
+"す。"
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "空き状況のプレビュー"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "週ごと、未保存の変更を含みます。"
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"これは営業時間です。予約、スタッフ、サービスの長さによって、選べる時間が少な"
+"くなる場合があります。"
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr "予約とサービスの長さによって、選べる時間が少なくなる場合があります。"
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"開始時間はサービスの長さを考慮しています。予約とスタッフによって、選べる時間"
+"が少なくなる場合があります。"
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "サービスの時間を見る"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "今週に戻る"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "今週"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "この営業時間はこのサービスには短すぎます。"
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr "営業中ですが、予約間隔に対して開始時間を設けるには短すぎます。"
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"予約は %1$s から %2$s まで開始できます：%4$d 分ごとに %3$d 件の開始時間。"
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "案内テキスト"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "全幅"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "半分の幅"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "4分の1の幅"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "新しい項目"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "プロフィールに保存"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "予約に表示しない"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s は必須です"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "選択肢"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "選択肢を削除"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr "電話番号が非表示の間、SMS のリマインダーとフォローアップは停止します。"
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"お会計時に表示されないため、予約ページとお客様のプロフィールにのみ適用されま"
+"す。"
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"ゲストチェックアウトが常にオンのため、プロフィールに保存されるカスタム項目は"
+"お客様に表示されません。"
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "あなたのテキスト"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "ファイルを選択"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "非表示：%s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s を移動しました：%3$d 中 %2$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"「%s」を削除しました。保存後、すでに集めた回答は保持されますが表示されなくな"
+"ります。"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "「%s」を削除しました。"
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"タイトルとボタンのテキストが読みにくくなっています。背景からより目立つメイン"
+"カラーを選んでください。"
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "この背景ではテキストが読みにくくなっています。"
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "ボタンのテキストも半透明になります。"
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "未保存の変更を含む簡易表示です。"
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "標準の色での簡易表示です。"
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "送信中…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "テストモード：お客様には何も届きません"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "実際のメッセージの送信を始めるには、プロバイダーを選んでください。"
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "SMS 接続が古くなっています"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "変更するまでメッセージが届かない可能性があります。"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "%s の詳細が入力されています"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr ""
+"%d / %total 件のメッセージがオンです。テストを送信して詳細が正しいか確認して"
+"ください。"
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "まだオンになっているメッセージはありません。"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "%s の設定を完了"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "下の詳細を入力して、テストを送信してください。"
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 は %s 0700 000000 に送信されます。オンにすると %s 700 000000 に送"
+"信されます。"
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 は %s 700 000000 に送信されます。"
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "テストモードではサロンのメールアドレスに届きます。"
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr ""
+"実際のメッセージを1件送信します。プロバイダーの料金がかかる場合があります。"
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "電話番号とメッセージを入力してください。"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "先に %s の詳細を入力してください。"
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "テストは送信されませんでした。"
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr "問題が発生しました。接続を確認して、もう一度お試しください。"
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "テストをサロンのメールアドレスに送信しました。"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr "%s がメッセージを受け付けました。電話に届いたか確認してください。"
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d / %2$d 文字"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"長すぎます。プレビューのように、お客様には途中で切れて表示されます。削除する"
+"文字数：%d 以上。"
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "追加中…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "今後の予約は Google Calendar にあります。"
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "削除中…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Google Calendar から予定を削除しました。"
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "作成中…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "アプリを作成し、詳細を保存しました。"
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal でアプリを作成できませんでした。後でもう一度お試しいただくか、"
+"OneSignal のウェブサイトで作成して詳細をここに貼り付けてください。"
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "通知はオフです"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "オンにすると新しい予約をチームに通知します。"
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "OneSignal の設定を完了"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "通知には App ID と API キーが必要です。"
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "通知はオンです"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr "新しく確定または支払い済みになったすべての予約がチームに通知されます。"
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "候補表示はオフです"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Google キーを追加するとオンになります。"
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Google でキーを確認中…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "保存する前に応答をお待ちください。"
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google がこのキーを受け付けませんでした"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr ""
+"候補表示はオフのままです。キーと、両方の API が有効になっているかを確認してく"
+"ださい。"
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "候補表示はオンです"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google がキーを受け付けました。"
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "ボット対策はオフです"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "オンにして2つのキーを追加してください。"
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "キーを追加して完了"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "両方のキーが入力されるまで予約は確認されません。"
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "ボット対策はオンです"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "予約は Google reCAPTCHA で確認されます。"
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "リマインダーはメールで送信されます"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "リマインダーメールはオフです"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "オンにすると予約をお客様にリマインドします。"
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "フォローアップはオフです"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "開始するにはメールまたは SMS をオンにしてください。"
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "フォローアップはメールで送信されます"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "フォローアップは SMS で送信されます"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "フォローアップはメールと SMS で送信されます"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "レビュー依頼はオフです"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "レビュー依頼はメールで送信されます"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "レビュー依頼は SMS で送信されます"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "レビュー依頼はメールと SMS で送信されます"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "お客様はレビューページに案内されます。"
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "レビューはこのサイトで集められます。"
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr "先に変更を保存してください：依頼には保存済みの設定が使われます。"
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "先に上でメールまたは SMS をオンにして保存してください。"
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "集計中…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "現在依頼できる予約はありません。"
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "1件の予約に依頼できます。"
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "%d 件の予約に依頼できます。"
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "1件の依頼を送信"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "%d 件の依頼を送信"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "%d 件選択中"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "選択を解除"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "その他の操作"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "この予約をお断りしますか？予約はキャンセルされます。"
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr "予約ステータスの更新中にエラーが発生しました。もう一度お試しください。"
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "お客様、電話番号、メールアドレス、予約番号で検索"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "名前またはクーポンコードで検索"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "名前、カテゴリー、ID で検索"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "「%s」に一致するサービスはありません。"
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%2$d 件中 %1$d 件のサービス"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr "このページのみ検索しています：Enter を押すとすべて検索します。"
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "名前、サービス、メールアドレス、電話番号で検索"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "「%s」に一致するスタッフはいません。"
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%2$d 人中 %1$d 人のスタッフ"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr "設定がよくわからないときは、私に聞いてください。代わりに設定します。"
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr ""
+"このサービスの設定方法がよくわからないときは、私に聞いてください。代わりに設"
+"定します。"
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"このスタッフの設定方法がよくわからないときは、私に聞いてください。代わりに設"
+"定します。"
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "このページについて質問…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "適用して保存"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "このページで変更"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr "このページには他にも未保存の変更があります：それらも保存されます。"
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "ページを保存中…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "変更を元に戻す"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr ""
+"ページ上でこれらの項目が見つかりませんでした：%s。何も保存されていません。"
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "この変更は別のページのものです。"
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "このサービスのオプションを説明して"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "このサービスを45分にして"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "このサービスをオンライン予約で非表示にして"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "このページのオプションを説明して"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "このスタッフはどのサービスを担当していますか？"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "このスタッフをオンライン予約で非表示にして"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "ここではどの設定を最初に確認すべきですか？"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "お客様が24時間前までキャンセルできるようにして"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "電話番号を必須にして"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "オンラインでデポジットを受け取るには？"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "予約フォームをブランドカラーに合わせて"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "このページをわかりやすく説明して"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "予約 %d を承認"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "予約 %d をお断り"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "お断り"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "予約の概要"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "承認待ち"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "確認"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "無断キャンセル（30日間）"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "このお客様は存在しません。"
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"選択したお客様（%d 件）を削除しますか？予約はカレンダーに残りますが、お客様と"
+"の紐付けは解除されます。この操作は元に戻せません。"
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "このセクションを変更できるのはサロンの管理者のみです。"
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "オンライン予約可能"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "オンライン予約で非表示"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1件のサービス"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "%d 件のサービス"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "選択したもののみ表示"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "すべてのサービスを表示"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1件の休日"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "%d 件の休日"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "この店舗では利用できません"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "サロンの営業中はいつでも"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1件のルール"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "%d 件のルール"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "カテゴリーを検索"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "カテゴリーが見つかりません"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "基本の空き状況"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "すべてのサービス"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr "未選択：このスタッフはすべてのサービスを担当できます。"
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "複数のお客様を同時に"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "予約メールに電話番号"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "ユーザーアカウント連携済み"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "ユーザーアカウントなし"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr "ユーザーアカウントに連携済み：このスタッフはログインできます。"
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"このメールアドレスのユーザーアカウントはありません：このスタッフはログインで"
+"きません。"
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"このスタッフがログインする場合は、ユーザーアカウントのメールアドレスを選択し"
+"てください。"
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"メールアドレスが変更されたため、「アクセス」の制限はオフになりました。必要な"
+"場合は再度設定してください。"
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "自分の予約のみ"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "カレンダーのみ"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "店舗の営業中はいつでも"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "所要時間なし"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "無料"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "デフォルト"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "同時に1件の予約"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "同時に最大 %d 件の予約"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "スタッフ不要"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "まだ担当できる人がいません"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "1人のスタッフが担当可能"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "%d 人のスタッフが担当可能"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "同時に %d 人必要"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "異なる料金"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "最大 %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "1回の予約につき最大 %d"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "単独で予約"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "休憩 %s"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "終了後 %s 空ける"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "前後 %s ブロック"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "他のサービスと同時に実施"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "順番 %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "所要時間の %1$d 倍：最大 %2$s。"
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr "例：%1$s に終わる予約の後、次の予約は %2$s から開始できます。"
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"所要時間がない場合は追加サービスにしかできないため、「追加サービス」がオンに"
+"なりました。"
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"「お客様が複数予約できる」はオフになりました：どちらか一方しかオンにできませ"
+"ん。"
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"「お客様が長めのセッションを予約できる」はオフになりました：どちらか一方しか"
+"オンにできません。"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "最大 %d（「同時予約数」で設定した数）。"
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"サービスに複数のスタッフが必要な間は利用できません：全員がメインの料金になり"
+"ます。"
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr "「各予約の前後にこのサービスをブロック」がオンの間は効果がありません。"
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "クーポン %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "自動"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "有効期間 %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "%s から有効"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "常に有効"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "制限なし"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1回利用"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "%d 回利用"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "お客様1人につき %d 回"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1人のスタッフ"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "%d 人のスタッフ"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1店舗"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "%d 店舗"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "除外なし"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "マイアカウントに表示"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "マイアカウントで非表示"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "予約メールに記載"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "まだ使用されていません"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "1回使用済み"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "%d 回使用済み"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "%2$d 回中 %1$d 回使用"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "まだサービスがありません。"
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "カテゴリーなし"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "サービスを検索"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "サービスが見つかりません"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d 時間"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d 週間"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d 日"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "ビジネス"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "メッセージ"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "お会計と支払い"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "ウェブサイト"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "連携"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "ヘルプ"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "メールと SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "フォローアップとレビュー"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "連携サービス"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "セキュリティ"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "一致する設定はありません"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "この日はこのサービスに合う開始時間がありません。"
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "プレビューを読み込めませんでした。"
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "今日は %1$s から %2$s までお客様が予約できます。"
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d 分"
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"このサービスには予約受付期間内に開始時間がありません。営業時間、休日、サービ"
+"スの長さを確認してください。"
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "他 %d 件"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s は非表示です：%2$d 分のサービスが休憩または閉店時間にかかります。"
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"「時間枠を揃える」がオンのため、開始時間はサービスの長さ（%d 分）に合わせられ"
+"ます。"
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] "%s は予約受付期間外です（最短の受付期限または何日先まで）。"
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s はこのサービス独自の時間外です。"
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "休日ルールにより休業。"
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "休日ルールによりこの日の一部が休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "サロンの休日ルールにより休業。"
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "サロンの休日ルールによりこの日の一部が休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "店舗の休日ルールにより休業。"
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "店舗の休日ルールによりこの日の一部が休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr "このスタッフの基本設定の休日ルールにより休業。"
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr "このスタッフの基本設定の休日ルールによりこの日の一部が休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "休日"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "ロック中"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "この日はカレンダーでロックされています。"
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "この日の一部はカレンダーでロックされています。"
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "この日を営業日にするルールはありません。"
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr "ルール %s はこの日付に適用されますが、この曜日の時間がありません。"
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr "ルール %s はこの日付に適用されますが、この曜日の時間がありません。"
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "この日はサロンの休業日です。"
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "この日は店舗の休業日です。"
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "基本ルール"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "サロンの営業時間"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "店舗の営業時間"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "ルール %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "ルール %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "ルールにはこの曜日の時間がありますが、サロンは休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "ルールにはこの曜日の時間がありますが、店舗は休業です。"
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "ルールは %1$s ですが、サロンの営業は %2$s のみです。"
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "ルールは %1$s ですが、店舗の営業は %2$s のみです。"
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "終日対応可能"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "今週は対応できません。"
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "毎日いつでも対応可能。"
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "%s 対応可能（時間は日によって異なります）。"
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "%s 対応可能。"
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "%s は対応できません。"
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "休業"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "終日営業"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "今週は終日休業。"
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "毎日いつでも営業。"
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "%s 営業（時間は日によって異なります）。"
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "%s 営業。"
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "%s は休業。"
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "午前"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "午後"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "夜"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s、%2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "毎日"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr "ここにはルールがないため、サロンの営業時間が表示されています。"
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr "ここにはルールがないため、店舗の営業時間が表示されています。"
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr "この店舗にはこのスタッフのルールがないため、基本ルールが適用されます。"
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr "この店舗には独自のルールがないため、サロンの営業時間に従います。"
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "今週はルール %d が通年ルールに代わって適用されます。"
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "%2$s はルール %1$d が通年ルールに代わって適用されます。"
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"%s に該当するルールはありません：すべてのルールに日付が設定されているため、他"
+"の日は休業です。"
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "今週"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "ルール %1$d は1つのサービスのみが対象です：%2$s。"
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "次の変更：%1$s（%2$s）"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "オン"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "オフ"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "設定を検索"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "設定のセクション"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "お困りですか？"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "サポートとチャット"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "プレビューを非表示"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "時間枠のプレビュー"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "前の営業日"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "次の営業日"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr "開始時間をプレビューするにはサービスを追加してください。"
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr "編集に合わせて更新されます。変更は保存すると反映されます。"
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "さらに予約とスタッフの勤務時間も影響します"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"予約済みの時間、満員、スタッフ独自の勤務時間により、予約フォームではさらに時"
+"間枠が非表示になる場合があります。"
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "スタッフの勤務時間を確認"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "お客様に表示される内容"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "スタッフを選択"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "未保存の変更"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "ディスカウントの種類"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "お客様がコードを入力すると適用されます。"
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr "予約が「適用条件」のルールを満たすと、コードなしで適用されます。"
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "お客様がお会計時に入力します。"
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "単位"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "予約合計から差し引かれます。"
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "以前は「%1$s」と「%2$s」でした。"
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "適用条件"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "両日を含みます。"
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "自動で適用される条件"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "すべてのルールを満たす必要があります。"
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "お客様の予約数"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "お客様の利用総額"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "期間"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "最低予約数"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "最低利用金額（%s）"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "最低ポイント数"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "制限"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "合計利用回数"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "お客様1人あたりの利用回数"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "空欄の場合は制限なし。"
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"後から追加するものも含めてすべてのサービスで使う場合は、何も選択しないでくだ"
+"さい。"
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "未選択：すべてのサービスに適用されます。"
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "すべてのスタッフで使う場合は、何も選択しないでください。"
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "店舗"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "すべての店舗で使う場合は、何も選択しないでください。"
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "除外"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr "これらの曜日や時間の予約にはディスカウントは適用されません。"
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "表示とメール"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "Booking My Account に表示"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "お客様のアカウントページにこの特典が表示されます。"
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "特別オファーとして予約メールに追加"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "お客様が受け取る予約メールに表示されます。"
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "このディスカウントをメールで通知"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "利用履歴"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "このディスカウントを利用した予約。"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "曜日なし"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "除外 %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "除外 %1$d を削除しました：%2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr "除外なし：ディスカウントはいつでも利用できます。"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "除外を追加"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "週末"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "曜日が選択されていません：このルールは何も除外しません。"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "一部の時間のみ"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "これらの日付以外では、このルールは何も除外しません。"
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"オンラインでの予約変更はご利用いただけません。予約を変更するにはご連絡くださ"
+"い。"
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr "この予約は変更できません。ご連絡ください。"
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr "この予約をオンラインで変更できる期限を過ぎています。ご連絡ください。"
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"レビュー依頼のメールまたは SMS をオンにして保存してから、もう一度お試しくださ"
+"い。"
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+"セッションの有効期限が切れました。ページを再読み込みして、もう一度お試しくだ"
+"さい。"
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "先にプロバイダーを選択してください。"
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio が詳細を認識しませんでした。Account SID と Auth Token をもう一度コピー"
+"してください。"
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "お客様 %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "最終来店"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "しばらく来店なし"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "無断キャンセルあり"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "過去 %d 日以内に追加され、それ以前の予約がないお客様。"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "最終来店が %d 日以上前で、予約がないお客様。"
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "キャンセルせずに予約を1回以上無断で欠席したお客様。"
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "最終来店（新しい順）"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "最終来店（古い順）"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "名前（A→Z）"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "名前（Z→A）"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "利用金額が多い順"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "予約数が多い順"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "名前、メールアドレス、電話番号で検索"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "名前またはメールアドレスで検索"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "名前または電話番号で検索"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "名前で検索"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "検索"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "並べ替え"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"まだお客様はいません。初回の予約で自動的に追加されます。今すぐ追加することも"
+"できます。"
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "現在ここにはお客様はいません。"
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"「%s」に一致するお客様はいません。綴りを確認するか、名前の一部で検索してくだ"
+"さい。"
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "まだ来店なし"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s 件の予約"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "無断キャンセル %s 件"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "Y年n月"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "1回未満"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "来店なし"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "来店なし。%s に記録。"
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "来店なし。%1$s に %2$s が記録。"
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "開く"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "ゴミ箱へ移動"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"[NAME] 様\r\n"
+"前回のご来店からしばらく経ちましたが、新しいご予約はいかがですか？\r\n"
+"\r\n"
+"またのご来店を心よりお待ちしております。"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"[NAME] 様\r\n"
+"先日の [SALON NAME] でのご予約について、レビューをお書きいただけませんか？"
+"\r\n"
+"いただいたご意見は、サービスの向上と今後のより良い体験のために役立てさせてい"
+"ただきます。"
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr ""
+"この変更はページ自体で保存されます：「適用して保存」を使用してください。"
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr ""
+"変更が行われたページを開き、そこで「変更を元に戻す」を使用してください。"
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "この会話の有効期限が切れました。新しいメッセージを送信してください。"
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"以前の値を保存できませんでした。強調表示された項目を確認して、もう一度保存し"
+"てください。"
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "変更を元に戻して保存しました。"
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"ページが保存されませんでした：%s。ページ上部のメッセージを確認し、項目を修正"
+"してもう一度保存してください。"
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "変更"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "保存しました。"
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "このツールは何も変更しません。"
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"この変更はページ自体で保存されます：提案されたページで「適用して保存」を使用"
+"してください。"
 
 #~ msgid "Upcoming reservations"
 #~ msgstr "予約合計"

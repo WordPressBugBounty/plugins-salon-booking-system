@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Đóng"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Tiếp"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Lưu"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Có gì mới"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking có giao diện mới"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Tính năng vẫn vậy, nhưng dễ tìm hơn. Những thay đổi:"
+
+msgid "Clearer pages"
+msgstr "Trang rõ ràng hơn"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Dịch vụ, nhân viên, khách hàng và cài đặt được chia thành các mục có thể mở và đóng, mỗi mục kèm một bản tóm tắt ngắn."
+
+msgid "Search on every list"
+msgstr "Tìm kiếm trên mọi danh sách"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Kết quả cập nhật ngay khi bạn gõ. Bộ lọc lịch hẹn được áp dụng ngay khi bạn chọn."
+
+msgid "Save without scrolling"
+msgstr "Lưu mà không cần cuộn"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Khi bạn thay đổi điều gì đó, nút Lưu luôn nằm ở cuối màn hình."
+
+msgid "Old names are still shown"
+msgstr "Tên cũ vẫn được hiển thị"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Trường đã đổi tên sẽ hiển thị nhãn cũ, ví dụ %s"
+
+msgid "Was “Hide prices”."
+msgstr "Trước đây là “Ẩn giá”."
+
+msgid "Can’t find a setting?"
+msgstr "Không tìm thấy cài đặt?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Hãy hỏi trợ lý AI ở góc của bất kỳ trang cài đặt nào. Trợ lý sẽ chỉ cho bạn vị trí của cài đặt, hoặc thay đổi giúp bạn."
+
+msgid "Take a 1-minute tour"
+msgstr "Xem hướng dẫn nhanh 1 phút"
+
+msgid "Got it"
+msgstr "Đã hiểu"
+
+msgid "Prefer the old layout for now?"
+msgstr "Bạn muốn dùng bố cục cũ lúc này?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Chuyển lại trong Cài đặt → Kiểu"
+
+msgid "New"
+msgstr "Mới"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Bước %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Bỏ qua hướng dẫn"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Close the tour"
+msgstr "Đóng hướng dẫn"
+
+msgid "Pages are now in sections"
+msgstr "Các trang giờ được chia thành mục"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Nhấp vào tiêu đề để mở hoặc đóng mục. Ở trang dịch vụ, nhân viên và khách hàng, mục đang đóng sẽ hiển thị bản tóm tắt ngắn về nội dung bên trong."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Ngay khi bạn thay đổi điều gì đó, thanh này sẽ xuất hiện ở cuối màn hình và ở đó cho đến khi bạn lưu hoặc hủy bỏ thay đổi."
+
+msgid "You have unsaved changes"
+msgstr "Bạn có thay đổi chưa được lưu"
+
+msgid "Discard"
+msgstr "Hủy bỏ"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Hãy hỏi trợ lý AI tại đây. Trợ lý sẽ chỉ cho bạn vị trí của cài đặt, hoặc thay đổi giúp bạn."

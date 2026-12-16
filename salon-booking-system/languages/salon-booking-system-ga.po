@@ -3132,7 +3132,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Dún"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6600,7 +6600,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Ar aghaidh"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6676,7 +6676,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Sábháil"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12212,3 +12212,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Cad atá nua"
+
+msgid "Salon Booking has a new look"
+msgstr "Tá cuma nua ar Salon Booking"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Na gnéithe céanna, níos éasca le fáil. Seo a bhfuil athraithe:"
+
+msgid "Clearer pages"
+msgstr "Leathanaigh níos soiléire"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tá seirbhísí, cúntóirí, custaiméirí agus socruithe roinnte ina gcodanna a osclaíonn agus a dhúnann tú, agus achoimre ghearr ag gach ceann acu."
+
+msgid "Search on every list"
+msgstr "Cuardach ar gach liosta"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Nuashonraítear na torthaí de réir mar a chlóscríobhann tú. Cuirtear scagairí áirithintí i bhfeidhm a luaithe a roghnaíonn tú iad."
+
+msgid "Save without scrolling"
+msgstr "Sábháil gan scrollú"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Nuair a athraíonn tú rud éigin, fanann an cnaipe Sábháil ag bun an scáileáin."
+
+msgid "Old names are still shown"
+msgstr "Taispeántar na seanainmneacha fós"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Taispeánann réimse athainmnithe a sheanlipéad, mar shampla %s"
+
+msgid "Was “Hide prices”."
+msgstr "“Folaigh praghsanna” a bhí air."
+
+msgid "Can’t find a setting?"
+msgstr "Ní féidir leat socrú a aimsiú?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Fiafraigh den chúntóir AI sa chúinne d’aon leathanach socruithe. Taispeánann sé duit cá bhfuil an socrú, nó athraíonn sé duit é."
+
+msgid "Take a 1-minute tour"
+msgstr "Déan turas 1 nóiméid"
+
+msgid "Got it"
+msgstr "Tuigim"
+
+msgid "Prefer the old layout for now?"
+msgstr "Is fearr leat an seanleagan amach go fóill?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Athraigh ar ais i Socruithe → Stíl"
+
+msgid "New"
+msgstr "Nua"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Céim %1$d de %2$d"
+
+msgid "Skip tour"
+msgstr "Scipeáil an turas"
+
+msgid "Done"
+msgstr "Críochnaithe"
+
+msgid "Close the tour"
+msgstr "Dún an turas"
+
+msgid "Pages are now in sections"
+msgstr "Tá na leathanaigh roinnte ina gcodanna anois"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Cliceáil ar theideal chun an chuid a oscailt nó a dhúnadh. Ar sheirbhísí, cúntóirí agus custaiméirí, taispeánann cuid dhúnta achoimre ghearr ar a bhfuil inti."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Chomh luath agus a athraíonn tú rud éigin, feictear an barra seo ag bun an scáileáin. Fanann sé ann go dtí go sábhálann tú nó go gcuileálann tú na hathruithe."
+
+msgid "You have unsaved changes"
+msgstr "Tá athruithe gan sábháil agat"
+
+msgid "Discard"
+msgstr "Cuileáil"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Fiafraigh den chúntóir AI anseo. Taispeánann sé duit cá bhfuil an socrú, nó athraíonn sé duit é."

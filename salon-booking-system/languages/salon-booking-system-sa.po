@@ -3121,7 +3121,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "पिदधातु"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6579,7 +6579,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "अग्रिमम्"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6655,7 +6655,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "रक्षतु"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12185,3 +12185,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "किं नूतनम्"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking इत्यस्य नूतनं रूपम्"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "तान्येव साधनानि, सुलभतया लभ्यानि। अत्र परिवर्तनानि:"
+
+msgid "Clearer pages"
+msgstr "स्पष्टतराणि पृष्ठानि"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "सेवाः, सहायकाः, ग्राहकाः, विन्यासाः च विभागेषु विभक्ताः, ये उद्घाटयितुं पिधातुं च शक्याः; प्रत्येकस्मिन् संक्षिप्तः सारांशः अस्ति।"
+
+msgid "Search on every list"
+msgstr "प्रत्येकस्यां सूच्याम् अन्वेषणम्"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "यथा भवान् टङ्कयति तथा परिणामाः नवीक्रियन्ते। आरक्षण-शोधकाः चयनमात्रेण प्रयुज्यन्ते।"
+
+msgid "Save without scrolling"
+msgstr "अधः न सरयित्वा रक्षतु"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "यदा भवान् किमपि परिवर्तयति, तदा रक्षतु-बटनं पटलस्य अधोभागे तिष्ठति।"
+
+msgid "Old names are still shown"
+msgstr "पुरातनानि नामानि अद्यापि दृश्यन्ते"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "पुनर्नामितं क्षेत्रं स्वस्य पुरातनम् अभिधानं दर्शयति, यथा %s"
+
+msgid "Was “Hide prices”."
+msgstr "पूर्वं “मूल्यानि गोपयतु” आसीत्।"
+
+msgid "Can’t find a setting?"
+msgstr "विन्यासं न प्राप्नोति वा?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "कस्यापि विन्यास-पृष्ठस्य कोणे स्थितं AI-सहायकं पृच्छतु। सः विन्यासः कुत्र अस्ति इति दर्शयति, अथवा भवतः कृते तं परिवर्तयति।"
+
+msgid "Take a 1-minute tour"
+msgstr "एकनिमेषस्य परिचयम् आरभताम्"
+
+msgid "Got it"
+msgstr "अवगतम्"
+
+msgid "Prefer the old layout for now?"
+msgstr "सम्प्रति पुरातनं रूपम् इच्छति वा?"
+
+msgid "Switch back in Settings → Style"
+msgstr "विन्यासाः → शैली इत्यत्र पुनः परिवर्तयतु"
+
+msgid "New"
+msgstr "नूतनम्"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "पदम् %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "परिचयं त्यजतु"
+
+msgid "Done"
+msgstr "सम्पन्नम्"
+
+msgid "Close the tour"
+msgstr "परिचयं पिदधातु"
+
+msgid "Pages are now in sections"
+msgstr "पृष्ठानि अधुना विभागेषु सन्ति"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "उद्घाटयितुं पिधातुं वा शीर्षके नुदतु। सेवासु, सहायकेषु, ग्राहकेषु च पिहितः विभागः अन्तःस्थस्य संक्षिप्तं सारांशं दर्शयति।"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "यदा एव भवान् किमपि परिवर्तयति, तदा एषा पट्टिका पटलस्य अधोभागे दृश्यते। यावत् भवान् न रक्षति न त्यजति वा, तावत् सा तत्र एव तिष्ठति।"
+
+msgid "You have unsaved changes"
+msgstr "भवतः अरक्षितानि परिवर्तनानि सन्ति"
+
+msgid "Discard"
+msgstr "त्यजतु"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "अत्र AI-सहायकं पृच्छतु। सः विन्यासः कुत्र अस्ति इति दर्शयति, अथवा भवतः कृते तं परिवर्तयति।"

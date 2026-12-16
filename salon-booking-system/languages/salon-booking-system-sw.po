@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Funga"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Inayofuata"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Hifadhi"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Kipya ni nini"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ina mwonekano mpya"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Vipengele vilevile, rahisi zaidi kupata. Haya ndiyo yaliyobadilika:"
+
+msgid "Clearer pages"
+msgstr "Kurasa zilizo wazi zaidi"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Huduma, wasaidizi, wateja na mipangilio vimegawanywa katika sehemu unazoweza kufungua na kufunga, kila moja ikiwa na muhtasari mfupi."
+
+msgid "Search on every list"
+msgstr "Utafutaji katika kila orodha"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Matokeo husasishwa unapoandika. Vichujio vya miadi hutumika mara tu unapovichagua."
+
+msgid "Save without scrolling"
+msgstr "Hifadhi bila kusogeza"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Unapobadilisha kitu, kitufe cha Hifadhi hubaki chini ya skrini."
+
+msgid "Old names are still shown"
+msgstr "Majina ya zamani bado yanaonyeshwa"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Sehemu iliyobadilishwa jina inaonyesha lebo yake ya zamani, kama %s"
+
+msgid "Was “Hide prices”."
+msgstr "Ilikuwa “Ficha bei”."
+
+msgid "Can’t find a setting?"
+msgstr "Huwezi kupata mpangilio?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Muulize msaidizi wa AI aliye kwenye kona ya ukurasa wowote wa mipangilio. Anakuonyesha mahali mpangilio ulipo, au anaubadilisha kwa ajili yako."
+
+msgid "Take a 1-minute tour"
+msgstr "Anza ziara ya dakika 1"
+
+msgid "Got it"
+msgstr "Nimeelewa"
+
+msgid "Prefer the old layout for now?"
+msgstr "Unapendelea mpangilio wa zamani kwa sasa?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Rudi kupitia Mipangilio → Mtindo"
+
+msgid "New"
+msgstr "Mpya"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Hatua %1$d kati ya %2$d"
+
+msgid "Skip tour"
+msgstr "Ruka ziara"
+
+msgid "Done"
+msgstr "Imekamilika"
+
+msgid "Close the tour"
+msgstr "Funga ziara"
+
+msgid "Pages are now in sections"
+msgstr "Kurasa sasa zimegawanywa katika sehemu"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Bofya kichwa ili kufungua au kufunga sehemu. Kwenye huduma, wasaidizi na wateja, sehemu iliyofungwa inaonyesha muhtasari mfupi wa yaliyomo."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Mara tu unapobadilisha kitu, upau huu unaonekana chini ya skrini. Unabaki hapo hadi uhifadhi au utupilie mbali mabadiliko."
+
+msgid "You have unsaved changes"
+msgstr "Una mabadiliko ambayo hayajahifadhiwa"
+
+msgid "Discard"
+msgstr "Tupilia mbali"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Muulize msaidizi wa AI hapa. Anakuonyesha mahali mpangilio ulipo, au anaubadilisha kwa ajili yako."

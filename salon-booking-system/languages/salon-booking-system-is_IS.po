@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Loka"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Næsta"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Vista"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Hvað er nýtt"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hefur nýtt útlit"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Sömu eiginleikar, auðveldara að finna þá. Þetta breyttist:"
+
+msgid "Clearer pages"
+msgstr "Skýrari síður"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Þjónustu, starfsfólki, viðskiptavinum og stillingum er skipt í hluta sem þú opnar og lokar, hver með stuttri samantekt."
+
+msgid "Search on every list"
+msgstr "Leit í öllum listum"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Niðurstöður uppfærast á meðan þú skrifar. Bókunarsíur virka um leið og þú velur þær."
+
+msgid "Save without scrolling"
+msgstr "Vista án þess að skruna"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Þegar þú breytir einhverju helst hnappurinn „Vista“ neðst á skjánum."
+
+msgid "Old names are still shown"
+msgstr "Gömlu heitin eru enn sýnd"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Endurnefndur reitur sýnir gamla heitið sitt, t.d. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Hét áður „Fela verð“."
+
+msgid "Can’t find a setting?"
+msgstr "Finnurðu ekki stillingu?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Spurðu gervigreindaraðstoðina í horni hvaða stillingasíðu sem er. Hún sýnir þér hvar stillingin er eða breytir henni fyrir þig."
+
+msgid "Take a 1-minute tour"
+msgstr "Fara í 1 mínútu kynningu"
+
+msgid "Got it"
+msgstr "Skilið"
+
+msgid "Prefer the old layout for now?"
+msgstr "Viltu frekar gamla útlitið í bili?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Skiptu til baka í Stillingar → Stíll"
+
+msgid "New"
+msgstr "Nýtt"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Skref %1$d af %2$d"
+
+msgid "Skip tour"
+msgstr "Sleppa kynningu"
+
+msgid "Done"
+msgstr "Lokið"
+
+msgid "Close the tour"
+msgstr "Loka kynningunni"
+
+msgid "Pages are now in sections"
+msgstr "Síðum er nú skipt í hluta"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Smelltu á titil til að opna eða loka hlutanum. Á síðum þjónustu, starfsfólks og viðskiptavina sýnir lokaður hluti stutta samantekt á innihaldinu."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Um leið og þú breytir einhverju birtist þessi stika neðst á skjánum. Hún er þar þangað til þú vistar eða hættir við breytingarnar."
+
+msgid "You have unsaved changes"
+msgstr "Þú ert með óvistaðar breytingar"
+
+msgid "Discard"
+msgstr "Hætta við"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Spurðu gervigreindaraðstoðina hér. Hún sýnir þér hvar stillingin er eða breytir henni fyrir þig."

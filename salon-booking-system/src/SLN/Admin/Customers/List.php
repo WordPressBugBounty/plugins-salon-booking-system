@@ -21,9 +21,39 @@ class SLN_Admin_Customers_List extends WP_Users_List_Table {
 	public function __construct($args = array()) {
 		parent::__construct($args);
         $user_role_helper = new UserRoleHelper();
-        $this->hide_email = $user_role_helper->is_hide_customer_phone();
-        $this->hide_phone = $user_role_helper->is_hide_customer_email();
+        $this->hide_email = $user_role_helper->is_hide_customer_email();
+        $this->hide_phone = $user_role_helper->is_hide_customer_phone();
 		add_filter('manage_users_custom_column', array($this, 'manage_users_custom_column'), 10, 3);
+	}
+
+	/**
+	 * WordPress prints the login next to each checkbox and as the row's name.
+	 * A customer's login is usually the e-mail, so when that is hidden the row
+	 * gets a copy of the user carrying the name instead.
+	 */
+	public function single_row($user_object, $style = '', $role = '', $numposts = 0) {
+		if (!$user_object instanceof WP_User) {
+			$user_object = get_userdata((int) $user_object);
+		}
+		if ($user_object && $this->needs_neutral_login()) {
+			$name = trim($user_object->first_name . ' ' . $user_object->last_name);
+			$name = $name !== '' ? $name : sprintf(
+				/* translators: %d: customer ID */
+				__('Customer %d', 'salon-booking-system'),
+				$user_object->ID
+			);
+			$user_object = clone $user_object;
+			$user_object->data = clone $user_object->data;
+			$user_object->data->user_login = $name;
+			$user_object->data->display_name = $name;
+		}
+
+		return parent::single_row($user_object, $style, $role, $numposts);
+	}
+
+	/** @return bool */
+	protected function needs_neutral_login() {
+		return (bool) $this->hide_email;
 	}
 
 	public function get_columns() {
@@ -107,16 +137,18 @@ class SLN_Admin_Customers_List extends WP_Users_List_Table {
 				    (
 				        usermeta2.meta_key = 'first_name' AND usermeta2.meta_value LIKE %s
 				        OR
-				        usermeta2.meta_key = 'last_name' AND usermeta2.meta_value LIKE %s
-						OR
-						usermeta2.meta_key = '_sln_phone' AND usermeta2.meta_value LIKE %s
-				        OR
-				        users.user_email LIKE %s";
-
+				        usermeta2.meta_key = 'last_name' AND usermeta2.meta_value LIKE %s";
 			$args[] = $usersearch;
 			$args[] = $usersearch;
-			$args[] = $usersearch;
-			$args[] = $usersearch;
+			// A hidden phone or e-mail can't be guessed through the search either.
+			if (!$this->hide_phone) {
+				$where .= " OR usermeta2.meta_key = '_sln_phone' AND usermeta2.meta_value LIKE %s";
+				$args[] = $usersearch;
+			}
+			if (!$this->hide_email) {
+				$where .= " OR users.user_email LIKE %s";
+				$args[] = $usersearch;
+			}
 		}
 
 		$orderby = !empty($_REQUEST['orderby']) ? sanitize_text_field(wp_unslash($_REQUEST['orderby'])) : '';
@@ -130,13 +162,16 @@ class SLN_Admin_Customers_List extends WP_Users_List_Table {
 			'display_name' => 'display_name',
 			'name' => 'display_name',
 		);
-		$orderby = $orderby_possibles[$orderby];
+		$orderby = isset($orderby_possibles[$orderby]) ? $orderby_possibles[$orderby] : '';
 
 		if (!$orderby) {
 		    $join .= " INNER JOIN {$wpdb->usermeta} AS usermeta3 ON ( users.ID = usermeta3.user_id ) AND usermeta3.meta_key = 'first_name' ";
 		    $join .= " INNER JOIN {$wpdb->usermeta} AS usermeta4 ON ( users.ID = usermeta4.user_id ) AND usermeta4.meta_key = 'last_name' ";
-			$where .= " OR CONCAT(usermeta3.meta_value, usermeta4.meta_value) LIKE %s";
-			$args[] = str_replace(' ', '%', $usersearch);
+			// Without a search this would match every user, customer or not.
+			if (!empty($usersearch)) {
+				$where .= " OR CONCAT(usermeta3.meta_value, usermeta4.meta_value) LIKE %s";
+				$args[] = str_replace(' ', '%', $usersearch);
+			}
 		    $orderby = 'CONCAT(usermeta3.meta_value, usermeta4.meta_value)';
 		}
 		$where .= !empty($usersearch) ? ')' : '';

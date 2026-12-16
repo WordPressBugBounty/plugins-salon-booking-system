@@ -3122,7 +3122,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Zatvori"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6580,7 +6580,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Dalje"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6656,7 +6656,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Spremi"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12186,3 +12186,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Šta je novo"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ima novi izgled"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Iste funkcije, lakše ih je pronaći. Evo šta se promijenilo:"
+
+msgid "Clearer pages"
+msgstr "Preglednije stranice"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Usluge, asistenti, klijenti i postavke podijeljeni su u odjeljke koje otvarate i zatvarate, svaki s kratkim sažetkom."
+
+msgid "Search on every list"
+msgstr "Pretraga na svakoj listi"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Rezultati se ažuriraju dok kucate. Filteri rezervacija primjenjuju se čim ih odaberete."
+
+msgid "Save without scrolling"
+msgstr "Spremanje bez skrolanja"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Kada nešto promijenite, dugme Spremi ostaje na dnu ekrana."
+
+msgid "Old names are still shown"
+msgstr "Stari nazivi se i dalje prikazuju"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Preimenovano polje prikazuje svoj stari naziv, npr. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Ranije „Sakrij cijene“."
+
+msgid "Can’t find a setting?"
+msgstr "Ne možete pronaći postavku?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Pitajte AI asistenta u uglu bilo koje stranice postavki. Pokazat će vam gdje se postavka nalazi ili je promijeniti umjesto vas."
+
+msgid "Take a 1-minute tour"
+msgstr "Pogledajte obilazak od 1 minute"
+
+msgid "Got it"
+msgstr "Razumijem"
+
+msgid "Prefer the old layout for now?"
+msgstr "Želite li za sada stari izgled?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Vratite ga pod Postavke → Stil"
+
+msgid "New"
+msgstr "Novo"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Korak %1$d od %2$d"
+
+msgid "Skip tour"
+msgstr "Preskoči obilazak"
+
+msgid "Done"
+msgstr "Gotovo"
+
+msgid "Close the tour"
+msgstr "Zatvori obilazak"
+
+msgid "Pages are now in sections"
+msgstr "Stranice su sada podijeljene u odjeljke"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Kliknite naslov da otvorite ili zatvorite odjeljak. Kod usluga, asistenata i klijenata zatvoren odjeljak prikazuje kratak sažetak sadržaja."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Čim nešto promijenite, ova traka se pojavljuje na dnu ekrana. Ostaje tamo dok ne spremite ili odbacite promjene."
+
+msgid "You have unsaved changes"
+msgstr "Imate nespremljene promjene"
+
+msgid "Discard"
+msgstr "Odbaci"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Pitajte AI asistenta ovdje. Pokazat će vam gdje se postavka nalazi ili je promijeniti umjesto vas."

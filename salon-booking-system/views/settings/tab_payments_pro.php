@@ -16,7 +16,8 @@ sum(
     array('#sln-prices_visibility', __('Prices visibility', 'salon-booking-system')),
     array('#sln-pending_payment_email', __('Pending payment email', 'salon-booking-system')),
     array('#sln-minimum_order_amount', __('Minimum order amount', 'salon-booking-system')),
-    array('#sln-unpaid_reservations', __('Unpaid reservations', 'salon-booking-system'))
+    array('#sln-unpaid_reservations', __('Unpaid reservations', 'salon-booking-system')),
+    ...(SLN_Action_InitScripts::isAdminUiV2() ? array(array('#sln-enable_booking_tax_calculation', __('Tax', 'salon-booking-system'))) : array())
 );
 $pro_badge = !defined('SLN_VERSION_PAY')
     ? '<span class="sln-pro-badge">'
@@ -25,6 +26,15 @@ $pro_badge = !defined('SLN_VERSION_PAY')
       . '</span>'
     : '';
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+    SLN_Admin_SettingsSection::open('sln-online_payment_status', __('Online payment', 'salon-booking-system'), __('Let customers pay when they book.', 'salon-booking-system'), array('open' => true, 'pro' => true));
+    SLN_Admin_SettingsSection::toggle('pay_enabled', defined('SLN_VERSION_PAY') ? $this->getOpt('pay_enabled') : 0, array(
+        'label' => __('Accept online payments', 'salon-booking-system'),
+        'help'  => __('You also need to set up one of the payment methods below.', 'salon-booking-system'),
+        'was'   => __('Online payment Status', 'salon-booking-system'),
+    ));
+    SLN_Admin_SettingsSection::close();
+else : ?>
 <div id="sln-online_payment_status" class="sln-box sln-box--main sln-box--online-payment sln-box--haspanel sln-box--haspanel--open sln-profeature <?php echo !defined('SLN_VERSION_PAY') ? 'sln-profeature--disabled' : '' ?>">
     <h2 class="sln-box-title sln-box__paneltitle sln-box__paneltitle--open"><?php _e('Online payment<span>Allow users to pay in advance using one of the available payment methods.</span>', 'salon-booking-system'); ?><?php echo $pro_badge; ?></h2>
     <div class="collapse in sln-box__panelcollapse">
@@ -51,6 +61,31 @@ $pro_badge = !defined('SLN_VERSION_PAY')
         </div>
     </div>
 </div>
+<?php endif; ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+    SLN_Admin_SettingsSection::open('sln-currency', __('Currency', 'salon-booking-system'), __('How prices are written.', 'salon-booking-system'));
+    ?>
+    <div class="sbs-fields">
+        <?php
+        SLN_Admin_SettingsSection::select('pay_currency', SLN_Currency::toArray(), $this->settings->getCurrency(), array(
+            'label' => __('Currency', 'salon-booking-system'),
+            'help'  => __('Not in the list? Write to support@salonbookingsystem.com.', 'salon-booking-system'),
+        ));
+        SLN_Admin_SettingsSection::select('pay_currency_pos', array(
+            'left'  => __('on left side', 'salon-booking-system'),
+            'right' => __('on right side', 'salon-booking-system'),
+        ), $this->settings->get('pay_currency_pos'), array('label' => __('Symbol position', 'salon-booking-system')));
+        ?>
+    </div>
+    <div class="sbs-fields">
+        <?php
+        SLN_Admin_SettingsSection::text('pay_decimal_separator', $this->getOpt('pay_decimal_separator'), array('label' => __('Decimal separator', 'salon-booking-system')));
+        SLN_Admin_SettingsSection::text('pay_thousand_separator', $this->getOpt('pay_thousand_separator'), array('label' => __('Thousand separator', 'salon-booking-system')));
+        ?>
+    </div>
+    <?php
+    SLN_Admin_SettingsSection::close();
+else : ?>
 <div id="sln-currency" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Currency', 'salon-booking-system'); ?></h2>
     <div class="collapse<?php echo !defined('SLN_VERSION_PAY') ? ' in' : '' ?> sln-box__panelcollapse">
@@ -93,6 +128,7 @@ $pro_badge = !defined('SLN_VERSION_PAY')
         </div>
     </div>
 </div>
+<?php endif; ?>
 <div id="sln-payment_methods" class="sln-box sln-box--main sln-box--haspanel sln-profeature <?php echo !defined('SLN_VERSION_PAY') ? 'sln-profeature--disabled' : '' ?>">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Payment methods', 'salon-booking-system'); ?><?php echo $pro_badge; ?></h2>
     <div class="collapse<?php echo !defined('SLN_VERSION_PAY') ? ' in' : '' ?> sln-box__panelcollapse">
@@ -131,6 +167,12 @@ $pro_badge = !defined('SLN_VERSION_PAY')
         <div class="clearfix"></div>
     </div>
 </div>
+<?php
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+    include $this->plugin->getViewFile('settings/_payments_options');
+    return;
+}
+?>
 <?php
 $advRulesClasses = 'sln-profeature' . (!defined('SLN_VERSION_PAY') ? ' sln-profeature--disabled' : '');
 echo '<div class="' . esc_attr($advRulesClasses) . '">';

@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Lukk"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Neste"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Lagre"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Nytt"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking har fått ny utsjånad"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Same funksjonar, lettare å finne. Dette er endra:"
+
+msgid "Clearer pages"
+msgstr "Klarare sider"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tenester, assistentar, kundar og innstillingar er delte inn i seksjonar du kan opne og lukke, kvar med eit kort samandrag."
+
+msgid "Search on every list"
+msgstr "Søk i alle lister"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Resultata vert oppdaterte medan du skriv. Bookingfilter vert brukte så snart du vel dei."
+
+msgid "Save without scrolling"
+msgstr "Lagre utan å rulle"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Når du endrar noko, vert Lagre-knappen verande nedst på skjermen."
+
+msgid "Old names are still shown"
+msgstr "Gamle namn vert framleis viste"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Eit omdøypt felt viser den gamle etiketten sin, til dømes %s"
+
+msgid "Was “Hide prices”."
+msgstr "Var «Skjul prisar»."
+
+msgid "Can’t find a setting?"
+msgstr "Finn du ikkje ei innstilling?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Spør KI-assistenten i hjørnet av kva innstillingsside som helst. Assistenten viser deg kvar innstillinga er, eller endrar ho for deg."
+
+msgid "Take a 1-minute tour"
+msgstr "Ta ei omvising på 1 minutt"
+
+msgid "Got it"
+msgstr "Skjønar"
+
+msgid "Prefer the old layout for now?"
+msgstr "Vil du heller ha den gamle utforminga inntil vidare?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Byt tilbake under Innstillingar → Stil"
+
+msgid "New"
+msgstr "Ny"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Steg %1$d av %2$d"
+
+msgid "Skip tour"
+msgstr "Hopp over omvisinga"
+
+msgid "Done"
+msgstr "Ferdig"
+
+msgid "Close the tour"
+msgstr "Lukk omvisinga"
+
+msgid "Pages are now in sections"
+msgstr "Sidene er no delte inn i seksjonar"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klikk på ein tittel for å opne eller lukke seksjonen. På tenester, assistentar og kundar viser ein lukka seksjon eit kort samandrag av innhaldet."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Så snart du endrar noko, kjem denne linja fram nedst på skjermen. Ho vert verande der til du lagrar eller forkastar endringane."
+
+msgid "You have unsaved changes"
+msgstr "Du har ulagra endringar"
+
+msgid "Discard"
+msgstr "Forkast"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Spør KI-assistenten her. Assistenten viser deg kvar innstillinga er, eller endrar ho for deg."

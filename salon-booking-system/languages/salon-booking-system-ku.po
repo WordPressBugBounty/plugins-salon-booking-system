@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Bigire"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Pêşve"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Tomar bike"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Çi nû ye"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking xwedî xuyangeke nû ye"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Heman taybetmendî, hêsantir tên dîtin. Ev in guhertin:"
+
+msgid "Clearer pages"
+msgstr "Rûpelên zelaltir"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Xizmet, alîkar, xerîdar û mîheng li beşên ku hûn vedikin û digirin hatine dabeşkirin, her yek bi kurteyeke kurt."
+
+msgid "Search on every list"
+msgstr "Lêgerîn li her lîsteyê"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Encam dema hûn dinivîsin nû dibin. Parzûnên rezervasyonê gava hûn wan hilbijêrin tavilê tên sepandin."
+
+msgid "Save without scrolling"
+msgstr "Bêyî gerandinê tomar bikin"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Gava hûn tiştekî biguherînin, bişkoka Tomar bike li jêrê ekranê dimîne."
+
+msgid "Old names are still shown"
+msgstr "Navên kevn hîn jî tên nîşandan"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Qadeke ku navê wê hatiye guhertin etîketa xwe ya kevn nîşan dide, wek %s"
+
+msgid "Was “Hide prices”."
+msgstr "Berê «Bihayan veşêre» bû."
+
+msgid "Can’t find a setting?"
+msgstr "Mîhengekê nabînin?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Ji alîkarê AI-yê li quncikê her rûpela mîhengan bipirsin. Ew nîşanî we dide ku mîheng li ku ye, an jî li şûna we diguherîne."
+
+msgid "Take a 1-minute tour"
+msgstr "Gera 1-deqîqeyî bikin"
+
+msgid "Got it"
+msgstr "Fêm kir"
+
+msgid "Prefer the old layout for now?"
+msgstr "Niha sêwirana kevn tercîh dikin?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Di Mîheng → Şêwaz de vegerin"
+
+msgid "New"
+msgstr "Nû"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Gav %1$d ji %2$d"
+
+msgid "Skip tour"
+msgstr "Gerê derbas bike"
+
+msgid "Done"
+msgstr "Qediya"
+
+msgid "Close the tour"
+msgstr "Gerê bigire"
+
+msgid "Pages are now in sections"
+msgstr "Rûpel niha di beşan de ne"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Ji bo vekirin an girtina beşekê li sernavê wê bikirtînin. Li xizmet, alîkar û xerîdaran, beşeke girtî kurteyeke naveroka xwe nîşan dide."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Gava hûn tiştekî biguherînin, ev darik li jêrê ekranê xuya dibe. Heta ku hûn tomar bikin an biavêjin li wir dimîne."
+
+msgid "You have unsaved changes"
+msgstr "Guhertinên we yên netomarkirî hene"
+
+msgid "Discard"
+msgstr "Bavêje"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Li vir ji alîkarê AI-yê bipirsin. Ew nîşanî we dide ku mîheng li ku ye, an jî li şûna we diguherîne."

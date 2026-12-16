@@ -2,6 +2,36 @@
 
 class SLN_Action_Ajax_RescheduleBookingCheckDate extends SLN_Action_Ajax_Abstract {
 	/**
+	 * Why customers can't move this booking now (Settings > Booking Rules > Booking rescheduling).
+	 * My Account hides its button with the same answer.
+	 *
+	 * @param SLN_Plugin          $plugin
+	 * @param SLN_Wrapper_Booking $booking
+	 * @return string message for the customer, empty when they can
+	 */
+	public static function getRefusal( SLN_Plugin $plugin, $booking ) {
+		$settings = $plugin->getSettings();
+		if ( $settings->get( 'rescheduling_disabled' ) ) {
+			return __( 'Online rescheduling is not available. Please contact us to move your booking.', 'salon-booking-system' );
+		}
+
+		$statuses = array( SLN_Enum_BookingStatus::CONFIRMED, SLN_Enum_BookingStatus::PAY_LATER, SLN_Enum_BookingStatus::PAID );
+		if ( ! in_array( $booking->getStatus(), $statuses, true ) ) {
+			return __( 'This booking can’t be moved. Please contact us.', 'salon-booking-system' );
+		}
+
+		// The setting was in days in older versions; it is in hours now.
+		$raw   = (string) $settings->get( 'days_before_rescheduling' );
+		$days  = array( '1' => 24, '2' => 48, '3' => 72, '7' => 168, '14' => 336 );
+		$hours = isset( $days[ $raw ] ) ? $days[ $raw ] : (int) $raw;
+		if ( $booking->getStartsAt()->getTimestamp() - time() < $hours * 3600 ) {
+			return __( 'It is too late to move this booking online. Please contact us.', 'salon-booking-system' );
+		}
+
+		return '';
+	}
+
+	/**
 	 * Shared validation for My Account reschedule: same rules as AJAX check-date (assistants, salon hours, etc.).
 	 *
 	 * @param SLN_Plugin $plugin            Plugin instance.
@@ -194,6 +224,14 @@ class SLN_Action_Ajax_RescheduleBookingCheckDate extends SLN_Action_Ajax_Abstrac
 			return array(
 				'success' => 0,
 				'errors'  => array( __( 'Sorry, you are not allowed to reschedule this booking.', 'salon-booking-system' ) ),
+			);
+		}
+
+		$refusal = self::getRefusal( $this->plugin, $this->plugin->createBooking( $bookingID ) );
+		if ( $refusal ) {
+			return array(
+				'success' => 0,
+				'errors'  => array( $refusal ),
 			);
 		}
 

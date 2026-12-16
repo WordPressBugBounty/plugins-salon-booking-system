@@ -9,6 +9,7 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
 
         if (is_admin()) {
             add_action('pre_get_posts', array($this, 'admin_posts_sort'));
+            add_filter('edit_' . $this->getPostType() . '_per_page', array($this, 'onePageWhenUnpaged'));
             add_action('wp_insert_post', array($this, 'wp_insert_post'));
             add_action('manage_'.$this->getPostType().'_posts_custom_column', array($this, 'manage_column'), 10, 2);
             add_filter('manage_'.$this->getPostType().'_posts_columns', array($this, 'manage_columns'));

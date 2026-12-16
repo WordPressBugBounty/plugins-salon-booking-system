@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Жабу"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Келесі"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Сақтау"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Не жаңалық"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking жаңа келбетке ие болды"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Мүмкіндіктер сол қалпында, бірақ оларды табу оңайырақ. Не өзгерді:"
+
+msgid "Clearer pages"
+msgstr "Түсініктірек беттер"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Қызметтер, көмекшілер, клиенттер және баптаулар ашып-жабуға болатын бөлімдерге бөлінген, әрқайсысында қысқаша түйіндеме бар."
+
+msgid "Search on every list"
+msgstr "Әр тізімде іздеу"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Нәтижелер сіз теріп жатқанда жаңарады. Брондау сүзгілері оларды таңдаған бойда қолданылады."
+
+msgid "Save without scrolling"
+msgstr "Айналдырмай сақтау"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Бірдеңені өзгерткенде, «Сақтау» батырмасы экранның төменгі жағында тұрады."
+
+msgid "Old names are still shown"
+msgstr "Ескі атаулар әлі де көрсетіледі"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Атауы өзгертілген өріс ескі белгісін көрсетеді, мысалы %s"
+
+msgid "Was “Hide prices”."
+msgstr "Бұрын «Бағаларды жасыру» болған."
+
+msgid "Can’t find a setting?"
+msgstr "Баптауды таба алмай жүрсіз бе?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Кез келген баптаулар бетінің бұрышындағы ЖИ көмекшісінен сұраңыз. Ол баптаудың қай жерде екенін көрсетеді немесе оны сіз үшін өзгертеді."
+
+msgid "Take a 1-minute tour"
+msgstr "1 минуттық шолудан өту"
+
+msgid "Got it"
+msgstr "Түсінікті"
+
+msgid "Prefer the old layout for now?"
+msgstr "Әзірге ескі көріністі қалайсыз ба?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Баптаулар → Стиль бөлімінде қайта ауыстырыңыз"
+
+msgid "New"
+msgstr "Жаңа"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Қадам %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Шолуды өткізіп жіберу"
+
+msgid "Done"
+msgstr "Дайын"
+
+msgid "Close the tour"
+msgstr "Шолуды жабу"
+
+msgid "Pages are now in sections"
+msgstr "Беттер енді бөлімдерге бөлінген"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Бөлімді ашу немесе жабу үшін тақырыпты басыңыз. Қызметтер, көмекшілер және клиенттер беттерінде жабық бөлім ішіндегісінің қысқаша түйіндемесін көрсетеді."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Бірдеңені өзгерткен бойда экранның төменгі жағында осы жолақ пайда болады. Ол сіз сақтағанша немесе өзгерістерден бас тартқанша сонда тұрады."
+
+msgid "You have unsaved changes"
+msgstr "Сақталмаған өзгерістер бар"
+
+msgid "Discard"
+msgstr "Бас тарту"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Осы жерде ЖИ көмекшісінен сұраңыз. Ол баптаудың қай жерде екенін көрсетеді немесе оны сіз үшін өзгертеді."

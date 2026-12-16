@@ -104,7 +104,7 @@ function generateTooltipDataAttributes($event, $isPro, $eventType = 'bsEvent')
         $countryCode = $booking->getSmsPrefix();
       }
 
-      if (!empty($phone)) {
+      if (!empty($phone) && !SLN_Helper_HiddenContacts::isHidden('phone')) {
         // Combine country code with phone number
         $fullPhone = !empty($countryCode) ? $countryCode . $phone : $phone;
         $attributes[] = 'data-customer-phone="' . esc_attr($fullPhone) . '"';
@@ -119,7 +119,7 @@ function generateTooltipDataAttributes($event, $isPro, $eventType = 'bsEvent')
     $booking = new SLN_Wrapper_Booking($event->id);
     if (method_exists($booking, 'getEmail')) {
       $email = $booking->getEmail();
-      if (!empty($email)) {
+      if (!empty($email) && !SLN_Helper_HiddenContacts::isHidden('email')) {
         $attributes[] = 'data-customer-email="' . esc_attr($email) . '"';
       }
     }

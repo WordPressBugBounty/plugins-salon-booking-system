@@ -28,7 +28,10 @@ class SLN_Action_Ajax_UpdateUser extends SLN_Action_Ajax_Abstract
         if(!$u) return;
         $values = [ 'id' => $u->ID, ];
         foreach (SLN_Enum_CheckoutFields::forBookingAndCustomer()->appendSmsPrefix() as $key => $field){
-            $values[$key] = $field->getValue($u->ID);
+            $values[$key] = SLN_Helper_HiddenContacts::show($key, $field->getValue($u->ID));
+        }
+        if (SLN_Helper_HiddenContacts::isHidden('sms_prefix')) {
+            $values['sms_prefix'] = ''; // The form falls back to the default one.
         }
         $values['admin_url'] = add_query_arg(array('page' => 'salon-customers', 'id' => $u->ID), admin_url( "admin.php" ));
         $values['score']     = (new SLN_Wrapper_Customer($id))->getFidelityScore();

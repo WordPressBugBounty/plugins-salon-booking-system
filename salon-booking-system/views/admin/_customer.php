@@ -4,12 +4,12 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 /**
  * @var WP_Error|null $error
+ * @var array $posted what was typed, after an error
+ * @var string[] $hidden fields kept from this user (SLN_Admin_Customers::get_hidden_customer_meta_keys())
  */
-use SLB_API_Mobile\Helper\UserRoleHelper;
-$user_role_helper = new UserRoleHelper();
-
-$hide_phone = $user_role_helper->is_hide_customer_phone();
-$hide_email = $user_role_helper->is_hide_customer_email();
+$sln_typed = function ($key, $saved) use ($posted) {
+	return isset($posted[$key]) ? $posted[$key] : $saved;
+};
 ?>
 <div class="wrap sln-bootstrap" id="sln-salon--admin">
 	<h1>
@@ -46,7 +46,7 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 					if($customer_fields){
 					$helper = new SLN_Metabox_Helper();
 					foreach ($customer_fields  as $key => $field) {
-						$value = $field->getValue($customer->getId()) ;
+						$value = $sln_typed('_sln_' . $key, $field->getValue($customer->getId()));
 						$method_name= 'field'.ucfirst($field['type']);
 						$width = $field['width'];
 						if ($key === 'sms_prefix' || $field['type'] === 'html') {
@@ -57,22 +57,18 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 					 <div class="col-xs-12 col-md-<?php echo $width ?> form-group sln_meta_field sln-input--simple <?php echo 'sln-'.$field['type']; ?>">
 						<label for="<?php echo 'sln_customer_meta[_sln_'.$key.']' ?>"><?php echo esc_html__( sprintf('%s', $field['label']), 'salon-booking-system') ?></label>
                         <?php
+                            if (in_array('_sln_' . $key, $hidden, true)) {
+                                // Not even in the page source: the saved value stays as it is.
+                                ?><input type="text" class="sln-input sln-input--text" value="<?php esc_attr_e('Hidden', 'salon-booking-system'); ?>" disabled></div><?php
+                                continue;
+                            }
                             $additional_opts = array(
                                 'sln_customer_meta['.'_sln_'.$key.']', $value,
                                 array('required' => $field->isRequired())
                             );
 							if($key == 'phone'){
 								$additional_opts[2]['type'] = 'tel';
-                                if($hide_phone){
-                                    $additional_opts[2]['type'] = 'password';
-                                }
 							}
-                            if ($key === 'email') {
-                                if($hide_email){
-                                    $additional_opts[2]['type'] = 'password';
-                                }
-
-                            }
                             if($field['type'] === 'checkbox'){
 
 								echo '<input type=\'hidden\' value=\'0\' name=\'sln_customer_meta[_sln_'. $key. ']\'>';
@@ -117,8 +113,8 @@ $hide_email = $user_role_helper->is_hide_customer_email();
                         ?>
 					</div>
 						<?php }}	 ?>
-						<?php if ($customer_fields->getField('sms_prefix')): ?>
-    						<?php SLN_Form::fieldText('sln_customer_meta[_sln_sms_prefix]', $customer_fields->getField('sms_prefix')->getValue($customer->getId()) ? $customer_fields->getField('sms_prefix')->getValue($customer->getId()) : $plugin->getSettings()->get('sms_prefix'), array('type' => 'hidden')); ?>
+						<?php if ($customer_fields->getField('sms_prefix') && !in_array('_sln_sms_prefix', $hidden, true)): ?>
+    						<?php SLN_Form::fieldText('sln_customer_meta[_sln_sms_prefix]', $sln_typed('_sln_sms_prefix', $customer_fields->getField('sms_prefix')->getValue($customer->getId())) ?: $plugin->getSettings()->get('sms_prefix'), array('type' => 'hidden')); ?>
 						<?php endif; ?>
 
 				<?php do_action('sln.template.customer.metabox', $customer); ?>
@@ -127,13 +123,13 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 			<div class="sln-box--sub row">
 				<div class="col-xs-12  form-group sln_meta_field sln-input--simple">
 						<label for="_sln_customer_sln_personal_note"><?php esc_html_e('Personal note', 'salon-booking-system') ?></label>
-						<textarea type="text" name="sln_customer_meta[_sln_personal_note]" id="_sln_customer_sln_personal_note" class="form-control" rows="5"><?php echo esc_textarea($customer->get('_sln_personal_note')); ?></textarea>
+						<textarea type="text" name="sln_customer_meta[_sln_personal_note]" id="_sln_customer_sln_personal_note" class="form-control" rows="5"><?php echo esc_textarea($sln_typed('_sln_personal_note', $customer->get('_sln_personal_note'))); ?></textarea>
 				</div>
 			</div>
 			<div class="sln-box--sub row">
 				<div class="col-xs-12  form-group sln_meta_field sln-input--simple">
 						<label for="_sln_customer_sln_admininstration_note"><?php esc_html_e('Administration note', 'salon-booking-system') ?></label>
-						<textarea type="text" name="sln_customer_meta[_sln_administration_note]" id="_sln_customer_sln_administration_note" class="form-control" rows="5"><?php echo esc_textarea($customer->get('_sln_administration_note')); ?></textarea>
+						<textarea type="text" name="sln_customer_meta[_sln_administration_note]" id="_sln_customer_sln_administration_note" class="form-control" rows="5"><?php echo esc_textarea($sln_typed('_sln_administration_note', $customer->get('_sln_administration_note'))); ?></textarea>
 				</div>
 			</div>
 		</div>
@@ -273,12 +269,12 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 				'post_status' => 'any', // Include all statuses for accurate no-show tracking
 				'meta_query' => array(
 					array(
-						'key' => '_sln_booking_no_show',
+						'key' => 'no_show',
 						'value' => '1',
 					),
 				),
 				'orderby' => 'meta_value',
-				'meta_key' => '_sln_booking_no_show_marked_at',
+				'meta_key' => '_sln_booking_date',
 				'order' => 'DESC',
 			);
 			
@@ -328,8 +324,8 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 					<div class="sln-customer-noshow-list" style="margin-top: 15px;">
 						<?php foreach ($noShowBookings as $bookingPost): 
 							$booking = $plugin->createBooking($bookingPost);
-							$markedAt = get_post_meta($bookingPost->ID, '_sln_booking_no_show_marked_at', true);
-							$markedBy = get_post_meta($bookingPost->ID, '_sln_booking_no_show_marked_by', true);
+							$markedAt = get_post_meta($bookingPost->ID, 'no_show_marked_at', true);
+							$markedBy = get_post_meta($bookingPost->ID, 'no_show_marked_by', true);
 							$markedByUser = $markedBy ? get_user_by('id', $markedBy) : null;
 						?>
 							<div class="sln-noshow-history-item" style="background: #fff; border: 1px solid #e0e0e0; border-radius: 6px; padding: 15px; margin-bottom: 10px;">
@@ -340,7 +336,7 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 											<?php esc_html_e('No-Show Booking', 'salon-booking-system') ?>
 										</strong>
 									<div style="color: #666; font-size: 13px; margin-top: 5px;">
-										<?php echo esc_html(SLN_TimeFunc::transformDateTime($booking->getStartsAt()->format('Y-m-d H:i:s'))); ?>
+										<?php echo esc_html($plugin->format()->datetime($booking->getStartsAt())); ?>
 									</div>
 									</div>
 									<div style="text-align: right;">
@@ -355,7 +351,10 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 									<?php 
 									$services = array();
 									foreach ($booking->getBookingServices()->getItems() as $bookingService) {
-										$services[] = $bookingService->getService()->getName();
+										$service = $bookingService->getService();
+										if ($service) {
+											$services[] = $service->getName();
+										}
 									}
 									echo esc_html(implode(', ', $services));
 									?>
@@ -364,7 +363,7 @@ $hide_email = $user_role_helper->is_hide_customer_email();
 								<?php if ($markedAt): ?>
 								<div style="font-size: 12px; color: #999; padding-top: 8px; border-top: 1px solid #f0f0f0;">
 									<?php esc_html_e('Marked on:', 'salon-booking-system') ?>
-									<?php echo esc_html(SLN_TimeFunc::transformDateTime($markedAt)); ?>
+									<?php echo esc_html($plugin->format()->datetime($markedAt)); ?>
 									<?php if ($markedByUser): ?>
 										<?php esc_html_e('by', 'salon-booking-system') ?>
 										<?php echo esc_html($markedByUser->display_name); ?>
@@ -413,47 +412,7 @@ $hide_email = $user_role_helper->is_hide_customer_email();
         <?php wp_nonce_field('sln_update_user_'. ($customer->isEmpty() ? 0 : $customer->getId())); ?>
 	</form>
 
-    <?php if (class_exists('\SalonSOAP\Addon')) { ?>
-        <div id="sln-booking-editor-modal" class="modal fade soap-notes-modal">
-            <div class="modal-dialog modal-lg">
-                <div class="modal-content">
-                    <div class="modal-body">
-                        <div class="sln-booking-editor--wrapper">
-                            <div class="sln-booking-editor--wrapper--sub">
-                                <iframe src="" name="booking_editor" class="booking-editor" width="100%"
-                                        height="600px"></iframe>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="modal-footer">
-                        <div class="modal-footer-meta pull-left-">
-                            <span>
-                                <span><?php esc_html_e('Booking ID', 'sln-soap') ?></span>
-                                <span data-type="modal-footer-meta-booking-id"></span>
-                                <span>|</span>
-                            </span>
-                            <span>
-                                <span data-type="modal-footer-meta-booking-date"></span>
-                                <span>|</span>
-                            </span>
-                            <span class="modal-footer-meta-last-author">
-                                <span><?php esc_html_e('Updated by', 'sln-soap') ?></span>
-                                <span data-type="modal-footer-meta-last-author"></span>
-                            </span>
-                        </div>
-                        <div class="pull-right- modal-footer__actions">
-                            <button type="button" class="sln-btn sln-btn--nu sln-btn--nu--highemph sln-btn--big"
-                                    aria-hidden="true" data-action="save-edited-booking">
-                                <?php esc_html_e('Save', 'salon-booking-system') ?></button>
-                            <button type="button" class="sln-btn sln-btn--nu sln-btn--nu--medhemph sln-btn--big"
-                                    data-dismiss="modal"
-                                    aria-hidden="true"><?php esc_html_e('Close', 'sln-soap') ?></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    <?php } ?>
+    <?php echo $plugin->loadView('admin/_customer_soap_modal'); ?>
 
 </div>
 

@@ -56,6 +56,16 @@ class SLN_AI_REST_Controller
 
 		register_rest_route(
 			self::NS,
+			'/ai-setup/page-apply',
+			array(
+				'methods'             => WP_REST_Server::CREATABLE,
+				'callback'            => array($this, 'pageApply'),
+				'permission_callback' => array($this, 'permissions'),
+			)
+		);
+
+		register_rest_route(
+			self::NS,
 			'/ai-setup/undo',
 			array(
 				'methods'             => WP_REST_Server::CREATABLE,
@@ -236,8 +246,17 @@ class SLN_AI_REST_Controller
 	public function session(WP_REST_Request $request)
 	{
 		$store     = new SLN_AI_SessionStore();
-		$sessionId = $store->createSessionId();
-		$store->save($sessionId, array('messages' => array(), 'draft' => null));
+		$resumeId  = (string) $request->get_param('session_id');
+		$resumed   = $resumeId !== '' ? $store->get($resumeId) : array();
+		$history   = array();
+		if ($resumed && $this->ownsSession($resumed)) {
+			// The panel on settings / service / assistant pages keeps its conversation across saves.
+			$sessionId = $resumeId;
+			$history   = self::displayHistory($resumed);
+		} else {
+			$sessionId = $store->createSessionId();
+			$store->save($sessionId, array('messages' => array(), 'draft' => null, 'user_id' => get_current_user_id()));
+		}
 		$proxy     = new SLN_AI_ProxyClient();
 		$usage     = new SLN_AI_Usage();
 
@@ -247,6 +266,8 @@ class SLN_AI_REST_Controller
 		return rest_ensure_response(
 			array(
 				'session_id'     => $sessionId,
+				'resumed'        => (bool) $history,
+				'history'        => $history,
 				'can_undo'       => $store->canUndo(),
 				'welcome'        => $welcome,
 				'backend'        => $proxy->getBackend(),
@@ -314,6 +335,7 @@ class SLN_AI_REST_Controller
 		}
 
 		$message = $this->redact($message);
+		SLN_AI_PageContext::setCurrent(SLN_AI_PageContext::fromRequest($request->get_param('page')));
 		$context = SLN_AI_ContextPack::build($this->plugin);
 
 		// A new message abandons an open confirm card (the UI hides it on send).
@@ -400,7 +422,11 @@ class SLN_AI_REST_Controller
 			$data['tool']         = isset($data['tool']) ? $data['tool'] : $run['preview']['tool'];
 			$data['tool_call_id'] = $run['preview']['tool_call_id'];
 
-			if ($response['message'] === '' || $this->isGenericConfirmLead($response['message'])) {
+			$reason = isset($run['preview']['arguments']['reason']) ? trim(sanitize_text_field((string) $run['preview']['arguments']['reason'])) : '';
+			if (( $response['message'] === '' || $this->isGenericConfirmLead($response['message']) ) && $reason !== '') {
+				// propose_page_changes: the model's own one-line reason, in the merchant's language.
+				$response['message'] = $reason;
+			} elseif ($response['message'] === '' || $this->isGenericConfirmLead($response['message'])) {
 				$response['message'] = SLN_AI_Language::phrase(
 					SLN_AI_Language::detect($message),
 					'confirm_lead',
@@ -427,6 +453,12 @@ class SLN_AI_REST_Controller
 				'summary' => isset($data['summary']) ? $data['summary'] : '',
 				'tool'    => $run['preview']['tool'],
 			);
+			if (! empty($data['changes'])) {
+				// Filled in by the page, then saved with its own Save button.
+				$response['preview']['changes']  = self::publicChanges($data['changes']);
+				$response['preview']['page_key'] = isset($data['page_key']) ? $data['page_key'] : '';
+				$response['preview']['shop']     = isset($data['shop']) ? $data['shop'] : '';
+			}
 
 			return rest_ensure_response($response);
 		}
@@ -624,6 +656,15 @@ class SLN_AI_REST_Controller
 			);
 		}
 
+		if (! empty($preview['changes'])) {
+			// Page changes are saved by the page (page-apply), never here.
+			return new WP_Error(
+				'sln_ai_page_apply',
+				__('This change is saved by the page itself: use “Apply and save”.', 'salon-booking-system'),
+				array('status' => 400)
+			);
+		}
+
 		$registry = new SLN_AI_ToolRegistry();
 		$result   = $registry->apply($preview['tool'], $preview['arguments'], $this->plugin);
 		if (is_wp_error($result)) {
@@ -710,6 +751,14 @@ class SLN_AI_REST_Controller
 			);
 		}
 
+		if ($snap['tool'] === 'propose_page_changes') {
+			return new WP_Error(
+				'sln_ai_page_undo',
+				__('Open the page where the change was made and use “Undo change” there.', 'salon-booking-system'),
+				array('status' => 400)
+			);
+		}
+
 		$registry = new SLN_AI_ToolRegistry();
 		$result   = $registry->restore(
 			$snap['tool'],
@@ -754,13 +803,245 @@ class SLN_AI_REST_Controller
 	{
 		$sessionId = (string) $request->get_param('session_id');
 		$data      = $store->get($sessionId);
-		if ($sessionId && $data) {
+		if ($sessionId && $data && $this->ownsSession($data)) {
 			return $sessionId;
 		}
 		$sessionId = $store->createSessionId();
-		$store->save($sessionId, array('messages' => array()));
+		$store->save($sessionId, array('messages' => array(), 'user_id' => get_current_user_id()));
 
 		return $sessionId;
+	}
+
+	/**
+	 * Sessions record their user; older ones (no user) stay usable as before.
+	 *
+	 * @param array $session
+	 * @return bool
+	 */
+	private function ownsSession(array $session)
+	{
+		return ! isset($session['user_id']) || (int) $session['user_id'] === (int) get_current_user_id();
+	}
+
+	/**
+	 * Merchant-visible messages of a stored session, for a panel reopened after a save.
+	 *
+	 * @param array $session
+	 * @return array[] role (user|assistant), text
+	 */
+	private static function displayHistory(array $session)
+	{
+		$out      = array();
+		$messages = isset($session['messages']) && is_array($session['messages']) ? $session['messages'] : array();
+		foreach ($messages as $msg) {
+			if (! is_array($msg) || empty($msg['role']) || ! in_array($msg['role'], array('user', 'assistant'), true)) {
+				continue;
+			}
+			$text = isset($msg['content']) ? trim((string) $msg['content']) : '';
+			if ($text === '') {
+				continue;
+			}
+			$out[] = array(
+				'role' => $msg['role'],
+				'text' => $text,
+			);
+		}
+
+		return array_slice($out, -30);
+	}
+
+	/**
+	 * What the panel needs to fill and show a page change.
+	 *
+	 * @param array $changes
+	 * @return array[]
+	 */
+	private static function publicChanges(array $changes)
+	{
+		$out = array();
+		foreach ($changes as $c) {
+			$out[] = array(
+				'field'        => (string) $c['field'],
+				'label'        => (string) $c['label'],
+				'section'      => isset($c['section']) ? (string) $c['section'] : '',
+				'type'         => (string) $c['type'],
+				'before'       => (string) $c['before'],
+				'after'        => (string) $c['after'],
+				'before_label' => (string) $c['before_label'],
+				'after_label'  => (string) $c['after_label'],
+			);
+		}
+
+		return $out;
+	}
+
+	/**
+	 * Steps of a page change, which the page saves with its own Save button:
+	 *
+	 * - start:       the merchant pressed Apply and save; the card is closed and
+	 *                the change is remembered until the page reloads.
+	 * - verify:      after the reload the panel reads the fields back; the model
+	 *                is told whether the change was saved, and it can be undone.
+	 * - undo:        returns the previous values; the panel fills and saves them.
+	 * - undo-verify: after that save, the undo is closed.
+	 *
+	 * The server never writes these fields itself: what it records here is only
+	 * for the conversation, the audit log and the undo button.
+	 *
+	 * @param WP_REST_Request $request
+	 * @return WP_REST_Response|WP_Error
+	 */
+	public function pageApply(WP_REST_Request $request)
+	{
+		$store     = new SLN_AI_SessionStore();
+		$sessionId = (string) $request->get_param('session_id');
+		$session   = $store->get($sessionId);
+		if (! $session || ! $this->ownsSession($session)) {
+			return new WP_Error('sln_ai_session', __('This conversation expired. Send a new message.', 'salon-booking-system'), array('status' => 404));
+		}
+		$step = (string) $request->get_param('step');
+		$page = SLN_AI_PageContext::fromRequest($request->get_param('page'));
+
+		if ($step === 'start') {
+			$preview = $store->getPreview($sessionId, (string) $request->get_param('preview_id'));
+			if (! $preview || empty($preview['changes'])) {
+				return new WP_Error('sln_ai_preview_missing', __('This preview expired or was already handled. Send a new message.', 'salon-booking-system'), array('status' => 404));
+			}
+			if (! $page || $page->key() !== $preview['page_key']) {
+				return new WP_Error('sln_ai_page_other', __('This change belongs to another page.', 'salon-booking-system'), array('status' => 400));
+			}
+			$store->clearPreview($sessionId);
+			$session = $store->get($sessionId);
+			$session['page_apply'] = array(
+				'tool_call_id' => isset($preview['tool_call_id']) ? (string) $preview['tool_call_id'] : '',
+				'changes'      => $preview['changes'],
+				'page_key'     => $preview['page_key'],
+				'undo'         => false,
+				'at'           => time(),
+			);
+			$store->save($sessionId, $session);
+
+			return rest_ensure_response(array('ok' => true, 'changes' => self::publicChanges($preview['changes'])));
+		}
+
+		if ($step === 'undo') {
+			$snap = $store->getUndoSnapshot();
+			if (! $snap || $snap['tool'] !== 'propose_page_changes' || empty($snap['after']['page_key'])) {
+				return new WP_Error('sln_ai_no_undo', __('Nothing to undo.', 'salon-booking-system'), array('status' => 400));
+			}
+			if (! $page || $page->key() !== $snap['after']['page_key']) {
+				return new WP_Error('sln_ai_page_other', __('Open the page where the change was made and use “Undo change” there.', 'salon-booking-system'), array('status' => 400));
+			}
+			$reverse = array();
+			foreach ((array) $snap['before']['changes'] as $c) {
+				$reverse[] = array_merge(
+					$c,
+					array(
+						'before'       => $c['after'],
+						'after'        => $c['before'],
+						'before_label' => $c['after_label'],
+						'after_label'  => $c['before_label'],
+					)
+				);
+			}
+			$session['page_apply'] = array(
+				'tool_call_id' => '',
+				'changes'      => $reverse,
+				'page_key'     => $snap['after']['page_key'],
+				'undo'         => true,
+				'at'           => time(),
+			);
+			$store->save($sessionId, $session);
+
+			return rest_ensure_response(array('ok' => true, 'changes' => self::publicChanges($reverse)));
+		}
+
+		if ($step === 'verify') {
+			$pending = isset($session['page_apply']) && is_array($session['page_apply']) ? $session['page_apply'] : null;
+			if (! $pending) {
+				return rest_ensure_response(array('ok' => false, 'message' => ''));
+			}
+			unset($session['page_apply']);
+			$store->save($sessionId, $session);
+			if (! $page || $page->key() !== $pending['page_key']) {
+				return rest_ensure_response(array('ok' => false, 'message' => ''));
+			}
+
+			// Read back: the page now shows what was saved.
+			$missed = array();
+			foreach ($pending['changes'] as $c) {
+				$field = $page->field($c['field']);
+				$now   = $field ? (string) $field['value'] : null;
+				if ($field && in_array($field['type'], array('checkbox', 'hidden-switch'), true)) {
+					$now = SLN_AI_PageContext::isOn($now) ? '1' : '0';
+				}
+				if ($now === null || $now !== (string) $c['after']) {
+					$missed[] = $c['label'];
+				}
+			}
+			$saved = ! $missed && ! $request->get_param('refused');
+			$lines = array();
+			foreach ($pending['changes'] as $c) {
+				$lines[] = $c['label'] . ': ' . $c['before_label'] . ' → ' . $c['after_label'];
+			}
+
+			if ($pending['undo']) {
+				if ($saved) {
+					$store->clearUndoSnapshot();
+					$store->appendAudit('propose_page_changes', array('action' => 'undo', 'session_id' => $sessionId, 'page' => $pending['page_key']));
+					$msg = __('Change undone and saved.', 'salon-booking-system');
+					$store->resolveToolResult($sessionId, '', '', false, $msg);
+				} else {
+					$msg = __('The previous values could not be saved. Check the highlighted fields and save again.', 'salon-booking-system');
+					$store->resolveToolResult($sessionId, '', '', false, $msg);
+				}
+
+				return rest_ensure_response(array('ok' => $saved, 'message' => $msg, 'can_undo' => $store->canUndo()));
+			}
+
+			if ($saved) {
+				$store->setUndoSnapshot(
+					'propose_page_changes',
+					array('changes' => $pending['changes']),
+					array('page_key' => $pending['page_key'])
+				);
+				$store->appendAudit('propose_page_changes', array('action' => 'apply', 'session_id' => $sessionId, 'page' => $pending['page_key']));
+				$msg = __('Saved.', 'salon-booking-system') . "
+" . implode("
+", $lines);
+				$store->resolveToolResult(
+					$sessionId,
+					$pending['tool_call_id'],
+					'APPLIED: the merchant pressed Apply and save and the page saved: ' . implode('; ', $lines),
+					false,
+					$msg
+				);
+			} else {
+				$msg = sprintf(
+					/* translators: %s: list of field labels */
+					__('The page did not save: %s. Check the message at the top of the page, fix the field and save again.', 'salon-booking-system'),
+					implode(', ', $missed ? $missed : array(__('the change', 'salon-booking-system')))
+				);
+				$store->resolveToolResult(
+					$sessionId,
+					$pending['tool_call_id'],
+					'FAILED: the page refused the save or did not keep: ' . implode(', ', $missed) . '. Nothing else was changed by you.',
+					true,
+					$msg
+				);
+			}
+			SLN_AI_ContextPack::bustCache();
+
+			return rest_ensure_response(
+				array(
+					'ok'       => $saved,
+					'message'  => $msg,
+					'can_undo' => $saved,
+				)
+			);
+		}
+
+		return new WP_Error('sln_ai_step', 'Unknown step.', array('status' => 400));
 	}
 
 	/**

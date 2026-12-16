@@ -9,15 +9,7 @@ class SLN_Admin_Settings {
 
 	public function __construct(SLN_Plugin $plugin) {
 		$this->plugin = $plugin;
-		$this->tabs = apply_filters('sln.settings.tabs', array(
-			'general' => __('General', 'salon-booking-system'),
-			'booking' => __('Booking Rules', 'salon-booking-system'),
-			'checkout' => __('Checkout', 'salon-booking-system'),
-			'payments' => __('Payments', 'salon-booking-system'),
-			'style' => __('Style', 'salon-booking-system'),
-			'gcalendar' => __('Google Calendar', 'salon-booking-system'),
-			'documentation' => __('Support', 'salon-booking-system'),
-		), $plugin);
+		$this->tabs = self::getRegisteredTabs($plugin);
 		add_action('admin_menu', array($this, 'admin_menu'), 12);
 		if (defined("SLN_VERSION_PAY") && SLN_VERSION_PAY) {
 			$this->addTabHooks();
@@ -26,6 +18,23 @@ class SLN_Admin_Settings {
 		add_filter('sln.settings.general.fields', array($this, 'initSmsServices'));
 		
 		// Add security warning for unconfigured reCAPTCHA
+	}
+
+	/**
+	 * Settings tabs, slug => label (filter: sln.settings.tabs).
+	 *
+	 * @return array
+	 */
+	public static function getRegisteredTabs(SLN_Plugin $plugin) {
+		return apply_filters('sln.settings.tabs', array(
+			'general' => __('General', 'salon-booking-system'),
+			'booking' => __('Booking Rules', 'salon-booking-system'),
+			'checkout' => __('Checkout', 'salon-booking-system'),
+			'payments' => __('Payments', 'salon-booking-system'),
+			'style' => __('Style', 'salon-booking-system'),
+			'gcalendar' => __('Google Calendar', 'salon-booking-system'),
+			'documentation' => __('Support', 'salon-booking-system'),
+		), $plugin);
 	}
 
 	public function admin_menu() {
@@ -56,6 +65,10 @@ class SLN_Admin_Settings {
 			throw new Exception('Class ' . $class_name . ' not implement SLN_Admin_SettingTabs_AbstractTab');
 		}
 		$tab = new $class_name($current, $this->tabs[$current], $this->plugin);
+		if (SLN_Action_InitScripts::isAdminUiV2()) {
+			$this->showV2($tab, $current);
+			return;
+		}
 		?>
         <div id="sln-salon--admin" class="wrap sln-bootstrap sln-salon--settings <?php if (!defined("SLN_VERSION_PAY") || !SLN_VERSION_PAY) {echo " sln-salon--settings--free";}?>">
             <div class="row">
@@ -81,6 +94,47 @@ class SLN_Admin_Settings {
         </div><!-- wrap -->
         <?php
 }
+
+	/**
+	 * Admin UI v2 layout: grouped side menu + search, the tab's form, and a
+	 * save bar that appears with unsaved changes. Same form, fields, nonce
+	 * and submit button as the legacy layout.
+	 */
+	private function showV2(SLN_Admin_SettingTabs_AbstractTab $tab, $current) {
+		$shell = new SLN_Admin_SettingsShell($this->plugin, $this->tabs);
+		$part = SLN_Admin_SettingsShell::currentPart($current);
+		$partCss = $shell->partCss($current, $part);
+		?>
+        <div id="sln-salon--admin" class="wrap sln-bootstrap sln-salon--settings sbs-settings-v2<?php if (!defined("SLN_VERSION_PAY") || !SLN_VERSION_PAY) {echo " sln-salon--settings--free";}?>">
+            <h1 class="sln-salon--admin__breadcrumbs">
+                <span><?php esc_html_e('Salon Booking', 'salon-booking-system');?></span>
+                <span><?php esc_html_e('Settings', 'salon-booking-system');?></span>
+                <span><?php echo esc_html($shell->getTitle($current, $part)); ?></span>
+            </h1>
+            <?php if ($partCss) : ?>
+                <style id="sbs-settings-part"><?php echo $partCss; // phpcs:ignore WordPress.Security.EscapeOutput -- built from sanitized section ids ?></style>
+            <?php endif; ?>
+
+            <?php settings_errors();?>
+            <?php echo $this->plugin->loadView('admin/help'); ?>
+
+            <div class="sbs-settings">
+                <?php $shell->renderNav($current, $part); ?>
+                <?php $rail = $shell->renderRail($current, $part); ?>
+                <div class="sbs-settings__main<?php echo $rail ? ' has-rail' : ''; ?>">
+                    <?php echo $rail; // phpcs:ignore WordPress.Security.EscapeOutput -- rendered view ?>
+                    <form method="post" action="<?php echo esc_url(admin_url('admin.php?page=' . self::PAGE . '&tab=' . $current . ($part !== '' ? '&part=' . $part : ''))); ?>" enctype="multipart/form-data" class="sbs-settings__form"<?php echo $part !== '' ? ' data-part="' . esc_attr($part) . '"' : ''; ?>>
+                        <?php
+                        $tab->show();
+                        wp_nonce_field(self::PAGE . $current, self::PAGE . $current);
+                        ?>
+                    </form>
+                </div>
+            </div>
+            <?php $shell->renderSaveBar(); ?>
+        </div><!-- wrap -->
+        <?php
+	}
 
 	private function addTabHooks() {
 		add_filter('sln.settings.payments.fields', array($this, 'initGateways'));
@@ -138,7 +192,41 @@ class SLN_Admin_Settings {
             true
         );
 
+		if (SLN_Action_InitScripts::isAdminUiV2()) {
+			$shell = new SLN_Admin_SettingsShell($this->plugin, $this->tabs);
+			SLN_Action_InitScripts::enqueueSaveBar();
+			wp_enqueue_script(
+				'salon-settings-shell',
+				SLN_PLUGIN_URL . '/js/admin/settings-shell.js',
+				array('salon-save-bar'),
+				SLN_Action_InitScripts::ASSETS_VERSION,
+				true
+			);
+			wp_localize_script('salon-settings-shell', 'slnSettingsShell', $shell->getScriptData($this->getCurrentTab()));
+		}
+
+		if (in_array($this->getCurrentTab(), array('general', 'booking', 'checkout'), true) && SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Action_InitScripts::enqueueMessageEditor();
+		}
+
+		if ($this->getCurrentTab() === 'general' && SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Action_InitScripts::enqueueSmsSettings();
+			SLN_Action_InitScripts::enqueueFollowupsSettings();
+		}
+
+		if (in_array($this->getCurrentTab(), array('general', 'gcalendar'), true) && SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Action_InitScripts::enqueueConnectionSettings();
+		}
+
+		if ($this->getCurrentTab() === 'booking' && SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Action_InitScripts::enqueueBookingRules();
+		}
+
 		if (isset($_GET['tab']) && $_GET['tab'] == 'style') {
+			if (SLN_Action_InitScripts::isAdminUiV2()) {
+				SLN_Action_InitScripts::enqueueBookingFormStyle();
+				return;
+			}
 			SLN_Action_InitScripts::enqueueColorPicker();
 			wp_enqueue_script(
 				'salon-customColors',

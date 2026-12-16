@@ -148,7 +148,7 @@ class App_Controller extends REST_Controller
                     'php_format' => \SLN_Enum_TimeFormat::getPhpFormat($time_format),
                     'js_format' => \SLN_Enum_TimeFormat::getJsFormat($time_format),
                 ),
-                'interval_mins' => $s->get('interval'),
+                'interval_mins' => $s->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL,
                 'locale' => $s->getDateLocale(),
                 'discounts_enabled' => (bool)$s->get('enable_discount_system'),
                 'currency' => $s->getCurrency(),

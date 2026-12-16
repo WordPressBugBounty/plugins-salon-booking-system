@@ -3120,7 +3120,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Schließen"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6649,7 +6649,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Speichern"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12176,3 +12176,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Neuigkeiten"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hat ein neues Aussehen"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Gleiche Funktionen, leichter zu finden. Das hat sich geändert:"
+
+msgid "Clearer pages"
+msgstr "Übersichtlichere Seiten"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Dienstleistungen, Mitarbeiter/innen, Kunden und Einstellungen sind in auf- und zuklappbare Abschnitte unterteilt, jeweils mit einer kurzen Zusammenfassung."
+
+msgid "Search on every list"
+msgstr "Suche in jeder Liste"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Die Ergebnisse werden schon während der Eingabe aktualisiert. Buchungsfilter werden angewendet, sobald Sie sie auswählen."
+
+msgid "Save without scrolling"
+msgstr "Speichern ohne Scrollen"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Wenn Sie etwas ändern, bleibt die Schaltfläche „Speichern“ am unteren Bildschirmrand."
+
+msgid "Old names are still shown"
+msgstr "Alte Bezeichnungen werden weiterhin angezeigt"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ein umbenanntes Feld zeigt seine alte Bezeichnung an, z. B. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Früher „Preise ausblenden“."
+
+msgid "Can’t find a setting?"
+msgstr "Sie finden eine Einstellung nicht?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Fragen Sie den KI-Assistenten in der Ecke jeder Einstellungsseite. Er zeigt Ihnen, wo sich die Einstellung befindet, oder ändert sie für Sie."
+
+msgid "Take a 1-minute tour"
+msgstr "Tour in 1 Minute starten"
+
+msgid "Got it"
+msgstr "Verstanden"
+
+msgid "Prefer the old layout for now?"
+msgstr "Lieber vorerst das alte Layout?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Zurückwechseln unter Einstellungen → Stil"
+
+msgid "New"
+msgstr "Neu"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Schritt %1$d von %2$d"
+
+msgid "Skip tour"
+msgstr "Tour überspringen"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Close the tour"
+msgstr "Tour schließen"
+
+msgid "Pages are now in sections"
+msgstr "Seiten sind jetzt in Abschnitte gegliedert"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klicken Sie auf einen Titel, um den Abschnitt auf- oder zuzuklappen. Bei Dienstleistungen, Mitarbeiter/innen und Kunden zeigt ein zugeklappter Abschnitt eine kurze Zusammenfassung seines Inhalts."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sobald Sie etwas ändern, erscheint diese Leiste am unteren Bildschirmrand. Sie bleibt dort, bis Sie speichern oder verwerfen."
+
+msgid "You have unsaved changes"
+msgstr "Sie haben ungespeicherte Änderungen"
+
+msgid "Discard"
+msgstr "Verwerfen"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Fragen Sie hier den KI-Assistenten. Er zeigt Ihnen, wo sich die Einstellung befindet, oder ändert sie für Sie."

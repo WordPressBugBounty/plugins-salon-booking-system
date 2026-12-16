@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "ބަންދުކުރޭ"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "ކުރިއަށް"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "ސޭވް ކުރޭ"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "އާ ކަންތައްތައް"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking އަށް އާ ސޫރައެއް"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "އެއް ފީޗަރުތައް، ހޯދަން ފަސޭހަ. ބަދަލުވި ކަންތައްތައް:"
+
+msgid "Clearer pages"
+msgstr "ސާފު ޞަފްޙާތައް"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "ޚިދުމަތްތައް، އެސިސްޓެންޓުން، ކަސްޓަމަރުން އަދި ސެޓިންގްސް ވަނީ ހުޅުވައި ބަންދުކުރެވޭ ބައިތަކަށް ބަހާލެވިފައި، ކޮންމެ ބައެއްގައި ކުރު ޚުލާޞާއެއް ހުރެއެވެ."
+
+msgid "Search on every list"
+msgstr "ކޮންމެ ލިސްޓެއްގައި ހޯދުން"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "ޓައިޕް ކުރަމުން ދާއިރު ނަތީޖާ އަޕްޑޭޓް ވެއެވެ. ބުކިންގ ފިލްޓަރުތައް ހޮވާލުމާއެކު ލާގޫވެއެވެ."
+
+msgid "Save without scrolling"
+msgstr "ސްކްރޯލް ނުކޮށް ސޭވް ކުރުން"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "އެއްވެސް ކަމެއް ބަދަލުކުރާއިރު، ސޭވް ބަޓަން ސްކްރީނުގެ ތިރީގައި ހުންނާނެއެވެ."
+
+msgid "Old names are still shown"
+msgstr "ކުރީގެ ނަންތައް އަދިވެސް ފެންނާނެ"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "ނަން ބަދަލުކުރެވިފައިވާ ފީލްޑެއްގައި ކުރީގެ ލޭބަލް ފެންނާނެ، މިސާލަކަށް %s"
+
+msgid "Was “Hide prices”."
+msgstr "ކުރިން “އަގުތައް ފޮރުވާ”."
+
+msgid "Can’t find a setting?"
+msgstr "ސެޓިންގއެއް ނުފެނިގެންތަ؟"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ކޮންމެ ސެޓިންގްސް ޞަފްޙާއެއްގެ ކަނުގައިވާ AI އެސިސްޓެންޓާ ސުވާލުކުރައްވާ. ސެޓިންގ ހުރި ތަން ދައްކައިދޭނެ، ނުވަތަ ތިޔަބޭފުޅާގެ ބަދަލުގައި ބަދަލުކޮށްދޭނެ."
+
+msgid "Take a 1-minute tour"
+msgstr "1 މިނެޓުގެ ޓުއަރެއް ބައްލަވާ"
+
+msgid "Got it"
+msgstr "ވިސްނިއްޖެ"
+
+msgid "Prefer the old layout for now?"
+msgstr "މިހާރަށް ކުރީގެ ލޭއައުޓް ރަނގަޅުތަ؟"
+
+msgid "Switch back in Settings → Style"
+msgstr "ސެޓިންގްސް → ސްޓައިލް އިން އަނބުރާ ބަދަލުކުރައްވާ"
+
+msgid "New"
+msgstr "އާ"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%2$d ގެ ތެރެއިން ފިޔަވަޅު %1$d"
+
+msgid "Skip tour"
+msgstr "ޓުއަރު ދޫކޮށްލާ"
+
+msgid "Done"
+msgstr "ނިމުނީ"
+
+msgid "Close the tour"
+msgstr "ޓުއަރު ބަންދުކުރޭ"
+
+msgid "Pages are now in sections"
+msgstr "ޞަފްޙާތައް މިހާރު ވަނީ ބައިތަކަށް ބަހާލެވިފައި"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "ބައެއް ހުޅުވުމަށް ނުވަތަ ބަންދުކުރުމަށް އޭގެ ސުރުޚީއަށް ކްލިކް ކުރައްވާ. ޚިދުމަތްތައް، އެސިސްޓެންޓުން އަދި ކަސްޓަމަރުންގެ ޞަފްޙާތަކުގައި، ބަންދުކުރެވިފައިވާ ބައެއްގައި އޭގެ ތެރޭގައިވާ ކަންތައްތަކުގެ ކުރު ޚުލާޞާއެއް ފެންނާނެ."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "އެއްވެސް ކަމެއް ބަދަލުކުރުމާއެކު މި ބާރު ސްކްރީނުގެ ތިރީގައި ފެނިގެންދާނެ. ބަދަލުތައް ސޭވް ކުރުމަށް ނުވަތަ ދޫކޮށްލުމަށް ދާންދެން އެ ހުންނާނެ."
+
+msgid "You have unsaved changes"
+msgstr "ސޭވް ނުކުރާ ބަދަލުތައް އެބަހުރި"
+
+msgid "Discard"
+msgstr "ދޫކޮށްލާ"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "މިތާނގައި AI އެސިސްޓެންޓާ ސުވާލުކުރައްވާ. ސެޓިންގ ހުރި ތަން ދައްކައިދޭނެ، ނުވަތަ ތިޔަބޭފުޅާގެ ބަދަލުގައި ބަދަލުކޮށްދޭނެ."

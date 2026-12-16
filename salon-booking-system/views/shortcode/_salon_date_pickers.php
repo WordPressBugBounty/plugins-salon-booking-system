@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <?php $datepicker = ob_get_clean();
 ob_start();?>
 <div id="sln_timepicker_viewdate"></div>
-<?php SLN_Form::fieldJSTime('sln[time]', $date, array('interval' => $plugin->getSettings()->get('interval'), 'inline' => true))?>
+<?php SLN_Form::fieldJSTime('sln[time]', $date, array('interval' => $plugin->getSettings()->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL, 'inline' => true))?>
 <input name="sln[time]" type="hidden" value="<?php echo esc_html(SLN_plugin::getInstance()->format()->time($date)) ?>"/>
 <?php $timepicker = ob_get_clean();?>
 

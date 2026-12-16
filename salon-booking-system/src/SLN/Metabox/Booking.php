@@ -183,6 +183,11 @@ class SLN_Metabox_Booking extends SLN_Metabox_Abstract
             return;
         }
 
+        // Someone who can't see the address didn't change it: leave the customer's account alone.
+        $sentEmail        = isset($_POST['_sln_booking_email']) ? sanitize_text_field(wp_unslash($_POST['_sln_booking_email'])) : '';
+        $keepAccountEmail = SLN_Helper_HiddenContacts::isHidden('email')
+            && ($sentEmail === '' || SLN_Helper_HiddenContacts::isMask($sentEmail));
+        $_POST = SLN_Helper_HiddenContacts::restore($_POST, isset($_REQUEST['post_author']) ? (int) $_REQUEST['post_author'] : 0);
         $_POST['_sln_booking_services'] = $this->processServicesSubmission(isset($_POST['_sln_booking']) ? $_POST['_sln_booking'] : array());
         $_POST['_sln_booking_services_resources'] = isset($_POST['_sln_booking']['services_resources']) ? $_POST['_sln_booking']['services_resources'] : array();
         if(count($_POST['_sln_booking_services']) == 0){
@@ -341,6 +346,9 @@ class SLN_Metabox_Booking extends SLN_Metabox_Abstract
 
 	    if ( $userdata && ! SLN_Wrapper_Customer::isStaff( $userdata ) && SLN_Admin_Customers::current_user_can_manage_customer( $user_id ) ) {
 		foreach (['email'=>'user_email','firstname'=>'first_name','lastname'=>'last_name'] as $field => $wp_field) {
+		    if ($field === 'email' && $keepAccountEmail) {
+			continue;
+		    }
 		    $value = sanitize_text_field($_POST['_sln_booking_'.$field]);
 		    if($field === 'email' ){
 			if ( !empty($value) && !filter_var(

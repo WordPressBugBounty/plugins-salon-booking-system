@@ -95,7 +95,8 @@ jQuery(function ($) {
 		if ($this.is(":checked")) {
 			$target.removeClass("hide");
 			$exclusive.addClass("hide");
-			$("#_sln_service_exclusive").val(0);
+			// Untick it. Changing its value to 0 made a later tick save as off.
+			$("#_sln_service_exclusive").prop("checked", false);
 		} else {
 			$target.addClass("hide");
 			$exclusive.removeClass("hide");
@@ -247,7 +248,7 @@ jQuery(function ($) {
 			}
 		});
 
-	$("#salon_settings_sms_provider").on("change", function () {
+	$("#salon_settings_sms_provider:not([data-sms-provider])").on("change", function () {
 		$("#salon_settings_whatsapp_enabled").prop("checked", false);
 		$(".enabled-whatsapp-checkbox").toggleClass(
 			"hide",

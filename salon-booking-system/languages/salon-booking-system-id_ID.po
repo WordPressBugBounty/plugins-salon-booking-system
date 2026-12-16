@@ -3121,7 +3121,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Berikutnya"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Simpan"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12175,3 +12175,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "Sembunyikan"
+
+msgid "What’s new"
+msgstr "Yang baru"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking punya tampilan baru"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Fitur yang sama, lebih mudah ditemukan. Inilah yang berubah:"
+
+msgid "Clearer pages"
+msgstr "Halaman lebih jelas"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Layanan, asisten, pelanggan, dan pengaturan dibagi menjadi bagian-bagian yang dapat Anda buka dan tutup, masing-masing dengan ringkasan singkat."
+
+msgid "Search on every list"
+msgstr "Pencarian di setiap daftar"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Hasil diperbarui saat Anda mengetik. Filter pemesanan langsung diterapkan begitu Anda memilihnya."
+
+msgid "Save without scrolling"
+msgstr "Simpan tanpa menggulir"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Saat Anda mengubah sesuatu, tombol Simpan tetap berada di bagian bawah layar."
+
+msgid "Old names are still shown"
+msgstr "Nama lama tetap ditampilkan"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Kolom yang diganti namanya menampilkan label lamanya, misalnya %s"
+
+msgid "Was “Hide prices”."
+msgstr "Sebelumnya “Sembunyikan harga”."
+
+msgid "Can’t find a setting?"
+msgstr "Tidak menemukan pengaturan?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Tanyakan kepada asisten AI di pojok setiap halaman pengaturan. Asisten akan menunjukkan letak pengaturan tersebut, atau mengubahnya untuk Anda."
+
+msgid "Take a 1-minute tour"
+msgstr "Ikuti tur 1 menit"
+
+msgid "Got it"
+msgstr "Mengerti"
+
+msgid "Prefer the old layout for now?"
+msgstr "Lebih suka tata letak lama untuk sementara?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Kembali melalui Pengaturan → Gaya"
+
+msgid "New"
+msgstr "Baru"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Langkah %1$d dari %2$d"
+
+msgid "Skip tour"
+msgstr "Lewati tur"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Close the tour"
+msgstr "Tutup tur"
+
+msgid "Pages are now in sections"
+msgstr "Halaman kini dibagi menjadi beberapa bagian"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik judul untuk membuka atau menutup bagian. Pada layanan, asisten, dan pelanggan, bagian yang tertutup menampilkan ringkasan singkat isinya."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Begitu Anda mengubah sesuatu, bilah ini muncul di bagian bawah layar. Bilah ini tetap di sana sampai Anda menyimpan atau membuang perubahan."
+
+msgid "You have unsaved changes"
+msgstr "Ada perubahan yang belum disimpan"
+
+msgid "Discard"
+msgstr "Buang"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Tanyakan kepada asisten AI di sini. Asisten akan menunjukkan letak pengaturan tersebut, atau mengubahnya untuk Anda."

@@ -4,20 +4,25 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 $plugin = SLN_Plugin::getInstance();
 include $this->plugin->getViewFile('admin/utilities/settings_inpage_navbar');
-sum(
+$sln_v2 = SLN_Action_InitScripts::isAdminUiV2();
+sum(...array_values(array_filter(array(
     // link anchor, link text
     array('#sln-salon_information', __('Salon information', 'salon-booking-system')),
     array('#sln-date_time_settings', __('Date and Time settings', 'salon-booking-system')),
     array('#sln-assistant_selection', __('Assistant selection', 'salon-booking-system')),
     array('#sln-sms_services', __('SMS services', 'salon-booking-system')),
-    array('#sln-email_new_booking', __('Email notification services', 'salon-booking-system')),
+    array('#sln-email_new_booking', $sln_v2 ? __('New booking email', 'salon-booking-system') : __('Email notification services', 'salon-booking-system')),
+    $sln_v2 ? array('#sln-email_services', __('Email reminder', 'salon-booking-system')) : null,
     array('#sln-automatic_follow-up', __('Automatic follow-up', 'salon-booking-system')),
-    array('#sln-automatic_feedback_reminder', __('Automatic feedback reminder', 'salon-booking-system')),
-    array('#sln-api_services', __('API services', 'salon-booking-system')),
+    array('#sln-automatic_feedback_reminder', $sln_v2 ? __('Review requests', 'salon-booking-system') : __('Automatic feedback reminder', 'salon-booking-system')),
+    array('#sln-api_services', !$sln_v2 ? __('API services', 'salon-booking-system') : (defined('SLN_VERSION_PAY') ? __('Push notifications', 'salon-booking-system') : __('Address auto-fill', 'salon-booking-system'))),
+    $sln_v2 && defined('SLN_VERSION_PAY') ? array('#sln-address_autofill', __('Address auto-fill', 'salon-booking-system')) : null,
+    $sln_v2 ? array('#sln-zapier', 'Zapier') : null,
     array('#sln-bot_protection', __('Bot Protection', 'salon-booking-system')),
+    $sln_v2 ? array('#sln-rate_limiting', __('Booking attempts limit', 'salon-booking-system')) : null,
     array('#sln-administration_rules', __('Administration rules', 'salon-booking-system')),
     array('#sln-salon_booking_system_required_pages', __('Salon Booking System required pages', 'salon-booking-system'))
-);
+))));
 ?>
 
 <div id="sln-salon_information" class="sln-box sln-box--main sln-box--haspanel sln-box--haspanel--open">
@@ -45,6 +50,7 @@ sum(
                     'gen_email',
                     __('Admin notification e-mail(s)', 'salon-booking-system'),
                     array(
+                        'attrs' => array('data-sbs-control' => 'chips'),
                         'help' => sprintf(
                             // translators: %s: the default email address of the site
                             __('Enter one or more email addresses separated by commas. Leaving this field empty will use the default site email <strong>(%s)</strong>.', 'salon-booking-system'),
@@ -125,7 +131,7 @@ sum(
                     $field,
                     SLN_Enum_DateFormat::toArray(),
                     $this->getOpt('date_format'),
-                    array(),
+                    array('attrs' => array('data-sbs-control' => 'segmented')),
                     true
                 ) ?>
             </div>
@@ -136,7 +142,7 @@ sum(
                     $field,
                     SLN_Enum_TimeFormat::toArray(),
                     $this->getOpt('time_format'),
-                    array(),
+                    array('attrs' => array('data-sbs-control' => 'segmented')),
                     true
                 ) ?>
             </div>
@@ -283,6 +289,9 @@ sum(
     </div>
 </div>
 <?php echo SLN_Plugin::getInstance()->loadView('settings/_tab_general_sms', array('helper' => $this)); ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()): ?>
+<?php include $this->plugin->getViewFile('settings/_email_settings'); ?>
+<?php else: ?>
 <div id="sln-email_new_booking" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('New booking email notification to customer', 'salon-booking-system') ?></h2>
     <div class="collapse sln-box__panelcollapse">
@@ -354,6 +363,10 @@ sum(
     </div>
 </div>
 
+<?php endif; ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()): ?>
+<?php include $this->plugin->getViewFile('settings/_followups_settings'); ?>
+<?php else: ?>
 <div id="sln-automatic_follow-up" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Automatic follow-up', 'salon-booking-system') ?></h2>
     <div class="collapse sln-box__panelcollapse">
@@ -534,6 +547,11 @@ sum(
         </div>
     </div>
 </div>
+<?php endif; ?>
+<?php if ($sln_v2): ?>
+<?php include $this->plugin->getViewFile('settings/_integrations_settings'); ?>
+<?php include $this->plugin->getViewFile('settings/_security_settings'); ?>
+<?php else: ?>
 <div id="sln-api_services" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('API services', 'salon-booking-system') ?></h2>
     <div class="collapse sln-box__panelcollapse">
@@ -591,6 +609,7 @@ sum(
         <?php echo SLN_Plugin::getInstance()->loadView('settings/_tab_general_bot_protection', array('helper' => $this)); ?>
     </div>
 </div>
+<?php endif; ?>
 <?php do_action('sln.template.settings.general.before_date_time', $this) ?>
 <div id="sln-administration_rules" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Administration rules', 'salon-booking-system') ?></h2>

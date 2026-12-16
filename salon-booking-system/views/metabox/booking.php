@@ -11,7 +11,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * @var SLN_DateTime|null $date
  * @var SLN_DateTime|null $time
  */
-use SLB_API_Mobile\Helper\UserRoleHelper;
 $helper->showNonce($postType);
 SLN_Action_InitScripts::enqueueCustomBookingUser();
 $additional_fields = SLN_Enum_CheckoutFields::forBooking();
@@ -205,10 +204,8 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
 
     $selectedDate = !empty($date) ? $date : $booking->getDate(SLN_TimeFunc::getWpTimezone());
     $selectedTime = !empty($time) ? $time : $booking->getTime(SLN_TimeFunc::getWpTimezone());
-    $user_role_helper = new UserRoleHelper();
-
-    $hide_phone = $user_role_helper->is_hide_customer_phone();
-    $hide_email = $user_role_helper->is_hide_customer_email();
+    $hide_phone = SLN_Helper_HiddenContacts::isHidden('phone');
+    $hide_email = SLN_Helper_HiddenContacts::isHidden('email');
 
     $intervalDate = clone $selectedDate;
     // Pass the booking's current duration so the initial (page-render) time
@@ -237,9 +234,26 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
                             <select id="sln-update-user-field"
                                 data-nomatches="<?php esc_html_e('no users found', 'salon-booking-system') ?>"
                                 data-placeholder="<?php esc_html_e('Search for a user', 'salon-booking-system') ?>"
+                                <?php
+                                // "New booking" on a customer page passes the customer.
+                                $sln_new_for = isset($_GET['customer']) && !isset($_GET['post']) ? get_userdata(absint($_GET['customer'])) : false; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+                                if ($sln_new_for && SLN_Admin_Customers::current_user_can_manage_customer($sln_new_for->ID)) {
+                                    printf(
+                                        'data-customer="%d" data-customer-name="%s"',
+                                        (int) $sln_new_for->ID,
+                                        esc_attr(trim($sln_new_for->first_name . ' ' . $sln_new_for->last_name))
+                                    );
+                                }
+                                ?>
                                 class="form-control">
                             </select>
-                            <p class="help-block"><?php esc_html_e('Just start typing a name, email, or phone number in the search field to quickly find the user you need!', 'salon-booking-system') ?></p>
+                            <p class="help-block"><?php
+                                if ($hide_phone || $hide_email) {
+                                    esc_html_e('Start typing a name to find a customer.', 'salon-booking-system');
+                                } else {
+                                    esc_html_e('Just start typing a name, email, or phone number in the search field to quickly find the user you need!', 'salon-booking-system');
+                                }
+                            ?></p>
                         </div>
                     </div>
                     <div class="col-xs-12 col-sm-4">
@@ -300,14 +314,16 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
                                         $additional_opts[2]['type'] = 'email';
                                         $additional_opts[2]['required'] = false;
                                         if($hide_email){
-                                            $additional_opts[2]['type'] = 'password';
+                                            // "text": the placeholder is not a valid address for the browser.
+                                            $additional_opts[2]['type'] = 'text';
+                                            $additional_opts[1] = SLN_Helper_HiddenContacts::show($key, $value);
                                         }
 
                                     }
                                     if ($key == 'phone') {
                                         $additional_opts[2]['type'] = 'tel';
                                         if($hide_phone){
-                                            $additional_opts[2]['type'] = 'password';
+                                            $additional_opts[1] = SLN_Helper_HiddenContacts::show($key, $value);
                                         }
 
                                     }
@@ -365,7 +381,11 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
                             }
                         }
                     } ?>
-                    <?php SLN_Form::fieldText('_sln_booking_sms_prefix', $booking->getMeta('sms_prefix') ? $booking->getMeta('sms_prefix') : $plugin->getSettings()->get('sms_prefix'), array('type' => 'hidden')); ?>
+                    <?php SLN_Form::fieldText('_sln_booking_sms_prefix', $booking->getMeta('sms_prefix') && !$hide_phone ? $booking->getMeta('sms_prefix') : $plugin->getSettings()->get('sms_prefix'), array('type' => 'hidden')); ?>
+
+                    <?php if ($hide_phone || $hide_email) {
+                        SLN_Form::fieldText(SLN_Helper_HiddenContacts::SOURCE_FIELD, $booking->getId() . ':' . (int) $booking->getUserId(), array('type' => 'hidden'));
+                    } ?>
 
                     <?php SLN_Form::fieldText('_sln_booking_default_sms_prefix', $plugin->getSettings()->get('sms_prefix'), array('type' => 'hidden')); ?>
 
@@ -713,7 +733,7 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
                                 $helper->getFieldName($postType, 'time'),
                                 $selectedTime,
                                 array(
-                                    'interval' => $plugin->getSettings()->get('interval'),
+                                    'interval' => $plugin->getSettings()->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL,
                                     // Staff may type a time between two slots (e.g. 14:30
                                     // with a 60 minute interval); customers may not.
                                     'allow_unaligned' => SLN_Func::userCanSetUnalignedBookingTime(),

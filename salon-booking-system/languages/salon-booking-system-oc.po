@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Tampar"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Seguent"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Enregistrar"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Novetats"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking a un aspècte nòu"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Las meteissas foncionalitats, mai simplas de trobar. Vaquí çò que cambièt :"
+
+msgid "Clearer pages"
+msgstr "Paginas mai claras"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Los servicis, los assistents, los clients e los paramètres son devesits en seccions que podètz dobrir e tampar, cadun amb un brèu resumit."
+
+msgid "Search on every list"
+msgstr "Recèrca dins cada lista"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Los resultats se mètan a jorn pendent que picatz. Los filtres de reservacion s’aplican tre que los causissètz."
+
+msgid "Save without scrolling"
+msgstr "Enregistrar sens desfilar"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Quand modificatz quicòm, lo boton « Enregistrar » demòra en bas de l’ecran."
+
+msgid "Old names are still shown"
+msgstr "Los ancians noms son totjorn afichats"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un camp renomenat aficha son ancian nom, per exemple %s"
+
+msgid "Was “Hide prices”."
+msgstr "Abans èra « Amagar los prètz »."
+
+msgid "Can’t find a setting?"
+msgstr "Trobatz pas un paramètre ?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Demandatz a l’assistent IA dins lo canton de cada pagina de paramètres. Vos mòstra ont se tròba lo paramètre, o lo modifica per vos."
+
+msgid "Take a 1-minute tour"
+msgstr "Far una visita guidada d’una minuta"
+
+msgid "Got it"
+msgstr "Comprés"
+
+msgid "Prefer the old layout for now?"
+msgstr "Preferissètz l’ancian afichatge per ara ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Tornar en rèire dins Paramètres → Estil"
+
+msgid "New"
+msgstr "Nòu"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Etapa %1$d sus %2$d"
+
+msgid "Skip tour"
+msgstr "Passar la visita"
+
+msgid "Done"
+msgstr "Acabat"
+
+msgid "Close the tour"
+msgstr "Tampar la visita"
+
+msgid "Pages are now in sections"
+msgstr "Las paginas son ara en seccions"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Clicatz sus un títol per lo dobrir o lo tampar. Pels servicis, los assistents e los clients, una seccion tampada aficha un brèu resumit de son contengut."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Tre que modificatz quicòm, aquesta barra apareis en bas de l’ecran. I demòra fins que enregistretz o abandonetz las modificacions."
+
+msgid "You have unsaved changes"
+msgstr "Avètz de modificacions pas enregistradas"
+
+msgid "Discard"
+msgstr "Abandonar"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Demandatz aicí a l’assistent IA. Vos mòstra ont se tròba lo paramètre, o lo modifica per vos."

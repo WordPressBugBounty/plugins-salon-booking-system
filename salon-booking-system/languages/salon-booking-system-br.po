@@ -3135,7 +3135,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Serriñ"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6603,7 +6603,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "War-lerc'h"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6679,7 +6679,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Enrollañ"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12215,3 +12215,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Petra nevez"
+
+msgid "Salon Booking has a new look"
+msgstr "Un neuz nevez en deus Salon Booking"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "An hevelep arc'hweladurioù, aesoc'h da gavout. Setu ar pezh a zo cheñchet :"
+
+msgid "Clearer pages"
+msgstr "Pajennoù sklaeroc'h"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Rannet eo ar servijoù, ar skoazellerien, ar pratikoù hag an arventennoù e rannoù a c'hallit digeriñ ha serriñ, gant un diverradenn verr evit pep hini."
+
+msgid "Search on every list"
+msgstr "Klask e pep roll"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Hizivaet e vez an disoc'hoù e-pad ma skrivit. Lakaet e vez ar siloù emgavioù da dalvezout kerkent ha ma vezont dibabet."
+
+msgid "Save without scrolling"
+msgstr "Enrollañ hep dibunañ"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Pa cheñchit un dra bennak e chom ar bouton Enrollañ e traoñ ar skramm."
+
+msgid "Old names are still shown"
+msgstr "Diskouezet e vez c'hoazh an anvioù kozh"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ur vaezienn adanvet a ziskouez he skritellig kozh, evel %s"
+
+msgid "Was “Hide prices”."
+msgstr "Gwechall : « Kuzhat ar prizioù »."
+
+msgid "Can’t find a setting?"
+msgstr "N'emaoc'h ket o kavout un arventenn ?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Goulennit ouzh ar skoazeller IA e korn pep pajenn arventennoù. Diskouez a ra deoc'h e-lec'h emañ an arventenn, pe he cheñch a ra evidoc'h."
+
+msgid "Take a 1-minute tour"
+msgstr "Ober un droiad 1 vunutenn"
+
+msgid "Got it"
+msgstr "Komprenet"
+
+msgid "Prefer the old layout for now?"
+msgstr "Gwell eo ganeoc'h an aozadur kozh evit poent ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Distreiñ outañ en Arventennoù → Stil"
+
+msgid "New"
+msgstr "Nevez"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Pazenn %1$d diwar %2$d"
+
+msgid "Skip tour"
+msgstr "Tremen an droiad"
+
+msgid "Done"
+msgstr "Graet"
+
+msgid "Close the tour"
+msgstr "Serriñ an droiad"
+
+msgid "Pages are now in sections"
+msgstr "Rannet eo ar pajennoù e rannoù bremañ"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klikit war un titl evit digeriñ pe serriñ ar rann. War ar servijoù, ar skoazellerien hag ar pratikoù e ziskouez ur rann serret un diverradenn verr eus he endalc'had."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Kerkent ha ma cheñchit un dra bennak e teu ar varrenn-mañ war wel e traoñ ar skramm. Chom a ra eno betek ma enrollit pe ma nullit."
+
+msgid "You have unsaved changes"
+msgstr "Kemmoù n'int ket enrollet zo ganeoc'h"
+
+msgid "Discard"
+msgstr "Dilezel"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Goulennit ouzh ar skoazeller IA amañ. Diskouez a ra deoc'h e-lec'h emañ an arventenn, pe he cheñch a ra evidoc'h."

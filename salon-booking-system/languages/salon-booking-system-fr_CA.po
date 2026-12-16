@@ -3120,7 +3120,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6573,7 +6573,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Suivant"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6649,7 +6649,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Enregistrer"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12176,3 +12176,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Nouveautés"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking fait peau neuve"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Les mêmes fonctionnalités, plus faciles à trouver. Voici ce qui a changé :"
+
+msgid "Clearer pages"
+msgstr "Des pages plus claires"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Les services, les assistants, les clients et les réglages sont divisés en sections que vous pouvez ouvrir et fermer, chacune avec un court résumé."
+
+msgid "Search on every list"
+msgstr "Recherche dans chaque liste"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Les résultats se mettent à jour pendant que vous tapez. Les filtres de réservation s’appliquent dès que vous les choisissez."
+
+msgid "Save without scrolling"
+msgstr "Enregistrer sans défiler"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Lorsque vous modifiez quelque chose, le bouton « Enregistrer » reste au bas de l’écran."
+
+msgid "Old names are still shown"
+msgstr "Les anciens noms sont toujours affichés"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un champ renommé affiche son ancien libellé, par exemple %s"
+
+msgid "Was “Hide prices”."
+msgstr "Anciennement « Masquer les prix »."
+
+msgid "Can’t find a setting?"
+msgstr "Vous ne trouvez pas un réglage?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Demandez à l’assistant IA, dans le coin de chaque page de réglages. Il vous montre où se trouve le réglage, ou le modifie pour vous."
+
+msgid "Take a 1-minute tour"
+msgstr "Faire une visite guidée d’une minute"
+
+msgid "Got it"
+msgstr "Compris"
+
+msgid "Prefer the old layout for now?"
+msgstr "Vous préférez l’ancienne présentation pour l’instant?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Revenir en arrière dans Réglages → Style"
+
+msgid "New"
+msgstr "Nouveau"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Étape %1$d sur %2$d"
+
+msgid "Skip tour"
+msgstr "Passer la visite"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Close the tour"
+msgstr "Fermer la visite"
+
+msgid "Pages are now in sections"
+msgstr "Les pages sont maintenant en sections"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Cliquez sur un titre pour ouvrir ou fermer la section. Pour les services, les assistants et les clients, une section fermée affiche un court résumé de son contenu."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Dès que vous modifiez quelque chose, cette barre apparaît au bas de l’écran. Elle y reste jusqu’à ce que vous enregistriez ou annuliez vos modifications."
+
+msgid "You have unsaved changes"
+msgstr "Vous avez des modifications non enregistrées"
+
+msgid "Discard"
+msgstr "Annuler"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Demandez à l’assistant IA ici. Il vous montre où se trouve le réglage, ou le modifie pour vous."

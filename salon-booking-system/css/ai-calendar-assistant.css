@@ -373,3 +373,135 @@
 		height: min(82vh, 640px);
 	}
 }
+
+/* Settings, service and assistant pages (SLN_Admin_AIPagePanel) */
+.sln-ai-setup__changes {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.sln-ai-setup__change {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--sln-ai-cal-border, #e4e6ec);
+}
+.sln-ai-setup__change:last-child {
+	border-bottom: 0;
+}
+.sln-ai-setup__change-label {
+	font-weight: 600;
+	color: #2a2f3a;
+}
+.sln-ai-setup__change-section {
+	font-size: 12px;
+	color: #8a91a3;
+}
+.sln-ai-setup__change-values del {
+	color: #8a91a3;
+}
+.sln-ai-setup__change-values ins {
+	text-decoration: none;
+	font-weight: 600;
+	color: #1d7a46;
+}
+.sln-ai-setup__change-note {
+	margin: 8px 0 0;
+	font-size: 12px;
+	color: #6b5200;
+}
+.sln-ai-setup__undo-change {
+	margin-top: 6px !important;
+}
+.sln-ai-filled {
+	outline: 2px solid #4f5d95;
+	outline-offset: 4px;
+	border-radius: 6px;
+	transition: outline-color 0.6s ease;
+}
+.sln-ai-calendar.sln-ai-calendar--page .sln-ai-setup__suggestions:not([hidden]) {
+	display: flex !important;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 6px;
+	margin: 0;
+	padding: 2px 14px 12px;
+}
+
+.sln-ai-calendar.sln-ai-calendar--page .sln-ai-setup__chip {
+	width: auto;
+	max-width: 85%;
+	margin: 0;
+	padding: 6px 12px;
+	font-size: 12.5px;
+	line-height: 1.35;
+	text-align: left;
+	white-space: normal;
+}
+
+/* On settings and edit pages the launcher sits above the save bar: keep the panel below the admin bar. */
+.sln-ai-calendar.sln-ai-calendar--page .sln-ai-calendar__panel {
+	height: min(640px, calc(100vh - 212px));
+	min-height: 320px;
+}
+
+/* Page panel greeting: typing dots, then the suggestions fade in one after the other. */
+.sln-ai-calendar .sln-ai-setup__dots {
+	display: inline-flex;
+	gap: 4px;
+	padding: 4px 2px;
+}
+
+.sln-ai-calendar .sln-ai-setup__dots i {
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: currentColor;
+	opacity: 0.35;
+	animation: sln-ai-dots 1s ease-in-out infinite;
+}
+
+.sln-ai-calendar .sln-ai-setup__dots i:nth-child(2) {
+	animation-delay: 0.15s;
+}
+
+.sln-ai-calendar .sln-ai-setup__dots i:nth-child(3) {
+	animation-delay: 0.3s;
+}
+
+@keyframes sln-ai-dots {
+	0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+	30% { opacity: 0.9; transform: translateY(-3px); }
+}
+
+.sln-ai-calendar .sln-ai-setup__suggestions.is-entering .sln-ai-setup__chip {
+	animation: sln-ai-chip-in 0.3s ease-out both;
+}
+
+.sln-ai-calendar .sln-ai-setup__suggestions.is-entering .sln-ai-setup__chip:nth-child(2) {
+	animation-delay: 0.12s;
+}
+
+.sln-ai-calendar .sln-ai-setup__suggestions.is-entering .sln-ai-setup__chip:nth-child(3) {
+	animation-delay: 0.24s;
+}
+
+@keyframes sln-ai-chip-in {
+	from { opacity: 0; transform: translateY(4px); }
+	to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.sln-ai-calendar .sln-ai-setup__dots i,
+	.sln-ai-calendar .sln-ai-setup__suggestions.is-entering .sln-ai-setup__chip {
+		animation: none;
+	}
+}
+
+.sln-ai-calendar .sln-ai-setup__msg--typing {
+	width: auto !important;
+	min-width: 0 !important;
+	align-self: flex-start;
+	display: inline-block;
+}

@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "ياپ"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "كېيىنكى"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "ساقلا"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "نېمە يېڭىلىق بار"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking يېڭى قىياپەتكە ئىگە بولدى"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "ئىقتىدارلار ئوخشاش، تېپىش تېخىمۇ ئاسان. ئۆزگەرگەنلىرى تۆۋەندىكىچە:"
+
+msgid "Clearer pages"
+msgstr "تېخىمۇ ئېنىق بەتلەر"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "مۇلازىمەتلەر، ياردەمچىلەر، خېرىدارلار ۋە تەڭشەكلەر ئېچىپ-ياپقىلى بولىدىغان بۆلەكلەرگە ئايرىلدى، ھەر بىرىدە قىسقىچە خۇلاسە بار."
+
+msgid "Search on every list"
+msgstr "ھەر بىر تىزىملىكتە ئىزدەش"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "نەتىجىلەر يېزىۋاتقاندا يېڭىلىنىدۇ. ئالدىن بەلگىلەش سۈزگۈچلىرى تاللىغان ھامان ئىشلىتىلىدۇ."
+
+msgid "Save without scrolling"
+msgstr "سىيرىماي ساقلاش"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "بىرەر نەرسىنى ئۆزگەرتسىڭىز، «ساقلا» توپچىسى ئېكراننىڭ ئاستىدا تۇرىدۇ."
+
+msgid "Old names are still shown"
+msgstr "كونا ناملار يەنىلا كۆرسىتىلىدۇ"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "نامى ئۆزگەرتىلگەن رامكا كونا نامىنى كۆرسىتىدۇ، مەسىلەن %s"
+
+msgid "Was “Hide prices”."
+msgstr "ئىلگىرى «باھانى يوشۇرۇش» ئىدى."
+
+msgid "Can’t find a setting?"
+msgstr "تەڭشەكنى تاپالمىدىڭىزمۇ؟"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "خالىغان تەڭشەك بېتىنىڭ بۇلۇڭىدىكى سۈنئىي ئەقىل ياردەمچىسىدىن سوراڭ. ئۇ تەڭشەكنىڭ قەيەردە ئىكەنلىكىنى كۆرسىتىدۇ ياكى ئۇنى سىز ئۈچۈن ئۆزگەرتىدۇ."
+
+msgid "Take a 1-minute tour"
+msgstr "1 مىنۇتلۇق تونۇشتۇرۇشنى كۆرۈڭ"
+
+msgid "Got it"
+msgstr "چۈشەندىم"
+
+msgid "Prefer the old layout for now?"
+msgstr "ھازىرچە كونا ئورۇنلاشتۇرۇشنى ياقتۇرامسىز؟"
+
+msgid "Switch back in Settings → Style"
+msgstr "تەڭشەكلەر → ئۇسلۇب دا قايتۇرۇڭ"
+
+msgid "New"
+msgstr "يېڭى"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%2$d قەدەمنىڭ %1$d-قەدىمى"
+
+msgid "Skip tour"
+msgstr "تونۇشتۇرۇشتىن ئاتلاش"
+
+msgid "Done"
+msgstr "تامام"
+
+msgid "Close the tour"
+msgstr "تونۇشتۇرۇشنى يېپىش"
+
+msgid "Pages are now in sections"
+msgstr "بەتلەر ئەمدى بۆلەكلەرگە ئايرىلدى"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "بۆلەكنى ئېچىش ياكى يېپىش ئۈچۈن ماۋزۇنى چېكىڭ. مۇلازىمەتلەر، ياردەمچىلەر ۋە خېرىدارلار بەتلىرىدە، يېپىق بۆلەك ئىچىدىكى مەزمۇننىڭ قىسقىچە خۇلاسىسىنى كۆرسىتىدۇ."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "بىرەر نەرسىنى ئۆزگەرتكەن ھامان، بۇ بالداق ئېكراننىڭ ئاستىدا كۆرۈنىدۇ. ساقلىغۇچە ياكى بىكار قىلغۇچە ئۇ شۇ يەردە تۇرىدۇ."
+
+msgid "You have unsaved changes"
+msgstr "ساقلانمىغان ئۆزگەرتىشلىرىڭىز بار"
+
+msgid "Discard"
+msgstr "تاشلىۋەت"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "بۇ يەردە سۈنئىي ئەقىل ياردەمچىسىدىن سوراڭ. ئۇ تەڭشەكنىڭ قەيەردە ئىكەنلىكىنى كۆرسىتىدۇ ياكى ئۇنى سىز ئۈچۈن ئۆزگەرتىدۇ."

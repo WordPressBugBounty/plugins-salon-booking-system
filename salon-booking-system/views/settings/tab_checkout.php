@@ -78,6 +78,9 @@ sum(
     </div>
 </div>
 
+<?php if (SLN_Action_InitScripts::isAdminUiV2()): ?>
+<?php include __DIR__ . '/_checkout_fields.php'; ?>
+<?php else: ?>
 <div id="sln-checkout_form_fields" class="sln-box sln-box--main sln-checkout-fields sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Checkout form fields', 'salon-booking-system'); ?>
         <span class="block"><?php esc_html_e('Use this option to control the form fields to checkout', 'salon-booking-system') ?></span>
@@ -266,6 +269,13 @@ sum(
         </div>
     </div>
 </div>
+<?php endif; ?>
+<?php
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+    include $this->plugin->getViewFile('settings/_checkout_options');
+    return;
+}
+?>
     <div class="row">
         <div class="col-xs-12 col-sm-6">
             <div id="sln-advanced_discount_system" class="sln-box sln-box--main sln-box--main--small">

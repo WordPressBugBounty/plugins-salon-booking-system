@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "बन्द गर्नुहोस्"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "अर्को"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "सुरक्षित गर्नुहोस्"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "नयाँ के छ"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking को नयाँ रूप"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "उही सुविधाहरू, फेला पार्न अझ सजिलो। यी परिवर्तन भएका छन्:"
+
+msgid "Clearer pages"
+msgstr "अझ स्पष्ट पृष्ठहरू"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "सेवाहरू, सहायकहरू, ग्राहकहरू र सेटिङहरू खोल्न र बन्द गर्न मिल्ने खण्डहरूमा बाँडिएका छन्, प्रत्येकमा छोटो सारांश छ।"
+
+msgid "Search on every list"
+msgstr "हरेक सूचीमा खोज"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "तपाईंले टाइप गर्दै जाँदा नतिजाहरू अद्यावधिक हुन्छन्। बुकिङ फिल्टरहरू छान्नासाथ लागू हुन्छन्।"
+
+msgid "Save without scrolling"
+msgstr "स्क्रोल नगरी सुरक्षित गर्नुहोस्"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "तपाईंले केही परिवर्तन गर्दा, सुरक्षित गर्नुहोस् बटन स्क्रिनको तल रहिरहन्छ।"
+
+msgid "Old names are still shown"
+msgstr "पुराना नामहरू अझै देखाइन्छन्"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "नाम परिवर्तन गरिएको फिल्डले आफ्नो पुरानो लेबल देखाउँछ, जस्तै %s"
+
+msgid "Was “Hide prices”."
+msgstr "पहिले “मूल्यहरू लुकाउनुहोस्” थियो।"
+
+msgid "Can’t find a setting?"
+msgstr "कुनै सेटिङ फेला परेन?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "कुनै पनि सेटिङ पृष्ठको कुनामा रहेको AI सहायकलाई सोध्नुहोस्। यसले सेटिङ कहाँ छ देखाउँछ, वा तपाईंको लागि परिवर्तन गरिदिन्छ।"
+
+msgid "Take a 1-minute tour"
+msgstr "१ मिनेटको परिचय हेर्नुहोस्"
+
+msgid "Got it"
+msgstr "बुझें"
+
+msgid "Prefer the old layout for now?"
+msgstr "अहिलेलाई पुरानो लेआउट मन पर्छ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "सेटिङहरू → शैली मा फर्कनुहोस्"
+
+msgid "New"
+msgstr "नयाँ"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%2$d मध्ये चरण %1$d"
+
+msgid "Skip tour"
+msgstr "परिचय छोड्नुहोस्"
+
+msgid "Done"
+msgstr "सकियो"
+
+msgid "Close the tour"
+msgstr "परिचय बन्द गर्नुहोस्"
+
+msgid "Pages are now in sections"
+msgstr "पृष्ठहरू अब खण्डहरूमा छन्"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "खण्ड खोल्न वा बन्द गर्न यसको शीर्षकमा क्लिक गर्नुहोस्। सेवाहरू, सहायकहरू र ग्राहकहरूमा, बन्द खण्डले भित्र के छ भन्ने छोटो सारांश देखाउँछ।"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "तपाईंले केही परिवर्तन गर्नासाथ यो पट्टी स्क्रिनको तल देखिन्छ। तपाईंले सुरक्षित वा खारेज नगरेसम्म यो त्यहीँ रहन्छ।"
+
+msgid "You have unsaved changes"
+msgstr "तपाईंका परिवर्तनहरू सुरक्षित गरिएका छैनन्"
+
+msgid "Discard"
+msgstr "खारेज गर्नुहोस्"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "यहाँ AI सहायकलाई सोध्नुहोस्। यसले सेटिङ कहाँ छ देखाउँछ, वा तपाईंको लागि परिवर्तन गरिदिन्छ।"

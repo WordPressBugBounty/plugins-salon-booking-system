@@ -1973,7 +1973,7 @@ class SLN_Helper_Availability
 
     public function getInterval()
     {
-        return $this->settings->get('interval');
+        return $this->settings->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL;
     }
 
     public function getAvailableResourcesIdsForBookingService(SLN_Wrapper_Booking_Service $bs)

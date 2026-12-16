@@ -6,6 +6,24 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  */
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	SLN_Admin_SettingsSection::open('sln-attendance_tracking', __('Attendance tracking', 'salon-booking-system'), __('Keep note of who came and who didn’t.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<div class="sbs-sms__sets is-first">
+		<?php
+		SLN_Admin_SettingsSection::set('attendance_tracking', $helper->getOpt('attendance_tracking', 1), array(
+			'label' => __('Ask if the customer came', 'salon-booking-system'),
+			'help' => __('After an appointment you can mark it as attended or no-show. You also get a reminder in the calendar and the reports on lost income.', 'salon-booking-system'),
+			'was' => __('Track attendance (no-shows)', 'salon-booking-system'),
+		));
+		?>
+	</div>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
 <div id="sln-attendance_tracking" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Attendance tracking', 'salon-booking-system');?></h2>
     <div class="collapse sln-box__panelcollapse">

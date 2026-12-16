@@ -4117,7 +4117,7 @@ msgstr "Koľko ľudí sa môžete zúčastniť počas jedného času / sedenia?"
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr "Pošlite svoju recenziu"
+msgstr "Otváracie hodiny"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -6610,7 +6610,7 @@ msgstr "Predchádzajúca"
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr "Daľší"
+msgstr "Ďalší"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -12398,6 +12398,5192 @@ msgstr ""
 "Dosiahli ste maximálny limit počtu rezervácii pre bezplatnú verziu Salon "
 "Booking. <a href=\"http://salon.wordpresschef.it/salon-booking-plugin-"
 "pricing/\" target=\"blank\"> Aktualizujte Salon Booking na PRO verziu </a>."
+
+msgid "What’s new"
+msgstr "Čo je nové"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking má nový vzhľad"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Rovnaké funkcie, ľahšie ich nájdete. Toto sa zmenilo:"
+
+msgid "Clearer pages"
+msgstr "Prehľadnejšie stránky"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"Služby, pracovníci, zákazníci a nastavenia sú rozdelené do sekcií, ktoré "
+"môžete otvoriť a zavrieť, každá s krátkym súhrnom."
+
+msgid "Search on every list"
+msgstr "Vyhľadávanie v každom zozname"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"Výsledky sa aktualizujú počas písania. Filtre rezervácií sa použijú hneď, "
+"ako ich vyberiete."
+
+msgid "Save without scrolling"
+msgstr "Ukladanie bez posúvania"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr ""
+"Keď niečo zmeníte, tlačidlo „Uložiť“ zostane v spodnej časti obrazovky."
+
+msgid "Old names are still shown"
+msgstr "Staré názvy sa stále zobrazujú"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Premenované pole zobrazuje svoj starý názov, napríklad %s"
+
+msgid "Was “Hide prices”."
+msgstr "Predtým „Skryť ceny“."
+
+msgid "Can’t find a setting?"
+msgstr "Nemôžete nájsť nastavenie?"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"Opýtajte sa AI asistenta v rohu ktorejkoľvek stránky nastavení. Ukáže vám, "
+"kde sa nastavenie nachádza, alebo ho zmení za vás."
+
+msgid "Take a 1-minute tour"
+msgstr "Absolvovať 1-minútovú prehliadku"
+
+msgid "Got it"
+msgstr "Rozumiem"
+
+msgid "Prefer the old layout for now?"
+msgstr "Zatiaľ uprednostňujete starý vzhľad?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Prepnúť späť v Nastavenia → Štýl"
+
+msgid "New"
+msgstr "Nové"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Krok %1$d z %2$d"
+
+msgid "Skip tour"
+msgstr "Preskočiť prehliadku"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Close the tour"
+msgstr "Zavrieť prehliadku"
+
+msgid "Pages are now in sections"
+msgstr "Stránky sú teraz rozdelené do sekcií"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"Kliknutím na nadpis sekciu otvoríte alebo zavriete. Pri službách, "
+"pracovníkoch a zákazníkoch zobrazuje zatvorená sekcia krátky súhrn svojho "
+"obsahu."
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"Hneď ako niečo zmeníte, v spodnej časti obrazovky sa zobrazí tento panel. "
+"Zostane tam, kým zmeny neuložíte alebo nezahodíte."
+
+msgid "You have unsaved changes"
+msgstr "Máte neuložené zmeny"
+
+msgid "Discard"
+msgstr "Zahodiť"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"Opýtajte sa tu AI asistenta. Ukáže vám, kde sa nastavenie nachádza, alebo ho "
+"zmení za vás."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d zákazník vymazaný."
+msgstr[1] "%d zákazníci vymazaní."
+msgstr[2] "%d zákazníka vymazaného."
+msgstr[3] "%d zákazníkov vymazaných."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d zákazník nebol vymazaný: nemôžete vymazať účty, ktoré majú aj inú rolu."
+msgstr[1] ""
+"%d zákazníci neboli vymazaní: nemôžete vymazať účty, ktoré majú aj inú rolu."
+msgstr[2] ""
+"%d zákazníka nebolo vymazaných: nemôžete vymazať účty, ktoré majú aj inú "
+"rolu."
+msgstr[3] ""
+"%d zákazníkov nebolo vymazaných: nemôžete vymazať účty, ktoré majú aj inú "
+"rolu."
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "Skryté"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "(povinné)"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "Nebol nahraný žiadny súbor."
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr "Skryté nastaveniami salónu. Uložením zostane tak, ako je."
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "Nový zákazník"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "Bez mena"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "Všetci zákazníci"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "Zákazník uložený."
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "Nič sa neuložilo. To, čo ste napísali, tu stále je."
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "Zákazník od %s"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "Zvyčajne %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "Zavolať"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "Nová rezervácia"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "Ďalšia rezervácia"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "%s mesačne"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "Minuté"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "%s na rezerváciu"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "Nedostavenia"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "z %s minulej rezervácie"
+msgstr[1] "z %s minulých rezervácií"
+msgstr[2] "z %s minulých rezervácií"
+msgstr[3] "z %s minulých rezervácií"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "%d neuložená zmena"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "Neuložené zmeny: %d"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "Máte neuložené zmeny. Opustiť túto stránku?"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "Filtrovať rezervácie"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "%d z 5 hviezdičiek"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "Záloha %s"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "Strany rezervácií"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "Strana %1$s z %2$s"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "Zatiaľ žiadne rezervácie."
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "Odteraz nie je nič rezervované."
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "Žiadne zmeškané rezervácie."
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "Ďalšie čísla"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "Každý mesiac"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "Každý týždeň"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "Služby na rezerváciu"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "Kontaktné údaje"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "Pridať zákazníka"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "E-mail a používateľský účet"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "Krátky popis"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "Voliteľné. Zákazníci ho uvidia pri výbere pracovníka."
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "Služby, ktoré tento pracovník vykonáva"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"Nevyberte nič, ak vykonáva všetky služby, aj tie, ktoré pridáte neskôr."
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr ""
+"Voľné dni a dlhšie neprítomnosti. Zákazníci si v týchto obdobiach nemôžu "
+"rezervovať tohto pracovníka."
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "Zobraziť v online rezervácii"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"Keď je vypnuté, zákazníci tohto pracovníka nevidia a nikdy im nebude "
+"pridelený automaticky. V administrácii ho stále môžete vybrať."
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "Môže obsluhovať viac zákazníkov naraz"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr ""
+"Jeho rezervácie sa môžu prekrývať, až do počtu v „Rezervácie v rovnakom "
+"čase“ každej služby."
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "Zobraziť telefón v e-mailoch o rezervácii"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "Zákazník uvidí telefón vedľa mena pracovníka."
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"Ak chcete obmedziť, čo tento pracovník po prihlásení vidí, najprv vyberte e-"
+"mail jeho používateľského účtu v časti „Profil“."
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "Vidí iba svoje rezervácie"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "V kalendári, zozname rezervácií a mobilnej aplikácii."
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "Vidí iba kalendár"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"Ostatné stránky sa odstránia z jeho menu. Pre používateľov s rolou „Salon "
+"staff“."
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "Začnite písať meno a nájdite zákazníka."
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr ""
+"Zatiaľ žiadne pravidlá: táto služba sa dá rezervovať vždy, keď je salón "
+"otvorený."
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "Nepoužíva sa, kým je váš spôsob dostupnosti „Základný“."
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr "Pracovník, ktorý ju vykonal, tiež nie je k dispozícii."
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"Ostatní pracovníci a služby nie sú ovplyvnení a pracovník môže medzitým "
+"vykonať inú službu."
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "Základy"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"Váš spôsob dostupnosti je „Základný“: trvania sa uchovajú, ale nepoužívajú."
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "Zmeniť teraz"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "Hodiny a minúty."
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "Voliteľné. Zákazníci ho uvidia pri výbere služby."
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "Ako si ju zákazníci rezervujú"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr ""
+"Keď je vypnuté, môžete ju rezervovať iba vy a váš personál, v administrácii."
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "Zákazníci si môžu rezervovať dlhšie sedenie"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "Vyberú si 1, 2, 3… násobok trvania. Cena sa zvyšuje spolu s ním."
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "Najdlhšie sedenie"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "Predtým „%s“."
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "Zákazníci si môžu rezervovať viac ako jednu"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr "Napríklad strih pre rodiča a dieťa. Čas a cena sa násobia."
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "Doplnková služba"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"Ponúka sa po tom, čo si zákazník vyberie hlavnú službu, napríklad zdobenie "
+"nechtov po manikúre."
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "Kedy ju ponúknuť"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "S každou hlavnou službou"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "S hlavnými službami rovnakej kategórie"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "S hlavnými službami, ktoré vyberiem"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "Hlavné služby"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "Musí sa rezervovať samostatne"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr "Zákazníci nemôžu do tej istej rezervácie pridať ďalšiu službu."
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "Tím"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "Vyžaduje pracovníka"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr "Keď je vypnuté, dá sa rezervovať, aj keď nikto nie je voľný."
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "Vyžaduje viac pracovníkov naraz"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "Napríklad masáž v štyroch rukách."
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "Viac pracovníkov"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "Koľko pracovníkov"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "Zakaždým sa rezervuje presne tento počet."
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "Iná cena pre každého pracovníka"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "Ceny nastavte v zozname nižšie."
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "Kto môže vykonávať túto službu"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "Vyberáte to na stránke každého pracovníka."
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "Ak necháte cenu prázdnu, použije sa hlavná cena."
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "Zatiaľ nikto."
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "Otvoriť pracovníkov"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "vykonáva všetky služby"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "Cena s %1$s (%2$s)"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "Čas a kapacita"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "Rezervácie v rovnakom čase"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"Koľko rezervácií tejto služby sa môže prekrývať. Vyžaduje dostatok voľných "
+"pracovníkov."
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "Prestávka počas služby"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "K dispozícii so spôsobom dostupnosti „High end“."
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"Prestávka %d minút je uložená a predlžuje rezerváciu. Ak ju chcete zmeniť, "
+"použite spôsob dostupnosti „High end“."
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "Pozrieť spôsoby dostupnosti"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr "Napríklad kým pôsobí farba. Prestávka predlžuje rezerváciu."
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "Voľný čas po službe"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "Počas tohto času sa služba nedá znova rezervovať."
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "Ako dlho"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "Blokovať túto službu pred a po každej rezervácii"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr ""
+"Pre dlhé odstupy: nikto si ju nemôže rezervovať v hodinách pred rezerváciou "
+"a po nej."
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "Ako dlho na každej strane"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "Pri rezervácii spolu s inými službami"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "Poradie"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr ""
+"1 sa vykoná ako prvá. Poradie určuje, kedy je potrebný každý pracovník."
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "Môže prebiehať súčasne s inými službami"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"Obe začínajú naraz, takže návšteva je kratšia. Každá potrebuje vlastného "
+"pracovníka."
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "Iba s týmito službami"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"Nechajte prázdne pre všetky služby. Rovnakú dvojicu nastavte aj pri druhej "
+"službe."
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "Priamy odkaz na rezerváciu"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "Kopírovať odkaz"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr "Otvorí stránku rezervácie s už vybranou touto službou."
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "Posunutím jazdca nastavte polohu prestávky"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr ""
+"Zatiaľ žiadne pravidlá: tento pracovník je k dispozícii vždy, keď je salón "
+"otvorený."
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "E-mail o novej rezervácii"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "E-mailová pripomienka"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "Žiadosti o recenziu"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "Push notifikácie"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "Limit pokusov o rezerváciu"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "Umožnite zákazníkom zaplatiť pri rezervácii."
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "Prijímať online platby"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "Musíte tiež nastaviť jeden zo spôsobov platby nižšie."
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "Ako sa zapisujú ceny."
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr "Nie je v zozname? Napíšte na support@salonbookingsystem.com."
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "Poloha symbolu"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "Veľkosť rezervačného formulára"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "Farby rezervačného formulára"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "Dizajn administrácie"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "Ako vyzerajú stránky pluginu v nástenke WordPress"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "Použiť klasický dizajn administrácie"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"Prepnúť späť na predchádzajúci vzhľad stránok nastavení a zoznamov. Klasický "
+"dizajn bude v budúcej verzii odstránený."
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "Jeden stĺpec. Pre bočné panely a úzke stĺpce."
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr "Jeden stĺpec, kontaktné údaje vedľa seba. Hodí sa na väčšinu stránok."
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr "Na počítačoch sú tlačidlá vedľa formulára. Pre stránky na celú šírku."
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "Nadpisy, tlačidlá, ikony a vybraný dátum."
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "Vyberte hlavnú farbu"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "Popisy, podrobnosti a ostatné texty."
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "Vyberte farbu textu"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "Za formulárom. Aj text na tlačidlách."
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "Vyberte farbu pozadia"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"Vyberte veľkosť, ktorá zodpovedá miestu na vašej stránke. Na telefónoch "
+"používa každá veľkosť jeden stĺpec."
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "do %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"Jedna stránka môže použiť inú veľkosť: pridajte ju do shortcodu, napríklad"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "Prispôsobte rezervačný formulár svojej webovej stránke."
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "Použiť vlastné farby"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr ""
+"Používajú sa v rezervačnom formulári, na stránke Môj účet a v týždennom "
+"rozvrhu."
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "Zadajte farbu, napríklad #0277BD."
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr ""
+"Pre priehľadnú farbu zadajte jej kód s priehľadnosťou na konci, napríklad"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "Použiť štandardné farby"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"Formulár používa štandardné farby. Vaše vlastné farby sa uchovajú pre "
+"prípad, že to znova zapnete."
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "Fúkanie"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr "Ešte ste nevybrali stránku účtu pre zákazníkov. Urobte to v %s."
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "Stránky"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "Zákazníci v rovnakom čase"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "Najvyšší počet zákazníkov, ktorí si môžu rezervovať rovnaký čas."
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr "Čas medzi jedným začiatkom a ďalším v rezervačnom formulári."
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "Vyberte dĺžku vašej najkratšej služby."
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"Čo zákazníci vypĺňajú pri rezervácii. Otvorte pole, ak ho chcete zmeniť, "
+"alebo ho presuňte, ak chcete zmeniť poradie."
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "Späť"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "Pridať pole"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"Zjednodušené, s vašimi neuloženými zmenami. Na telefónoch má každé pole plnú "
+"šírku."
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "Krátky text"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "Dlhý text"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "Zoznam možností"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "Nahranie súboru"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "Informačný text (HTML)"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "Zatiaľ neuložené"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "Nezobrazuje sa v pokladni"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "Pole"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "Pomenujte pole."
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "Štandardné pole: typ sa nedá zmeniť."
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "Možnosti"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "Pridať možnosť"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "Súbory, ktoré môžu zákazníci nahrať"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "Nevyberte nič, ak chcete prijímať všetky bežné typy súborov."
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "Vopred vyplnené"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "Voliteľné. Zákazníci to môžu zmeniť."
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "Vopred vybrané"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "Text na zobrazenie"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"Zákazníci si ho prečítajú vo formulári. Nič nevypĺňajú. Môžete použiť HTML."
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "Vopred zaškrtnuté"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "Šírka vo formulári"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "Adresa vždy zaberá celú šírku."
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "Používa sa na počítačoch a tabletoch."
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "V pokladni"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "Zobraziť v pokladni"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "Zákazníci uvidia toto pole pri rezervácii."
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"Zákazníci uvidia toto pole pri rezervácii. Keď je vypnuté, odpoveď sa "
+"nezobrazí ani v e-mailoch o rezervácii."
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "Zobrazuje sa vždy: rezervácia sa potvrdzuje e-mailom."
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "Pri tomto poli sa táto možnosť nedá zmeniť."
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "Zákazníci bez neho nemôžu rezervovať."
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"Zákazníci nemôžu rezervovať bez jeho vyplnenia. Je povinné aj na stránke "
+"rezervácie a v profile zákazníka."
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "Vždy povinné: rezervácia sa potvrdzuje e-mailom."
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "Kde sa odpoveď používa"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "Zobraziť v rezerváciách"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "Vy a váš personál ho uvidíte na stránke rezervácie."
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"Vy a váš personál uvidíte odpoveď na stránke rezervácie a v mobilnej "
+"aplikácii. Je aj v e-mailoch o rezervácii."
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "V rezerváciách sa zobrazuje vždy."
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "Uložiť do profilu zákazníka"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"Uchová sa pre ďalšie rezervácie. Môžete ho zmeniť na stránke zákazníka a "
+"zákazníci v časti Môj účet."
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "Pri štandardných poliach sa táto možnosť nedá zmeniť."
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "Zahrnúť do exportu rezervácií"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "Pridá stĺpec do súboru CSV."
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "Posunúť hore"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "Posunúť dole"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "Vymazať pole"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "Štandardné polia sa nedajú vymazať."
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "Vytvárajte zľavy a kódy kupónov pre svojich zákazníkov."
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "Používať zľavy"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "Pridá stránku Zľavy do menu Salon."
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "Koľko služieb si zákazník môže vybrať v jednej rezervácii."
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "Doplnkové služby"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr "Ponúkajú sa po hlavných. Predtým sa nazývali vedľajšie služby."
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "Doplnkové služby sú povinné"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr ""
+"Zákazník musí vybrať presne taký počet doplnkových služieb, aký je nastavený "
+"vyššie."
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "Obchodné podmienky, zobrazené predtým, ako zákazník potvrdí."
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "Text v kroku zhrnutia"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"Ak meškáte, podržíme vám miesto 15 minút. Potom ho môžeme dať niekomu inému."
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "Použiť ukážkový text"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr "Žiadny text: zákazníci uvidia iba nadpis „Obchodné podmienky“."
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "Pod nadpisom „Obchodné podmienky“"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "Pridáva sa aj do e-mailov o rezervácii ako „Dôležité poznámky“."
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "Čo si zákazník prečíta po rezervácii."
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"Zákazníci tento text teraz nevidia. Kým každú rezerváciu potvrdzujete sami, "
+"čítajú namiesto neho štandardnú správu. Môžete to zmeniť v %s."
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "Text na stránke „Ďakujeme“"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"Potvrdenie rezervácie dostanete e-mailom. Ak ho do 5 minút nedostanete, "
+"skontrolujte priečinok so spamom.\n"
+"\n"
+"Ak chcete zmeniť rezerváciu, zavolajte na [SALON PHONE] alebo napíšte na "
+"[SALON EMAIL]."
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"Váš salón ešte nemá telefónne číslo, takže v texte je medzera. Pridajte ho "
+"vo Všeobecných nastaveniach."
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "S vašimi kontaktmi"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "Skóre, ktoré rastie s každou rezerváciou."
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "Prideľovať zákazníkom skóre"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr "Podľa toho, koľko minú, ako často chodia a ako dlho sú zákazníkmi."
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr "15 sekúnd predtým, ako je zákazník presmerovaný na stránku „Ďakujeme“."
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "Vypnúť odpočítavanie"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr ""
+"Zákazníci zostanú v kroku potvrdenia a nie sú presmerovaní na stránku "
+"„Ďakujeme“."
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "Predmet e-mailu"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "Pridať údaj:"
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "Použiť štandardný predmet"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "Text e-mailu"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "Použiť štandardný text"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "S ukážkovými údajmi"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr ""
+"Okolo textu sa pridá vaše logo, údaje o rezervácii a tlačidlá na správu "
+"rezervácie."
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "E-mail, ktorý zákazníci dostanú hneď po rezervácii."
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr ""
+"Ak rezervácia čaká na vaše potvrdenie, e-mail to uvedie pod vaším textom."
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "Nové účty"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "Poslať novým zákazníkom uvítací e-mail"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"Keď sa vytvorí účet, zákazník dostane odkaz na výber hesla a správca stránky "
+"dostane upozornenie."
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "%s vopred"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "Pripomeňte zákazníkom ich termín e-mailom."
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "Kedy ho poslať"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "Poslať pripomienku e-mailom"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "Pre potvrdené, zaplatené rezervácie a rezervácie s platbou neskôr."
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "Poslať pripomienku"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr "Kto si rezervuje neskôr, dostane pripomienku krátko po rezervácii."
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"Rovnaký text sa používa aj v e-maile, ktorý zákazníci dostanú pri zmene "
+"rezervácie, aj keď sú pripomienky vypnuté."
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "%d mesiac po poslednej návšteve"
+msgstr[1] "%d mesiace po poslednej návšteve"
+msgstr[2] "%d mesiaca po poslednej návšteve"
+msgstr[3] "%d mesiacov po poslednej návšteve"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "%d týždeň po poslednej návšteve"
+msgstr[1] "%d týždne po poslednej návšteve"
+msgstr[2] "%d týždňa po poslednej návšteve"
+msgstr[3] "%d týždňov po poslednej návšteve"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "%d deň po poslednej návšteve"
+msgstr[1] "%d dni po poslednej návšteve"
+msgstr[2] "%d dňa po poslednej návšteve"
+msgstr[3] "%d dní po poslednej návšteve"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "2 dni pred ďalšou očakávanou návštevou"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "Poslať e-mailom"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "Poslať cez SMS"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS je v testovacom režime: zákazníci tieto správy nedostávajú."
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "Nastaviť SMS"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr "Takto dlhý text sa pošle ako viac SMS, čo môže stáť viac."
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr ""
+"Pozvite zákazníkov, aby si znova rezervovali nejaký čas po poslednej "
+"návšteve."
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "Ako a kedy"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "Predmetom e-mailu je názov vášho salónu."
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "Iba zákazníkom s telefónnym číslom."
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "Správy sa odosielajú raz denne."
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr ""
+"Ďalšia návšteva sa pre každého zákazníka vypočíta podľa toho, ako často "
+"zvyčajne chodí."
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "Pre e-mail aj SMS sa používa rovnaký text."
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "Text následnej správy"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "SMS končí odkazom na vašu stránku."
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "Požiadajte zákazníkov o recenziu deň po návšteve."
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "Ako požiadať"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"Každá rezervácia dostane jednu žiadosť. Žiadosť dostanú iba potvrdené, "
+"zaplatené rezervácie a rezervácie s platbou neskôr."
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "S tlačidlom, ktoré otvorí stránku recenzií."
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr "S odkazom na stránku recenzií. Iba zákazníkom s telefónnym číslom."
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "Odkaz na stránku recenzií"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"Napríklad vaša stránka recenzií Google. Nechajte prázdne, ak chcete zbierať "
+"recenzie na tejto stránke."
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "Nechajte prázdne, ak chcete použiť názov salónu."
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"Bez odkazu sa zákazníci, ktorí rezervovali ako hostia, nepýtajú: recenziu na "
+"tejto stránke môžu zanechať iba registrovaní zákazníci."
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "Text žiadosti o recenziu"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "Odkaz na stránku recenzií sa pridá za text."
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "Požiadať nedávnych zákazníkov teraz"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"Pre rezervácie za posledných 30 dní, ktoré ešte neboli požiadané. Nič sa "
+"neodošle, kým nepotvrdíte."
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "Zobraziť koľko"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar je pripojený"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "Rezervácie sa pridávajú do „%s“."
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "Vyberte kalendár"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr ""
+"Google je pripojený, ale rezervácie sa nepridávajú, kým nevyberiete, kam "
+"majú ísť."
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Pripojte svoj účet Google"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"Údaje sú uložené. Teraz povoľte Googlu, aby táto stránka mohla používať váš "
+"kalendár."
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendar je nedostupný"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"Nové rezervácie sa nemusia pridať. Znova načítajte túto stránku a ak problém "
+"pretrváva, pripojte sa znova."
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Dokončite nastavenie Google Calendar"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr ""
+"Pridajte Client ID a Client Secret, ktoré ste dostali od Googlu, a potom "
+"uložte."
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar je vypnutý"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "Zapnite ho, ak chcete vidieť svoje rezervácie v Google Calendar."
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr "Pozerajte si rezervácie v Google Calendar, v telefóne alebo počítači."
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "Technické údaje"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Používať Google Calendar"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"Vypnutím sa odpojí váš účet Google. Udalosti, ktoré už sú v kalendári, tam "
+"zostanú."
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Váš účet Google"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"Tieto údaje vytvoríte raz, na webovej stránke Googlu. Je to zadarmo a trvá "
+"to asi 10 minút."
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "Ako ich získať, krok za krokom"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "Otvorte %s a vytvorte projekt."
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "Google Cloud console"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr "V knižnici API vyhľadajte „Google Calendar API“ a povoľte ho."
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"Nastavte obrazovku súhlasu s názvom a e-mailom salónu. Potom aplikáciu "
+"publikujte: kým je v testovaní, Google ju po 7 dňoch odpojí."
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"V časti „Credentials“ vytvorte „OAuth client ID“ pre „Web application“. "
+"Adresu presmerovania z tejto stránky vložte do „Authorized redirect URIs“."
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Skopírujte Client ID a Client Secret do polí nižšie, zapnite „Používať "
+"Google Calendar“ a uložte."
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"Na tejto stránke stlačte „Pripojiť Google“ a povoľte prístup. Potom vyberte "
+"kalendár a znova uložte."
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "Adresa presmerovania"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr "Google ju žiada v kroku 4. Predtým sa nazývala „Redirect URI“."
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "Končí na „.apps.googleusercontent.com“."
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Zobrazuje sa vedľa Client ID."
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "Pripojiť znova"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Pripojiť Google"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"Uložením tejto zmeny sa Google odpojí. Po uložení znova stlačte „Pripojiť "
+"Google“."
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr "Najprv uložte zmeny. Potom môžete pripojiť Google."
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "Kam idú rezervácie a ktoré."
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Kalendár môžete vybrať, keď bude Google pripojený."
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "Pridávať rezervácie do"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "Pridávať rezervácie čakajúce na platbu"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"Keď je vypnuté, rezervácia sa v kalendári zobrazí, až keď je zaplatená alebo "
+"potvrdená."
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "Blokovať časy obsadené v Google"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"Zákazníci si nemôžu rezervovať, kým máte v tomto kalendári inú udalosť, "
+"napríklad súkromné stretnutie."
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "Rezervácie, ktoré už sú v salóne"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"Nové rezervácie sa pridávajú samy. Tieto tlačidlá použite po pripojení alebo "
+"zmene kalendára."
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"Vybrali ste iný kalendár. Uložte, aby sa začal používať, a potom pridajte "
+"rezervácie. Už pridané udalosti zostanú v starom kalendári: ak ich chcete "
+"odstrániť, urobte to pred uložením nového."
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "Pridať nadchádzajúce rezervácie"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Odstrániť ich z Google…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"Toto odstráni udalosti dnešných a budúcich rezervácií z kalendára vyššie. "
+"Rezervácie zostanú v salóne a vaše vlastné udalosti sa nezmenia."
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "Odstrániť udalosti"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"Informujte svoj tím o nových rezerváciách v ich telefónoch. Predtým „Služby "
+"emailovej notifikácie“."
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "Upozorniť tím na nové rezervácie"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr ""
+"Ide každému členovi tímu, ktorý povolil upozornenia v mobilnej webovej "
+"aplikácii."
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "Aplikácia OneSignal"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal je služba, ktorá doručuje upozornenia. Vytvorte tu aplikáciu pre "
+"túto stránku alebo vložte údaje aplikácie, ktorú už máte."
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "V OneSignal: Settings, potom „Keys & IDs“."
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "API kľúč"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "Na tej istej stránke „App API Key“. Predtým „REST API Key“."
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "Vytvoriť aplikáciu za mňa"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "Vytvoriť novú aplikáciu…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"Nová aplikácia okamžite nahradí App ID a API kľúč. Váš tím musí znova "
+"povoliť upozornenia vo svojich telefónoch."
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "Nahradiť aplikáciu"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "Čo váš tím uvidí v telefóne."
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "Upozornenie"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "Google navrhuje adresy, kým ich zákazníci píšu."
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "API kľúč Google Places"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "Nechajte prázdne, ak chcete návrhy vypnúť."
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"Vytvorte kľúč v %s: povoľte „Maps JavaScript API“ a „Places API“ a potom "
+"kľúč obmedzte na svoju webovú stránku. Google môže účtovať poplatky za veľa "
+"vyhľadávaní."
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr ""
+"Posielajte nové rezervácie do iných aplikácií, napríklad Google Sheets alebo "
+"Mailchimp."
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr "Zapier si tieto dva údaje vyžiada, keď pripojíte svoj salón."
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "Adresa stránky"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "Predtým „Site Url“."
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr "Uchovajte ho v tajnosti. Ak ho zmeníte, aktualizujte ho aj v Zapier."
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "Umožnite zákazníkom platiť v salóne namiesto online."
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "Ponúknuť „Zaplatiť neskôr“"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr "Zákazníci si môžu rezervovať teraz a zaplatiť, keď prídu do salónu."
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "Vyžiadajte časť ceny online, zvyšok v salóne."
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "Podiel z celkovej sumy rezervácie alebo pevná suma."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "Pevná suma (%s)"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "Používa sa, keď je záloha nastavená na „pevná“."
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "Použiť rozšírené pravidlá"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"Meňte zálohu podľa celkovej sumy rezervácie alebo podľa dátumu. Pravidlá "
+"nastavte v časti „Rozšírené pravidlá“, ktorá sa zobrazí hneď pod tým, keď je "
+"toto zapnuté."
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "Umožnite zákazníkom pridať k rezervácii prepitné."
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "Pýtať prepitné"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr "Pridá pole na prepitné do zhrnutia, predtým ako zákazník potvrdí."
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "Pridajte dodatočný poplatok ku každej rezervácii s cenou."
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "Výška poplatku"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "Iba číslo, bez symbolu. Nechajte prázdne, ak nechcete poplatok."
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "Typ poplatku"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "Podiel z celkovej sumy alebo zakaždým rovnaká suma."
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "Zobraziť alebo skryť ceny v rezervačnom formulári."
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "Skryť ceny"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"Zákazníci neuvidia žiadnu cenu. Ak skryjete ceny, vypnite aj online platbu."
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr "E-mail posielaný, kým rezervácia ešte nie je zaplatená."
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "Neposielať prvý e-mail"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr "Zákazník hneď po rezervácii nedostane e-mail „čaká na platbu“."
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "Odmietať online rezervácie pod určitou celkovou sumou."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "Minimálna suma (%s)"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "Iba číslo, bez symbolu. Nechajte prázdne, ak nechcete minimum."
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr "Uvoľnite termín, keď rezervácia nie je zaplatená včas."
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "Automaticky zrušiť nezaplatené rezervácie"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "Zruší aj rezervácie, ktoré ešte čakajú na vaše potvrdenie."
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "Zrušiť po"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr ""
+"Čakajúce rezervácie sa zrušia po tomto čase, počítanom od ich vytvorenia."
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "Zobrazujte daň pri rezerváciách."
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "Počítať daň"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "Používa sa pre každú službu."
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "Vaše ceny"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "Sadzba dane (%)"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "Každý deň"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "Žiadne otvorené dni"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s a %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "Celý rok"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "Od %1$s do %2$s"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "Zobraziť každých 5 minút"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "polnoc"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "Druhá zmena začína skôr, ako skončí prvá."
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "Táto zmena končí skôr, ako začne."
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "Dátum konca je pred dátumom začiatku."
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "Vyberte oba dátumy."
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "Pravidlo %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "Pravidlo %1$d odstránené: %2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "Zatiaľ žiadne pravidlá: zákazníci si môžu rezervovať kedykoľvek."
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "Iba v tieto dátumy"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "Nie sú vybrané žiadne dátumy"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s a ďalšie (%2$d)"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "Odstrániť %s"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "Akákoľvek služba"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "Akýkoľvek zdroj"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "Už nie je k dispozícii"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr ""
+"Zákazníci si môžu rezervovať, keď je otvorené ktorékoľvek z vašich "
+"celoročných pravidiel."
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"Zákazníci si nemôžu rezervovať mimo dátumov týchto pravidiel. Pridajte "
+"celoročné pravidlo pre svoje bežné hodiny."
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr "Každé pravidlo určuje dni a časy, kedy si zákazníci môžu rezervovať."
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "Duplikovať pravidlo"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "Každý týždeň"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "Predchádzajúci mesiac"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "Nasledujúci mesiac"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "Vyberte aspoň jeden dátum."
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "Po až Pi"
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "Toto pravidlo nemá žiadne otvorené dni."
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "Hodiny"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "Začiatok prvej zmeny"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "Koniec prvej zmeny"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "Začiatok druhej zmeny"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "Koniec druhej zmeny"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "Odstrániť druhú zmenu"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "Pridať prestávku"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "Pridať druhú zmenu"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"Vyberte aj službu: zdroj iba skracuje zoznam služieb, toto pravidlo "
+"neobmedzuje."
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "Platné"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "Medzi dátumami"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"Počas tohto obdobia sú vaše celoročné pravidlá pozastavené: platia iba "
+"pravidlá s dátumami."
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr "Google reCAPTCHA na pozadí overuje, či rezervácia pochádza od človeka."
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "Overovať rezervácie pomocou reCAPTCHA"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "Zákazníci nemusia riešiť hádanky."
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"Podozrivé rezervácie odoslané cez API sa odmietnu. Vo vašom rezervačnom "
+"formulári sa iba zaznamenajú do logu a rezervácia prejde."
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "Vaše kľúče"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s a vyberte „Score based (v3)“. Sú zadarmo."
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Získajte kľúče od Googlu"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "Kľúč stránky"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "Ako je prísne"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr "Google pridelí každej rezervácii skóre od 0 (bot) po 1 (človek)."
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "Najnižšie prijaté skóre"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"0.5 vyhovuje väčšine salónov. Vyššie skóre je prísnejšie. Predtým „Score "
+"Threshold“."
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "Prijať rezervácie, ktoré sa nedajú overiť"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"Napríklad keď Google neodpovedá. Niektoré boty kontrolu zámerne obchádzajú, "
+"preto je bezpečnejšie nechať to vypnuté."
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr ""
+"Zabráni niekomu posielať veľa rezervácií za sebou. Predtým „Hodnotenie“."
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "Obmedziť pokusy o rezerváciu"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"Po %1$d pokusoch z rovnakého internetového pripojenia musí ďalší počkať %2$d "
+"minút. Vy a váš tím nie ste nikdy obmedzení. Odporúčané."
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "Testovací režim (správy idú na váš e-mail)"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS (staré pripojenie, SOAP)"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS (staré pripojenie, HTTP)"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "V Twilio Console, v časti Account Info."
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Vedľa Account SID."
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "Vaše telefónne číslo Twilio s predvoľbou krajiny."
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "Na prvej stránke konzoly Plivo."
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Vedľa Auth ID."
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "Vaše telefónne číslo Plivo s predvoľbou krajiny."
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr ""
+"Musí byť zaregistrované na portáli IP1SMS. Najprv predvoľba krajiny, bez +."
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "Heslo alebo token"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "Číslo alebo meno, ktoré vám dal váš poskytovateľ."
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "Hneď po vytvorení"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "Zmenená rezervácia"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "Keď sa zmenia jej údaje"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "Zrušená rezervácia"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "Keď je zrušená"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "Pripomienka"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "Textové správy pre vašich zákazníkov a váš tím."
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "Poskytovateľ SMS"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"Spoločnosť, ktorá doručuje vaše správy. Potrebujete u nej účet a môže "
+"účtovať poplatok za každú správu."
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "Poskytovateľ"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"V testovacom režime nikto nedostane SMS. Každá správa sa namiesto toho pošle "
+"na e-mail salónu, takže si texty môžete najprv skontrolovať."
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "Toto pripojenie IP1SMS je zastarané."
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"V zozname vyberte „IP1SMS“ a pridajte nový API kľúč. Odosielateľ a predvoľba "
+"krajiny sa zachovajú."
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr "V %1$s otvorte %2$s, potom %3$s a vyberte %4$s. Nový kľúč vložte sem."
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "portáli IP1SMS"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "Zobraziť"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "Vytvorený na portáli IP1SMS."
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "Odosielateľ"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "Pridá sa k telefónnym číslam uloženým bez nej."
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "Odstrániť úvodnú 0 z telefónnych čísel"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "Posielať cez WhatsApp namiesto SMS"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"Všetky správy idú cez WhatsApp. Váš odosielateľ musí byť najprv schválený "
+"pre WhatsApp v Twilio."
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "Poslať test"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "Použije údaje vyššie, aj pred ich uložením."
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "Telefónne číslo"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "Pozdrav od %s"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "Poslať test"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "Kto dostane správu"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr ""
+"Vyberte, kto dostane informáciu o každej udalosti. Otvorte riadok, ak chcete "
+"zmeniť jeho text."
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "Zákazník a číslo salónu"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s: správa zákazníkovi"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s: správa zákazníkovi a na číslo salónu"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "Neposiela sa pracovníkom"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s: správa pracovníkovi"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "Upraviť text"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "Text: %s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr ""
+"Zákazníci, ktorých rezervácia čaká na vaše potvrdenie, namiesto toho dostanú "
+"pevný text."
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "Číslo salónu"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"Dostáva kópiu nových, zmenených a zrušených rezervácií. Nechajte prázdne, ak "
+"chcete posielať správy iba zákazníkom."
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"Ak zákazník nemá telefónne číslo alebo si neželá správy, pripomienku dostane "
+"číslo salónu."
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr ""
+"Pracovníkom sa posielajú správy na mobilné číslo uložené na ich vlastnej "
+"stránke."
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "Nahradiť písmená s diakritikou"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr "„è“ sa zmení na „e“. Písmená s diakritikou môžu správu predražiť."
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "Overenie telefónu pre nových zákazníkov"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "Pýtať od nových zákazníkov kód"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"Pri prvej registrácii zákazníci zadajú kód, ktorý dostanú správou. Zabráni "
+"to falošným rezerváciám."
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"V testovacom režime zákazníci kód nedostanú, takže noví zákazníci nemôžu "
+"dokončiť rezerváciu."
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "Každá funkcia, krok za krokom."
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "Pozrite si, ako sa to robí."
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "Odpovede na bežné problémy."
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "Začnite tu, keď niečo nefunguje."
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "Návody"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "Otvoria sa na novej karte."
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "Získať pomoc alebo nahlásiť chybu"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "Edícia PRO"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "Napíšte na"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "Bezplatná edícia"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "Napíšte to na"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "fórum wordpress.org"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "Možnosti podpory"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr "Zapnite ich, iba ak vás o to požiada náš tím podpory."
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "Zobraziť podrobnosti v rezervačnom formulári"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr ""
+"Vysvetľuje, prečo dátum alebo čas nie je k dispozícii. Vidia to iba "
+"správcovia."
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "Viesť podrobný log"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr "Ukladá sa do wp-content/plugins/salon-booking-system/log.txt."
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr "Pridá používateľskú rolu WordPress pre ľudí, ktorí pracujú v salóne."
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "Viac"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "Sprievodca nastavením"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "Prejdite znova prvými krokmi."
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Ste spokojní so Salon Booking System? Recenzia na wordpress.org pomôže "
+"ďalším salónom nájsť ho."
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "Zaznamenávajte si, kto prišiel a kto nie."
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "Pýtať sa, či zákazník prišiel"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"Po termíne ho môžete označiť ako navštívený alebo nedostavenie. Dostanete aj "
+"pripomienku v kalendári a prehľady o stratenom príjme."
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr "Ponúkajte časy začiatku podľa dĺžky služby."
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "Zarovnať časové sloty"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"2-hodinová služba sa ponúkne o 09:00, 11:00 a 13:00, nie každých 15 minút. "
+"Medzi rezerváciami tak zostane menej medzier."
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "Časy začiatku, ak otvárate o 09:00"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "Pri viacerých službách sa použije celková dĺžka."
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"Rezervácia zaberie iba svoj čas začiatku. Jej dĺžka sa nepočíta, takže dve "
+"rezervácie sa môžu prekrývať."
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "Pokročilý"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "Rezervácia zaberá celú svoju dĺžku, od začiatku po koniec."
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "High end"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr ""
+"Posudzuje každú službu rezervácie samostatne, s jej dĺžkou, poradím a "
+"prestávkou."
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "Ako plugin rozhoduje, či je čas ešte voľný."
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "Kedy je čas obsadený?"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"Uložte, aby sa zobrazili možnosti High end: objavia sa v novej sekcii "
+"nižšie, „Nesting logic options“."
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d služba má prestávku. Ak uložíte tento režim, prestávka sa vymaže a nebude "
+"sa dať obnoviť."
+msgstr[1] ""
+"%d služby majú prestávku. Ak uložíte tento režim, prestávky sa vymažú a "
+"nebude sa dať obnoviť."
+msgstr[2] ""
+"%d služby má prestávku. Ak uložíte tento režim, prestávky sa vymažú a nebude "
+"sa dať obnoviť."
+msgstr[3] ""
+"%d služieb má prestávku. Ak uložíte tento režim, prestávky sa vymažú a "
+"nebude sa dať obnoviť."
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "Umožnite zákazníkom rušiť samostatne a určite, dokedy."
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "Zákazníci môžu rušiť svoje rezervácie"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr ""
+"Zo stránky svojho účtu, po prihlásení. Vy aj zákazník dostanete e-mail."
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "Ako dlho pred termínom"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr "Potom vás zákazníci musia kontaktovať. Predtým „Čas vopred“."
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "Presúvať zrušené rezervácie do koša"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"Aj tie, ktoré zrušíte vy. Zmiznú z kalendára; z koša ich môžete obnoviť."
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "Rozhodnite, či chcete každú rezerváciu schvaľovať sami."
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "Potvrdzovať každú rezerváciu sami"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "Nové online rezervácie čakajú, kým ich potvrdíte."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "Čo si zákazníci v rezervačnom formulári vyberajú ako prvé."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "Vybrať dátum a čas na konci"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"Zapnuté: služby, pracovník, dátum a čas. Vypnuté: dátum a čas, služby, "
+"pracovník."
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "Dni a hodiny, kedy si nikto nemôže rezervovať."
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr "Pridajte dni, keď máte zatvorené, alebo iba niektoré hodiny dňa."
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "Pridať voľno"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr "Čo sa deje počas prestávky a v rezerváciách s viac ako jednou službou."
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "Iní zákazníci"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "Prijímať iné rezervácie počas prestávky"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"Pre každú službu, ktorá má prestávku. Príklad: služba od 16:00 do 18:00 má "
+"prestávku o 17:00. O 17:00 môže začať iný zákazník."
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "Viac služieb v jednej rezervácii"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "Počkať na koniec prestávky"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"Ďalšia služba začne až po skončení predchádzajúcej a jej prestávky. Ak majú "
+"dve služby začať naraz, použite súbežné vykonávanie na stránke služby."
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "Všetci pracovníci obsadení počas celej rezervácie"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"Keď je vypnuté, každý pracovník je obsadený iba počas svojich služieb. "
+"Príklad: strih s Mariom od 16:00 do 17:30, potom tónovanie s Emanuelou do "
+"17:50. Zapnuté: Emanuela je obsadená od 16:00. Vypnuté: Emanuela je voľná do "
+"17:30."
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "Voľný čas po každej rezervácii, napríklad na upratanie."
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "Nechať čas medzi rezerváciami"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "Počas tohto času si nikto nemôže rezervovať."
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "Počíta sa od konca každej rezervácie."
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "Ponúknite vracajúcim sa zákazníkom rezerváciu podobnú ich zvyčajnej."
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"Zákazníci to teraz nevidia, pretože obrazovka predpovede rezervácií je "
+"vypnutá v %s."
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "Navrhnúť rezerváciu vracajúcim sa zákazníkom"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"Rezervačný formulár sa otvorí s navrhnutou službou a časom a zákazníci ich "
+"potvrdia jedným kliknutím. Môžu si tiež vyžiadať e-mailovú pripomienku, keď "
+"bude čas znova rezervovať."
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "Potrebné minulé rezervácie"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"Koľko dokončených rezervácií musí zákazník mať, kým uvidí návrh. Predtým "
+"„Minimálny počet minulých rezervácií“."
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr "Umožnite zákazníkom presunúť rezerváciu na iný čas a určite, dokedy."
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "Zákazníci môžu presúvať svoje rezervácie"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"Zo stránky svojho účtu, pri potvrdených alebo zaplatených rezerváciách. Vy "
+"aj zákazník dostanete e-mail."
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "Miestnosti, kreslá alebo prístroje, ktoré vaše služby potrebujú."
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "Používať zdroje"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr "Čas sa ponúkne iba vtedy, keď je zdroj služby voľný."
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "Zastavte na chvíľu online rezervácie, napríklad počas dovolenky."
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "Pozastaviť online rezervácie"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "Zákazníci uvidia vašu správu namiesto rezervačného formulára."
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "Správa pre vašich zákazníkov"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "Namiesto rezervačného formulára"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "Ako skoro a ako neskoro si zákazníci môžu rezervovať."
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "Najkratší predstih"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"Najbližší čas, ktorý si zákazníci môžu rezervovať, počítaný od teraz. "
+"Predtým „Začiatok rozsahu“."
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "Ako ďaleko dopredu"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"Najvzdialenejší čas, ktorý si zákazníci môžu rezervovať, počítaný od teraz. "
+"Predtým „Koniec rozsahu“."
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"S týmito hodnotami si zákazníci nemôžu rezervovať žiadny čas. „Ako ďaleko "
+"dopredu“ musí byť dlhšie ako „Najkratší predstih“."
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"Náhľad sa nepodarilo aktualizovať. Nemusí zobrazovať vaše posledné zmeny."
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "Náhľad dostupnosti"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "Týždeň po týždni, s vašimi neuloženými zmenami."
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"Toto sú otváracie hodiny. Rezervácie, personál a dĺžka služby môžu ponechať "
+"menej časov."
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr "Rezervácie a dĺžka služby môžu ponechať menej časov."
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"Časy začiatku ponechávajú miesto na dĺžku služby. Rezervácie a personál môžu "
+"ponechať menej časov."
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "Zobraziť časy pre službu"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "Späť na tento týždeň"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "Tento týždeň"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "Tieto hodiny sú pre túto službu príliš krátke."
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr ""
+"Otvorené, ale príliš krátke na čas začiatku pri vašom intervale rezervácií."
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"Rezervácie môžu začať od %1$s do %2$s: %3$d čas začiatku, každých %4$d minút."
+msgstr[1] ""
+"Rezervácie môžu začať od %1$s do %2$s: %3$d časy začiatku, každých %4$d "
+"minút."
+msgstr[2] ""
+"Rezervácie môžu začať od %1$s do %2$s: %3$d času začiatku, každých %4$d "
+"minút."
+msgstr[3] ""
+"Rezervácie môžu začať od %1$s do %2$s: %3$d časov začiatku, každých %4$d "
+"minút."
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "Informačný text"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "Plná šírka"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "Polovičná šírka"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "Štvrtinová šírka"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "Nové pole"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "Uložené do profilu"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "Nezobrazuje sa v rezerváciách"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s je povinné"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "Možnosť"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "Odstrániť možnosť"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr "SMS pripomienky a následné správy sa zastavia, kým je telefón skrytý."
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"Nezobrazuje sa v pokladni, takže toto platí iba pre stránku rezervácie a "
+"profil zákazníka."
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"Pokladňa pre hostí je vždy zapnutá, takže zákazníci nevidia vlastné polia, "
+"ktoré sa ukladajú do profilu."
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "Váš text"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "Vyberte súbor"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "Nezobrazuje sa: %s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s presunuté: %2$d z %3$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"„%s“ odstránené. Po uložení sa už zozbierané odpovede uchovajú, ale nebudú "
+"sa zobrazovať."
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "„%s“ odstránené."
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"Nadpisy a texty tlačidiel sa ťažko čítajú. Vyberte hlavnú farbu, ktorá viac "
+"vynikne na pozadí."
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "Texty sa na tomto pozadí ťažko čítajú."
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "Text na tlačidlách je tiež priehľadný."
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "Zjednodušené, s vašimi neuloženými zmenami."
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "Zjednodušené, so štandardnými farbami."
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "Odosiela sa…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "Testovací režim: zákazníci nedostanú nič"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "Vyberte poskytovateľa, aby sa začali posielať skutočné správy."
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "Vaše SMS pripojenie je zastarané"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "Správy nemusia prichádzať, kým ho nezmeníte."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "Údaje %s sú vyplnené"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr "Zapnuté správy: %d z %total. Pošlite test a overte, či údaje fungujú."
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "Zatiaľ nie je zapnutá žiadna správa."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "Dokončite nastavenie %s"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "Vyplňte údaje nižšie a potom pošlite test."
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 sa pošle na %s 0700 000000. Zapnite, ak chcete posielať na %s "
+"700 000000."
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 sa pošle na %s 700 000000."
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "V testovacom režime príde na e-mail salónu."
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr "Pošle jednu skutočnú správu, ktorú vám môže poskytovateľ spoplatniť."
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "Pridajte telefónne číslo a správu."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "Najprv vyplňte údaje %s."
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "Test nebol odoslaný."
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr "Niečo sa pokazilo. Skontrolujte pripojenie a skúste to znova."
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "Test odoslaný na e-mail salónu."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr "%s prijal správu. Skontrolujte, či prišla do telefónu."
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d z %2$d znakov"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"Príliš dlhé. Zákazníci by to videli skrátené, ako v náhľade. Znakov na "
+"odstránenie: %d alebo viac."
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "Pridáva sa…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "Nadchádzajúce rezervácie sú v Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "Odstraňuje sa…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Udalosti boli odstránené z Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "Vytvára sa…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "Aplikácia bola vytvorená a jej údaje sú uložené."
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal aplikáciu nevytvoril. Skúste to neskôr alebo ju vytvorte na ich "
+"webovej stránke a údaje vložte sem."
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "Upozornenia sú vypnuté"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "Zapnite ich, ak chcete informovať tím o nových rezerváciách."
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "Dokončite nastavenie OneSignal"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "Upozornenia potrebujú App ID a API kľúč."
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "Upozornenia sú zapnuté"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr ""
+"Váš tím dostane informáciu o každej novej potvrdenej alebo zaplatenej "
+"rezervácii."
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "Návrhy sú vypnuté"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Pridajte kľúč Google, aby ste ich zapli."
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Overuje sa kľúč u Googlu…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "Pred uložením počkajte na odpoveď."
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google tento kľúč neprijal"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr "Návrhy zostávajú vypnuté. Skontrolujte kľúč a či sú povolené obe API."
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "Návrhy sú zapnuté"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google kľúč prijal."
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "Ochrana pred botmi je vypnutá"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "Zapnite ju a pridajte svoje dva kľúče."
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "Na dokončenie pridajte kľúče"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "Rezervácie sa neoverujú, kým nie sú vyplnené oba kľúče."
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "Ochrana pred botmi je zapnutá"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "Rezervácie overuje Google reCAPTCHA."
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "Pripomienky sa posielajú e-mailom"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "E-mailové pripomienky sú vypnuté"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "Zapnite ich, ak chcete zákazníkom pripomínať termíny."
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "Následné správy sú vypnuté"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "Na začiatok zapnite e-mail alebo SMS."
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "Následné správy sa posielajú e-mailom"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "Následné správy sa posielajú cez SMS"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "Následné správy sa posielajú e-mailom a cez SMS"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "Žiadosti o recenziu sú vypnuté"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "Žiadosti o recenziu sa posielajú e-mailom"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "Žiadosti o recenziu sa posielajú cez SMS"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "Žiadosti o recenziu sa posielajú e-mailom a cez SMS"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "Zákazníci sú presmerovaní na vašu stránku recenzií."
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "Recenzie sa zbierajú na tejto stránke."
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr "Najprv uložte zmeny: žiadosti používajú uložené nastavenia."
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "Najprv zapnite e-mail alebo SMS vyššie a uložte."
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "Počíta sa…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "Momentálne nie sú žiadne rezervácie na požiadanie."
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "Požiadať možno 1 rezerváciu."
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "Rezervácie na požiadanie: %d."
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "Poslať 1 žiadosť"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "Poslať žiadosti (%d)"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "Vybrané: %d"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "Zrušiť výber"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "Ďalšie akcie"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "Odmietnuť túto rezerváciu? Bude zrušená."
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr "Chyba pri aktualizácii stavu rezervácie. Skúste to znova."
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "Hľadať podľa zákazníka, telefónu, e-mailu alebo čísla rezervácie"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "Hľadať podľa názvu alebo kódu kupónu"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "Hľadať podľa názvu, kategórie alebo ID"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "Žiadne služby nezodpovedajú „%s“."
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%1$d z %2$d služieb"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr "Prehľadáva sa iba táto stránka: stlačte Enter a hľadajte všade."
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "Hľadať podľa mena, služby, e-mailu alebo telefónu"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "Žiadni pracovníci nezodpovedajú „%s“."
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%1$d z %2$d pracovníkov"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr "Nie ste si istí nastavením? Opýtajte sa ma a urobím to za vás."
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr "Neviete, ako nastaviť túto službu? Opýtajte sa ma a urobím to za vás."
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"Neviete, ako nastaviť tohto pracovníka? Opýtajte sa ma a urobím to za vás."
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "Opýtajte sa na túto stránku…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "Použiť a uložiť"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "Zmena na tejto stránke"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr "Táto stránka má ďalšie neuložené zmeny: uložia sa tiež."
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "Ukladá sa stránka…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "Vrátiť zmenu"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr "Tieto polia som na stránke nenašiel: %s. Nič sa neuložilo."
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "Táto zmena patrí na inú stránku."
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "Vysvetli možnosti tejto služby"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "Nastav dĺžku tejto služby na 45 minút"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "Skry túto službu z online rezervácie"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "Vysvetli možnosti tejto stránky"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "Ktoré služby vykonáva tento pracovník?"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "Skry tohto pracovníka z online rezervácie"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "Ktoré nastavenia tu mám skontrolovať najprv?"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "Umožni zákazníkom rušiť až 24 hodín vopred"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "Nastav telefónne číslo ako povinné"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "Ako si môžem vziať zálohu online?"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "Prispôsob rezervačný formulár farbe mojej značky"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "Vysvetli túto stránku jednoduchými slovami"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "Potvrdiť rezerváciu %d"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "Odmietnuť rezerváciu %d"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "Odmietnuť"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "Rezervácie na prvý pohľad"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "Na potvrdenie"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "Skontrolovať"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "Nedostavenia (30 dní)"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "Tento zákazník už neexistuje."
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"Vymazať vybraných zákazníkov (%d)? Ich rezervácie zostanú v kalendári, ale "
+"už nebudú prepojené so zákazníkom. Túto akciu nie je možné vrátiť."
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "Túto sekciu môžu meniť iba manažéri salónu."
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "Rezervovateľné online"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "Skryté z online rezervácie"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1 služba"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "Služby: %d"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "Zobraziť iba vybrané"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "Zobraziť všetky služby"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1 voľno"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "Voľná: %d"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "V tejto prevádzke nie je k dispozícii"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "Vždy, keď je salón otvorený"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1 pravidlo"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "Pravidlá: %d"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "Hľadať kategórie"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "Nenašla sa žiadna kategória"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "Hlavná dostupnosť"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "Každá služba"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr "Nič nevybraté: tento pracovník vykonáva všetky služby."
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "Viac zákazníkov naraz"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "Telefón v e-mailoch o rezervácii"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "Prepojený používateľský účet"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "Bez používateľského účtu"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr "Prepojené s používateľským účtom: tento pracovník sa môže prihlásiť."
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"Žiadny používateľský účet nemá tento e-mail: tento pracovník sa nemôže "
+"prihlásiť."
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"Vyberte e-mail používateľského účtu, ak sa má tento pracovník prihlasovať."
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"E-mail sa zmenil, preto boli obmedzenia v časti „Prístup“ vypnuté. Ak ich "
+"potrebujete, nastavte ich znova."
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "Iba vlastné rezervácie"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "Iba kalendár"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "Vždy, keď je prevádzka otvorená"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "Bez trvania"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "Zadarmo"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "Predvolené"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "1 rezervácia naraz"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "Až %d rezervácií naraz"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "Netreba pracovníka"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "Zatiaľ ju nikto nemôže vykonávať"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "Môže ju vykonávať 1 pracovník"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "Pracovníci, ktorí ju môžu vykonávať: %d"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "Vyžaduje %d naraz"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "Rôzne ceny"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "Až %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "Až %d na rezerváciu"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "Rezervuje sa samostatne"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "Prestávka %s"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "%s voľno potom"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "Blokované %s pred a po"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "Prebieha s inými službami"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "Poradie %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "%1$d × trvanie: až %2$s."
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr "Príklad: po rezervácii, ktorá končí o %1$s, môže ďalšia začať o %2$s."
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"Bez trvania môže byť iba doplnkovou službou, preto je „Doplnková služba“ "
+"teraz zapnutá."
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"„Zákazníci si môžu rezervovať viac ako jednu“ bolo vypnuté: zapnutá môže byť "
+"iba jedna z dvoch možností."
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"„Zákazníci si môžu rezervovať dlhšie sedenie“ bolo vypnuté: zapnutá môže byť "
+"iba jedna z dvoch možností."
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "Až %d, počet nastavený v „Rezervácie v rovnakom čase“."
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"Nie je k dispozícii, kým služba vyžaduje viac ako jedného pracovníka: všetci "
+"majú hlavnú cenu."
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr ""
+"Nemá vplyv, kým je zapnuté „Blokovať túto službu pred a po každej "
+"rezervácii“."
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "Kupón %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "Automatická"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "Platí %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "Platí od %s"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "Platí vždy"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "Bez limitu"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1 použitie"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "Použitia: %d"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "%d na zákazníka"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1 pracovník"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "Pracovníci: %d"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1 prevádzka"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "Prevádzky: %d"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "Bez výnimiek"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "V časti Môj účet"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "Skryté v časti Môj účet"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "V e-mailoch o rezervácii"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "Zatiaľ nepoužité"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "Použité raz"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "Použité %d-krát"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "použité %1$d z %2$d"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "Zatiaľ nie sú žiadne služby."
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "Bez kategórie"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "Hľadať služby"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "Nenašla sa žiadna služba"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hodina"
+msgstr[1] "%d hodiny"
+msgstr[2] "%d hodiny"
+msgstr[3] "%d hodín"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d týždeň"
+msgstr[1] "%d týždne"
+msgstr[2] "%d týždňa"
+msgstr[3] "%d týždňov"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d deň"
+msgstr[1] "%d dni"
+msgstr[2] "%d dňa"
+msgstr[3] "%d dní"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "Firma"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "Správy"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "Pokladňa a platby"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "Webová stránka"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "Prepojenia"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "Pomoc"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "E-mail a SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "Následné správy a recenzie"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "Integrácie"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "Zabezpečenie"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "Žiadne nastavenia nezodpovedajú"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "V tento deň sa pre túto službu nehodí žiadny čas začiatku."
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "Náhľad sa nepodarilo načítať."
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "Dnes si zákazníci môžu rezervovať od %1$s do %2$s."
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d min"
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"Táto služba nemá v rezervačnom okne žiadny čas začiatku. Skontrolujte "
+"otváracie hodiny, voľná a dĺžku služby."
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "a %d ďalší"
+msgstr[1] "a %d ďalšie"
+msgstr[2] "a %d ďalšieho"
+msgstr[3] "a %d ďalších"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s je skrytý: %2$d-minútová služba by zasahovala do prestávky alebo "
+"zatváracieho času."
+msgstr[1] ""
+"%1$s sú skryté: %2$d-minútová služba by zasahovala do prestávky alebo "
+"zatváracieho času."
+msgstr[2] ""
+"%1$s sú skryté: %2$d-minútová služba by zasahovala do prestávky alebo "
+"zatváracieho času."
+msgstr[3] ""
+"%1$s sú skryté: %2$d-minútová služba by zasahovala do prestávky alebo "
+"zatváracieho času."
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"Časy začiatku sa riadia dĺžkou služby (%d min), pretože je zapnuté „Auto-"
+"align time slots“."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] ""
+"%s je mimo rezervačného okna (minimálny predstih alebo ako ďaleko dopredu)."
+msgstr[1] ""
+"%s sú mimo rezervačného okna (minimálny predstih alebo ako ďaleko dopredu)."
+msgstr[2] ""
+"%s sú mimo rezervačného okna (minimálny predstih alebo ako ďaleko dopredu)."
+msgstr[3] ""
+"%s sú mimo rezervačného okna (minimálny predstih alebo ako ďaleko dopredu)."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s je mimo vlastných hodín tejto služby."
+msgstr[1] "%s sú mimo vlastných hodín tejto služby."
+msgstr[2] "%s sú mimo vlastných hodín tejto služby."
+msgstr[3] "%s sú mimo vlastných hodín tejto služby."
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "Zatvorené pravidlom voľna."
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "Pravidlo voľna zatvára časť tohto dňa."
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "Zatvorené pravidlom voľna salónu."
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "Pravidlo voľna salónu zatvára časť tohto dňa."
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "Zatvorené pravidlom voľna prevádzky."
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "Pravidlo voľna prevádzky zatvára časť tohto dňa."
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr "Zatvorené pravidlom voľna v hlavných nastaveniach tohto pracovníka."
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr ""
+"Pravidlo voľna v hlavných nastaveniach tohto pracovníka zatvára časť tohto "
+"dňa."
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "Voľno"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "Zamknuté"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "Tento deň je v kalendári zamknutý."
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "Časť tohto dňa je v kalendári zamknutá."
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "Žiadne pravidlo tento deň neotvára."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr "Pravidlo %s platí v tento dátum a nemá pre tento deň žiadne hodiny."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr "Pravidlá %s platia v tento dátum a nemajú pre tento deň žiadne hodiny."
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "Salón je v tento deň zatvorený."
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "Prevádzka je v tento deň zatvorená."
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "Hlavné pravidlá"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "Hodiny salónu"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "Hodiny prevádzky"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "Pravidlo %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "Pravidlá %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "Pravidlo má pre tento deň hodiny, ale salón je zatvorený."
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "Pravidlo má pre tento deň hodiny, ale prevádzka je zatvorená."
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "Pravidlo uvádza %1$s, ale salón je otvorený iba %2$s."
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "Pravidlo uvádza %1$s, ale prevádzka je otvorená iba %2$s."
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "K dispozícii celý deň"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "Tento týždeň nie je k dispozícii."
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "K dispozícii každý deň, kedykoľvek."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "K dispozícii %s, s rôznymi hodinami."
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "K dispozícii %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "Nie je k dispozícii: %s."
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "Zatvorené"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "Otvorené celý deň"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "Zatvorené celý týždeň."
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "Otvorené každý deň, kedykoľvek."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "Otvorené %s, s rôznymi hodinami."
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "Otvorené %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "Zatvorené: %s."
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "Ráno"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "Popoludnie"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "Večer"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "každý deň"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr "Nie sú tu žiadne pravidlá, preto sú to otváracie hodiny salónu."
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr "Nie sú tu žiadne pravidlá, preto sú to otváracie hodiny prevádzky."
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr ""
+"Táto prevádzka nemá pre tohto pracovníka žiadne pravidlá, preto platia "
+"hlavné pravidlá."
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr ""
+"Táto prevádzka nemá vlastné pravidlá, preto sa riadi otváracími hodinami "
+"salónu."
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "Pravidlo %d tento týždeň nahrádza vaše celoročné pravidlá."
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "Pravidlo %1$d nahrádza vaše celoročné pravidlá: %2$s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"Žiadne pravidlo nepokrýva %s: všetky vaše pravidlá majú dátumy, takže "
+"ostatné dni sú zatvorené."
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "tento týždeň"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "Pravidlo %1$d je iba pre jednu službu: %2$s."
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "Ďalšia zmena: %1$s (%2$s)"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "Zapnuté"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "Vypnuté"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "Hľadať v nastaveniach"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "Sekcie nastavení"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "Potrebujete pomoc?"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "Chat s podporou"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "Skryť náhľad"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "Náhľad slotov"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "Predchádzajúci otvorený deň"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "Ďalší otvorený deň"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr "Pridajte službu, aby ste videli náhľad jej časov začiatku."
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr "Aktualizuje sa počas úprav. Zmeny sa prejavia po uložení."
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "Rezervácie a hodiny personálu sa pridávajú navyše"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"Už rezervované časy, plná kapacita a vlastné hodiny pracovníkov môžu v "
+"rezervačnom formulári skryť ďalšie sloty."
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "Skontrolovať hodiny personálu"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "Čo vidia zákazníci"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "Vyberte pracovníka"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "Neuložené zmeny"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "Druh zľavy"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "Zákazníci ju získajú zadaním kódu."
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr ""
+"Poskytuje sa bez kódu, keď rezervácia spĺňa pravidlá v časti „Kedy platí“."
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "Zákazníci ho zadajú v pokladni."
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "Jednotka"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "Odpočíta sa z celkovej sumy rezervácie."
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "Predtým „%1$s“ a „%2$s“."
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "Kedy platí"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "Vrátane oboch dní."
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "Platí automaticky, keď"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "Všetky pravidlá musia platiť."
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "Rezervácie zákazníka"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "Celková útrata zákazníka"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "Obdobie"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "Aspoň tento počet rezervácií"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "Útrata aspoň (%s)"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "Aspoň tento počet bodov"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "Limity"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "Celkový počet použití"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "Použitia na zákazníka"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "Prázdne znamená bez limitu."
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"Nevyberte nič, ak ju chcete použiť na každú službu, aj tie, ktoré pridáte "
+"neskôr."
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "Nič nevybraté: platí pre každú službu."
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "Nevyberte nič, ak ju chcete použiť s každým pracovníkom."
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "Prevádzky"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "Nevyberte nič, ak ju chcete použiť v každej prevádzke."
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "Výnimky"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr "Zľava sa neposkytuje na rezervácie v tieto dni alebo hodiny."
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "Viditeľnosť a e-maily"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "Zobraziť v časti Môj účet"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "Zákazníci uvidia túto ponuku na stránke svojho účtu."
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "Pridať do e-mailov o rezervácii ako špeciálnu ponuku"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "Zobrazuje sa v e-mailoch o rezervácii, ktoré zákazníci dostávajú."
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "Oznámiť túto zľavu e-mailom"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "História použitia"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "Rezervácie, ktoré použili túto zľavu."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "Žiadne dni"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "Výnimka %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "Výnimka %1$d odstránená: %2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr "Žiadne výnimky: zľavu možno použiť v ktorýkoľvek deň a kedykoľvek."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "Pridať výnimku"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "Víkend"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "Nie sú vybrané žiadne dni: toto pravidlo nič nevylučuje."
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "Iba niektoré hodiny"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "Mimo týchto dátumov pravidlo nič nevylučuje."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"Online presunutie nie je k dispozícii. Ak chcete presunúť rezerváciu, "
+"kontaktujte nás."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr "Túto rezerváciu nie je možné presunúť. Kontaktujte nás."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr "Na online presunutie tejto rezervácie je už neskoro. Kontaktujte nás."
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"Zapnite e-mail alebo SMS pre žiadosti o recenziu, uložte a skúste to znova."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Vaša relácia vypršala. Znova načítajte stránku a skúste to znova."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "Najprv vyberte poskytovateľa."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio nerozpoznal vaše údaje. Znova skopírujte Account SID a Auth Token."
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "Zákazník %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "Posledná návšteva"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "Dlho neprišli"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "S nedostaveniami"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "Pridaní za posledných %d dní, bez starších rezervácií."
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "Posledná návšteva pred viac ako %d dňami a nič rezervované."
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "Aspoň raz neprišli na rezerváciu bez jej zrušenia."
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "Posledná návšteva, od najnovšej"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "Posledná návšteva, od najstaršej"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "Meno, A až Z"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "Meno, Z až A"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "Najvyššia útrata"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "Najviac rezervácií"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "Hľadať podľa mena, e-mailu alebo telefónu"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "Hľadať podľa mena alebo e-mailu"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "Hľadať podľa mena alebo telefónu"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "Hľadať podľa mena"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "Hľadať"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "Zoradiť podľa"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"Zatiaľ žiadni zákazníci. Pridajú sa sami pri prvej rezervácii, alebo môžete "
+"jedného pridať teraz."
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "Momentálne tu nie sú žiadni zákazníci."
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"Žiadni zákazníci nezodpovedajú „%s“. Skontrolujte pravopis alebo skúste časť "
+"mena."
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "Zatiaľ žiadne návštevy"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s rezervácia"
+msgstr[1] "%s rezervácie"
+msgstr[2] "%s rezervácie"
+msgstr[3] "%s rezervácií"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "%s nedostavenie"
+msgstr[1] "%s nedostavenia"
+msgstr[2] "%s nedostavenia"
+msgstr[3] "%s nedostavení"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "menej ako 1"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "Neprišiel"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "Neprišiel. Označené %s."
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "Neprišiel. Označil(a) %2$s dňa %1$s."
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "Otvoriť"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "Presunúť do koša"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"Dobrý deň, [NAME],\r\n"
+"od vašej poslednej návštevy už uplynul nejaký čas. Chceli by ste si u nás "
+"rezervovať nový termín?\r\n"
+"\r\n"
+"Tešíme sa na vás."
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"Dobrý deň, [NAME],\r\n"
+"chceli by ste zanechať recenziu na váš posledný termín v [SALON NAME]?\r\n"
+"Vaša spätná väzba nám pomôže zlepšiť naše služby a poskytnúť vám v "
+"budúcnosti lepší zážitok."
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr "Túto zmenu ukladá samotná stránka: použite „Použiť a uložiť“."
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr ""
+"Otvorte stránku, kde bola zmena vykonaná, a použite tam „Vrátiť zmenu“."
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "Táto konverzácia vypršala. Pošlite novú správu."
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"Predchádzajúce hodnoty sa nepodarilo uložiť. Skontrolujte zvýraznené polia a "
+"uložte znova."
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "Zmena vrátená a uložená."
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"Stránka sa neuložila: %s. Skontrolujte správu v hornej časti stránky, "
+"opravte pole a uložte znova."
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "zmena"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "Uložené."
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "Tento nástroj nič nemení."
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"Túto zmenu ukladá samotná stránka: použite „Použiť a uložiť“ na stránke, kde "
+"bola navrhnutá."
 
 #~ msgid "Upcoming reservations"
 #~ msgstr "Nezaplatené rezervácie"

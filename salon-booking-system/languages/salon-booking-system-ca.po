@@ -3122,7 +3122,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Tanca"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6651,7 +6651,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12187,3 +12187,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "Amaga"
+
+msgid "What’s new"
+msgstr "Novetats"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking té un aspecte nou"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Les mateixes funcions, més fàcils de trobar. Això és el que ha canviat:"
+
+msgid "Clearer pages"
+msgstr "Pàgines més clares"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Els serveis, els assistents, els clients i les opcions es divideixen en seccions que podeu obrir i tancar, cadascuna amb un breu resum."
+
+msgid "Search on every list"
+msgstr "Cerca a totes les llistes"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Els resultats s'actualitzen mentre escriviu. Els filtres de reserves s'apliquen tan bon punt els trieu."
+
+msgid "Save without scrolling"
+msgstr "Deseu sense desplaçar-vos"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Quan canvieu alguna cosa, el botó «Desa» es queda a la part inferior de la pantalla."
+
+msgid "Old names are still shown"
+msgstr "Els noms antics encara es mostren"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un camp reanomenat mostra la seva etiqueta antiga, com ara %s"
+
+msgid "Was “Hide prices”."
+msgstr "Abans era «Amaga els preus»."
+
+msgid "Can’t find a setting?"
+msgstr "No trobeu una opció?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Pregunteu a l'assistent d'IA de la cantonada de qualsevol pàgina d'opcions. Us mostra on és l'opció o la canvia per vosaltres."
+
+msgid "Take a 1-minute tour"
+msgstr "Feu una visita guiada d'1 minut"
+
+msgid "Got it"
+msgstr "Entesos"
+
+msgid "Prefer the old layout for now?"
+msgstr "Preferiu el disseny antic de moment?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Torneu-hi des d'Opcions → Estil"
+
+msgid "New"
+msgstr "Nou"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Pas %1$d de %2$d"
+
+msgid "Skip tour"
+msgstr "Omet la visita"
+
+msgid "Done"
+msgstr "Fet"
+
+msgid "Close the tour"
+msgstr "Tanca la visita"
+
+msgid "Pages are now in sections"
+msgstr "Ara les pàgines tenen seccions"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Feu clic en un títol per obrir-lo o tancar-lo. A serveis, assistents i clients, una secció tancada mostra un breu resum del seu contingut."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Tan bon punt canvieu alguna cosa, aquesta barra apareix a la part inferior de la pantalla. S'hi queda fins que deseu o descarteu els canvis."
+
+msgid "You have unsaved changes"
+msgstr "Teniu canvis sense desar"
+
+msgid "Discard"
+msgstr "Descarta"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Pregunteu aquí a l'assistent d'IA. Us mostra on és l'opció o la canvia per vosaltres."

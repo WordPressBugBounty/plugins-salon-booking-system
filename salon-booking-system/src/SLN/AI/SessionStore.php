@@ -77,6 +77,9 @@ class SLN_AI_SessionStore
 			'proposed'     => isset($preview['proposed']) ? $preview['proposed'] : array(),
 			'current'      => isset($preview['current']) ? $preview['current'] : array(),
 			'tool_call_id' => isset($preview['tool_call_id']) ? (string) $preview['tool_call_id'] : '',
+			// propose_page_changes: what the page fills in, and on which page.
+			'changes'      => isset($preview['changes']) && is_array($preview['changes']) ? $preview['changes'] : array(),
+			'page_key'     => isset($preview['page_key']) ? (string) $preview['page_key'] : '',
 			'created_at'   => time(),
 			'user_id'      => get_current_user_id(),
 		);

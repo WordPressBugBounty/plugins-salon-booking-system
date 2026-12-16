@@ -76,7 +76,9 @@ class SLN_AI_Tools_SetBookingStyleColors extends SLN_AI_Tools_Abstract
 			foreach ($arguments['style_colors'] as $k => $v) {
 				$colors[ sanitize_key($k) ] = sanitize_hex_color($v) ? sanitize_hex_color($v) : sanitize_text_field($v);
 			}
-			$out['style_colors'] = $colors;
+			// Only some colors may be given: keep the others and work out the shades.
+			$current = (array) $this->settings()->get('style_colors');
+			$out['style_colors'] = SLN_Helper_CustomColorsCss::getPalette(array_merge($current, $colors), $current);
 		}
 		if (! $out) {
 			return new WP_Error('sln_ai_style', __('No style values provided.', 'salon-booking-system'));

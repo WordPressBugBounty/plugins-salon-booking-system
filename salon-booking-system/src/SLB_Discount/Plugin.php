@@ -415,11 +415,38 @@ class SLB_Discount_Plugin {
 		return $items;
 	}
 
+	/** Booking being created in this request: its discounts are not counted yet. */
+	private $new_booking_id = 0;
+
+	/**
+	 * Discounts the booking already has, whose usage was counted. The caller may have
+	 * saved the new list in the "discounts" meta before: the per-coupon keys tell
+	 * which ones were really applied.
+	 *
+	 * @param SLN_Wrapper_Booking $booking
+	 * @param int[]               $new_ids
+	 * @return int[]
+	 */
+	private function get_applied_discount_ids($booking, array $new_ids) {
+		if ($this->new_booking_id && $this->new_booking_id === (int) $booking->getId()) {
+			return array();
+		}
+		$applied = array();
+		foreach ($this->get_coupon_ids_from_per_discount_meta_keys($booking->getId()) as $id) {
+			// A removed coupon can leave an empty key.
+			if (get_post_meta($booking->getId(), '_' . SLN_Plugin::POST_TYPE_BOOKING . '_discount_' . $id, true)) {
+				$applied[] = $id;
+			}
+		}
+		$listed = array_map('intval', SLB_Discount_Helper_Booking::getBookingDiscountIds($booking));
+
+		return array_values(array_unique(array_merge($applied, array_diff(array_filter($listed), $new_ids))));
+	}
+
 	public function hook_api_pre_eval($booking, $discounts){
 		if(!$this->plugin->getSettings()->get('enable_discount_system')){
 			return;
 		}
-		$old_discounts = SLB_Discount_Helper_Booking::getBookingDiscounts($booking);
 		if(!is_array($discounts)){
 		$discounts = $discounts instanceof SLB_Discount_Wrapper_Discount
 					? array($discounts)
@@ -429,14 +456,19 @@ class SLB_Discount_Plugin {
 						: array()
 					);
 		}
-		$discounts = array_map(array($this, 'createDiscount'), $discounts);
+		$discounts_to_apply = array();
+		foreach (array_map(array($this, 'createDiscount'), array_filter($discounts)) as $discount) {
+			if (!$discount->isEmpty()) {
+				$discounts_to_apply[(int) $discount->getId()] = $discount;
+			}
+		}
 		$dRepo = $this->plugin->getRepository(SLB_Discount_Plugin::POST_TYPE_DISCOUNT);
-        if(!empty(array_intersect($old_discounts, $discounts))){
-            $old_discounts = array();
-        }
-		$discounts_to_decrement = array_diff($old_discounts, $discounts);
-		$discounts_to_increment = array_diff($discounts, $old_discounts);
-		if(empty($discounts_to_decrement) && empty($discounts_to_increment)){
+		$old_discount_ids       = $this->get_applied_discount_ids($booking, array_keys($discounts_to_apply));
+		$this->new_booking_id   = 0;
+		$discounts_to_decrement = array_diff($old_discount_ids, array_keys($discounts_to_apply));
+		// The usage of a DRAFT booking is never counted (see below).
+		$counted_discount_ids   = $booking->getStatus() !== SLN_Enum_BookingStatus::DRAFT ? $old_discount_ids : array();
+		if(empty($discounts_to_decrement) && empty($discounts_to_apply)){
 			return;
 		}
 
@@ -461,22 +493,28 @@ class SLB_Discount_Plugin {
 				delete_post_meta($booking->getId(), '_'.SLN_Plugin::POST_TYPE_BOOKING.'_'.$k);
 			}
 		foreach($discounts_to_decrement as $discount){
-			$discount = $dRepo->create($discount);
+			$discountId = (int) $discount;
+			$discount = $dRepo->create($discountId);
 			// Only adjust usage counters for committed bookings. DRAFT bookings are
 			// temporary placeholders; their usage was never counted so must not be
 			// decremented either (that would produce a negative usage count).
-			if ( $booking->getStatus() !== SLN_Enum_BookingStatus::DRAFT ) {
+			if ( $booking->getStatus() !== SLN_Enum_BookingStatus::DRAFT && !$discount->isEmpty() ) {
 				$discount->decrementUsagesNumber($booking->getUserId());
 				$discount->decrementTotalUsagesNumber();
 			}
-			delete_post_meta($booking->getId(), '_'.SLN_Plugin::POST_TYPE_BOOKING.'_discount_'.$discount->getId());
+			delete_post_meta($booking->getId(), '_'.SLN_Plugin::POST_TYPE_BOOKING.'_discount_'.$discountId);
 		}
 		}
 		$data = array('discounts' => array());
-		if(!empty($discounts_to_increment)){
+		if(!empty($discounts_to_apply)){
 			// Filter out expired or otherwise invalid discounts before applying them.
 			$bookingTimestamp = $booking->getDate() ? $booking->getDate()->getTimestamp() : (new SLN_DateTime())->getTimestamp();
-			$discounts_to_increment = array_filter($discounts_to_increment, function($discount) use ($bookingTimestamp) {
+			// Not the ones this booking already has: a single-use coupon would fail
+			// because of this same booking, and saving it again would remove it.
+			$discounts_to_apply = array_filter($discounts_to_apply, function($discount) use ($bookingTimestamp, $counted_discount_ids) {
+				if (in_array((int) $discount->getId(), $counted_discount_ids, true)) {
+					return true;
+				}
 				$errors = $discount->validateDiscount($bookingTimestamp);
 				if (!empty($errors)) {
 					SLN_Plugin::addLog(sprintf('[Discount] Skipping invalid discount %d (API path): %s', $discount->getId(), implode(', ', $errors)));
@@ -486,7 +524,7 @@ class SLB_Discount_Plugin {
 			});
 
 			// Calculete discount data
-			foreach($discounts_to_increment as $discount){
+			foreach($discounts_to_apply as $discount){
 				$data['discounts'][] = $discount->getId();
 				$data['discount_'.$discount->getId()] = 1;
 				if(empty($data['discount_amount']) || !isset($data['discount_amount'])){
@@ -514,7 +552,7 @@ class SLB_Discount_Plugin {
 			// counting it here would burn the code before the booking is confirmed
 			// and leave customers with an "already used" error if anything goes
 			// wrong between apply and confirm.
-			if ( $booking->getStatus() !== SLN_Enum_BookingStatus::DRAFT ) {
+			if ( $booking->getStatus() !== SLN_Enum_BookingStatus::DRAFT && !in_array((int) $discount->getId(), $counted_discount_ids, true) ) {
 					$discount->incrementUsagesNumber($booking->getUserId());
 					$discount->incrementTotalUsagesNumber();
 				}
@@ -522,7 +560,7 @@ class SLB_Discount_Plugin {
 			// Calculate new service price
 			foreach($bookingServices->getItems() as $bookingService){
 				$serviceID = $bookingService->getService()->getId();
-				$price = max(0.0, $bookingService->getPrice() - $data['discount_amount'][$serviceID]);
+				$price = max(0.0, $bookingService->getPrice() - (isset($data['discount_amount'][$serviceID]) ? $data['discount_amount'][$serviceID] : 0));
 				$bookingService->setPrice($price);
 			}
 		}
@@ -591,6 +629,9 @@ class SLB_Discount_Plugin {
 	 * @param SLN_Wrapper_Booking_Builder $bb
 	 */
 	public function hook_booking_builder_create($bb) {
+		$newBooking           = $bb->getLastBooking();
+		$this->new_booking_id = $newBooking ? (int) $newBooking->getId() : 0;
+
 		$discountData = $bb->get('discount');
 
         if (empty($discountData)) {
@@ -621,11 +662,13 @@ class SLB_Discount_Plugin {
                         $atId = $item;
                     }
 					$price       = $bookingServices->findByService($sId)->getPrice();
-					$items[$sId] = array(
+					// Same key: the API sends a list (0, 1, ...), where a service ID key
+					// would add the service a second time and double the total.
+					$items[$i] = array_merge(is_array($item) && isset($item['service']) ? $item : array(), array(
 						'service'   => $sId,
 						'attendant' => $atId,
 						'price'     => max(0.0, (float) $price - $discountValues[$sId]),
-					);
+					));
 				}
 
                 $discountScores = array();

@@ -97,30 +97,34 @@ class Discounts_Controller extends REST_Controller
 
         $discounts = array();
 
+        $services_ids = $this->get_services_ids($request);
+        if ($request['return_active'] && $services_ids === null) {
+            // An app version that doesn't say which booking it is editing: it would
+            // remove the discounts the booking has when they are missing here.
+            return new WP_Error( 'salon_rest_cannot_view', __( 'Please update the app to see the discounts.', 'salon-booking-system' ), array( 'status' => 400 ) );
+        }
+        $applied  = $this->get_applied_discounts_ids($request);
+        $customer = $this->get_customer($request);
+
         $query = new WP_Query( $prepared_args );
 
         try {
             foreach ( $query->posts as $discount ) {
                 $data        = $this->prepare_item_for_response( $discount, $request );
                 $errors = array();
-                if ($request['return_active']) {
+                if ($request['return_active'] && !in_array((int) $data->getId(), $applied, true)) {
                     if ($request['date'] && $request['time']) {
                         $dateTime = new \SLN_DateTime($request['date'] . ' ' . $request['time']);
                         $errors = $data->validateDiscount($dateTime->getTimestamp());
-                        if ($request['customer_email'] && empty($errors)) {
-                            $customer = new \SLN_Wrapper_Customer(get_user_by('email', $request['customer_email']));
+                        if ($customer && empty($errors)) {
                             $errors = $data->validateDiscountRules($dateTime->getTimestamp(), $customer);
                         }
                     }
-                    if ($request['customer_email'] && empty($errors)) {
-                        $customer = new \SLN_Wrapper_Customer(get_user_by('email', $request['customer_email']));
+                    if ($customer && empty($errors)) {
                         $errors = $data->validateDiscountForCustomer($customer);
                     }
-                    if ($request['services'] && empty($errors)) {
-                        $servicesIds = array_map(function($service) {
-                            return json_decode($service, true)['service_id'];
-                        }, $request['services']);
-                        $errors = $data->validateDiscountForServicesIds($servicesIds);
+                    if ($services_ids && empty($errors)) {
+                        $errors = $data->validateDiscountForServicesIds($services_ids);
                     }
                 }
                 if (empty($errors)) {
@@ -173,6 +177,49 @@ class Discounts_Controller extends REST_Controller
         }
 
         return $response;
+    }
+
+    /**
+     * Services of the booking form: each one is an array (services[0][service_id]=1)
+     * or, from old app versions, a JSON text.
+     *
+     * @return int[]|null null when the form sends arrays but not its booking
+     */
+    private function get_services_ids( $request )
+    {
+        $ids = array();
+        foreach ((array) $request['services'] as $service) {
+            if (is_array($service) && $request['booking_id'] === null) {
+                return null;
+            }
+            $service = is_string($service) ? json_decode($service, true) : $service;
+            if (is_array($service) && !empty($service['service_id'])) {
+                $ids[] = (int) $service['service_id'];
+            }
+        }
+
+        return $ids;
+    }
+
+    /** Discounts of the booking being edited: always listed, also when used up by this booking. */
+    private function get_applied_discounts_ids( $request )
+    {
+        $booking_id = absint($request['booking_id']);
+        if (!$booking_id || get_post_type($booking_id) !== SLN_Plugin::POST_TYPE_BOOKING) {
+            return array();
+        }
+
+        return array_map('intval', (array) get_post_meta($booking_id, '_sln_booking_discounts', true));
+    }
+
+    private function get_customer( $request )
+    {
+        $user = absint($request['customer_id']) ? get_userdata(absint($request['customer_id'])) : false;
+        if (!$user && $request['customer_email']) {
+            $user = get_user_by('email', $request['customer_email']);
+        }
+
+        return $user ? new \SLN_Wrapper_Customer($user) : null;
     }
 
     public function prepare_item_for_response( $discount, $request )

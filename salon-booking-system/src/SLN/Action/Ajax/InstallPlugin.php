@@ -211,6 +211,7 @@ class SLN_Action_Ajax_InstallPlugin extends SLN_Action_Ajax_Abstract {
         $knownSlugAliases = [
             'multi-shop-add-on' => 'multi-shops',  // EDD file name vs plugin folder name
             'sln-paystack'      => 'slb-paystack',  // legacy sln-* prefix vs slb-* folder
+            'soap-notes'        => 'salon-booking-soap-notes',  // folder name of older installs
         ];
 
         // Build the list of slugs to try (primary + alias if known)

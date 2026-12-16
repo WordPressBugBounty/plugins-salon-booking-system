@@ -3,6 +3,7 @@
 
 namespace SLB_API_Mobile\Controller;
 
+use SLN_Helper_HiddenContacts;
 use WP_REST_Server;
 use WP_Error;
 use SLN_Plugin;
@@ -274,7 +275,10 @@ class Customers_Controller extends REST_Controller
                     'fields'         => 'ID',
                 ));
 
-                $include = array_merge($include, (new WP_User_Query($search_params_main_fields))->results);
+                // Finding a customer by a hidden contact would reveal it (the nicename often is the email).
+                if (!SLN_Helper_HiddenContacts::isHidden('email')) {
+                    $include = array_merge($include, (new WP_User_Query($search_params_main_fields))->results);
+                }
 
                 $search_params_meta_fields = $prepared_args;
 
@@ -284,7 +288,7 @@ class Customers_Controller extends REST_Controller
 
                 $search_params_meta_fields['fields'] = 'ID';
 
-                $search_params_meta_fields['meta_query'][] = array(
+                $search_query = array(
                     'relation' => 'OR',
                     array(
                         'key'     => 'first_name',
@@ -296,12 +300,15 @@ class Customers_Controller extends REST_Controller
                         'value'   => $s,
                         'compare' => 'LIKE',
                     ),
-                    array(
+                );
+                if (!SLN_Helper_HiddenContacts::isHidden('phone')) {
+                    $search_query[] = array(
                         'key'     => '_sln_phone',
                         'value'   => $s,
                         'compare' => 'LIKE',
-                    ),
-                );
+                    );
+                }
+                $search_params_meta_fields['meta_query'][] = $search_query;
 
                 $include = array_merge($include, (new WP_User_Query($search_params_meta_fields))->results);
             }

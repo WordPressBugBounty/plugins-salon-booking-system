@@ -3120,7 +3120,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Itxi"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6649,7 +6649,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Gorde"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12185,3 +12185,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "Ezkutatu"
+
+msgid "What’s new"
+msgstr "Berrikuntzak"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking-ek itxura berria du"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Funtzio berberak, errazago aurkitzeko. Hona hemen zer aldatu den:"
+
+msgid "Clearer pages"
+msgstr "Orri argiagoak"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Zerbitzuak, laguntzaileak, bezeroak eta ezarpenak ireki eta itxi daitezkeen ataletan banatuta daude, bakoitza laburpen labur batekin."
+
+msgid "Search on every list"
+msgstr "Bilaketa zerrenda guztietan"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Emaitzak idatzi ahala eguneratzen dira. Erreserben iragazkiak hautatu bezain laster aplikatzen dira."
+
+msgid "Save without scrolling"
+msgstr "Gorde korritu gabe"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Zerbait aldatzen duzunean, Gorde botoia pantailaren behealdean geratzen da."
+
+msgid "Old names are still shown"
+msgstr "Izen zaharrak oraindik ikusten dira"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Izena aldatu zaion eremu batek bere etiketa zaharra erakusten du, adibidez %s"
+
+msgid "Was “Hide prices”."
+msgstr "Lehen: «Ezkutatu prezioak»."
+
+msgid "Can’t find a setting?"
+msgstr "Ez duzu ezarpen bat aurkitzen?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Galdetu AA laguntzaileari edozein ezarpen-orriren izkinan. Ezarpena non dagoen erakusten dizu, edo zure ordez aldatzen du."
+
+msgid "Take a 1-minute tour"
+msgstr "Egin minutu bateko bisita gidatua"
+
+msgid "Got it"
+msgstr "Ulertuta"
+
+msgid "Prefer the old layout for now?"
+msgstr "Oraingoz diseinu zaharra nahiago duzu?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Itzuli Ezarpenak → Estiloa atalean"
+
+msgid "New"
+msgstr "Berria"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%1$d/%2$d urratsa"
+
+msgid "Skip tour"
+msgstr "Saltatu bisita"
+
+msgid "Done"
+msgstr "Eginda"
+
+msgid "Close the tour"
+msgstr "Itxi bisita gidatua"
+
+msgid "Pages are now in sections"
+msgstr "Orriak ataletan banatuta daude orain"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Egin klik izenburu batean atala irekitzeko edo ixteko. Zerbitzuetan, laguntzaileetan eta bezeroetan, itxitako atal batek barruan dagoenaren laburpen labur bat erakusten du."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Zerbait aldatu bezain laster, barra hau pantailaren behealdean agertzen da. Han geratzen da aldaketak gorde edo baztertu arte."
+
+msgid "You have unsaved changes"
+msgstr "Gorde gabeko aldaketak dituzu"
+
+msgid "Discard"
+msgstr "Baztertu"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Galdetu hemen AA laguntzaileari. Ezarpena non dagoen erakusten dizu, edo zure ordez aldatzen du."

@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
             <tr>
                 <td align="left" style="padding:0;Margin:0;padding-bottom:10px;padding-left:15px;padding-right:15px">
                     <p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:lato, 'helvetica neue', helvetica, arial, sans-serif;line-height:21px;color:#5a5a5a;font-size:14px"><?php 
-                    echo $plugin->getSettings()->get('gen_timetable') ?></p></td>
+                    echo wp_kses_post(SLN_Func::textWithBreaks($plugin->getSettings()->get('gen_timetable'))) ?></p></td>
             </tr>
         </table>
     </td>

@@ -101,7 +101,7 @@ class SLN_Action_Feedback
     }
 
     private function sendSms( $booking ) {
-        if ( ! $booking->getNotifyCustomer() ) return;
+        if ( ! $booking->getNotifyCustomer() || ! $booking->getPhone() ) return;
         $p = $this->plugin;
         $p->sms()->send(
             $booking->getPhone(),

@@ -2,12 +2,20 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
+/**
+ * @var array $week_preview opts a screen in to the admin UI v2 preview (see _week_preview.php)
+ */
+if (!empty($week_preview) && SLN_Action_InitScripts::isAdminUiV2()) {
+	echo $plugin->loadView('settings/_week_preview', array('week_preview' => $week_preview, 'embedded' => !empty($embedded)));
+	return;
+}
+
 if (!is_array($availabilities)) {
     $availabilities = array();
 }
 
 $settings = SLN_Plugin::getInstance()->getSettings();
-$interval = $settings->get('interval', 30);
+$interval = (int) $settings->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL; // 0 would make the preview loop forever
 $weekStart = $settings->get('week_start', 1);
 $daysMapping = SLN_Func::getDays();
 ?>

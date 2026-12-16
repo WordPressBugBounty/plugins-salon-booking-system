@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Затвори"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Следно"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Зачувај"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Што е ново"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking има нов изглед"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Истите функции, полесни за наоѓање. Еве што е променето:"
+
+msgid "Clearer pages"
+msgstr "Попрегледни страници"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Услугите, асистентите, клиентите и поставките се поделени на делови што ги отворате и затворате, секој со кратко резиме."
+
+msgid "Search on every list"
+msgstr "Пребарување во секоја листа"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Резултатите се ажурираат додека пишувате. Филтрите за резервации се применуваат веднаш штом ќе ги изберете."
+
+msgid "Save without scrolling"
+msgstr "Зачувување без лизгање"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Кога ќе промените нешто, копчето Зачувај останува на дното на екранот."
+
+msgid "Old names are still shown"
+msgstr "Старите имиња сè уште се прикажуваат"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Преименуваното поле ја прикажува својата стара ознака, како %s"
+
+msgid "Was “Hide prices”."
+msgstr "Беше „Скриј цени“."
+
+msgid "Can’t find a setting?"
+msgstr "Не можете да најдете поставка?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Прашајте го AI-асистентот во аголот на која било страница со поставки. Ви покажува каде е поставката или ја менува наместо Вас."
+
+msgid "Take a 1-minute tour"
+msgstr "Кратка тура од 1 минута"
+
+msgid "Got it"
+msgstr "Разбрав"
+
+msgid "Prefer the old layout for now?"
+msgstr "Засега го претпочитате стариот изглед?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Вратете се во Поставки → Стил"
+
+msgid "New"
+msgstr "Ново"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Чекор %1$d од %2$d"
+
+msgid "Skip tour"
+msgstr "Прескокни ја турата"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Close the tour"
+msgstr "Затвори ја турата"
+
+msgid "Pages are now in sections"
+msgstr "Страниците сега се поделени на делови"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Кликнете на наслов за да го отворите или затворите делот. Кај услугите, асистентите и клиентите, затворен дел прикажува кратко резиме на неговата содржина."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Штом ќе промените нешто, оваа лента се појавува на дното на екранот. Останува таму додека не ги зачувате или отфрлите промените."
+
+msgid "You have unsaved changes"
+msgstr "Имате незачувани промени"
+
+msgid "Discard"
+msgstr "Отфрли"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Прашајте го AI-асистентот тука. Ви покажува каде е поставката или ја менува наместо Вас."

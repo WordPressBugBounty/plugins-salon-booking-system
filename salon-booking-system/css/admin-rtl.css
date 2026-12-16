@@ -1,45 +1,4 @@
 @charset "UTF-8";
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
-/* FIX 092023
-@font-face {
-  font-family: "Material Icons";
-  font-style: normal;
-  font-weight: 400;
-  src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
-    format("woff2");
-}
-.material-icons {
-  font-family: "Material Icons";
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: "liga";
-  -webkit-font-smoothing: antialiased;
-}
-*/
-@import "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700";
-@import 'https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700';
-@import "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700";
-@import 'https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700';
 #sln-salon *,
 #sln-salon *:before,
 #sln-salon *:after,
@@ -186,19 +145,6 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab, #sln-salon--admin .col-sm-12.sl
     transform: scale(1);
   }
 }
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sr-only {
   position: absolute;
   width: 1px;
@@ -301,17 +247,28 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab, #sln-salon--admin .col-sm-12.sl
   color: rgb(83, 106, 119);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
+/* FIX 092023
+@font-face {
+  font-family: "Material Icons";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
+    format("woff2");
+}
+.material-icons {
+  font-family: "Material Icons";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
 }
 */
 #sln-salon {
@@ -426,19 +383,6 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab, #sln-salon--admin .col-sm-12.sl
   font-size: 1em;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-box-title, .sln-box-title--sec, .sln-box-title--ter, .sln-btn--mega,
 .sln-btn--mega input,
 .sln-btn--mega button, .sln-btn--banner__cta, #sln-salon--admin .sln-colorpicker .sln-colorpicker-addon i,
@@ -816,19 +760,6 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab,
   font-size: 1em;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-iconuri--peoplestar::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='45' height='57.497' viewBox='0 0 45 57.497'%3E%3Cpath id='Icon_awesome-users' data-name='Icon awesome-users' d='M6.75,15.75a4.5,4.5,0,1,0-4.5-4.5A4.5,4.5,0,0,0,6.75,15.75Zm31.5,0a4.5,4.5,0,1,0-4.5-4.5A4.5,4.5,0,0,0,38.25,15.75ZM40.5,18H36a4.487,4.487,0,0,0-3.171,1.308A10.285,10.285,0,0,1,38.109,27H42.75A2.248,2.248,0,0,0,45,24.75V22.5A4.5,4.5,0,0,0,40.5,18Zm-18,0a7.875,7.875,0,1,0-7.875-7.875A7.871,7.871,0,0,0,22.5,18Zm5.4,2.25h-.584a10.873,10.873,0,0,1-9.633,0H17.1A8.1,8.1,0,0,0,9,28.35v2.025a3.376,3.376,0,0,0,3.375,3.375h20.25A3.376,3.376,0,0,0,36,30.375V28.35A8.1,8.1,0,0,0,27.9,20.25Zm-15.729-.942A4.487,4.487,0,0,0,9,18H4.5A4.5,4.5,0,0,0,0,22.5v2.25A2.248,2.248,0,0,0,2.25,27H6.884A10.311,10.311,0,0,1,12.171,19.308Z' transform='translate(0 23.747)' fill='%23013553'/%3E%3Cpath id='Icon_awesome-star' data-name='Icon awesome-star' d='M11.7.764,8.895,6.452l-6.276.915a1.375,1.375,0,0,0-.76,2.346L6.4,14.137l-1.074,6.25a1.374,1.374,0,0,0,1.993,1.448l5.615-2.951,5.615,2.951a1.375,1.375,0,0,0,1.993-1.448l-1.074-6.25,4.541-4.425a1.375,1.375,0,0,0-.76-2.346l-6.276-.915L14.166.764a1.376,1.376,0,0,0-2.466,0Z' transform='translate(8.876 0.001)' fill='%23ffdd50'/%3E%3C/svg%3E ");
 }
@@ -5281,19 +5212,6 @@ textarea.sln-25-input--icon--search {
   background-color: #fde19a;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 @-webkit-keyframes progress-bar-stripes {
   from {
     background-position: 40px 0;
@@ -5380,19 +5298,6 @@ textarea.sln-25-input--icon--search {
   background-image: linear-gradient(-45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-btn, #sln_service-details .handlediv.button-link .toggle-indicator, #sln_shop-details .handlediv.button-link .toggle-indicator,
 #sln_attendant-details .handlediv.button-link .toggle-indicator,
 #postexcerpt .handlediv.button-link .toggle-indicator, #sln-salon--admin p.submit, .sln-calendar--wrapper p.submit, .sln-tab-nav li a, #sln-salon--admin .col-sm-12.sln-admin-nav a,
@@ -16589,19 +16494,6 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab {
   mask-position: center;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 @keyframes fadeOut {
   from {
     opacity: 1;
@@ -16815,19 +16707,6 @@ h2.sln-nav-tab-wrapper.nav-tab-wrapper .nav-tab {
   border-color: rgba(0, 0, 22, 0.4);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-box, #sln_service-details, #sln_shop-details,
 #sln_attendant-details,
 #postexcerpt {
@@ -17885,19 +17764,6 @@ p.sln-box-info .sln-box-info-content {
   height: auto;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-panel {
   border: 1px solid rgb(199, 223, 243);
   border-bottom: none;
@@ -18012,19 +17878,6 @@ p.sln-box-info .sln-box-info-content {
   margin-top: 0.5rem;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 #sln_shop-details,
 #sln_attendant-details,
 #postexcerpt {
@@ -18100,19 +17953,6 @@ p.sln-box-info .sln-box-info-content {
   transition: opacity 250ms;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 #sln_service-details {
   border: none;
   font-size: 14px;
@@ -18200,19 +18040,6 @@ p.sln-box-info .sln-box-info-content {
   font-size: 1em;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-admin-banner {
   display: grid;
   grid-template-columns: 100%;
@@ -18662,19 +18489,6 @@ img.typing_msg {
   margin-bottom: 1.66667rem;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 #sln-salon--admin .sln-inpage_navbar_wrapper {
   width: calc(100% + 25px);
   height: 3.6666666667rem;
@@ -19069,19 +18883,6 @@ img.typing_msg {
   }
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 #sln-salon--admin #detailsWrapper {
   width: 100%;
   opacity: 1 !important;
@@ -20974,19 +20775,6 @@ img.typing_msg {
   background-color: rgb(199, 223, 243);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 :root {
   --accent--yelow: #ffdd50;
   --accent--blue: #013553;
@@ -21440,19 +21228,6 @@ img.typing_msg {
   color: var(--bg--green);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 #sln-salon--admin .sln-profeature__tooltip-wrapper .sln-profeature__cta.sln-profeature--modal-footer__actions .sln-profeature__open-button::before,
 .sln-calendar--wrapper .sln-profeature__tooltip-wrapper .sln-profeature__cta.sln-profeature--modal-footer__actions .sln-profeature__open-button::before,
 .sln-tooltip-action-wrapper--pro-feature .sln-profeature__tooltip-wrapper .sln-profeature__cta.sln-profeature--modal-footer__actions .sln-profeature__open-button::before {
@@ -21995,19 +21770,6 @@ img.typing_msg {
   animation-name: bounce;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-booking-tooltip-active .sln-event-header-more-icon-vertical::after {
   content: "\e5d3";
   color: #000000;
@@ -22470,19 +22232,6 @@ img.typing_msg {
     }
   }
 } */
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-calendar-view {
   background-color: #fff;
   margin: 0;
@@ -24493,6 +24242,19 @@ div.booking_tools .booking_tool_item.disabled a {
   font-weight: 500;
 }
 
+/* Multi-assistant hold: assistant kept busy by a booking while a colleague works */
+#cal-day-box .day-event.sln-cal-hold,
+#cal-day-box .day-event.sln-cal-hold .event-item {
+  background: repeating-linear-gradient(45deg, #f1f3f6, #f1f3f6 8px, #e2e6ec 8px, #e2e6ec 16px) !important;
+  border-color: #9aa5b4 !important;
+  border-style: dashed !important;
+  color: #3c4858 !important;
+}
+
+#cal-day-box .day-event.sln-cal-hold .day-event-item__service {
+  font-style: italic;
+}
+
 @media screen and (max-width: 782px) {
   .post-type-sln_service .wp-list-table tr:not(.inline-edit-row):not(.no-items):not(.is-expanded) .column-ID,
   .post-type-sln_service .wp-list-table tr:not(.inline-edit-row):not(.no-items):not(.is-expanded) .sorting-indicator {
@@ -24803,19 +24565,6 @@ div.booking_tools .booking_tool_item.disabled a {
   margin: 0 8px 0 0;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 @media screen and (min-width: 1620px) {
   #sln-tab-import-data .sln-box {
     padding: 40px 70px 40px 66px;
@@ -25101,31 +24850,80 @@ div.booking_tools .booking_tool_item.disabled a {
 }
 .sln-import-modal .sln-import-modal__header {
   position: relative;
-  padding: 26px 30px 20px;
-  border-bottom: 1px solid rgba(80, 80, 80, 0.12);
+  padding: 28px 32px 20px 72px;
+  border-bottom: 1px solid rgba(80, 80, 80, 0.1);
+  background: linear-gradient(-180deg, rgba(199, 223, 243, 0.35) 0%, rgba(255, 255, 255, 0) 100%);
 }
 .sln-import-modal .sln-import-modal__header .sln-box-title {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   padding: 0;
-  color: #003553;
+  color: rgb(0, 53, 83);
   font-family: Montserrat, "Helvetica Neue", sans-serif;
   font-weight: 700;
   font-size: 22px;
   line-height: 1.25;
 }
-.sln-import-modal .sln-import-modal__header .sln-fake-label {
+.sln-import-modal .sln-import-modal__header .sln-fake-label,
+.sln-import-modal .sln-import-modal__header .sln-import-modal__lead {
   margin: 0;
   padding: 0;
-  color: rgba(52, 52, 52, 0.65);
+  color: rgb(83, 106, 119);
   font-family: "Helvetica Neue", sans-serif;
   font-size: 14px;
-  line-height: 1.45;
+  line-height: 1.5;
   max-width: 46em;
+}
+.sln-import-modal .sln-import-modal__file {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.sln-import-modal .sln-import-modal__file:has(.sln-import-modal__file-name:empty) {
+  display: none;
+}
+.sln-import-modal .sln-import-modal__file-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgb(9, 120, 189);
+  color: #fff;
+  font-family: Montserrat, "Helvetica Neue", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+.sln-import-modal .sln-import-modal__file-name {
+  margin-left: 4px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgb(0, 53, 83);
+  font-weight: 600;
+  font-size: 14px;
+}
+.sln-import-modal .sln-import-modal__chip {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid rgba(9, 120, 189, 0.2);
+  color: rgba(0, 53, 83, 0.85);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.sln-import-modal .sln-import-modal__chip:empty {
+  display: none;
 }
 .sln-import-modal .sln-import-modal__close {
   position: absolute;
-  top: 16px;
-  left: 18px;
+  top: 18px;
+  left: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -25139,23 +24937,45 @@ div.booking_tools .booking_tool_item.disabled a {
   font-size: 26px;
   line-height: 1;
   cursor: pointer;
-  transition: all 200ms ease;
+  transition: background-color 200ms ease, color 200ms ease;
 }
-.sln-import-modal .sln-import-modal__close:hover, .sln-import-modal .sln-import-modal__close:focus {
+.sln-import-modal .sln-import-modal__close:hover, .sln-import-modal .sln-import-modal__close:focus-visible {
   background: rgba(80, 80, 80, 0.1);
   color: rgb(52, 52, 52);
   outline: none;
 }
 .sln-import-modal .sln-import-modal__body {
-  padding: 24px 30px;
+  padding: 20px 32px;
+}
+.sln-import-modal.sln-import-modal--map .modal-dialog--import {
+  margin-top: 48px;
+  margin-bottom: 24px;
+}
+.sln-import-modal.sln-import-modal--map .modal-content {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 72px);
+}
+.sln-import-modal.sln-import-modal--map .sln-import-modal__header,
+.sln-import-modal.sln-import-modal--map .sln-import-modal__footer {
+  flex: 0 0 auto;
+}
+.sln-import-modal.sln-import-modal--map .sln-import-modal__body {
+  flex: 1 1 auto;
+  min-height: 120px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
 }
 .sln-import-modal .sln-import-modal__footer {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 16px;
-  padding: 18px 30px 24px;
-  border-top: 1px solid rgba(80, 80, 80, 0.12);
+  padding: 18px 32px 22px;
+  border-top: 1px solid rgba(80, 80, 80, 0.1);
+  background: rgba(245, 245, 245, 0.6);
+  text-align: right;
 }
 .sln-import-modal .sln-import-modal__footer .sln-import-modal__alert {
   flex: 1 1 auto;
@@ -25176,72 +24996,286 @@ div.booking_tools .booking_tool_item.disabled a {
 }
 .sln-import-modal .sln-import-modal__footer .sln-import-modal__actions .sln-btn {
   margin: 0;
+  min-width: 140px;
 }
-.sln-import-modal .sln-import-table__scroll {
-  max-height: 58vh;
-  overflow: auto;
-  -webkit-overflow-scrolling: touch;
-  border: 1px solid rgba(80, 80, 80, 0.15);
-  border-radius: 5px;
+.sln-import-modal .sln-import-modal__footer .sln-import-modal__actions .sln-btn[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
 }
-.sln-import-modal .sln-import-table {
-  width: auto;
-  min-width: 100%;
-  margin: 0;
-  border-collapse: separate;
-  border-spacing: 0;
-}
-.sln-import-modal .sln-import-table th,
-.sln-import-modal .sln-import-table td {
-  padding: 12px 14px;
-  vertical-align: middle;
-  white-space: nowrap;
-  border: none;
-}
-.sln-import-modal .sln-import-table thead th {
-  position: sticky;
-  top: 0;
-  z-index: 3;
-  background-color: rgb(52, 52, 52);
-  color: #fff;
-  font-family: Montserrat, "Helvetica Neue", sans-serif;
-  font-weight: 700;
-  font-size: 13px;
+.sln-import-modal .sln-import-modal__summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4px 12px;
+  flex: 1 1 260px;
+  min-width: 0;
   text-align: right;
-  letter-spacing: 0.2px;
 }
-.sln-import-modal .sln-import-table .sln-import-table__req {
-  margin-right: 3px;
-  color: #ffc046;
+.sln-import-modal .sln-import-modal__summary .sln-import-modal__meter {
+  grid-column: 1/-1;
+  height: 6px;
+  margin-bottom: 6px;
+  border-radius: 999px;
+  background: rgba(80, 80, 80, 0.12);
+  overflow: hidden;
+}
+.sln-import-modal .sln-import-modal__summary .sln-import-modal__meter span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: #f0a020;
+  transition: width 250ms ease, background-color 250ms ease;
+}
+.sln-import-modal .sln-import-modal__summary.is-ready .sln-import-modal__meter span {
+  background: #2e9d63;
+}
+.sln-import-modal .sln-import-modal__summary-text {
+  color: rgb(0, 53, 83);
   font-weight: 700;
+  font-size: 14px;
 }
-.sln-import-modal .sln-import-table .sln-import-table__selects td {
-  min-width: 200px;
-  background-color: rgba(80, 80, 80, 0.04);
-  border-bottom: 1px solid rgba(80, 80, 80, 0.12);
+.sln-import-modal .sln-import-modal__summary-hint {
+  font-size: 13px;
+  color: rgb(83, 106, 119);
 }
-.sln-import-modal .sln-import-table .sln-import-table__selects .form-group {
+.sln-import-modal .sln-import-modal__summary-hint.is-error {
+  color: #b42318;
+}
+.sln-import-modal .sln-import-modal__summary-hint.is-ready {
+  color: #1f7a4a;
+}
+.sln-import-modal .sln-import-map__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.sln-import-modal .sln-import-map__head,
+.sln-import-modal .sln-import-map__row {
+  display: grid;
+  grid-template-columns: minmax(170px, 1fr) minmax(200px, 1.15fr) minmax(0, 1.35fr);
+  align-items: center;
+  gap: 16px;
   margin: 0;
 }
-.sln-import-modal .sln-import-table .sln-import-table__selects .select2-container {
-  width: 100% !important;
-  min-width: 180px;
+.sln-import-modal .sln-import-map__head {
+  padding: 0 16px 8px;
+  color: rgba(83, 106, 119, 0.85);
+  font-family: Montserrat, "Helvetica Neue", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
 }
-.sln-import-modal .sln-import-table .import_matching td {
+.sln-import-modal .sln-import-map__row {
+  position: relative;
+  padding: 12px 16px;
+  border: 1px solid rgba(80, 80, 80, 0.12);
+  border-radius: 10px;
+  background: #fff;
+  transition: border-color 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+}
+.sln-import-modal .sln-import-map__row + .sln-import-map__row {
+  margin-top: 8px;
+}
+.sln-import-modal .sln-import-map__row:hover {
+  border-color: rgba(9, 120, 189, 0.35);
+}
+.sln-import-modal .sln-import-map__row:focus-within {
+  border-color: rgba(9, 120, 189, 0.7);
+  box-shadow: 0 0 0 3px rgba(9, 120, 189, 0.12);
+}
+.sln-import-modal .sln-import-map__row .sln-import-map__field {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.sln-import-modal .sln-import-map__status {
+  display: block;
+  position: relative;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px dashed rgba(80, 80, 80, 0.35);
+  transition: all 200ms ease;
+}
+.sln-import-modal .sln-import-map__status::after {
+  content: "";
+  position: absolute;
+  right: 50%;
+  top: 50%;
+}
+.sln-import-modal .sln-import-map__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+  color: rgb(0, 53, 83);
+  font-weight: 600;
+  font-size: 14px;
+}
+.sln-import-modal .sln-import-map__badge {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(199, 223, 243, 0.6);
+  color: rgba(0, 53, 83, 0.9);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.sln-import-modal .sln-import-map__select {
+  position: relative;
+  min-width: 0;
+}
+.sln-import-modal .sln-import-map__select::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -6px;
+  border-left: 2px solid rgba(0, 53, 83, 0.6);
+  border-bottom: 2px solid rgba(0, 53, 83, 0.6);
+  transform: rotate(-45deg);
+  pointer-events: none;
+}
+.sln-import-modal .sln-import-map__select select {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 40px;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 12px 0 36px;
+  border: 1px solid rgba(80, 80, 80, 0.25);
+  border-radius: 8px;
+  background: #fff none;
+  box-shadow: none;
+  color: rgb(0, 53, 83);
+  font-size: 14px;
+  line-height: 38px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.sln-import-modal .sln-import-map__select select:hover {
+  border-color: rgba(9, 120, 189, 0.6);
+}
+.sln-import-modal .sln-import-map__select select:focus {
+  border-color: rgb(9, 120, 189);
+  box-shadow: 0 0 0 3px rgba(9, 120, 189, 0.15);
+  outline: none;
+}
+.sln-import-modal .sln-import-map__sample {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   color: rgba(52, 52, 52, 0.85);
   font-size: 13px;
-  border-top: 1px solid rgba(80, 80, 80, 0.08);
+  line-height: 1.5;
 }
-.sln-import-modal .sln-import-table .import_matching:nth-of-type(even) td {
-  background-color: rgba(80, 80, 80, 0.03);
+.sln-import-modal .sln-import-map__value {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgb(245, 245, 245);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
 }
-.sln-import-modal .sln-import-table .import_matching .half-opacity {
-  opacity: 0.45;
+.sln-import-modal .sln-import-map__value + .sln-import-map__value {
+  margin-right: 6px;
+}
+.sln-import-modal .sln-import-map__empty {
+  color: rgba(83, 106, 119, 0.7);
+  font-size: 13px;
   font-style: italic;
 }
-.sln-import-modal .sln-import-table tr.empty td {
-  height: 6px;
-  padding: 0;
+.sln-import-modal .sln-import-map__row--matched .sln-import-map__status {
+  border: none;
+  background: #2e9d63;
+}
+.sln-import-modal .sln-import-map__row--matched .sln-import-map__status::after {
+  width: 6px;
+  height: 11px;
+  margin: -7px -3px 0 0;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg);
+}
+.sln-import-modal .sln-import-map__row--missing {
+  border-color: rgba(180, 35, 24, 0.35);
+  background: #fff8f7;
+}
+.sln-import-modal .sln-import-map__row--missing .sln-import-map__status {
+  border: none;
+  background: #d64535;
+}
+.sln-import-modal .sln-import-map__row--missing .sln-import-map__status::after {
+  content: "!";
+  transform: translate(50%, -50%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+.sln-import-modal .sln-import-map__row--missing .sln-import-map__badge {
+  background: rgba(214, 69, 53, 0.14);
+  color: #b42318;
+}
+.sln-import-modal .sln-import-map__row--missing .sln-import-map__select select {
+  border-color: rgba(214, 69, 53, 0.55);
+}
+.sln-import-modal .sln-import-map__row--skipped {
+  background: rgba(245, 245, 245, 0.5);
+}
+.sln-import-modal .sln-import-map__row--skipped .sln-import-map__name {
+  color: rgb(83, 106, 119);
+}
+.sln-import-modal .sln-import-map__row--skipped .sln-import-map__select select {
+  color: rgb(83, 106, 119);
+}
+@media (max-width: 767px) {
+  .sln-import-modal .sln-import-modal__header {
+    padding: 22px 20px 16px 56px;
+  }
+  .sln-import-modal .sln-import-modal__body {
+    padding: 16px 20px;
+  }
+  .sln-import-modal.sln-import-modal--map .modal-dialog--import {
+    width: auto;
+    margin: 56px 10px 10px;
+  }
+  .sln-import-modal.sln-import-modal--map .modal-content {
+    max-height: calc(100vh - 66px);
+  }
+  .sln-import-modal.sln-import-modal--map .sln-import-modal__lead {
+    display: none;
+  }
+  .sln-import-modal .sln-import-modal__footer {
+    padding: 16px 20px;
+  }
+  .sln-import-modal .sln-import-modal__footer .sln-import-modal__actions {
+    width: 100%;
+  }
+  .sln-import-modal .sln-import-modal__footer .sln-import-modal__actions .sln-btn {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .sln-import-modal .sln-import-map__head {
+    display: none;
+  }
+  .sln-import-modal .sln-import-map__row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 .sln-import-modal .alert-skipped {
   border: 1px solid rgba(80, 80, 80, 0.15);
@@ -25299,6 +25333,113 @@ div.booking_tools .booking_tool_item.disabled a {
   color: #c0392b;
   font-weight: 600;
   word-break: break-word;
+}
+
+#import-matching-modal.sln-import-modal--map,
+#import-skipped-booking-modal.sln-import-modal {
+  z-index: 100050;
+}
+
+#import-matching-modal.sln-import-modal--map .modal-dialog--import,
+#import-skipped-booking-modal .modal-dialog--import {
+  width: 94%;
+  max-width: 980px;
+}
+
+@media (max-width: 767px) {
+  #import-matching-modal.sln-import-modal--map .modal-dialog--import {
+    width: auto;
+    margin: 56px 10px 10px;
+  }
+}
+.sln-import-modal .sln-import-modal__options {
+  flex: 0 0 auto;
+  padding: 14px 32px;
+  border-top: 1px solid rgba(80, 80, 80, 0.1);
+}
+.sln-import-modal .sln-import-modal__options[hidden] {
+  display: none;
+}
+@media (max-width: 767px) {
+  .sln-import-modal .sln-import-modal__options {
+    padding: 12px 20px;
+  }
+}
+
+.sln-import-modal .sln-import-option {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(9, 120, 189, 0.25);
+  border-radius: 10px;
+  background: rgba(199, 223, 243, 0.25);
+  font-weight: 400;
+  cursor: pointer;
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+.sln-import-modal .sln-import-option:hover {
+  border-color: rgba(9, 120, 189, 0.5);
+}
+.sln-import-modal .sln-import-option:has(.sln-import-option__input:checked) {
+  border-color: rgba(9, 120, 189, 0.8);
+  background: rgba(199, 223, 243, 0.55);
+}
+.sln-import-modal .sln-import-option:has(.sln-import-option__input:focus-visible) {
+  box-shadow: 0 0 0 3px rgba(9, 120, 189, 0.2);
+}
+.sln-import-modal .sln-import-option .sln-import-option__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.sln-import-modal .sln-import-option .sln-import-option__switch {
+  position: relative;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 999px;
+  background: rgba(80, 80, 80, 0.3);
+  transition: background-color 200ms ease;
+}
+.sln-import-modal .sln-import-option .sln-import-option__switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 200ms ease;
+}
+.sln-import-modal .sln-import-option .sln-import-option__input:checked + .sln-import-option__switch {
+  background: rgb(9, 120, 189);
+}
+.sln-import-modal .sln-import-option .sln-import-option__input:checked + .sln-import-option__switch::after {
+  transform: translateX(-18px);
+}
+.sln-import-modal .sln-import-option .sln-import-option__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.sln-import-modal .sln-import-option .sln-import-option__title {
+  color: rgb(0, 53, 83);
+  font-weight: 700;
+  font-size: 14px;
+}
+.sln-import-modal .sln-import-option .sln-import-option__desc {
+  color: rgb(83, 106, 119);
+  font-size: 13px;
+  line-height: 1.45;
 }
 
 #sln-pageloading.sln-pageloading--inactive,
@@ -25871,45 +26012,6 @@ body.sln-noscroll .sln-tab .sln-tab__curtain {
 .modal-backdrop.in {
   opacity: 0.5;
   filter: alpha(opacity=50);
-}
-
-#import-matching-modal {
-  right: 160px !important;
-}
-#import-matching-modal .modal-dialog {
-  width: 70% !important;
-}
-
-.sln-import-table {
-  display: block;
-  overflow-x: auto;
-}
-.sln-import-table td {
-  border-top: 1px solid #205069 !important;
-  border-right: none;
-  border-left: 1px solid #205069 !important;
-  border-bottom: none !important;
-  text-align: center;
-}
-.sln-import-table td .half-opacity {
-  opacity: 0.5 !important;
-}
-.sln-import-table td .sln-select {
-  text-align: right !important;
-  width: 200px !important;
-}
-.sln-import-table td:first-child {
-  border-right: 1px solid #205069 !important;
-}
-.sln-import-table th {
-  border-top: none !important;
-  border-right: none;
-  border-left: 1px solid #205069 !important;
-  border-bottom: none !important;
-  text-align: center !important;
-}
-.sln-import-table th:first-child {
-  border-right: 1px solid #205069 !important;
 }
 
 .sln-import-loader {
@@ -26666,43 +26768,6 @@ body.salone_page_salon-tools #wpwrap {
   font-weight: bold;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
-/* FIX 092023
-@font-face {
-  font-family: "Material Icons";
-  font-style: normal;
-  font-weight: 400;
-  src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
-    format("woff2");
-}
-.material-icons {
-  font-family: "Material Icons";
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: "liga";
-  -webkit-font-smoothing: antialiased;
-}
-*/
 #sln-salon *,
 #sln-salon *:before,
 #sln-salon *:after,
@@ -26817,19 +26882,6 @@ body.sln-noscroll .sln-tab .sln-tab__curtain {
   color: rgb(83, 106, 119);
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .sln-text--main {
   color: rgb(255, 255, 255);
 }
@@ -26862,17 +26914,28 @@ body.sln-noscroll .sln-tab .sln-tab__curtain {
   color: #5bc24c;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
+/* FIX 092023
+@font-face {
+  font-family: "Material Icons";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
+    format("woff2");
+}
+.material-icons {
+  font-family: "Material Icons";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
 }
 */
 #sln-salon {
@@ -26988,19 +27051,6 @@ body.sln-noscroll .sln-tab .sln-tab__curtain {
   font-size: 1em;
 }
 
-/*@import 'settings-mixins';
-//@import 'bootstrap';
-@import 'admin_config';
-#sln-salon--admin, .sln-calendar--wrapper  {
-    @import 'typo';
-    @import 'admin_components/inputs';
-    @import 'admin_components/buttons';
-    @import 'admin_components/boxes';
-    @import 'admin_components/panels';
-    @import 'admin_components/shop-details';
-    @import 'admin_components/service-details';
-}
-*/
 .wp-admin.salon_page_salon-settings .select2-container.select2-container--sln .select2-search--dropdown .select2-search__field {
   font-family: "Open Sans", sans-serif;
   font-size: 1rem;
@@ -27815,45 +27865,6 @@ body:not(.sln-salon-page)
   max-width: 95%;
   font-size: 12px;
   background-color: rgba(199, 223, 243, 0.25);
-  /*@import 'settings-mixins';
-  //@import 'bootstrap';
-  @import 'admin_config';
-  #sln-salon--admin, .sln-calendar--wrapper  {
-      @import 'typo';
-      @import 'admin_components/inputs';
-      @import 'admin_components/buttons';
-      @import 'admin_components/boxes';
-      @import 'admin_components/panels';
-      @import 'admin_components/shop-details';
-      @import 'admin_components/service-details';
-  }
-  */
-  /* FIX 092023
-  @font-face {
-    font-family: "Material Icons";
-    font-style: normal;
-    font-weight: 400;
-    src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
-      format("woff2");
-  }
-  .material-icons {
-    font-family: "Material Icons";
-    font-weight: normal;
-    font-style: normal;
-    font-size: 24px;
-    line-height: 1;
-    letter-spacing: normal;
-    text-transform: none;
-    display: inline-block;
-    white-space: nowrap;
-    word-wrap: normal;
-    direction: ltr;
-    -webkit-font-feature-settings: "liga";
-    -webkit-font-smoothing: antialiased;
-  }
-  */
-  @import "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700";
-  @import 'https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700';
   /**
    * For modern browsers
    * 1. The space content is one way to avoid an Opera bug when the
@@ -27897,47 +27908,33 @@ body:not(.sln-salon-page)
     }
   }
   */
-  /*@import 'settings-mixins';
-  //@import 'bootstrap';
-  @import 'admin_config';
-  #sln-salon--admin, .sln-calendar--wrapper  {
-      @import 'typo';
-      @import 'admin_components/inputs';
-      @import 'admin_components/buttons';
-      @import 'admin_components/boxes';
-      @import 'admin_components/panels';
-      @import 'admin_components/shop-details';
-      @import 'admin_components/service-details';
+  /* FIX 092023
+  @font-face {
+    font-family: "Material Icons";
+    font-style: normal;
+    font-weight: 400;
+    src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2)
+      format("woff2");
   }
-  */
-  /*@import 'settings-mixins';
-  //@import 'bootstrap';
-  @import 'admin_config';
-  #sln-salon--admin, .sln-calendar--wrapper  {
-      @import 'typo';
-      @import 'admin_components/inputs';
-      @import 'admin_components/buttons';
-      @import 'admin_components/boxes';
-      @import 'admin_components/panels';
-      @import 'admin_components/shop-details';
-      @import 'admin_components/service-details';
+  .material-icons {
+    font-family: "Material Icons";
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
   }
   */
   /* FIX 092023 
   */
-  /*@import 'settings-mixins';
-  //@import 'bootstrap';
-  @import 'admin_config';
-  #sln-salon--admin, .sln-calendar--wrapper  {
-      @import 'typo';
-      @import 'admin_components/inputs';
-      @import 'admin_components/buttons';
-      @import 'admin_components/boxes';
-      @import 'admin_components/panels';
-      @import 'admin_components/shop-details';
-      @import 'admin_components/service-details';
-  }
-  */
+  /* Multi-assistant hold: assistant kept busy by a booking while a colleague works */
 }
 .salon_page_salon-calendar .sln-calendar--wrapper .sln-nav-tab-wrapper.nav-tab-wrapper,
 .sln-calendar--wrapper .sln-nav-tab-wrapper.nav-tab-wrapper {
@@ -31019,6 +31016,19 @@ body.sln-noscroll .sln-tab .sln-calendar--wrapper .sln-tab__curtain,
   font-size: 10px;
   color: #555;
   font-weight: 500;
+}
+.salon_page_salon-calendar .sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold,
+.salon_page_salon-calendar .sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold .event-item,
+.sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold,
+.sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold .event-item {
+  background: repeating-linear-gradient(45deg, #f1f3f6, #f1f3f6 8px, #e2e6ec 8px, #e2e6ec 16px) !important;
+  border-color: #9aa5b4 !important;
+  border-style: dashed !important;
+  color: #3c4858 !important;
+}
+.salon_page_salon-calendar .sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold .day-event-item__service,
+.sln-calendar--wrapper #cal-day-box .day-event.sln-cal-hold .day-event-item__service {
+  font-style: italic;
 }
 @media only screen and (max-width: 900px) {
   .salon_page_salon-calendar .sln-calendar--wrapper .cal-day-pagination,

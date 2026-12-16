@@ -129,6 +129,11 @@ usort($services, function ($service1, $service2) {
         array(
             'availabilities' => $attendant->getMeta('availabilities'),
             'base' => '_sln_attendant_availabilities',
+            'week_preview' => array(
+                'type' => 'attendant',
+                'id' => $attendant->getId(),
+                'fields' => array('availabilities' => '_sln_attendant_availabilities', 'holidays' => '_sln_attendant_holidays'),
+            ),
         )
     ); ?>
 </div>

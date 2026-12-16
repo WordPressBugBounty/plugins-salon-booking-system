@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Close"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Next"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Save"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "What’s new"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking has a new look"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Same features, easier to find. Here’s what changed:"
+
+msgid "Clearer pages"
+msgstr "Clearer pages"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+
+msgid "Search on every list"
+msgstr "Search on every list"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Results update as you type. Booking filters apply as soon as you pick them."
+
+msgid "Save without scrolling"
+msgstr "Save without scrolling"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "When you change something, the Save button stays at the bottom of the screen."
+
+msgid "Old names are still shown"
+msgstr "Old names are still shown"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "A renamed field shows its old label, like %s"
+
+msgid "Was “Hide prices”."
+msgstr "Was “Hide prices”."
+
+msgid "Can’t find a setting?"
+msgstr "Can’t find a setting?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+
+msgid "Take a 1-minute tour"
+msgstr "Take a 1-minute tour"
+
+msgid "Got it"
+msgstr "Got it"
+
+msgid "Prefer the old layout for now?"
+msgstr "Prefer the old layout for now?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Switch back in Settings → Style"
+
+msgid "New"
+msgstr "New"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Step %1$d of %2$d"
+
+msgid "Skip tour"
+msgstr "Skip tour"
+
+msgid "Done"
+msgstr "Done"
+
+msgid "Close the tour"
+msgstr "Close the tour"
+
+msgid "Pages are now in sections"
+msgstr "Pages are now in sections"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+
+msgid "You have unsaved changes"
+msgstr "You have unsaved changes"
+
+msgid "Discard"
+msgstr "Discard"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Ask the AI assistant here. It shows you where the setting is, or changes it for you."

@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Isara"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Susunod"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "I-save"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Ano ang bago"
+
+msgid "Salon Booking has a new look"
+msgstr "May bagong itsura ang Salon Booking"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Parehong mga feature, mas madaling hanapin. Ito ang mga nagbago:"
+
+msgid "Clearer pages"
+msgstr "Mas malinaw na mga pahina"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Ang mga serbisyo, assistant, customer at setting ay hinati sa mga seksyon na puwede mong buksan at isara, at may maikling buod ang bawat isa."
+
+msgid "Search on every list"
+msgstr "Paghahanap sa bawat listahan"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Nag-a-update ang mga resulta habang nagta-type ka. Agad na nailalapat ang mga filter ng booking pagkapili mo sa mga ito."
+
+msgid "Save without scrolling"
+msgstr "Mag-save nang hindi nag-i-scroll"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Kapag may binago ka, nananatili ang button na I-save sa ibaba ng screen."
+
+msgid "Old names are still shown"
+msgstr "Ipinapakita pa rin ang mga lumang pangalan"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ipinapakita ng field na pinalitan ng pangalan ang dati nitong label, gaya ng %s"
+
+msgid "Was “Hide prices”."
+msgstr "Dati ay “Itago ang mga presyo”."
+
+msgid "Can’t find a setting?"
+msgstr "Hindi mahanap ang isang setting?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Magtanong sa AI assistant sa sulok ng anumang pahina ng mga setting. Ipapakita nito kung nasaan ang setting, o babaguhin ito para sa iyo."
+
+msgid "Take a 1-minute tour"
+msgstr "Mag-tour nang 1 minuto"
+
+msgid "Got it"
+msgstr "Sige, naintindihan ko"
+
+msgid "Prefer the old layout for now?"
+msgstr "Mas gusto mo muna ang lumang layout?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Bumalik sa Mga Setting → Estilo"
+
+msgid "New"
+msgstr "Bago"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Hakbang %1$d ng %2$d"
+
+msgid "Skip tour"
+msgstr "Laktawan ang tour"
+
+msgid "Done"
+msgstr "Tapos na"
+
+msgid "Close the tour"
+msgstr "Isara ang tour"
+
+msgid "Pages are now in sections"
+msgstr "Nasa mga seksyon na ngayon ang mga pahina"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Mag-click sa isang pamagat para buksan o isara ang seksyon. Sa mga serbisyo, assistant at customer, nagpapakita ang nakasarang seksyon ng maikling buod ng laman nito."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sa sandaling may baguhin ka, lalabas ang bar na ito sa ibaba ng screen. Mananatili ito roon hanggang i-save mo o i-discard ang mga pagbabago."
+
+msgid "You have unsaved changes"
+msgstr "May mga pagbabago kang hindi pa naise-save"
+
+msgid "Discard"
+msgstr "I-discard"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Magtanong sa AI assistant dito. Ipapakita nito kung nasaan ang setting, o babaguhin ito para sa iyo."

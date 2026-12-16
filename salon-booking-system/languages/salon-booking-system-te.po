@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "మూసివేయి"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "తదుపరి"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "భద్రపరచు"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "కొత్తగా ఏమున్నాయి"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking కొత్త రూపంలో"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "అవే ఫీచర్లు, కనుగొనడం మరింత సులభం. మారినవి ఇవే:"
+
+msgid "Clearer pages"
+msgstr "మరింత స్పష్టమైన పేజీలు"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "సేవలు, సహాయకులు, కస్టమర్లు మరియు సెట్టింగ్‌లు మీరు తెరిచి మూసివేయగల విభాగాలుగా విభజించబడ్డాయి, ప్రతిదానికీ చిన్న సారాంశం ఉంటుంది."
+
+msgid "Search on every list"
+msgstr "ప్రతి జాబితాలో శోధన"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "మీరు టైప్ చేస్తున్నప్పుడే ఫలితాలు నవీకరించబడతాయి. బుకింగ్ ఫిల్టర్‌లు మీరు ఎంచుకున్న వెంటనే వర్తిస్తాయి."
+
+msgid "Save without scrolling"
+msgstr "స్క్రోల్ చేయకుండానే భద్రపరచండి"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "మీరు ఏదైనా మార్చినప్పుడు, భద్రపరచు బటన్ స్క్రీన్ దిగువనే ఉంటుంది."
+
+msgid "Old names are still shown"
+msgstr "పాత పేర్లు ఇంకా చూపబడతాయి"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "పేరు మార్చిన ఫీల్డ్ దాని పాత లేబుల్‌ను చూపుతుంది, ఉదా. %s"
+
+msgid "Was “Hide prices”."
+msgstr "ఇంతకుముందు “ధరలను దాచు”."
+
+msgid "Can’t find a setting?"
+msgstr "సెట్టింగ్ కనిపించడం లేదా?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ఏ సెట్టింగ్‌ల పేజీ మూలలోనైనా ఉన్న AI సహాయకుడిని అడగండి. సెట్టింగ్ ఎక్కడ ఉందో అది చూపిస్తుంది, లేదా మీ కోసం దాన్ని మారుస్తుంది."
+
+msgid "Take a 1-minute tour"
+msgstr "1 నిమిషం టూర్ చూడండి"
+
+msgid "Got it"
+msgstr "అర్థమైంది"
+
+msgid "Prefer the old layout for now?"
+msgstr "ప్రస్తుతానికి పాత లేఅవుట్ ఇష్టమా?"
+
+msgid "Switch back in Settings → Style"
+msgstr "సెట్టింగ్‌లు → శైలి లో తిరిగి మార్చండి"
+
+msgid "New"
+msgstr "కొత్తది"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "దశ %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "టూర్‌ను దాటవేయి"
+
+msgid "Done"
+msgstr "పూర్తయింది"
+
+msgid "Close the tour"
+msgstr "టూర్‌ను మూసివేయి"
+
+msgid "Pages are now in sections"
+msgstr "పేజీలు ఇప్పుడు విభాగాలుగా ఉన్నాయి"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "విభాగాన్ని తెరవడానికి లేదా మూసివేయడానికి దాని శీర్షికపై క్లిక్ చేయండి. సేవలు, సహాయకులు మరియు కస్టమర్ల పేజీల్లో, మూసిన విభాగం లోపల ఏముందో చిన్న సారాంశాన్ని చూపుతుంది."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "మీరు ఏదైనా మార్చిన వెంటనే, ఈ బార్ స్క్రీన్ దిగువన కనిపిస్తుంది. మీరు భద్రపరిచే వరకు లేదా విస్మరించే వరకు అది అక్కడే ఉంటుంది."
+
+msgid "You have unsaved changes"
+msgstr "మీ మార్పులు భద్రపరచబడలేదు"
+
+msgid "Discard"
+msgstr "విస్మరించు"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ఇక్కడ AI సహాయకుడిని అడగండి. సెట్టింగ్ ఎక్కడ ఉందో అది చూపిస్తుంది, లేదా మీ కోసం దాన్ని మారుస్తుంది."

@@ -9,6 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 use SLB_API_Mobile\Helper\TokenHelper;
 use SLB_API_Mobile\Helper\RequestHelper;
 use SLB_API_Mobile\Helper\UserRoleHelper;
+use SLB_API_Mobile\Helper\HiddenContacts;
 use SLB_API_Mobile\Listener\NotificationListener;
 
 use WP_Error;
@@ -83,6 +84,7 @@ class Plugin {
     public function rest_api_init()
     {
         add_filter('rest_pre_dispatch', array($this, 'handle_rest_user'), 10, 3);
+        new HiddenContacts();
         $this->register_rest_routes();
     }
 

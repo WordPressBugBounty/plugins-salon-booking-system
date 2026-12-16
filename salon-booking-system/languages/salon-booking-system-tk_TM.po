@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Ýap"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Indiki"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Ýatda sakla"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Täzelikler"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking täze görnüşe eýe boldy"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Şol bir mümkinçilikler, tapmak has aňsat. Ine näme üýtgedi:"
+
+msgid "Clearer pages"
+msgstr "Has düşnükli sahypalar"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Hyzmatlar, işgärler, müşderiler we sazlamalar açyp-ýapyp bolýan bölümlere bölündi, olaryň her biriniň gysga beýany bar."
+
+msgid "Search on every list"
+msgstr "Her sanawda gözleg"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Netijeler siz ýazdygyňyzça täzelenýär. Bronlama süzgüçleri saýlanan badyna ulanylýar."
+
+msgid "Save without scrolling"
+msgstr "Aýlamazdan ýatda saklaň"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Bir zady üýtgedeniňizde «Ýatda sakla» düwmesi ekranyň aşagynda galýar."
+
+msgid "Old names are still shown"
+msgstr "Köne atlar henizem görkezilýär"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ady üýtgedilen meýdan köne belligini görkezýär, meselem, %s"
+
+msgid "Was “Hide prices”."
+msgstr "Öň «Bahalary gizle» diýlip atlandyrylýardy."
+
+msgid "Can’t find a setting?"
+msgstr "Sazlamany tapyp bilmeýärsiňizmi?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Islendik sazlamalar sahypasynyň burçundaky emeli aň kömekçisinden soraň. Ol sazlamanyň nirededigini görkezýär ýa-da ony siziň üçin üýtgedýär."
+
+msgid "Take a 1-minute tour"
+msgstr "1 minutlyk syýahata başlaň"
+
+msgid "Got it"
+msgstr "Düşnükli"
+
+msgid "Prefer the old layout for now?"
+msgstr "Häzirlikçe köne görnüşi isleýärsiňizmi?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Sazlamalar → Stil bölüminde yzyna geçiň"
+
+msgid "New"
+msgstr "Täze"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Ädim %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Syýahaty geç"
+
+msgid "Done"
+msgstr "Taýýar"
+
+msgid "Close the tour"
+msgstr "Syýahaty ýap"
+
+msgid "Pages are now in sections"
+msgstr "Sahypalar indi bölümlere bölündi"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Açmak ýa-da ýapmak üçin sözbaşa basyň. Hyzmatlar, işgärler we müşderiler sahypalarynda ýapyk bölüm içindäkileriň gysga beýanyny görkezýär."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Bir zady üýtgeden badyňyza bu zolak ekranyň aşagynda peýda bolýar. Siz ýatda saklaýançaňyz ýa-da ýatyrýançaňyz ol şol ýerde galýar."
+
+msgid "You have unsaved changes"
+msgstr "Ýatda saklanmadyk üýtgeşmeleriňiz bar"
+
+msgid "Discard"
+msgstr "Ýatyr"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Şu ýerde emeli aň kömekçisinden soraň. Ol sazlamanyň nirededigini görkezýär ýa-da ony siziň üçin üýtgedýär."

@@ -4,12 +4,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 /**
- * Floating AI assistant chat launcher on the admin calendar.
+ * Floating AI assistant chat launcher on the admin calendar, and on the
+ * settings, service and assistant pages ($ai_page_panel, SLN_Admin_AIPagePanel).
  */
+$ai_page_panel = ! empty( $ai_page_panel );
 $ai_setup_url = admin_url( 'admin.php?page=salon-ai-setup' );
 $launcher_url = SLN_PLUGIN_URL . '/img/ai-calendar-launcher.png';
 ?>
-<div id="sln-ai-calendar" class="sln-ai-calendar" data-sln-ai-root="1">
+<div id="sln-ai-calendar" class="sln-ai-calendar<?php echo $ai_page_panel ? ' sln-ai-calendar--page' : ''; ?>" data-sln-ai-root="1">
 	<div
 		id="sln-ai-calendar-panel"
 		class="sln-ai-calendar__panel sln-ai-setup"

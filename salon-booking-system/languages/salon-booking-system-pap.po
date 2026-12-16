@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Sera"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Siguiente"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Warda"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Kiko ta nobo"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking tin un aparensia nobo"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Mesun funshon, mas fásil pa haña. Aki ta loke a kambia:"
+
+msgid "Clearer pages"
+msgstr "Página mas kla"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Servisio, asistente, kliente i konfigurashon ta partí den sekshon ku bo ta habri i sera, kada un ku un resúmen kórtiku."
+
+msgid "Search on every list"
+msgstr "Buska den tur lista"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "E resultadonan ta aktualisá miéntras bo ta skirbi. Filtronan di reservashon ta aplika mesora ku bo skohe nan."
+
+msgid "Save without scrolling"
+msgstr "Warda sin mester rol"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Ora bo kambia algu, e boton Warda ta keda abou na e pantaya."
+
+msgid "Old names are still shown"
+msgstr "Nòmbernan bieu ta ainda visibel"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un kampo ku a haña un nòmber nobo ta mustra su nòmber bieu, manera %s"
+
+msgid "Was “Hide prices”."
+msgstr "Tabata “Skonde preisnan”."
+
+msgid "Can’t find a setting?"
+msgstr "Bo no ta haña un konfigurashon?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Puntra e asistente di AI den e skina di kualke página di konfigurashon. E ta mustra bo unda e konfigurashon ta, òf e ta kambi'é pa bo."
+
+msgid "Take a 1-minute tour"
+msgstr "Hasi un tour di 1 minüt"
+
+msgid "Got it"
+msgstr "Ok"
+
+msgid "Prefer the old layout for now?"
+msgstr "Bo ta preferá e diseño bieu pa awor?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Bai bek den Konfigurashon → Estilo"
+
+msgid "New"
+msgstr "Nobo"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Paso %1$d di %2$d"
+
+msgid "Skip tour"
+msgstr "Salta e tour"
+
+msgid "Done"
+msgstr "Kla"
+
+msgid "Close the tour"
+msgstr "Sera e tour"
+
+msgid "Pages are now in sections"
+msgstr "E páginanan awor ta den sekshon"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klek riba un título pa habri òf sera e sekshon. Na servisio, asistente i kliente, un sekshon será ta mustra un resúmen kórtiku di loke tin aden."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Asina ku bo kambia algu, e bara aki ta aparesé abou na e pantaya. E ta keda einan te ora bo warda òf deskartá e kambionan."
+
+msgid "You have unsaved changes"
+msgstr "Bo tin kambionan ku no a warda"
+
+msgid "Discard"
+msgstr "Deskartá"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Puntra e asistente di AI aki. E ta mustra bo unda e konfigurashon ta, òf e ta kambi'é pa bo."

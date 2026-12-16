@@ -184,6 +184,13 @@ jQuery(function ($) {
 
 	var input = document.querySelector("#_sln_booking_phone");
 
+	// Hidden contacts show stars: a click selects them, so typing replaces them.
+	$("#_sln_booking_phone, #_sln_booking_email, #resend-notification, #resend-payment").on("focus", function () {
+		if (this.value.indexOf("***") !== -1) {
+			this.select();
+		}
+	});
+
 	function getCountryCodeByDialCode(dialCode) {
 		var countryData = window.intlTelInputGlobals.getCountryData();
 		var countryCode = "";
@@ -220,6 +227,16 @@ jQuery(function ($) {
 					.replace("+" + iti.getSelectedCountryData().dialCode, "")
 			);
 		}
+	});
+
+	// The flag had no width yet when the field was set up: without a country code
+	// the number would stay under it.
+	$(window).on("load", function () {
+		iti.setCountry(
+			getCountryCodeByDialCode(
+				($("#_sln_booking_sms_prefix").val() || "").replace("+", "")
+			)
+		);
 	});
 
 	$("#_sln_booking_sms_prefix").on("change", function () {
@@ -878,6 +895,16 @@ function sln_func_customBookingUser($) {
 		);
 		return false;
 	});
+	// "New booking" on a customer page: start with that customer chosen.
+	(function ($user) {
+		var id = $user.attr("data-customer");
+		if (id) {
+			$user
+				.append(new Option($user.attr("data-customer-name"), id, true, true))
+				.trigger("change")
+				.trigger("select2:select");
+		}
+	})($("#sln-update-user-field"));
 	$('.sln-booking__customer button[data-collection="reset"]').on(
 		"click",
 		function (e) {

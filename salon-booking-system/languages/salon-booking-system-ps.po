@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "تړل"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "بل"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "خوندي کول"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "څه نوي دي"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking نوې بڼه لري"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "همغه ځانګړتیاوې، خو اسانه موندل کېږي. دا دي بدلونونه:"
+
+msgid "Clearer pages"
+msgstr "روښانه پاڼې"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "خدمتونه، مرستیالان، پېرودونکي او امستنې په داسې برخو وېشل شوي چې پرانیستلی او تړلی یې شئ، او هره برخه یو لنډ لنډیز لري."
+
+msgid "Search on every list"
+msgstr "په هر لېست کې لټون"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "پایلې د لیکلو پر مهال تازه کېږي. د بکینګ چاڼګرونه همدا چې وټاکل شي پلي کېږي."
+
+msgid "Save without scrolling"
+msgstr "پرته له سکرول کولو خوندي کول"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "کله چې څه بدل کړئ، د «خوندي کول» تڼۍ د پردې په ښکته برخه کې پاتې کېږي."
+
+msgid "Old names are still shown"
+msgstr "زاړه نومونه لا هم ښودل کېږي"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "هغه ډګر چې نوم یې بدل شوی، خپل زوړ نوم ښيي، لکه %s"
+
+msgid "Was “Hide prices”."
+msgstr "پخوا: «بیې پټول»."
+
+msgid "Can’t find a setting?"
+msgstr "یوه امستنه نه شئ موندلای؟"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "د هرې امستنو پاڼې په کونج کې له AI مرستیال څخه وپوښتئ. هغه درته ښيي چې امستنه چېرته ده، یا یې ستاسو پر ځای بدلوي."
+
+msgid "Take a 1-minute tour"
+msgstr "د یوې دقیقې لارښوونه وګورئ"
+
+msgid "Got it"
+msgstr "پوه شوم"
+
+msgid "Prefer the old layout for now?"
+msgstr "اوس لپاره زوړ ترتیب غوره ګڼئ؟"
+
+msgid "Switch back in Settings → Style"
+msgstr "بېرته یې واړوئ: امستنې → بڼه"
+
+msgid "New"
+msgstr "نوی"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ګام %1$d له %2$d"
+
+msgid "Skip tour"
+msgstr "لارښوونه پرېږدئ"
+
+msgid "Done"
+msgstr "بشپړ"
+
+msgid "Close the tour"
+msgstr "لارښوونه وتړئ"
+
+msgid "Pages are now in sections"
+msgstr "پاڼې اوس په برخو وېشل شوې دي"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "د برخې د پرانیستلو یا تړلو لپاره پر سرلیک کلیک وکړئ. د خدمتونو، مرستیالانو او پېرودونکو په پاڼو کې، تړلې برخه د خپلې منځپانګې لنډیز ښيي."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "همدا چې څه بدل کړئ، دا پټه د پردې په ښکته برخه کې ښکاري. تر هغه پاتې کېږي چې بدلونونه خوندي یا لرې کړئ."
+
+msgid "You have unsaved changes"
+msgstr "تاسو ناخوندي شوي بدلونونه لرئ"
+
+msgid "Discard"
+msgstr "لرې کول"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "دلته له AI مرستیال څخه وپوښتئ. هغه درته ښيي چې امستنه چېرته ده، یا یې ستاسو پر ځای بدلوي."

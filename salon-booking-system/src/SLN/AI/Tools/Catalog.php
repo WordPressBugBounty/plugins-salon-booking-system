@@ -137,7 +137,7 @@ class SLN_AI_Tools_UpsertService extends SLN_AI_Tools_Abstract
 			$this->syncServiceResources((int) $id, $mapped['resource_ids']);
 		}
 		if ($hours) {
-			update_post_meta($id, SLN_AI_AvailabilityCascade::SERVICE_META, SLN_Helper_AvailabilityItems::processSubmission($hours));
+			update_post_meta($id, '_sln_service_availabilities', self::serviceRulesForSave($hours, (int) $id));
 		}
 		$this->refreshBookingCaches();
 
@@ -165,7 +165,7 @@ class SLN_AI_Tools_UpsertService extends SLN_AI_Tools_Abstract
 			update_post_meta(
 				(int) $previous['id'],
 				SLN_AI_AvailabilityCascade::SERVICE_META,
-				SLN_Helper_AvailabilityItems::processSubmission($previous['availabilities'])
+				self::serviceRulesForSave($previous['availabilities'], (int) $previous['id'])
 			);
 			$this->refreshBookingCaches();
 		}
@@ -264,6 +264,21 @@ class SLN_AI_Tools_UpsertService extends SLN_AI_Tools_Abstract
 	 * @param mixed $duration
 	 * @return string HH:MM
 	 */
+	/**
+	 * Service weekly rules as the service form saves them (SLN_Metabox_Service::save_post):
+	 * normalized, then passed to add-ons through the same filter.
+	 *
+	 * @param array $rules
+	 * @param int   $serviceId
+	 * @return array
+	 */
+	public static function serviceRulesForSave(array $rules, $serviceId)
+	{
+		$processed = SLN_Helper_AvailabilityItems::processSubmission($rules);
+
+		return apply_filters('sln.service.availability_data.before_save', $processed, (int) $serviceId);
+	}
+
 	private function normalizeDuration($duration)
 	{
 		$d = sanitize_text_field((string) $duration);
@@ -376,7 +391,7 @@ class SLN_AI_Tools_SetServiceAvailabilities extends SLN_AI_Tools_Abstract
 		if (! is_array($before)) {
 			$before = array();
 		}
-		$processed = SLN_Helper_AvailabilityItems::processSubmission($mapped);
+		$processed = SLN_AI_Tools_UpsertService::serviceRulesForSave($mapped, (int) $service->ID);
 		update_post_meta($service->ID, '_sln_service_availabilities', $processed);
 		$this->refreshBookingCaches();
 
@@ -394,7 +409,7 @@ class SLN_AI_Tools_SetServiceAvailabilities extends SLN_AI_Tools_Abstract
 			return new WP_Error('sln_ai_restore', __('Cannot restore service availability.', 'salon-booking-system'));
 		}
 		$av = isset($previous['availabilities']) && is_array($previous['availabilities']) ? $previous['availabilities'] : array();
-		update_post_meta((int) $previous['service_id'], '_sln_service_availabilities', SLN_Helper_AvailabilityItems::processSubmission($av));
+		update_post_meta((int) $previous['service_id'], '_sln_service_availabilities', SLN_AI_Tools_UpsertService::serviceRulesForSave($av, (int) $previous['service_id']));
 		$this->refreshBookingCaches();
 
 		return array('ok' => true, 'message' => __('Service availability restored.', 'salon-booking-system'));

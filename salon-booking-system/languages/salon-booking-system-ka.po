@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "დახურვა"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "შემდეგი"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "შენახვა"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "რა არის ახალი"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking-ს ახალი იერსახე აქვს"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "იგივე ფუნქციები, უფრო ადვილად მისაგნები. აი, რა შეიცვალა:"
+
+msgid "Clearer pages"
+msgstr "უფრო გასაგები გვერდები"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "სერვისები, ასისტენტები, კლიენტები და პარამეტრები დაყოფილია სექციებად, რომლებსაც ხსნით და ხურავთ; თითოეულს მოკლე შეჯამება აქვს."
+
+msgid "Search on every list"
+msgstr "ძიება ყველა სიაში"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "შედეგები აკრეფისას ახლდება. ჯავშნების ფილტრები არჩევისთანავე გამოიყენება."
+
+msgid "Save without scrolling"
+msgstr "შენახვა გადახვევის გარეშე"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "როცა რამეს შეცვლით, ღილაკი „შენახვა“ ეკრანის ქვედა ნაწილში რჩება."
+
+msgid "Old names are still shown"
+msgstr "ძველი სახელები კვლავ ჩანს"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "გადარქმეულ ველთან ძველი სახელიც ჩანს, მაგალითად %s"
+
+msgid "Was “Hide prices”."
+msgstr "ადრე: „ფასების დამალვა“."
+
+msgid "Can’t find a setting?"
+msgstr "ვერ პოულობთ პარამეტრს?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ჰკითხეთ AI ასისტენტს, რომელიც ნებისმიერი პარამეტრების გვერდის კუთხეშია. ის გაჩვენებთ, სად არის პარამეტრი, ან თავად შეცვლის მას."
+
+msgid "Take a 1-minute tour"
+msgstr "გაიარეთ 1-წუთიანი ტური"
+
+msgid "Got it"
+msgstr "გასაგებია"
+
+msgid "Prefer the old layout for now?"
+msgstr "ჯერჯერობით ძველი განლაგება გირჩევნიათ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "დაბრუნება: პარამეტრები → სტილი"
+
+msgid "New"
+msgstr "ახალი"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ნაბიჯი %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "ტურის გამოტოვება"
+
+msgid "Done"
+msgstr "მზადაა"
+
+msgid "Close the tour"
+msgstr "ტურის დახურვა"
+
+msgid "Pages are now in sections"
+msgstr "გვერდები ახლა სექციებადაა დაყოფილი"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "დააწკაპუნეთ სათაურზე სექციის გასახსნელად ან დასახურად. სერვისების, ასისტენტებისა და კლიენტების გვერდებზე დახურული სექცია მისი შიგთავსის მოკლე შეჯამებას აჩვენებს."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "როგორც კი რამეს შეცვლით, ეს ზოლი ეკრანის ქვედა ნაწილში გამოჩნდება. ის იქ დარჩება, სანამ ცვლილებებს არ შეინახავთ ან არ გააუქმებთ."
+
+msgid "You have unsaved changes"
+msgstr "გაქვთ შეუნახავი ცვლილებები"
+
+msgid "Discard"
+msgstr "გაუქმება"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ჰკითხეთ AI ასისტენტს აქ. ის გაჩვენებთ, სად არის პარამეტრი, ან თავად შეცვლის მას."

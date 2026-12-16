@@ -62,6 +62,11 @@ class SLN_Metabox_Service extends SLN_Metabox_Abstract
 	do_action('sln.service.add_meta_boxes');
 
         remove_meta_box('postexcerpt', $postType, 'side');
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            // The description is a field of the Basics section.
+            remove_meta_box('postexcerpt', $postType, 'normal');
+            return;
+        }
         add_meta_box(
             'postexcerpt',
             __('Service description', 'salon-booking-system'),
@@ -89,7 +94,7 @@ class SLN_Metabox_Service extends SLN_Metabox_Abstract
     public function details_meta_box($object, $box)
     {
         echo $this->getPlugin()->loadView(
-            'metabox/service',
+            SLN_Action_InitScripts::isAdminUiV2() ? 'metabox/service_v2' : 'metabox/service',
             array(
                 'metabox'  => $this,
                 'settings' => $this->getPlugin()->getSettings(),
@@ -103,7 +108,66 @@ class SLN_Metabox_Service extends SLN_Metabox_Abstract
 
     protected function getFieldList()
     {
-        return apply_filters('sln.metabox.service.getFieldList', $this->fields);
+        $fields = apply_filters('sln.metabox.service.getFieldList', $this->fields);
+        if (!defined('SLN_VERSION_PAY')) {
+            // Locked in the free edition: keep what was set with PRO for a later upgrade.
+            $fields = array_diff_key($fields, array_flip(array(
+                'variable_duration',
+                'enable_quantity',
+                'multiple_attendants_for_service',
+                'multiple_count_attendants',
+                'offset_for_service',
+                'offset_for_service_interval',
+                'lock_for_service',
+                'lock_for_service_interval',
+                'variable_price_enabled',
+                'variable_price',
+            )));
+        }
+
+        return $this->withoutUnsentFields($fields, array(
+            // Shown in "High end" availability mode only.
+            'break_duration',
+            'break_duration_data',
+            // Sent only when there is an assistant to count.
+            'multiple_count_attendants',
+        ));
+    }
+
+    /**
+     * Duration as saved. getDuration() answers 00:00 in "Basic" availability mode,
+     * and a form filled with that erased the durations on save.
+     *
+     * @param SLN_Wrapper_Service $service
+     * @return string
+     */
+    public static function getSavedDuration($service)
+    {
+        $duration = $service->getMeta('duration');
+
+        return SLN_Func::filter(empty($duration) ? '00:00' : $duration, 'time');
+    }
+
+    /**
+     * Price set for one assistant, empty when the assistant uses the main price.
+     *
+     * The form used to fill in the main price, so every save stored it as the
+     * assistant's own price and later changes of the main price were ignored. While
+     * the option is off, a price equal to the main one is such a copy.
+     *
+     * @param SLN_Wrapper_Service $service
+     * @param int $attendantId
+     * @return string
+     */
+    public static function getOwnAssistantPrice($service, $attendantId)
+    {
+        $prices = $service->getMeta('variable_price');
+        $price = is_array($prices) && !empty($prices[$attendantId]) ? $prices[$attendantId] : '';
+        if ($price !== '' && !$service->getMeta('variable_price_enabled') && (float) $price === (float) $service->getPrice()) {
+            return '';
+        }
+
+        return $price;
     }
 
     protected function enqueueAssets()
@@ -111,6 +175,9 @@ class SLN_Metabox_Service extends SLN_Metabox_Abstract
         parent::enqueueAssets();
         SLN_Action_InitScripts::enqueueCustomSliderRange();
         SLN_Action_InitScripts::enqueueCustomMetaService();
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            SLN_Action_InitScripts::enqueueEntityForm();
+        }
     }
 
 
@@ -121,6 +188,11 @@ class SLN_Metabox_Service extends SLN_Metabox_Abstract
             $_POST[$k] = SLN_Helper_AvailabilityItems::processSubmission($_POST[$k]);
             // Allow add-ons to sanitize/modify service availability data before saving
             $_POST[$k] = apply_filters('sln.service.availability_data.before_save', $_POST[$k], $post_id);
+        }
+        $k = '_sln_service_variable_price';
+        if (isset($_POST[$k]) && is_array($_POST[$k]) && !array_filter($_POST[$k], 'strlen')) {
+            // Nobody has a price of their own: nothing to store.
+            unset($_POST[$k]);
         }
         $this->snapBreakWindowToInterval();
         parent::save_post($post_id, $post);

@@ -140,10 +140,14 @@ class SLN_Action_Init
         new SLN_Admin_Calendar($p);
         new SLN_Admin_Onboarding($p);
         new SLN_Admin_AISetup($p);
+        new SLN_Admin_AIPagePanel($p);
         new SLN_Admin_Tools($p);
         new SLN_Admin_Customers($p);
         new SLN_Admin_Reports($p);
         new SLN_Admin_Settings($p);
+        if (SLN_Action_InitScripts::isAdminUiV2($p->getSettings())) {
+            new SLN_Admin_BookingsOverview($p);
+        }
         new SLN_Admin_DeactivationSurvey($p);
 
         // WP.org review request notice (free and PRO; not CodeCanyon)
@@ -152,6 +156,9 @@ class SLN_Action_Init
 
         // "3 steps to your first booking" on the Calendar (sites with no booking yet)
         new SLN_Admin_FirstBookingChecklist($p);
+
+        // One-time welcome card for the new admin design (sites that updated)
+        new SLN_Admin_V2Welcome($p);
         
         // Cache Warmer Setup Notice
         // Cache warmer is now in Tools section, no admin notice needed
@@ -655,7 +662,10 @@ class SLN_Action_Init
         add_action('wp_ajax_sln_preview_bulk_feedback', array(new SLN_Action_Ajax_PreviewBulkFeedback($this->plugin), 'execute'));
         add_action('wp_ajax_sln_ajax_noshow', array(new SLN_Action_Ajax_OnNoShow($this->plugin), 'execute'));
         add_action('wp_ajax_sln_review_request_dismiss', array(new SLN_Admin_ReviewRequest($this->plugin), 'handleDismiss'));
+        // Admin UI v2 settings search; the handler refuses when v2 is off.
+        SLN_Admin_SettingsShell::registerAjax();
         add_action('wp_ajax_sln_first_booking_checklist', array(new SLN_Admin_FirstBookingChecklist($this->plugin), 'handleAjax'));
+        SLN_Admin_V2Welcome::registerAjax();
 
         // IP1SMS migration notice: dismiss handler and expiry cron callback must be
         // registered here (runs on every request) because initAdmin() is skipped

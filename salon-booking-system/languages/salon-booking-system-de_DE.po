@@ -4160,7 +4160,7 @@ msgstr ""
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr "Bewertung"
+msgstr "Öffnungszeiten"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -6677,7 +6677,7 @@ msgstr "Zurück"
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr "Vor"
+msgstr "Weiter"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6755,7 +6755,7 @@ msgstr "Buchung gespeichert."
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr "speichern"
+msgstr "Speichern"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12581,6 +12581,5275 @@ msgstr ""
 "erreichen.  <a href=\"http://salon.wordpresschef.it/salon-booking-plugin-"
 "pricing/\" target=\"blank\">Bitte Upgrade Salon Buchung auf eine PRO "
 "Version</a>."
+
+msgid "What’s new"
+msgstr "Neuigkeiten"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hat ein neues Aussehen"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Gleiche Funktionen, leichter zu finden. Das hat sich geändert:"
+
+msgid "Clearer pages"
+msgstr "Übersichtlichere Seiten"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"Dienstleistungen, Mitarbeiter/innen, Kunden und Einstellungen sind in auf- "
+"und zuklappbare Abschnitte unterteilt, jeweils mit einer kurzen "
+"Zusammenfassung."
+
+msgid "Search on every list"
+msgstr "Suche in jeder Liste"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"Die Ergebnisse werden schon während der Eingabe aktualisiert. Buchungsfilter "
+"werden angewendet, sobald Sie sie auswählen."
+
+msgid "Save without scrolling"
+msgstr "Speichern ohne Scrollen"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr ""
+"Wenn Sie etwas ändern, bleibt die Schaltfläche „Speichern“ am unteren "
+"Bildschirmrand."
+
+msgid "Old names are still shown"
+msgstr "Alte Bezeichnungen werden weiterhin angezeigt"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ein umbenanntes Feld zeigt seine alte Bezeichnung an, z. B. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Früher „Preise ausblenden“."
+
+msgid "Can’t find a setting?"
+msgstr "Sie finden eine Einstellung nicht?"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"Fragen Sie den KI-Assistenten in der Ecke jeder Einstellungsseite. Er zeigt "
+"Ihnen, wo sich die Einstellung befindet, oder ändert sie für Sie."
+
+msgid "Take a 1-minute tour"
+msgstr "Tour in 1 Minute starten"
+
+msgid "Got it"
+msgstr "Verstanden"
+
+msgid "Prefer the old layout for now?"
+msgstr "Lieber vorerst das alte Layout?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Zurückwechseln unter Einstellungen → Stil"
+
+msgid "New"
+msgstr "Neu"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Schritt %1$d von %2$d"
+
+msgid "Skip tour"
+msgstr "Tour überspringen"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Close the tour"
+msgstr "Tour schließen"
+
+msgid "Pages are now in sections"
+msgstr "Seiten sind jetzt in Abschnitte gegliedert"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"Klicken Sie auf einen Titel, um den Abschnitt auf- oder zuzuklappen. Bei "
+"Dienstleistungen, Mitarbeiter/innen und Kunden zeigt ein zugeklappter "
+"Abschnitt eine kurze Zusammenfassung seines Inhalts."
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"Sobald Sie etwas ändern, erscheint diese Leiste am unteren Bildschirmrand. "
+"Sie bleibt dort, bis Sie speichern oder verwerfen."
+
+msgid "You have unsaved changes"
+msgstr "Sie haben ungespeicherte Änderungen"
+
+msgid "Discard"
+msgstr "Verwerfen"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"Fragen Sie hier den KI-Assistenten. Er zeigt Ihnen, wo sich die Einstellung "
+"befindet, oder ändert sie für Sie."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d Kunde gelöscht."
+msgstr[1] "%d Kunden gelöscht."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d Kunde wurde nicht gelöscht: Konten, die auch eine andere Rolle haben, "
+"können nicht gelöscht werden."
+msgstr[1] ""
+"%d Kunden wurden nicht gelöscht: Konten, die auch eine andere Rolle haben, "
+"können nicht gelöscht werden."
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "(Pflichtfeld)"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "Keine Datei hochgeladen."
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr ""
+"Durch die Einstellungen des Salons ausgeblendet. Beim Speichern bleibt es "
+"unverändert."
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "Neuer Kunde"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "Kein Name"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "Alle Kunden"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "Kunde gespeichert."
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "Es wurde nichts gespeichert. Ihre Eingaben sind noch da."
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "Kunde seit %s"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "Meistens %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "Anrufen"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "Neue Buchung"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "Nächste Buchung"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "%s pro Monat"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "Ausgegeben"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "%s pro Buchung"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "Nicht erschienen"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "von %s vergangenen Buchung"
+msgstr[1] "von %s vergangenen Buchungen"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "%d ungespeicherte Änderung"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "%d ungespeicherte Änderungen"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "Sie haben ungespeicherte Änderungen. Diese Seite verlassen?"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "Buchungen filtern"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "%d von 5 Sternen"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "%s Anzahlung"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "Buchungsseiten"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "Seite %1$s von %2$s"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "Noch keine Buchungen."
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "Ab jetzt nichts gebucht."
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "Keine verpassten Buchungen."
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "Weitere Zahlen"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "Pro Monat"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "Pro Woche"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "Dienstleistungen pro Buchung"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "Kontaktdaten"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "Kunde hinzufügen"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "E-Mail und Benutzerkonto"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "Kurzbeschreibung"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "Optional. Kunden sehen sie, wenn sie den Mitarbeiter auswählen."
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "Dienstleistungen, die dieser Mitarbeiter ausführen kann"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"Wählen Sie keine aus, wenn er alle Dienstleistungen ausführen kann, auch die "
+"später hinzugefügten."
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr ""
+"Freie Tage und längere Abwesenheiten. In diesen Zeiträumen können Kunden "
+"diesen Mitarbeiter nicht buchen."
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "In der Online-Buchung anzeigen"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"Wenn deaktiviert, sehen Kunden diesen Mitarbeiter nicht und bekommen ihn nie "
+"automatisch zugewiesen. Im Back-End können Sie ihn weiterhin auswählen."
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "Kann mehrere Kunden gleichzeitig bedienen"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr ""
+"Seine Buchungen dürfen sich überschneiden, bis zur Anzahl unter "
+"„Gleichzeitige Buchungen“ jeder Dienstleistung."
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "Telefon in Buchungs-E-Mails anzeigen"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "Der Kunde sieht die Telefonnummer neben dem Namen des Mitarbeiters."
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"Um einzuschränken, was dieser Mitarbeiter nach der Anmeldung sieht, wählen "
+"Sie zuerst unter „Profil“ die E-Mail seines Benutzerkontos."
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "Sieht nur die eigenen Buchungen"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "Im Kalender, in der Buchungsliste und in der mobilen App."
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "Sieht nur den Kalender"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"Die anderen Seiten werden aus seinem Menü entfernt. Für Benutzer mit der "
+"Rolle „Salon staff“."
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "Geben Sie einen Namen ein, um einen Kunden zu finden."
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr ""
+"Noch keine Regeln: Diese Dienstleistung kann gebucht werden, wann immer der "
+"Salon geöffnet ist."
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "Nicht verwendet, solange Ihre Verfügbarkeitsmethode „Basic“ ist."
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr ""
+"Der Mitarbeiter, der sie ausgeführt hat, ist ebenfalls nicht verfügbar."
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"Andere Mitarbeiter und Dienstleistungen sind nicht betroffen, und der "
+"Mitarbeiter kann in der Zwischenzeit eine andere Dienstleistung übernehmen."
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "Grundlagen"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"Ihre Verfügbarkeitsmethode ist „Basic“: Die Dauern bleiben gespeichert, "
+"werden aber nicht verwendet."
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "Jetzt ändern"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "Stunden und Minuten."
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "Optional. Kunden sehen sie, wenn sie die Dienstleistung auswählen."
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "Wie Kunden sie buchen"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr ""
+"Wenn deaktiviert, können nur Sie und Ihre Mitarbeiter sie im Back-End buchen."
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "Kunden können eine längere Sitzung buchen"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "Sie wählen die 1-, 2-, 3-fache … Dauer. Der Preis steigt entsprechend."
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "Längste Sitzung"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "Früher „%s“."
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "Kunden können mehr als eine buchen"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr ""
+"Zum Beispiel einen Haarschnitt für ein Elternteil und ein Kind. Zeit und "
+"Preis werden multipliziert."
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "Zusatzleistung"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"Wird angeboten, nachdem der Kunde eine Hauptleistung gewählt hat, zum "
+"Beispiel ein Nageldesign nach einer Maniküre."
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "Wann sie angeboten wird"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "Bei jeder Hauptleistung"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "Bei Hauptleistungen derselben Kategorie"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "Bei den Hauptleistungen, die ich auswähle"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "Hauptleistungen"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "Muss allein gebucht werden"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr ""
+"Kunden können derselben Buchung keine weitere Dienstleistung hinzufügen."
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "Team"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "Benötigt einen Mitarbeiter"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr "Wenn deaktiviert, kann sie gebucht werden, auch wenn niemand frei ist."
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "Benötigt mehrere Mitarbeiter gleichzeitig"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "Zum Beispiel eine Vierhandmassage."
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "Mehrere Mitarbeiter"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "Wie viele Mitarbeiter"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "Es werden jedes Mal genau so viele gebucht."
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "Unterschiedlicher Preis je Mitarbeiter"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "Legen Sie die Preise in der Liste unten fest."
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "Wer diese Dienstleistung ausführen kann"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "Sie legen das auf der Seite des jeweiligen Mitarbeiters fest."
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "Lassen Sie einen Preis leer, um den Hauptpreis zu verwenden."
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "Noch niemand."
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "Mitarbeiter öffnen"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "führt alle Dienstleistungen aus"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "Preis mit %1$s (%2$s)"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "Zeit und Kapazität"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "Gleichzeitige Buchungen"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"Wie viele Buchungen dieser Dienstleistung sich überschneiden dürfen. Dafür "
+"sind genügend freie Mitarbeiter nötig."
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "Pause während der Dienstleistung"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "Verfügbar mit der Verfügbarkeitsmethode „High end“."
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"Eine Pause von %d Minuten ist gespeichert und verlängert die Buchung. Um sie "
+"zu ändern, verwenden Sie die Verfügbarkeitsmethode „High end“."
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "Verfügbarkeitsmethoden ansehen"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr ""
+"Zum Beispiel, während eine Farbe einwirkt. Die Pause verlängert die Buchung."
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "Freie Zeit nach der Dienstleistung"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "Die Dienstleistung kann in dieser Zeit nicht erneut gebucht werden."
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "Wie lange"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "Diese Dienstleistung vor und nach jeder Buchung sperren"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr ""
+"Für lange Abstände: Niemand kann sie in den Stunden vor und nach einer "
+"Buchung buchen."
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "Wie lange auf jeder Seite"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "Wenn sie zusammen mit anderen Dienstleistungen gebucht wird"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "Reihenfolge"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr ""
+"1 kommt zuerst. Die Reihenfolge bestimmt, wann jeder Mitarbeiter benötigt "
+"wird."
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "Kann gleichzeitig mit anderen Dienstleistungen stattfinden"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"Beide beginnen zusammen, so ist der Besuch kürzer. Jede benötigt einen "
+"eigenen Mitarbeiter."
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "Nur mit diesen Dienstleistungen"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"Leer lassen für alle Dienstleistungen. Legen Sie dasselbe Paar auch bei der "
+"anderen Dienstleistung fest."
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "Direkter Buchungslink"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "Link kopieren"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr ""
+"Öffnet die Buchungsseite mit dieser bereits ausgewählten Dienstleistung."
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "Ziehen Sie den Schieberegler, um die Position der Pause festzulegen"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr ""
+"Noch keine Regeln: Dieser Mitarbeiter ist verfügbar, wann immer der Salon "
+"geöffnet ist."
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "E-Mail bei neuer Buchung"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "E-Mail-Erinnerung"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "Bewertungsanfragen"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "Push-Benachrichtigungen"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "Limit für Buchungsversuche"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "Lassen Sie Kunden bei der Buchung bezahlen."
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "Online-Zahlungen akzeptieren"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "Sie müssen außerdem eine der folgenden Zahlungsmethoden einrichten."
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "Wie Preise geschrieben werden."
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr "Nicht in der Liste? Schreiben Sie an support@salonbookingsystem.com."
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "Position des Symbols"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "Größe des Buchungsformulars"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "Farben des Buchungsformulars"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "Admin-Design"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "Wie die Plugin-Seiten im WordPress-Dashboard aussehen"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "Klassisches Admin-Design verwenden"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"Zur vorherigen Ansicht der Einstellungs- und Listenseiten zurückkehren. Das "
+"klassische Design wird in einer zukünftigen Version entfernt."
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "Eine Spalte. Für Seitenleisten und schmale Spalten."
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr ""
+"Eine Spalte, mit Kontaktdaten nebeneinander. Passt zu den meisten Seiten."
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr ""
+"Auf Computern stehen die Schaltflächen neben dem Formular. Für Seiten mit "
+"voller Breite."
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "Titel, Schaltflächen, Symbole und das ausgewählte Datum."
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "Hauptfarbe auswählen"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "Beschreibungen, Details und die übrigen Texte."
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "Textfarbe auswählen"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "Hinter dem Formular. Auch der Text auf Schaltflächen."
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "Hintergrundfarbe auswählen"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"Wählen Sie die Größe, die zum Platz auf Ihrer Seite passt. Auf Smartphones "
+"verwendet jede Größe eine Spalte."
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "bis %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"Eine einzelne Seite kann eine andere Größe verwenden: Fügen Sie sie dem "
+"Shortcode hinzu, zum Beispiel"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "Passen Sie das Buchungsformular an Ihre Website an."
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "Eigene Farben verwenden"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr ""
+"Verwendet im Buchungsformular, auf der Seite „Mein Konto“ und im Wochenplan."
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "Geben Sie eine Farbe wie #0277BD ein."
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr ""
+"Für eine transparente Farbe geben Sie ihren Code mit der Deckkraft am Ende "
+"ein, zum Beispiel"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "Standardfarben verwenden"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"Das Formular verwendet die Standardfarben. Ihre eigenen Farben bleiben "
+"gespeichert, falls Sie dies wieder aktivieren."
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "Föhnen"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr ""
+"Sie haben die Kontoseite Ihrer Kunden noch nicht ausgewählt. Erledigen Sie "
+"das unter %s."
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "Seiten"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "Kunden gleichzeitig"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "Die maximale Anzahl an Kunden, die dieselbe Uhrzeit buchen können."
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr ""
+"Die Zeit zwischen einer Startzeit und der nächsten im Buchungsformular."
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "Wählen Sie die Dauer Ihrer kürzesten Dienstleistung."
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"Was Ihre Kunden für die Buchung ausfüllen. Öffnen Sie ein Feld, um es zu "
+"ändern, oder ziehen Sie es, um die Reihenfolge zu ändern."
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "Feld hinzufügen"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"Vereinfacht, mit Ihren ungespeicherten Änderungen. Auf Smartphones hat jedes "
+"Feld die volle Breite."
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "Kurzer Text"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "Langer Text"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "Auswahlliste"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "Datei-Upload"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "Informationstext (HTML)"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "Noch nicht gespeichert"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "Nicht beim Buchungsabschluss angezeigt"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "Das Feld"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "Geben Sie dem Feld einen Namen."
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "Standardfeld: Der Typ kann nicht geändert werden."
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "Auswahlmöglichkeiten"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "Auswahlmöglichkeit hinzufügen"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "Dateien, die Kunden hochladen können"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "Wählen Sie keine aus, um alle gängigen Dateitypen zu akzeptieren."
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "Bereits ausgefüllt mit"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "Optional. Kunden können es ändern."
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "Bereits ausgewählt"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "Anzuzeigender Text"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"Kunden lesen ihn im Formular. Sie füllen nichts aus. Sie können HTML "
+"verwenden."
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "Bereits angehakt"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "Breite im Formular"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "Die Adresse nimmt immer die volle Breite ein."
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "Verwendet auf Computern und Tablets."
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "Beim Buchungsabschluss"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "Beim Buchungsabschluss anzeigen"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "Kunden sehen dieses Feld, wenn sie buchen."
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"Kunden sehen dieses Feld, wenn sie buchen. Wenn deaktiviert, wird die "
+"Antwort auch in den Buchungs-E-Mails weggelassen."
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "Immer angezeigt: Die Buchung wird per E-Mail bestätigt."
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "Diese Option kann für dieses Feld nicht geändert werden."
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "Kunden können ohne dieses Feld nicht buchen."
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"Kunden können nicht buchen, ohne es auszufüllen. Es ist auch auf der "
+"Buchungsseite und im Kundenprofil ein Pflichtfeld."
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "Immer Pflichtfeld: Die Buchung wird per E-Mail bestätigt."
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "Wo die Antwort verwendet wird"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "In Buchungen anzeigen"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "Sie und Ihre Mitarbeiter sehen es auf der Buchungsseite."
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"Sie und Ihre Mitarbeiter sehen die Antwort auf der Buchungsseite und in der "
+"mobilen App. Sie steht auch in den Buchungs-E-Mails."
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "Wird in Buchungen immer angezeigt."
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "Im Kundenprofil speichern"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"Wird für die nächsten Buchungen gespeichert. Sie können es auf der "
+"Kundenseite ändern, Kunden unter „Mein Konto“."
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "Diese Option kann für Standardfelder nicht geändert werden."
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "In den Buchungsexport aufnehmen"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "Fügt der CSV-Datei eine Spalte hinzu."
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "Nach oben"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "Nach unten"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "Feld löschen"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "Standardfelder können nicht gelöscht werden."
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "Erstellen Sie Ermäßigungen und Gutscheincodes für Ihre Kunden."
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "Ermäßigungen verwenden"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "Fügt dem Salon-Menü die Seite „Ermäßigungen“ hinzu."
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "Wie viele Dienstleistungen ein Kunde in einer Buchung auswählen kann."
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "Zusatzleistungen"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr ""
+"Werden nach den Hauptleistungen angeboten. Früher hießen sie sekundäre "
+"Dienstleistungen."
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "Zusatzleistungen sind Pflicht"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr ""
+"Der Kunde muss genau die oben festgelegte Anzahl an Zusatzleistungen "
+"auswählen."
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "Allgemeine Geschäftsbedingungen, angezeigt bevor der Kunde bestätigt."
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "Text im Zusammenfassungsschritt"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"Wenn Sie sich verspäten, halten wir Ihren Termin 15 Minuten frei. Danach "
+"können wir ihn an jemand anderen vergeben."
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "Beispieltext verwenden"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr ""
+"Kein Text: Kunden sehen nur den Titel „Allgemeine Geschäftsbedingungen“."
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "Unter dem Titel „Allgemeine Geschäftsbedingungen“"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "Er wird auch den Buchungs-E-Mails als „Wichtige Hinweise“ hinzugefügt."
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "Was der Kunde nach der Buchung liest."
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"Kunden sehen diesen Text derzeit nicht. Solange Sie jede Buchung selbst "
+"bestätigen, lesen sie stattdessen eine Standardnachricht. Sie können das "
+"unter %s ändern."
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "Text auf der „Danke“-Seite"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"Sie erhalten eine Buchungsbestätigung per E-Mail. Falls sie nicht innerhalb "
+"von 5 Minuten ankommt, prüfen Sie Ihren Spam-Ordner.\n"
+"\n"
+"Um Ihre Buchung zu ändern, rufen Sie bitte [SALON PHONE] an oder schreiben "
+"Sie an [SALON EMAIL]."
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"Ihr Salon hat noch keine Telefonnummer, daher hat der Text eine Lücke. Fügen "
+"Sie sie unter „Allgemein“ hinzu."
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "Mit Ihren Kontaktdaten"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "Eine Punktzahl, die mit jeder Buchung steigt."
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "Kunden eine Punktzahl geben"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr ""
+"Basierend darauf, wie viel sie ausgeben, wie oft sie kommen und wie lange "
+"sie schon Kunden sind."
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr ""
+"Die 15 Sekunden, bevor der Kunde zur „Danke“-Seite weitergeleitet wird."
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "Countdown deaktivieren"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr ""
+"Kunden bleiben beim Bestätigungsschritt und werden nicht zur „Danke“-Seite "
+"weitergeleitet."
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "E-Mail-Betreff"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "Detail hinzufügen:"
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "Standardbetreff verwenden"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "E-Mail-Text"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "Standardtext verwenden"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "Mit Beispieldaten"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr ""
+"Ihr Logo, die Buchungsdetails und die Schaltflächen zum Verwalten der "
+"Buchung werden um den Text herum eingefügt."
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "Die E-Mail, die Kunden direkt nach der Buchung erhalten."
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr ""
+"Wenn eine Buchung auf Ihre Bestätigung wartet, steht das in der E-Mail unter "
+"Ihrem Text."
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "Neue Konten"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "Neuen Kunden eine Willkommens-E-Mail senden"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"Wenn ein Konto erstellt wird, erhält der Kunde einen Link zum Festlegen "
+"eines Passworts und der Website-Administrator eine Benachrichtigung."
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "%s vorher"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "Erinnern Sie Kunden per E-Mail an ihren Termin."
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "Wann sie gesendet wird"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "Erinnerung per E-Mail senden"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "Für bestätigte, bezahlte und später zu bezahlende Buchungen."
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "Erinnerung senden"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr "Wer später bucht, erhält die Erinnerung kurz nach der Buchung."
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"Derselbe Text wird auch in der E-Mail verwendet, die Kunden bei einer "
+"Änderung ihrer Buchung erhalten, auch wenn Erinnerungen deaktiviert sind."
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "%d Monat nach dem letzten Besuch"
+msgstr[1] "%d Monate nach dem letzten Besuch"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "%d Woche nach dem letzten Besuch"
+msgstr[1] "%d Wochen nach dem letzten Besuch"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "%d Tag nach dem letzten Besuch"
+msgstr[1] "%d Tage nach dem letzten Besuch"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "2 Tage vor dem nächsten erwarteten Besuch"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "Per E-Mail senden"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "Per SMS senden"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS ist im Testmodus: Kunden erhalten diese Nachrichten nicht."
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "SMS einrichten"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr ""
+"Ein so langer Text wird als mehr als eine SMS gesendet, was mehr kosten kann."
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr ""
+"Laden Sie Kunden einige Zeit nach ihrem letzten Besuch ein, erneut zu buchen."
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "Wie und wann"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "Der Name Ihres Salons ist der Betreff der E-Mail."
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "Nur an Kunden mit Telefonnummer."
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "Nachrichten werden einmal am Tag versendet."
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr ""
+"Der nächste Besuch wird für jeden Kunden danach berechnet, wie oft er "
+"normalerweise kommt."
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "Derselbe Text wird für E-Mail und SMS verwendet."
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "Text der Nachfass-Nachricht"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "Eine SMS endet mit einem Link zu Ihrer Website."
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "Bitten Sie Kunden am Tag nach ihrem Besuch um eine Bewertung."
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "Wie gefragt wird"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"Jede Buchung erhält eine Anfrage. Nur bestätigte, bezahlte und später zu "
+"bezahlende Buchungen werden angefragt."
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "Mit einer Schaltfläche, die die Bewertungsseite öffnet."
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr "Mit einem Link zur Bewertungsseite. Nur an Kunden mit Telefonnummer."
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "Link zur Bewertungsseite"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"Zum Beispiel Ihre Google-Bewertungsseite. Leer lassen, um Bewertungen auf "
+"dieser Website zu sammeln."
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "Leer lassen, um den Namen Ihres Salons zu verwenden."
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"Ohne Link werden Kunden, die als Gast gebucht haben, nicht gefragt: Nur "
+"registrierte Kunden können auf dieser Website eine Bewertung abgeben."
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "Text der Bewertungsanfrage"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "Der Link zur Bewertungsseite wird nach dem Text eingefügt."
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "Kürzliche Kunden jetzt fragen"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"Für Buchungen der letzten 30 Tage, die noch nicht angefragt wurden. Es wird "
+"nichts gesendet, bis Sie bestätigen."
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "Anzahl ansehen"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar ist verbunden"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "Buchungen werden zu „%s“ hinzugefügt."
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "Kalender auswählen"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr ""
+"Google ist verbunden, aber Buchungen werden erst hinzugefügt, wenn Sie "
+"auswählen, wohin sie gehen."
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Ihr Google-Konto verbinden"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"Die Daten sind gespeichert. Erlauben Sie Google jetzt, dass diese Website "
+"Ihren Kalender verwenden darf."
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendar ist nicht erreichbar"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"Neue Buchungen werden möglicherweise nicht hinzugefügt. Laden Sie diese "
+"Seite neu und verbinden Sie sich erneut, falls das Problem bleibt."
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Einrichtung von Google Calendar abschließen"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr ""
+"Fügen Sie die Client-ID und das Client-Secret ein, die Sie von Google "
+"erhalten haben, und speichern Sie."
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar ist deaktiviert"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "Aktivieren Sie es, um Ihre Buchungen in Google Calendar zu sehen."
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr ""
+"Sehen Sie Ihre Buchungen in Google Calendar, auf dem Smartphone oder "
+"Computer."
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "Technische Details"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Google Calendar verwenden"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"Beim Deaktivieren wird Ihr Google-Konto getrennt. Termine, die bereits im "
+"Kalender sind, bleiben dort."
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Ihr Google-Konto"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"Sie erstellen diese Daten einmalig auf der Website von Google. Das ist "
+"kostenlos und dauert etwa 10 Minuten."
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "So erhalten Sie sie, Schritt für Schritt"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "Öffnen Sie die %s und erstellen Sie ein Projekt."
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "Google Cloud Console"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr ""
+"Suchen Sie in der API-Bibliothek nach „Google Calendar API“ und aktivieren "
+"Sie sie."
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"Richten Sie den Zustimmungsbildschirm mit dem Namen und der E-Mail Ihres "
+"Salons ein. Veröffentlichen Sie dann die App: Solange sie im Testmodus ist, "
+"trennt Google sie nach 7 Tagen."
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"Erstellen Sie unter „Credentials“ eine „OAuth client ID“ für eine „Web "
+"application“. Fügen Sie die Weiterleitungsadresse von dieser Seite unter "
+"„Authorized redirect URIs“ ein."
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Kopieren Sie die Client-ID und das Client-Secret in die Felder unten, "
+"aktivieren Sie „Google Calendar verwenden“ und speichern Sie."
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"Klicken Sie auf dieser Seite auf „Google verbinden“ und erlauben Sie den "
+"Zugriff. Wählen Sie dann Ihren Kalender aus und speichern Sie erneut."
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "Weiterleitungsadresse"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr "Google fragt in Schritt 4 danach. Früher „Redirect URI“."
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client-ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "Endet mit „.apps.googleusercontent.com“."
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client-Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Wird neben der Client-ID angezeigt."
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "Erneut verbinden"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Google verbinden"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"Wenn Sie diese Änderung speichern, wird Google getrennt. Klicken Sie nach "
+"dem Speichern erneut auf „Google verbinden“."
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr ""
+"Speichern Sie zuerst Ihre Änderungen. Dann können Sie Google verbinden."
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "Wohin Buchungen gehen und welche."
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Sie können den Kalender auswählen, sobald Google verbunden ist."
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "Buchungen hinzufügen zu"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "Buchungen hinzufügen, die auf Zahlung warten"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"Wenn deaktiviert, erscheint eine Buchung im Kalender, sobald sie bezahlt "
+"oder bestätigt ist."
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "In Google belegte Zeiten sperren"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"Kunden können nicht buchen, während Sie einen anderen Termin in diesem "
+"Kalender haben, zum Beispiel einen privaten Termin."
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "Bereits vorhandene Buchungen in Ihrem Salon"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"Neue Buchungen werden automatisch hinzugefügt. Verwenden Sie diese "
+"Schaltflächen, nachdem Sie den Kalender verbunden oder geändert haben."
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"Sie haben einen anderen Kalender ausgewählt. Speichern Sie, um ihn zu "
+"verwenden, und fügen Sie dann Ihre Buchungen hinzu. Bereits hinzugefügte "
+"Termine bleiben im alten Kalender: Um sie zu entfernen, tun Sie das, bevor "
+"Sie den neuen speichern."
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "Anstehende Buchungen hinzufügen"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Aus Google entfernen…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"Dies entfernt die Termine der heutigen und zukünftigen Buchungen aus dem "
+"obigen Kalender. Die Buchungen bleiben in Ihrem Salon, und Ihre eigenen "
+"Termine werden nicht angetastet."
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "Termine entfernen"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"Informieren Sie Ihr Team auf dem Smartphone über neue Buchungen. Früher "
+"„Onesignal Notifications service“."
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "Team über neue Buchungen benachrichtigen"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr ""
+"Geht an jedes Teammitglied, das Benachrichtigungen in der mobilen Web-App "
+"erlaubt hat."
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "OneSignal-App"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal ist der Dienst, der die Benachrichtigungen zustellt. Erstellen Sie "
+"hier eine App für diese Website oder fügen Sie die Daten einer bereits "
+"vorhandenen ein."
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "In OneSignal: Settings, dann „Keys & IDs“."
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "API-Schlüssel"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "Auf derselben Seite, „App API Key“. Früher „REST API Key“."
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "App für mich erstellen"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "Neue App erstellen…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"Die neue App ersetzt sofort die App-ID und den API-Schlüssel. Ihr Team muss "
+"Benachrichtigungen auf den Smartphones erneut erlauben."
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "App ersetzen"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "Was Ihr Team auf dem Smartphone liest."
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "Benachrichtigung"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "Google schlägt Adressen vor, während Kunden ihre eingeben."
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "Google Places API-Schlüssel"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "Leer lassen, um Vorschläge zu deaktivieren."
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"Erstellen Sie den Schlüssel in der %s: Aktivieren Sie „Maps JavaScript API“ "
+"und „Places API“ und beschränken Sie den Schlüssel dann auf Ihre Website. "
+"Google kann bei vielen Suchen Gebühren erheben."
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr ""
+"Neue Buchungen an andere Apps senden, etwa Google Sheets oder Mailchimp."
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr ""
+"Zapier fragt nach diesen beiden Angaben, wenn Sie Ihren Salon verbinden."
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "Website-Adresse"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "Früher „Seiten-URL“."
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr ""
+"Halten Sie ihn geheim. Wenn Sie ihn ändern, aktualisieren Sie ihn auch in "
+"Zapier."
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "Lassen Sie Kunden im Salon statt online bezahlen."
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "„Später bezahlen“ anbieten"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr ""
+"Kunden können jetzt buchen und bezahlen, sobald sie in Ihrem Salon sind."
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "Einen Teil des Preises online verlangen, den Rest im Salon."
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "Anteil am Buchungsbetrag oder ein fester Betrag."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "Fester Betrag (%s)"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "Wird verwendet, wenn die Anzahlung auf „fest“ eingestellt ist."
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "Erweiterte Regeln verwenden"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"Die Anzahlung nach Buchungsbetrag oder Datum ändern. Legen Sie die Regeln im "
+"Abschnitt „Erweiterte Regeln“ fest, der direkt darunter erscheint, wenn dies "
+"aktiviert ist."
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "Lassen Sie Kunden ihrer Buchung ein Trinkgeld hinzufügen."
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "Nach Trinkgeld fragen"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr ""
+"Fügt der Zusammenfassung ein Trinkgeld-Feld hinzu, bevor der Kunde bestätigt."
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "Jeder Buchung mit Preis zusätzliche Kosten hinzufügen."
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "Gebührenbetrag"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "Nur die Zahl, ohne Symbol. Leer lassen für keine Gebühr."
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "Gebührenart"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "Ein Anteil am Gesamtbetrag oder jedes Mal derselbe Betrag."
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "Preise im Buchungsformular anzeigen oder ausblenden."
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "Preise ausblenden"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"Kunden sehen keinen Preis. Wenn Sie Preise ausblenden, deaktivieren Sie auch "
+"die Online-Zahlung."
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr ""
+"Die E-Mail, die gesendet wird, solange eine Buchung noch bezahlt werden muss."
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "Erste E-Mail nicht senden"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr ""
+"Der Kunde erhält direkt nach der Buchung keine E-Mail „Zahlung ausstehend“."
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "Online-Buchungen unter einem bestimmten Gesamtbetrag ablehnen."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "Mindestbetrag (%s)"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "Nur die Zahl, ohne Symbol. Leer lassen für keinen Mindestbetrag."
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr ""
+"Den Termin freigeben, wenn eine Buchung nicht rechtzeitig bezahlt wird."
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "Unbezahlte Buchungen automatisch stornieren"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "Storniert auch Buchungen, die noch auf Ihre Bestätigung warten."
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "Stornieren nach"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr ""
+"Ausstehende Buchungen werden nach dieser Zeit storniert, gerechnet ab ihrer "
+"Erstellung."
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "Die Steuer in Ihren Buchungen anzeigen."
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "Steuer berechnen"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "Wird für jede Dienstleistung verwendet."
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "Ihre Preise"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "Steuersatz (%)"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "Jeden Tag"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "Keine geöffneten Tage"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s und %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "Ganzjährig"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "Vom %1$s bis %2$s"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "Alle 5 Minuten anzeigen"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "Mitternacht"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "Die zweite Schicht beginnt, bevor die erste endet."
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "Diese Schicht endet, bevor sie beginnt."
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "Das Enddatum liegt vor dem Startdatum."
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "Wählen Sie beide Daten aus."
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "Regel %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "Regel %1$d entfernt: %2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "Noch keine Regeln: Kunden können jederzeit buchen."
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "Nur an diesen Daten"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "Keine Daten ausgewählt"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s und %2$d weitere"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "%s entfernen"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "Beliebige Dienstleistung"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "Beliebige Ressource"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "Nicht mehr verfügbar"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr ""
+"Kunden können buchen, wenn eine Ihrer ganzjährigen Regeln geöffnet ist."
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"Kunden können außerhalb der Daten dieser Regeln nicht buchen. Fügen Sie eine "
+"ganzjährige Regel für Ihre üblichen Zeiten hinzu."
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr ""
+"Jede Regel legt die Tage und Uhrzeiten fest, zu denen Kunden buchen können."
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "Regel duplizieren"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "Jede Woche"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "Vorheriger Monat"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "Nächster Monat"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "Wählen Sie mindestens ein Datum aus."
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "Mo bis Fr"
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "Diese Regel hat keine geöffneten Tage."
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "Uhrzeiten"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "Beginn erste Schicht"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "Ende erste Schicht"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "Beginn zweite Schicht"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "Ende zweite Schicht"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "Zweite Schicht entfernen"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "Pause hinzufügen"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "Zweite Schicht hinzufügen"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"Wählen Sie auch eine Dienstleistung: Die Ressource verkürzt nur die Liste "
+"der Dienstleistungen, sie schränkt diese Regel nicht ein."
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "Gültig"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "Zwischen Daten"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"In diesem Zeitraum sind Ihre ganzjährigen Regeln pausiert: Es gelten nur "
+"Regeln mit Daten."
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr ""
+"Google reCAPTCHA prüft im Hintergrund, ob eine Buchung von einer Person "
+"stammt."
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "Buchungen mit reCAPTCHA prüfen"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "Kunden müssen keine Rätsel lösen."
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"Verdächtige Buchungen, die über die API gesendet werden, werden abgelehnt. "
+"In Ihrem Buchungsformular werden sie nur im Protokoll vermerkt, und die "
+"Buchung geht durch."
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "Ihre Schlüssel"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s und wählen Sie „Score based (v3)“. Sie sind kostenlos."
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Holen Sie sich Ihre Schlüssel bei Google"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "Websiteschlüssel"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "Wie streng die Prüfung ist"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr ""
+"Google gibt jeder Buchung eine Punktzahl von 0 (ein Bot) bis 1 (eine Person)."
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "Niedrigste akzeptierte Punktzahl"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"0.5 passt für die meisten Salons. Eine höhere Punktzahl ist strenger. Früher "
+"„Score Threshold“."
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "Buchungen akzeptieren, die nicht geprüft werden können"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"Zum Beispiel, wenn Google nicht antwortet. Manche Bots umgehen die Prüfung "
+"absichtlich, daher ist es sicherer, dies deaktiviert zu lassen."
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr ""
+"Verhindert, dass jemand viele Buchungen hintereinander sendet. Früher "
+"„Bewertung“."
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "Buchungsversuche begrenzen"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"Nach %1$d Versuchen von derselben Internetverbindung muss der nächste %2$d "
+"Minuten warten. Sie und Ihr Team werden nie eingeschränkt. Empfohlen."
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "Testmodus (Nachrichten gehen an Ihre E-Mail)"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS (alte Verbindung, SOAP)"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS (alte Verbindung, HTTP)"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "In der Twilio Console unter Account Info."
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Neben der Account SID."
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "Ihre Twilio-Telefonnummer mit Ländervorwahl."
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "Auf der ersten Seite der Plivo-Konsole."
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Neben der Auth ID."
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "Ihre Plivo-Telefonnummer mit Ländervorwahl."
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr ""
+"Muss im IP1SMS-Portal registriert sein. Zuerst die Ländervorwahl, ohne +."
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "Passwort oder Token"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "Die Nummer oder der Name, den Ihr Anbieter Ihnen gegeben hat."
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "Sobald sie erstellt wird"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "Geänderte Buchung"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "Wenn sich ihre Details ändern"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "Stornierte Buchung"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "Wenn sie storniert wird"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "Erinnerung"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "Textnachrichten an Ihre Kunden und Ihr Team."
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "SMS-Anbieter"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"Das Unternehmen, das Ihre Nachrichten zustellt. Sie benötigen dort ein "
+"Konto, und es kann pro Nachricht Gebühren berechnen."
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "Anbieter"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"Im Testmodus erhält niemand eine SMS. Jede Nachricht wird stattdessen an die "
+"E-Mail Ihres Salons gesendet, damit Sie die Texte zuerst prüfen können."
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "Diese IP1SMS-Verbindung ist veraltet."
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"Wählen Sie „IP1SMS“ in der Liste und fügen Sie Ihren neuen API-Schlüssel "
+"hinzu. Ihr Absender und Ihre Ländervorwahl bleiben erhalten."
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr ""
+"Öffnen Sie im %1$s %2$s, dann %3$s, und wählen Sie %4$s. Fügen Sie den neuen "
+"Schlüssel hier ein."
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "IP1SMS-Portal"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "Anzeigen"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "Im IP1SMS-Portal erstellt."
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "Absender"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "Wird Telefonnummern hinzugefügt, die ohne Vorwahl gespeichert sind."
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "Die erste 0 aus Telefonnummern entfernen"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "Über WhatsApp statt SMS senden"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"Alle Nachrichten gehen über WhatsApp. Ihr Absender muss zuerst in Twilio für "
+"WhatsApp freigegeben sein."
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "Test senden"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "Verwendet die obigen Daten, auch bevor Sie sie speichern."
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "Hallo von %s"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "Test senden"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "Wer eine Nachricht erhält"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr ""
+"Wählen Sie, wer über jedes Ereignis informiert wird. Öffnen Sie eine Zeile, "
+"um ihren Text zu ändern."
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "Kunde und Salonnummer"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s: Nachricht an den Kunden"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s: Nachricht an den Kunden und die Salonnummer"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "Wird nicht an Mitarbeiter gesendet"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s: Nachricht an den Mitarbeiter"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "Text bearbeiten"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "Text: %s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr ""
+"Kunden, deren Buchung auf Ihre Bestätigung wartet, erhalten stattdessen "
+"einen festen Text."
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "Salonnummer"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"Erhält eine Kopie neuer, geänderter und stornierter Buchungen. Leer lassen, "
+"um nur Kunden zu benachrichtigen."
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"Wenn ein Kunde keine Telefonnummer hat oder keine Nachrichten wünscht, "
+"erhält die Salonnummer die Erinnerung."
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr ""
+"Mitarbeiter erhalten Nachrichten an die Mobilnummer, die auf ihrer eigenen "
+"Seite gespeichert ist."
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "Buchstaben mit Akzent ersetzen"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr ""
+"„è“ wird zu „e“. Buchstaben mit Akzent können eine Nachricht teurer machen."
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "Telefonprüfung für neue Kunden"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "Neue Kunden nach einem Code fragen"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"Bei der ersten Registrierung geben Kunden einen Code ein, den sie per "
+"Nachricht erhalten. So werden gefälschte Buchungen verhindert."
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"Im Testmodus erhalten Kunden den Code nicht, daher können neue Kunden die "
+"Buchung nicht abschließen."
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "Jede Funktion, Schritt für Schritt."
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "Sehen Sie, wie es geht."
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "Antworten auf häufige Probleme."
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "Hier beginnen, wenn etwas nicht funktioniert."
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "Anleitungen"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "Sie öffnen sich in einem neuen Tab."
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "Hilfe erhalten oder einen Fehler melden"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "PRO-Version"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "Schreiben Sie an"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "Kostenlose Version"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "Posten Sie es im"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "wordpress.org-Forum"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "Support-Optionen"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr "Aktivieren Sie diese nur, wenn unser Support-Team Sie darum bittet."
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "Details im Buchungsformular anzeigen"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr ""
+"Erklärt, warum ein Datum oder eine Uhrzeit nicht verfügbar ist. Nur "
+"Administratoren sehen es."
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "Ausführliches Protokoll führen"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr "Gespeichert in wp-content/plugins/salon-booking-system/log.txt."
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr ""
+"Fügt eine WordPress-Benutzerrolle für Personen hinzu, die im Salon arbeiten."
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "Mehr"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "Einrichtungsassistent"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "Die ersten Schritte erneut durchlaufen."
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Zufrieden mit Salon Booking System? Eine Bewertung auf wordpress.org hilft "
+"anderen Salons, es zu finden."
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "Notieren Sie, wer gekommen ist und wer nicht."
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "Fragen, ob der Kunde gekommen ist"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"Nach einem Termin können Sie ihn als wahrgenommen oder nicht erschienen "
+"markieren. Sie erhalten außerdem eine Erinnerung im Kalender und die "
+"Berichte über entgangene Einnahmen."
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr ""
+"Startzeiten anbieten, die sich nach der Dauer der Dienstleistung richten."
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "Zeitfenster ausrichten"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"Eine 2-stündige Dienstleistung wird um 09:00, 11:00 und 13:00 angeboten, "
+"nicht alle 15 Minuten. So entstehen weniger Lücken zwischen Buchungen."
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "Startzeiten, wenn Sie um 09:00 öffnen"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "Bei mehreren Dienstleistungen wird die Gesamtdauer verwendet."
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"Eine Buchung belegt nur ihre Startzeit. Ihre Dauer wird nicht "
+"berücksichtigt, daher können sich zwei Buchungen überschneiden."
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "Eine Buchung belegt ihre gesamte Dauer, vom Anfang bis zum Ende."
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "High end"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr ""
+"Betrachtet jede Dienstleistung einer Buchung einzeln, mit ihrer Dauer, ihrer "
+"Reihenfolge und ihrer Pause."
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "Wie das Plugin entscheidet, ob eine Uhrzeit noch frei ist."
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "Wann ist eine Uhrzeit belegt?"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"Speichern Sie, um die High-end-Optionen zu sehen: Sie erscheinen in einem "
+"neuen Abschnitt unten, „Nesting logic options“."
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d Dienstleistung hat eine Pause. Wenn Sie diesen Modus speichern, wird die "
+"Pause gelöscht und kann nicht wiederhergestellt werden."
+msgstr[1] ""
+"%d Dienstleistungen haben eine Pause. Wenn Sie diesen Modus speichern, "
+"werden die Pausen gelöscht und können nicht wiederhergestellt werden."
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "Lassen Sie Kunden selbst stornieren und legen Sie fest, bis wann."
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "Kunden können ihre Buchungen stornieren"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr ""
+"Auf ihrer Kontoseite, nach der Anmeldung. Sie und der Kunde erhalten eine E-"
+"Mail."
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "Bis wie lange vor dem Termin"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr "Danach müssen Kunden Sie kontaktieren. Früher „Zeit im voraus“."
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "Stornierte Buchungen in den Papierkorb verschieben"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"Auch die, die Sie stornieren. Sie verschwinden aus dem Kalender; Sie können "
+"sie aus dem Papierkorb wiederherstellen."
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "Entscheiden Sie, ob Sie jede Buchung selbst freigeben möchten."
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "Jede Buchung selbst bestätigen"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "Neue Online-Buchungen warten, bis Sie sie bestätigen."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "Was Kunden im Buchungsformular zuerst auswählen."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "Datum und Uhrzeit zuletzt auswählen"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"An: Dienstleistungen, Mitarbeiter, Datum und Uhrzeit. Aus: Datum und "
+"Uhrzeit, Dienstleistungen, Mitarbeiter."
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "Tage und Uhrzeiten, zu denen niemand buchen kann."
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr "Fügen Sie Ihre Schließtage hinzu oder nur einige Stunden eines Tages."
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "Schließzeit hinzufügen"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr ""
+"Was während einer Pause und bei Buchungen mit mehreren Dienstleistungen "
+"passiert."
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "Andere Kunden"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "Während einer Pause andere Buchungen annehmen"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"Für jede Dienstleistung mit Pause. Beispiel: Eine Dienstleistung von 16:00 "
+"bis 18:00 hat um 17:00 eine Pause. Um 17:00 kann ein anderer Kunde beginnen."
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "Mehrere Dienstleistungen in einer Buchung"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "Auf das Ende der Pause warten"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"Die nächste Dienstleistung beginnt erst, wenn die vorherige und ihre Pause "
+"vorbei sind. Wenn zwei Dienstleistungen zusammen beginnen müssen, verwenden "
+"Sie die parallele Ausführung auf der Seite der Dienstleistung."
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "Alle Mitarbeiter während der gesamten Buchung belegt halten"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"Wenn deaktiviert, ist jeder Mitarbeiter nur während seiner eigenen "
+"Dienstleistungen belegt. Beispiel: ein Haarschnitt mit Mario von 16:00 bis "
+"17:30, dann ein Toner mit Emanuela bis 17:50. An: Emanuela ist ab 16:00 "
+"belegt. Aus: Emanuela ist bis 17:30 frei."
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "Freie Zeit nach jeder Buchung, zum Beispiel zum Aufräumen."
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "Zeit zwischen Buchungen lassen"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "In dieser Zeit kann niemand buchen."
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "Gerechnet ab dem Ende jeder Buchung."
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "Stammkunden eine Buchung wie ihre übliche anbieten."
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"Kunden sehen das derzeit nicht, weil der Bildschirm für die Buchungsprognose "
+"unter %s deaktiviert ist."
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "Stammkunden eine Buchung vorschlagen"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"Das Buchungsformular öffnet sich mit einer vorgeschlagenen Dienstleistung "
+"und Uhrzeit, und Kunden bestätigen sie mit einem Klick. Sie können auch eine "
+"Erinnerungs-E-Mail anfordern, wenn es Zeit für die nächste Buchung ist."
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "Benötigte vergangene Buchungen"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"Wie viele abgeschlossene Buchungen ein Kunde braucht, bevor er einen "
+"Vorschlag sieht. Früher „Minimum past bookings required“."
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr ""
+"Lassen Sie Kunden eine Buchung auf eine andere Uhrzeit verschieben und legen "
+"Sie fest, bis wann."
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "Kunden können ihre Buchungen verschieben"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"Auf ihrer Kontoseite, für bestätigte oder bezahlte Buchungen. Sie und der "
+"Kunde erhalten eine E-Mail."
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "Räume, Stühle oder Geräte, die Ihre Dienstleistungen benötigen."
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "Ressourcen verwenden"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr ""
+"Eine Uhrzeit wird nur angeboten, wenn die Ressource der Dienstleistung frei "
+"ist."
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "Online-Buchungen eine Zeit lang anhalten, zum Beispiel im Urlaub."
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "Online-Buchungen pausieren"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "Kunden sehen Ihre Nachricht statt des Buchungsformulars."
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "Nachricht für Ihre Kunden"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "Anstelle des Buchungsformulars"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "Wie früh und wie spät Kunden buchen können."
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "Kürzeste Vorlaufzeit"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"Der früheste Zeitpunkt, den Kunden buchen können, ab jetzt gerechnet. Früher "
+"„Range starts“."
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "Wie weit im Voraus"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"Der späteste Zeitpunkt, den Kunden buchen können, ab jetzt gerechnet. Früher "
+"„Range ends“."
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"Mit diesen Werten können Kunden zu keiner Zeit buchen. „Wie weit im Voraus“ "
+"muss länger sein als „Kürzeste Vorlaufzeit“."
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"Die Vorschau konnte nicht aktualisiert werden. Sie zeigt möglicherweise "
+"nicht Ihre letzten Änderungen."
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "Verfügbarkeitsvorschau"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "Woche für Woche, mit Ihren ungespeicherten Änderungen."
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"Das sind Öffnungszeiten. Buchungen, Mitarbeiter und die Dauer einer "
+"Dienstleistung können weniger Uhrzeiten übrig lassen."
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr ""
+"Buchungen und die Dauer einer Dienstleistung können weniger Uhrzeiten übrig "
+"lassen."
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"Startzeiten lassen Platz für die Dauer der Dienstleistung. Buchungen und "
+"Mitarbeiter können weniger Uhrzeiten übrig lassen."
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "Uhrzeiten für eine Dienstleistung ansehen"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "Zurück zu dieser Woche"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "Diese Woche"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "Diese Zeiten sind zu kurz für diese Dienstleistung."
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr "Geöffnet, aber zu kurz für eine Startzeit mit Ihrem Buchungsintervall."
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"Buchungen können von %1$s bis %2$s beginnen: %3$d Startzeit, alle %4$d "
+"Minuten."
+msgstr[1] ""
+"Buchungen können von %1$s bis %2$s beginnen: %3$d Startzeiten, alle %4$d "
+"Minuten."
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "Informationstext"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "Volle Breite"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "Halbe Breite"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "Viertel Breite"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "Neues Feld"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "Im Profil gespeichert"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "Nicht in Buchungen angezeigt"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s ist ein Pflichtfeld"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "Auswahlmöglichkeit"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "Auswahlmöglichkeit entfernen"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr ""
+"SMS-Erinnerungen und Nachfass-Nachrichten werden gestoppt, solange das "
+"Telefon ausgeblendet ist."
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"Nicht beim Buchungsabschluss angezeigt, daher gilt dies nur für die "
+"Buchungsseite und das Kundenprofil."
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"Die Gastbuchung ist immer aktiv, daher sehen Kunden keine "
+"benutzerdefinierten Felder, die im Profil gespeichert werden."
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "Ihr Text"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "Datei auswählen"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "Nicht angezeigt: %s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s verschoben: %2$d von %3$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"„%s“ entfernt. Nach dem Speichern bleiben bereits gesammelte Antworten "
+"erhalten, werden aber nicht mehr angezeigt."
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "„%s“ entfernt."
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"Titel und Schaltflächentexte sind schwer lesbar. Wählen Sie eine Hauptfarbe, "
+"die sich stärker vom Hintergrund abhebt."
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "Texte sind auf diesem Hintergrund schwer lesbar."
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "Der Text auf Schaltflächen ist ebenfalls transparent."
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "Vereinfacht, mit Ihren ungespeicherten Änderungen."
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "Vereinfacht, mit den Standardfarben."
+
+#: src/SLN/Action/InitScripts.php:301, src/SLN/Action/InitScripts.php:358
+msgid "Hide"
+msgstr "Ausblenden"
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "Wird gesendet…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "Testmodus: Kunden erhalten nichts"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "Wählen Sie einen Anbieter, um echte Nachrichten zu senden."
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "Ihre SMS-Verbindung ist veraltet"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "Nachrichten kommen möglicherweise nicht an, bis Sie sie ändern."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "Die Daten für %s sind ausgefüllt"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr ""
+"%d von %total Nachrichten sind aktiv. Senden Sie einen Test, um zu prüfen, "
+"ob die Daten funktionieren."
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "Noch keine Nachricht ist aktiviert."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "Einrichtung von %s abschließen"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "Füllen Sie die Daten unten aus und senden Sie dann einen Test."
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 wird an %s 0700 000000 gesendet. Aktivieren, um an %s 700 000000 "
+"zu senden."
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 wird an %s 700 000000 gesendet."
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "Im Testmodus kommt sie an die E-Mail Ihres Salons."
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr ""
+"Es wird eine echte Nachricht gesendet, die Ihr Anbieter möglicherweise "
+"berechnet."
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "Fügen Sie eine Telefonnummer und eine Nachricht hinzu."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "Füllen Sie zuerst die Daten für %s aus."
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "Der Test wurde nicht gesendet."
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr ""
+"Etwas ist schiefgelaufen. Prüfen Sie Ihre Verbindung und versuchen Sie es "
+"erneut."
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "Test an die E-Mail Ihres Salons gesendet."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr ""
+"%s hat die Nachricht angenommen. Prüfen Sie, ob sie auf dem Telefon "
+"angekommen ist."
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d von %2$d Zeichen"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"Zu lang. Kunden würden ihn gekürzt sehen, wie in der Vorschau. Zu "
+"entfernende Zeichen: %d oder mehr."
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "Wird hinzugefügt…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "Anstehende Buchungen sind in Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "Wird entfernt…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Die Termine wurden aus Google Calendar entfernt."
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "Wird erstellt…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "Die App wurde erstellt und ihre Daten sind gespeichert."
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal hat die App nicht erstellt. Versuchen Sie es später erneut oder "
+"erstellen Sie sie auf deren Website und fügen Sie die Daten hier ein."
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "Benachrichtigungen sind deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "Aktivieren Sie sie, um Ihr Team über neue Buchungen zu informieren."
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "Einrichtung von OneSignal abschließen"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "Benachrichtigungen benötigen eine App-ID und einen API-Schlüssel."
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "Benachrichtigungen sind aktiv"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr ""
+"Ihr Team wird über jede neue bestätigte oder bezahlte Buchung informiert."
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "Vorschläge sind deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Fügen Sie einen Google-Schlüssel hinzu, um sie zu aktivieren."
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Schlüssel wird bei Google geprüft…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "Warten Sie auf die Antwort, bevor Sie speichern."
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google hat diesen Schlüssel nicht akzeptiert"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr ""
+"Vorschläge bleiben deaktiviert. Prüfen Sie den Schlüssel und ob beide APIs "
+"aktiviert sind."
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "Vorschläge sind aktiv"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google hat den Schlüssel akzeptiert."
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "Bot-Schutz ist deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "Aktivieren Sie ihn und fügen Sie Ihre beiden Schlüssel hinzu."
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "Fügen Sie Ihre Schlüssel hinzu, um abzuschließen"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "Buchungen werden erst geprüft, wenn beide Schlüssel ausgefüllt sind."
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "Bot-Schutz ist aktiv"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "Buchungen werden von Google reCAPTCHA geprüft."
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "Erinnerungen werden per E-Mail gesendet"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "E-Mail-Erinnerungen sind deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "Aktivieren Sie sie, um Kunden an ihren Termin zu erinnern."
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "Nachfass-Nachrichten sind deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "Aktivieren Sie E-Mail oder SMS, um zu beginnen."
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "Nachfass-Nachrichten werden per E-Mail gesendet"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "Nachfass-Nachrichten werden per SMS gesendet"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "Nachfass-Nachrichten werden per E-Mail und SMS gesendet"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "Bewertungsanfragen sind deaktiviert"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "Bewertungsanfragen werden per E-Mail gesendet"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "Bewertungsanfragen werden per SMS gesendet"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "Bewertungsanfragen werden per E-Mail und SMS gesendet"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "Kunden werden zu Ihrer Bewertungsseite weitergeleitet."
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "Bewertungen werden auf dieser Website gesammelt."
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr ""
+"Speichern Sie zuerst Ihre Änderungen: Anfragen verwenden die gespeicherten "
+"Einstellungen."
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "Aktivieren Sie oben E-Mail oder SMS und speichern Sie zuerst."
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "Wird gezählt…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "Derzeit keine Buchungen zum Anfragen."
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "1 Buchung kann angefragt werden."
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "%d Buchungen können angefragt werden."
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "1 Anfrage senden"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "%d Anfragen senden"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "%d ausgewählt"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "Auswahl aufheben"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "Weitere Aktionen"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "Diese Buchung ablehnen? Sie wird storniert."
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr ""
+"Fehler beim Aktualisieren des Buchungsstatus. Bitte versuchen Sie es erneut."
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "Nach Kunde, Telefon, E-Mail oder Buchungsnummer suchen"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "Nach Name oder Gutscheincode suchen"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "Nach Name, Kategorie oder ID suchen"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "Keine Dienstleistungen passen zu „%s“."
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%1$d von %2$d Dienstleistungen"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr ""
+"Nur diese Seite wird durchsucht: Drücken Sie Enter, um alles zu durchsuchen."
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "Nach Name, Dienstleistung, E-Mail oder Telefon suchen"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "Keine Mitarbeiter passen zu „%s“."
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%1$d von %2$d Mitarbeitern"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr ""
+"Unsicher bei einer Einstellung? Fragen Sie mich, und ich erledige das für "
+"Sie."
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr ""
+"Unsicher, wie Sie diese Dienstleistung einrichten? Fragen Sie mich, und ich "
+"erledige das für Sie."
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"Unsicher, wie Sie diesen Mitarbeiter einrichten? Fragen Sie mich, und ich "
+"erledige das für Sie."
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "Fragen zu dieser Seite…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "Anwenden und speichern"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "Auf dieser Seite ändern"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr ""
+"Diese Seite hat weitere ungespeicherte Änderungen: Sie werden ebenfalls "
+"gespeichert."
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "Seite wird gespeichert…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "Änderung rückgängig machen"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr ""
+"Ich konnte diese Felder auf der Seite nicht finden: %s. Es wurde nichts "
+"gespeichert."
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "Diese Änderung gehört zu einer anderen Seite."
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "Optionen dieser Dienstleistung erklären"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "Diese Dienstleistung 45 Minuten lang machen"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "Diese Dienstleistung in der Online-Buchung ausblenden"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "Optionen dieser Seite erklären"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "Welche Dienstleistungen führt dieser Mitarbeiter aus?"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "Diesen Mitarbeiter in der Online-Buchung ausblenden"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "Welche Einstellungen hier sollte ich zuerst prüfen?"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "Kunden bis 24 Stunden vorher stornieren lassen"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "Telefonnummer zum Pflichtfeld machen"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "Wie nehme ich online eine Anzahlung entgegen?"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "Das Buchungsformular an meine Markenfarbe anpassen"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "Diese Seite in einfachen Worten erklären"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "Buchung %d bestätigen"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "Buchung %d ablehnen"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "Ablehnen"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "Buchungen auf einen Blick"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "Zu bestätigen"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "Prüfen"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "Nicht erschienen (30 Tage)"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "Dieser Kunde existiert nicht mehr."
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"Die ausgewählten Kunden (%d) löschen? Ihre Buchungen bleiben in Ihrem "
+"Kalender, sind aber nicht mehr mit einem Kunden verknüpft. Dies kann nicht "
+"rückgängig gemacht werden."
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "Nur die Manager des Salons können diesen Abschnitt ändern."
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "Online buchbar"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "In der Online-Buchung ausgeblendet"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1 Dienstleistung"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "%d Dienstleistungen"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "Nur Ausgewählte anzeigen"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "Alle Dienstleistungen anzeigen"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1 Schließzeit"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "%d Schließzeiten"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "In dieser Filiale nicht verfügbar"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "Wann immer der Salon geöffnet ist"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1 Regel"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "%d Regeln"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "Kategorien suchen"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "Keine Kategorie gefunden"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "Hauptverfügbarkeit"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "Jede Dienstleistung"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr ""
+"Keine ausgewählt: Dieser Mitarbeiter kann alle Dienstleistungen ausführen."
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "Mehrere Kunden gleichzeitig"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "Telefon in Buchungs-E-Mails"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "Benutzerkonto verknüpft"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "Kein Benutzerkonto"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr ""
+"Mit einem Benutzerkonto verknüpft: Dieser Mitarbeiter kann sich anmelden."
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"Kein Benutzerkonto hat diese E-Mail: Dieser Mitarbeiter kann sich nicht "
+"anmelden."
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"Wählen Sie die E-Mail eines Benutzerkontos, wenn sich dieser Mitarbeiter "
+"anmelden soll."
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"Die E-Mail wurde geändert, daher wurden die Einschränkungen unter „Zugriff“ "
+"deaktiviert. Legen Sie sie erneut fest, falls nötig."
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "Nur eigene Buchungen"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "Nur der Kalender"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "Wann immer die Filiale geöffnet ist"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "Keine Dauer"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "Kostenlos"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "Standard"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "1 Buchung gleichzeitig"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "Bis zu %d Buchungen gleichzeitig"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "Kein Mitarbeiter nötig"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "Noch niemand kann sie ausführen"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "1 Mitarbeiter kann sie ausführen"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "%d Mitarbeiter können sie ausführen"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "Benötigt %d gleichzeitig"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "Unterschiedliche Preise"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "Bis zu %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "Bis zu %d pro Buchung"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "Allein gebucht"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "%s Pause"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "%s frei danach"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "%s vorher und nachher gesperrt"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "Läuft mit anderen Dienstleistungen"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "Reihenfolge %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "%1$d × die Dauer: bis zu %2$s."
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr ""
+"Beispiel: Nach einer Buchung, die um %1$s endet, kann die nächste um %2$s "
+"beginnen."
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"Ohne Dauer kann sie nur eine Zusatzleistung sein, daher ist „Zusatzleistung“ "
+"jetzt aktiviert."
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"„Kunden können mehr als eine buchen“ wurde deaktiviert: Nur eine der beiden "
+"Optionen kann aktiv sein."
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"„Kunden können eine längere Sitzung buchen“ wurde deaktiviert: Nur eine der "
+"beiden Optionen kann aktiv sein."
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "Bis zu %d, die unter „Gleichzeitige Buchungen“ festgelegte Anzahl."
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"Nicht verfügbar, solange die Dienstleistung mehrere Mitarbeiter benötigt: "
+"Alle haben den Hauptpreis."
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr ""
+"Keine Wirkung, solange „Diese Dienstleistung vor und nach jeder Buchung "
+"sperren“ aktiviert ist."
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "Gutschein %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "Automatisch"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "Gültig %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "Gültig ab %s"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "Immer gültig"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "Kein Limit"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1 Nutzung"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "%d Nutzungen"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "%d pro Kunde"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1 Mitarbeiter"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "%d Mitarbeiter"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1 Filiale"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "%d Filialen"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "Keine Ausschlüsse"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "In „Mein Konto“"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "In „Mein Konto“ ausgeblendet"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "In Buchungs-E-Mails"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "Noch nicht verwendet"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "Einmal verwendet"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "%d-mal verwendet"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "%1$d von %2$d verwendet"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "Es gibt noch keine Dienstleistungen."
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "Keine Kategorie"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "Dienstleistungen suchen"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "Keine Dienstleistung gefunden"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d Stunde"
+msgstr[1] "%d Stunden"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d Woche"
+msgstr[1] "%d Wochen"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d Tag"
+msgstr[1] "%d Tage"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "Unternehmen"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "Nachrichten"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "Buchungsabschluss & Zahlungen"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "Website"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "Verbindungen"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "Hilfe"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "E-Mail & SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "Nachfass-Nachrichten & Bewertungen"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "Integrationen"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "Sicherheit"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "Keine passenden Einstellungen"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "An diesem Tag passt keine Startzeit für diese Dienstleistung."
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "Die Vorschau konnte nicht geladen werden."
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "Heute können Kunden von %1$s bis %2$s buchen."
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d Min."
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"Diese Dienstleistung hat keine Startzeit im Buchungszeitraum. Prüfen Sie die "
+"Öffnungszeiten, Schließzeiten und die Dauer der Dienstleistung."
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "und %d weitere"
+msgstr[1] "und %d weitere"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s ist ausgeblendet: Eine %2$d-minütige Dienstleistung würde in eine Pause "
+"oder Schließzeit fallen."
+msgstr[1] ""
+"%1$s sind ausgeblendet: Eine %2$d-minütige Dienstleistung würde in eine "
+"Pause oder Schließzeit fallen."
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"Startzeiten richten sich nach der Dauer der Dienstleistung (%d Min.), weil "
+"„Auto-align time slots“ aktiviert ist."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] ""
+"%s liegt außerhalb des Buchungszeitraums (Mindestvorlauf oder wie weit im "
+"Voraus)."
+msgstr[1] ""
+"%s liegen außerhalb des Buchungszeitraums (Mindestvorlauf oder wie weit im "
+"Voraus)."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s liegt außerhalb der eigenen Zeiten dieser Dienstleistung."
+msgstr[1] "%s liegen außerhalb der eigenen Zeiten dieser Dienstleistung."
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "Durch eine Schließzeitregel geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "Eine Schließzeitregel schließt einen Teil dieses Tages."
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "Durch eine Schließzeitregel des Salons geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "Eine Schließzeitregel des Salons schließt einen Teil dieses Tages."
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "Durch eine Schließzeitregel der Filiale geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "Eine Schließzeitregel der Filiale schließt einen Teil dieses Tages."
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr ""
+"Durch eine Schließzeitregel in den Haupteinstellungen dieses Mitarbeiters "
+"geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr ""
+"Eine Schließzeitregel in den Haupteinstellungen dieses Mitarbeiters schließt "
+"einen Teil dieses Tages."
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "Schließzeit"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "Gesperrt"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "Dieser Tag ist im Kalender gesperrt."
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "Ein Teil dieses Tages ist im Kalender gesperrt."
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "Keine Regel öffnet diesen Tag."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr "Regel %s gilt an diesem Datum und hat keine Zeiten für diesen Tag."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr ""
+"Regeln %s gelten an diesem Datum und haben keine Zeiten für diesen Tag."
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "Der Salon ist an diesem Tag geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "Die Filiale ist an diesem Tag geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "Hauptregeln"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "Öffnungszeiten des Salons"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "Öffnungszeiten der Filiale"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "Regel %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "Regeln %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "Die Regel hat Zeiten für diesen Tag, aber der Salon ist geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "Die Regel hat Zeiten für diesen Tag, aber die Filiale ist geschlossen."
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "Die Regel sagt %1$s, aber der Salon ist nur %2$s geöffnet."
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "Die Regel sagt %1$s, aber die Filiale ist nur %2$s geöffnet."
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "Den ganzen Tag verfügbar"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "Diese Woche nicht verfügbar."
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "Jeden Tag verfügbar, zu jeder Zeit."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "Verfügbar %s, mit unterschiedlichen Zeiten."
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "Verfügbar %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "Nicht verfügbar am %s."
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "Geschlossen"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "Den ganzen Tag geöffnet"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "Die ganze Woche geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "Jeden Tag geöffnet, zu jeder Zeit."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "Geöffnet %s, mit unterschiedlichen Zeiten."
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "Geöffnet %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "Geschlossen am %s."
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "Vormittag"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "Nachmittag"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "Abend"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "jeden Tag"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr ""
+"Hier gibt es keine Regeln, daher sind das die Öffnungszeiten des Salons."
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr ""
+"Hier gibt es keine Regeln, daher sind das die Öffnungszeiten der Filiale."
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr ""
+"Diese Filiale hat keine Regeln für diesen Mitarbeiter, daher gelten die "
+"Hauptregeln."
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr ""
+"Diese Filiale hat keine eigenen Regeln, daher folgt sie den Öffnungszeiten "
+"des Salons."
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "Regel %d ersetzt diese Woche Ihre ganzjährigen Regeln."
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "Regel %1$d ersetzt Ihre ganzjährigen Regeln am %2$s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"Keine Regel deckt %s ab: Alle Ihre Regeln haben Daten, daher sind andere "
+"Tage geschlossen."
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "diese Woche"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "Regel %1$d gilt nur für eine Dienstleistung: %2$s."
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "Nächste Änderung: %1$s (%2$s)"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "An"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "Aus"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "Einstellungen durchsuchen"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "Einstellungsbereiche"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "Brauchen Sie Hilfe?"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "Mit dem Support chatten"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "Vorschau ausblenden"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "Zeitfenster-Vorschau"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "Vorheriger geöffneter Tag"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "Nächster geöffneter Tag"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr ""
+"Fügen Sie eine Dienstleistung hinzu, um ihre Startzeiten in der Vorschau zu "
+"sehen."
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr ""
+"Wird beim Bearbeiten aktualisiert. Änderungen werden beim Speichern "
+"übernommen."
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "Buchungen und Arbeitszeiten der Mitarbeiter kommen hinzu"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"Bereits gebuchte Zeiten, volle Kapazität und die eigenen Zeiten der "
+"Mitarbeiter können im Buchungsformular weitere Zeitfenster ausblenden."
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "Arbeitszeiten der Mitarbeiter prüfen"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "Was Kunden sehen"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "Mitarbeiter auswählen"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "Ungespeicherte Änderungen"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "Art der Ermäßigung"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "Kunden erhalten sie durch Eingabe eines Codes."
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr ""
+"Wird ohne Code gewährt, wenn die Buchung die Regeln unter „Wann sie gilt“ "
+"erfüllt."
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "Kunden geben ihn beim Buchungsabschluss ein."
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "Einheit"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "Wird vom Buchungsbetrag abgezogen."
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "Früher „%1$s“ und „%2$s“."
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "Wann sie gilt"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "Beide Tage eingeschlossen."
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "Gilt automatisch, wenn"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "Jede Regel muss erfüllt sein."
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "Buchungen des Kunden"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "Gesamtausgaben des Kunden"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "Zeitraum"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "Mindestens so viele Buchungen"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "Mindestens so viel ausgegeben (%s)"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "Mindestens so viele Punkte"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "Limits"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "Nutzungen insgesamt"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "Nutzungen pro Kunde"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "Leer bedeutet kein Limit."
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"Wählen Sie keine aus, um sie für alle Dienstleistungen zu verwenden, auch "
+"für später hinzugefügte."
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "Keine ausgewählt: Sie gilt für alle Dienstleistungen."
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "Wählen Sie keinen aus, um sie mit allen Mitarbeitern zu verwenden."
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "Filialen"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "Wählen Sie keine aus, um sie in allen Filialen zu verwenden."
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "Ausschlüsse"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr ""
+"Die Ermäßigung wird für Buchungen an diesen Tagen oder zu diesen Uhrzeiten "
+"nicht gewährt."
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "Sichtbarkeit und E-Mails"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "In „Mein Konto“ anzeigen"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "Kunden sehen dieses Angebot auf ihrer Kontoseite."
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "Als Sonderangebot zu Buchungs-E-Mails hinzufügen"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "Wird in den Buchungs-E-Mails angezeigt, die Kunden erhalten."
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "Diese Ermäßigung per E-Mail mitteilen"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "Nutzungsverlauf"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "Buchungen, die diese Ermäßigung verwendet haben."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "Keine Tage"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "Ausschluss %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "Ausschluss %1$d entfernt: %2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr ""
+"Keine Ausschlüsse: Die Ermäßigung kann an jedem Tag und zu jeder Zeit "
+"verwendet werden."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "Ausschluss hinzufügen"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "Wochenende"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "Keine Tage ausgewählt: Diese Regel schließt nichts aus."
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "Nur bestimmte Stunden"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "Außerhalb dieser Daten schließt die Regel nichts aus."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"Online-Umbuchung ist nicht verfügbar. Bitte kontaktieren Sie uns, um Ihre "
+"Buchung zu verschieben."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr ""
+"Diese Buchung kann nicht verschoben werden. Bitte kontaktieren Sie uns."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr ""
+"Es ist zu spät, um diese Buchung online zu verschieben. Bitte kontaktieren "
+"Sie uns."
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"Aktivieren Sie E-Mail oder SMS für Bewertungsanfragen, speichern Sie und "
+"versuchen Sie es dann erneut."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+"Ihre Sitzung ist abgelaufen. Laden Sie die Seite neu und versuchen Sie es "
+"erneut."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "Wählen Sie zuerst einen Anbieter."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio hat Ihre Daten nicht erkannt. Kopieren Sie die Account SID und das "
+"Auth Token erneut."
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "Kunde %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "Letzter Besuch"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "Länger nicht gesehen"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "Mit Nichterscheinen"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "In den letzten %d Tagen hinzugefügt, ohne ältere Buchungen."
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "Letzter Besuch vor mehr als %d Tagen und nichts gebucht."
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "Hat mindestens eine Buchung verpasst, ohne sie zu stornieren."
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "Letzter Besuch, neueste zuerst"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "Letzter Besuch, älteste zuerst"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "Name, A bis Z"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "Name, Z bis A"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "Höchste Ausgaben"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "Meiste Buchungen"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "Nach Name, E-Mail oder Telefon suchen"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "Nach Name oder E-Mail suchen"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "Nach Name oder Telefon suchen"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "Nach Name suchen"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "Suchen"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"Noch keine Kunden. Sie werden mit ihrer ersten Buchung automatisch "
+"hinzugefügt, oder Sie können jetzt einen hinzufügen."
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "Hier gibt es derzeit keine Kunden."
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"Keine Kunden passen zu „%s“. Prüfen Sie die Schreibweise oder versuchen Sie "
+"es mit einem Teil des Namens."
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "Noch keine Besuche"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s Buchung"
+msgstr[1] "%s Buchungen"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "%s-mal nicht erschienen"
+msgstr[1] "%s-mal nicht erschienen"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "weniger als 1"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "Nicht erschienen"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "Nicht erschienen. Markiert am %s."
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "Nicht erschienen. Markiert am %1$s von %2$s."
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "Öffnen"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "In den Papierkorb verschieben"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"Hallo [NAME],\r\n"
+"Ihr letzter Besuch ist schon eine Weile her. Möchten Sie einen neuen Termin "
+"bei uns buchen?\r\n"
+"\r\n"
+"Wir freuen uns darauf, Sie wiederzusehen."
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"Hallo [NAME],\r\n"
+"möchten Sie eine Bewertung zu Ihrem letzten Termin bei [SALON NAME] abgeben?"
+"\r\n"
+"Ihr Feedback hilft uns, unsere Dienstleistungen zu verbessern und Ihnen in "
+"Zukunft ein noch besseres Erlebnis zu bieten."
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr ""
+"Diese Änderung wird von der Seite selbst gespeichert: Verwenden Sie "
+"„Anwenden und speichern“."
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr ""
+"Öffnen Sie die Seite, auf der die Änderung vorgenommen wurde, und verwenden "
+"Sie dort „Änderung rückgängig machen“."
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "Diese Unterhaltung ist abgelaufen. Senden Sie eine neue Nachricht."
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"Die vorherigen Werte konnten nicht gespeichert werden. Prüfen Sie die "
+"markierten Felder und speichern Sie erneut."
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "Änderung rückgängig gemacht und gespeichert."
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"Die Seite wurde nicht gespeichert: %s. Prüfen Sie die Meldung oben auf der "
+"Seite, korrigieren Sie das Feld und speichern Sie erneut."
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "die Änderung"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "Gespeichert."
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "Dieses Werkzeug ändert nichts."
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"Diese Änderung wird von der Seite selbst gespeichert: Verwenden Sie "
+"„Anwenden und speichern“ auf der Seite, auf der sie vorgeschlagen wurde."
 
 #~ msgid "Upcoming reservations"
 #~ msgstr "Unbezahlte reservierungen"

@@ -900,7 +900,7 @@ export default {
         customer_phone_country_code: customerPhoneCountryCode,
         customer_address: this.elCustomerAddress,
         services: this.bookingServices,
-        discounts: this.elDiscounts,
+        discounts: this.elDiscounts.filter(Boolean),
         note: this.elCustomerNotes,
         customer_personal_note: this.elCustomerPersonalNotes,
         admin_note: this.elAdminNote,
@@ -928,9 +928,12 @@ export default {
           .get('discounts', {
             params: {
               return_active: true,
+              per_page: -1,
               date: this.moment(this.elDate).format('YYYY-MM-DD'),
               time: this.moment(this.elTime, this.getTimeFormat()).format('HH:mm'),
               customer_email: this.elCustomerEmail,
+              customer_id: this.customerID || 0,
+              booking_id: this.bookingID || 0,
               services: this.bookingServices,
               shop: this.shop ? this.shop.id : null,
             },
@@ -938,10 +941,12 @@ export default {
           .then(response => {
             this.elDiscountsList = response.data.items;
             this.discountSearch = [];
-            this.elDiscounts = this.elDiscounts.filter(elDiscount => {
-              const dl = this.discountsList.map(discount => discount.value);
-              return dl.includes(elDiscount);
-            });
+            const listed = this.discountsList.map(discount => Number(discount.value));
+            // The discounts the booking already has stay until the user removes them.
+            const saved = (this.discounts || []).map(Number);
+            this.elDiscounts = this.elDiscounts.filter(elDiscount =>
+              listed.includes(Number(elDiscount)) || saved.includes(Number(elDiscount))
+            );
             this.elDiscounts.forEach((i, index) => {
               this.addDiscountsSelectSearchInput(index);
             });

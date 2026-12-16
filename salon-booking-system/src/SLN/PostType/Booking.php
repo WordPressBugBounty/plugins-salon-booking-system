@@ -53,8 +53,8 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             add_filter('posts_results', array($this, 'optimize_admin_list_metadata'), 10, 2);
         }
         $user_role_helper = new UserRoleHelper();
-        $this->hide_email = $user_role_helper->is_hide_customer_phone();
-        $this->hide_phone = $user_role_helper->is_hide_customer_email();
+        $this->hide_email = $user_role_helper->is_hide_customer_email();
+        $this->hide_phone = $user_role_helper->is_hide_customer_phone();
 
         // CRITICAL FIX: Clear cache on booking meta updates (PWA drag-resize, backend edits)
         // Not just status changes - any booking update should invalidate availability cache
@@ -130,11 +130,17 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             return $search;
         }
 
-	global $wpdb;
+        global $wpdb;
 
-        // This appears to be a search using a post ID.
-        // Return modified posts_search clause.
-        return "AND " . $wpdb->posts . ".ID = '" . intval( $search_string )  . "'";
+        // Digits are a booking number or part of a phone number: match both.
+        // posts_where() widens the text clause to the booking's meta (phone, e-mail).
+        $byId = $wpdb->prepare( "{$wpdb->posts}.ID = %d", intval( $search_string ) );
+        $text = preg_replace( '/^\s*AND\s*/i', '', (string) $search );
+        if ( $text === '' ) {
+            return ' AND (' . $byId . ')';
+        }
+
+        return ' AND ((' . $byId . ') OR ' . $text . ')';
     }
 
     public function pre_get_posts($query){
@@ -337,7 +343,25 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
             $ret['booking_reminder'] = __('Reminders', 'salon-booking-system');
         }
 
+        // Admin UI v2: Confirm / Decline sit next to the status badge.
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            unset($ret['booking_actions']);
+        }
+
         return $ret;
+    }
+
+    /**
+     * Whether the time of a reminder can be worked out or is already known.
+     *
+     * @param SLN_Wrapper_Booking $booking
+     * @param string $type email|sms
+     * @return bool
+     */
+    private function hasReminderTime($booking, $type)
+    {
+        return $this->getPlugin()->getSettings()->get($type . '_remind_interval')
+            || ($booking->getMeta($type . '_remind') && $booking->getMeta($type . '_remind_utc_time'));
     }
 
     public function manage_column($column, $post_id)
@@ -354,6 +378,16 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
                 echo edit_post_link($post_id, '<p>', '</p>', $post_id);
                 break;
             case 'myauthor':
+                if (SLN_Action_InitScripts::isAdminUiV2()) {
+                    $customerUrl = add_query_arg(array('page' => SLN_Admin_Customers::PAGE, 'id' => $customer ? $customer->getId() : null), admin_url('admin.php'));
+                    echo '<div class="sbs-person">' . SLN_Admin_BookingsOverview::avatar($obj->getDisplayName()); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in avatar()
+                    echo '<div class="sbs-person__text"><a class="sbs-person__name" href="' . esc_url($customerUrl) . '">' . esc_html($obj->getDisplayName()) . '</a>';
+                    if ($obj->getPhone() && !$this->hide_phone) {
+                        echo '<a class="sbs-person__meta" href="' . esc_url('https://wa.me/' . preg_replace('/\D+/', '', $obj->getSmsPrefix() . $obj->getPhone())) . '" target="_blank" rel="noopener">' . esc_html($obj->getSmsPrefix() . $obj->getPhone()) . '</a>';
+                    }
+                    echo '</div></div>';
+                    break;
+                }
 		        echo '<a href="'.esc_url(add_query_arg(array('page' => SLN_Admin_Customers::PAGE, 'id' => $customer ? $customer->getId() : null), admin_url('admin.php'))).'">'. esc_html($obj->getDisplayName()) .'</a>';
                 if($obj->getPhone()){
                     if(!$this->hide_phone){
@@ -362,6 +396,11 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
                 }
                 break;
             case 'booking_status' :
+                if (SLN_Action_InitScripts::isAdminUiV2()) {
+                    echo SLN_Admin_BookingsOverview::badge(get_post_status($post_id)); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in badge()
+                    echo SLN_Admin_BookingsOverview::quickConfirm($obj); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in quickConfirm()
+                    break;
+                }
                 $status = SLN_Enum_BookingStatus::getLabel(get_post_status($post_id));
                 $color  = SLN_Enum_BookingStatus::getRealColor(get_post_status($post_id));
                 $weight = 'normal';
@@ -411,6 +450,17 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
                 echo implode(', ', $name_services);
                 break;
             case 'booking_attendant' :
+                if (SLN_Action_InitScripts::isAdminUiV2()) {
+                    $names = $obj->getAttendantsString();
+                    if ($names === '' || $names === null) {
+                        break;
+                    }
+                    $ids = array_values($obj->getAttendantsIds(true));
+                    $photo = $ids ? get_the_post_thumbnail($ids[0], array(48, 48), array('alt' => '')) : '';
+                    echo '<div class="sbs-person">' . SLN_Admin_BookingsOverview::avatar($names, (string) $photo); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in avatar(); the photo is core markup
+                    echo '<div class="sbs-person__text"><span class="sbs-person__name">' . esc_html($names) . '</span></div></div>';
+                    break;
+                }
                 $theId = $obj->getAttendantsIds(true);
                 if (count($theId) > 0):
                     $attendantId = array_values($theId)[0];
@@ -440,7 +490,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
 
                     echo '<div>';
 
-                    if ($this->getPlugin()->getSettings()->get('email_remind')) {
+                    if ($this->getPlugin()->getSettings()->get('email_remind') && $this->hasReminderTime($obj, 'email')) {
 
                         $title = '';
                         $class = '';
@@ -489,7 +539,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
                         );
                     }
 
-                    if ($this->getPlugin()->getSettings()->get('sms_remind')) {
+                    if ($this->getPlugin()->getSettings()->get('sms_remind') && $this->hasReminderTime($obj, 'sms')) {
 
                         $title = '';
                         $class = '';

@@ -3121,7 +3121,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Փակել"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6650,7 +6650,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Պահպանել"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12177,3 +12177,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Ինչ նոր կա"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking-ն ունի նոր տեսք"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Նույն հնարավորությունները՝ ավելի հեշտ գտնելու համար։ Ահա թե ինչ է փոխվել."
+
+msgid "Clearer pages"
+msgstr "Ավելի պարզ էջեր"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Ծառայությունները, օգնականները, հաճախորդները և կայանքները բաժանված են բացվող ու փակվող բաժինների, որոնցից յուրաքանչյուրն ունի կարճ ամփոփում։"
+
+msgid "Search on every list"
+msgstr "Որոնում յուրաքանչյուր ցանկում"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Արդյունքները թարմացվում են մուտքագրելիս։ Ամրագրումների զտիչները կիրառվում են ընտրելուն պես։"
+
+msgid "Save without scrolling"
+msgstr "Պահպանում առանց ոլորելու"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Երբ ինչ-որ բան փոխում եք, «Պահպանել» կոճակը մնում է էկրանի ներքևում։"
+
+msgid "Old names are still shown"
+msgstr "Հին անունները դեռ ցուցադրվում են"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Վերանվանված դաշտը ցույց է տալիս իր հին պիտակը, օրինակ՝ %s"
+
+msgid "Was “Hide prices”."
+msgstr "Նախկինում՝ «Թաքցնել գները»։"
+
+msgid "Can’t find a setting?"
+msgstr "Չե՞ք գտնում կայանքը"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Հարցրեք AI օգնականին կայանքների ցանկացած էջի անկյունում։ Այն ցույց կտա, թե որտեղ է կայանքը, կամ կփոխի այն ձեր փոխարեն։"
+
+msgid "Take a 1-minute tour"
+msgstr "Կատարեք 1 րոպեանոց շրջայց"
+
+msgid "Got it"
+msgstr "Հասկանալի է"
+
+msgid "Prefer the old layout for now?"
+msgstr "Առայժմ նախընտրու՞մ եք հին դասավորությունը"
+
+msgid "Switch back in Settings → Style"
+msgstr "Վերադառնալ՝ Կայանքներ → Ոճ"
+
+msgid "New"
+msgstr "Նոր"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Քայլ %1$d՝ %2$d-ից"
+
+msgid "Skip tour"
+msgstr "Բաց թողնել շրջայցը"
+
+msgid "Done"
+msgstr "Պատրաստ է"
+
+msgid "Close the tour"
+msgstr "Փակել շրջայցը"
+
+msgid "Pages are now in sections"
+msgstr "Էջերն այժմ բաժանված են բաժինների"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Սեղմեք վերնագրի վրա՝ բաժինը բացելու կամ փակելու համար։ Ծառայությունների, օգնականների և հաճախորդների էջերում փակ բաժինը ցույց է տալիս իր բովանդակության կարճ ամփոփումը։"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Հենց որ ինչ-որ բան փոխեք, այս վահանակը կհայտնվի էկրանի ներքևում։ Այն կմնա այնտեղ, մինչև պահպանեք կամ չեղարկեք փոփոխությունները։"
+
+msgid "You have unsaved changes"
+msgstr "Ունեք չպահպանված փոփոխություններ"
+
+msgid "Discard"
+msgstr "Չեղարկել"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Հարցրեք AI օգնականին այստեղ։ Այն ցույց կտա, թե որտեղ է կայանքը, կամ կփոխի այն ձեր փոխարեն։"

@@ -3,7 +3,7 @@
 
 class SLN_Action_InitScripts
 {
-    const ASSETS_VERSION = SLN_VERSION . '-20261211-assistant-hold';
+    const ASSETS_VERSION = SLN_VERSION . '-20261214-cust-12';
 	private static $isInclude = false;
 	private $isAdmin;
 	private $plugin;
@@ -17,6 +17,13 @@ class SLN_Action_InitScripts
 			add_action('admin_enqueue_scripts', array($this, 'hook_enqueue_scripts'));
 			add_action('wp_print_scripts', array($this, 'hook_admin_print_scripts'));
 			add_action('sln.view.settings.checkout.additional_fields', [$this, 'enqueueCustomFieldEditor']);
+			if (self::isAdminUiV2($plugin->getSettings())) {
+				// Some screens (Customers, other admin.php pages) enqueue their
+				// assets while rendering, after <body> is printed, so the class
+				// is also added here for every salon screen.
+				add_filter('admin_body_class', array(__CLASS__, 'addAdminUiV2BodyClassOnSalonPages'));
+				add_action('admin_enqueue_scripts', array(__CLASS__, 'enqueueAdminUiV2ListScript'));
+			}
 			if (SLN_Func::isSalonPage()) {
 				add_filter('script_loader_src', array($this, 'hook_script_loader_src'), 10, 2);
 				add_filter('style_loader_src', array($this, 'hook_script_loader_src'), 10, 2);
@@ -202,6 +209,10 @@ class SLN_Action_InitScripts
 			self::ASSETS_VERSION,
 			true
 		);
+		if (self::isAdminUiV2()) {
+			self::enqueueCheckoutFields();
+			return;
+		}
 		wp_enqueue_script(
 			'custom_field_editor',
 			SLN_PLUGIN_URL . '/js/admin/customFieldEditor.js',
@@ -216,6 +227,221 @@ class SLN_Action_InitScripts
 			'update_field' => 'Update Field',
 
 		]);
+	}
+
+	/** Checkout form fields in admin UI v2 (views/settings/_checkout_fields.php). */
+	private static function enqueueCheckoutFields()
+	{
+		wp_enqueue_script('salon-checkout-fields', SLN_PLUGIN_URL . '/js/admin/checkout-fields.js', array('sortable'), self::ASSETS_VERSION, true);
+		wp_localize_script('salon-checkout-fields', 'slnCheckoutFields', array(
+			// Booking data and the checkout's own fields: a custom field with one
+			// of these keys would overwrite them.
+			'reserved' => array('date', 'time', 'services', 'service', 'attendants', 'attendant', 'amount', 'deposit', 'status', 'duration', 'discounts', 'note', 'admin_note', 'tips', 'shop', 'lang', 'origin', 'fb_id', 'sms_prefix', 'password', 'password_confirm', 'no_user_account', 'services_resources', 'soap_notes'),
+			'guestOnly' => (bool) SLN_Plugin::getInstance()->getSettings()->get('enabled_force_guest_checkout'),
+			'types' => array(
+				'text' => __('Short text', 'salon-booking-system'),
+				'textarea' => __('Long text', 'salon-booking-system'),
+				'checkbox' => __('Checkbox', 'salon-booking-system'),
+				'select' => __('List of choices', 'salon-booking-system'),
+				'file' => __('File upload', 'salon-booking-system'),
+				'html' => __('Information text', 'salon-booking-system'),
+			),
+			'widths' => array(
+				'12' => __('Full width', 'salon-booking-system'),
+				'6' => __('Half width', 'salon-booking-system'),
+				'3' => __('Quarter width', 'salon-booking-system'),
+			),
+			'newField' => __('New field', 'salon-booking-system'),
+			'inProfile' => __('Saved to profile', 'salon-booking-system'),
+			'notInBookings' => __('Not shown in bookings', 'salon-booking-system'),
+			/* translators: %s: name of the field */
+			'requiredFor' => __('%s is required', 'salon-booking-system'),
+			'choice' => __('Choice', 'salon-booking-system'),
+			'removeChoice' => __('Remove choice', 'salon-booking-system'),
+			'noChoice' => __('None', 'salon-booking-system'),
+			'noSms' => __('SMS reminders and follow-ups stop while the phone is hidden.', 'salon-booking-system'),
+			'requiredHidden' => __('Not shown at checkout, so this applies only to the booking page and the customer’s profile.', 'salon-booking-system'),
+			'guestHidden' => __('Guest checkout is always on, so customers don’t see custom fields that are saved to the profile.', 'salon-booking-system'),
+			'yourText' => __('Your text', 'salon-booking-system'),
+			'selectOption' => __('Select an option', 'salon-booking-system'),
+			'chooseFile' => __('Choose a file', 'salon-booking-system'),
+			/* translators: %s: names of the fields */
+			'notShown' => __('Not shown: %s', 'salon-booking-system'),
+			/* translators: 1: name of the field, 2: its position, 3: number of fields */
+			'moved' => __('%1$s moved: %2$d of %3$d', 'salon-booking-system'),
+			/* translators: %s: name of the field */
+			'removed' => __('“%s” removed. After you save, answers already collected are kept but no longer shown.', 'salon-booking-system'),
+			/* translators: %s: name of the field */
+			'removedNew' => __('“%s” removed.', 'salon-booking-system'),
+		));
+	}
+
+	/** Booking form size and colors in admin UI v2 (views/settings/_booking_form_style.php). */
+	public static function enqueueBookingFormStyle()
+	{
+		wp_enqueue_script('salon-booking-form-style', SLN_PLUGIN_URL . '/js/admin/booking-form-style.js', array(), self::ASSETS_VERSION, true);
+		wp_localize_script('salon-booking-form-style', 'slnBookingFormStyle', array(
+			'mainHard' => __('Titles and button texts are hard to read. Choose a main color that stands out more from the background.', 'salon-booking-system'),
+			'textHard' => __('Texts are hard to read on this background.', 'salon-booking-system'),
+			'buttonText' => __('The text on buttons is see-through too.', 'salon-booking-system'),
+			'own' => __('Simplified, with your unsaved changes.', 'salon-booking-system'),
+			'standard' => __('Simplified, with the standard colors.', 'salon-booking-system'),
+		));
+	}
+
+	/** SMS services in admin UI v2 (views/settings/_sms_settings.php). */
+	public static function enqueueSmsSettings()
+	{
+		wp_enqueue_script('salon-sms-settings', SLN_PLUGIN_URL . '/js/admin/sms-settings.js', array('jquery', 'salon-customSettings'), self::ASSETS_VERSION, true);
+		wp_localize_script('salon-sms-settings', 'slnSmsSettings', array(
+			'url' => admin_url('admin-ajax.php'),
+			'nonce' => wp_create_nonce('ajax_post_validation'),
+			'more' => SLN_Service_Sms::plainText(__('...more details in the email confirmation', 'salon-booking-system')),
+			'show' => __('Show', 'salon-booking-system'),
+			'hide' => __('Hide', 'salon-booking-system'),
+			'edit' => __('Edit text', 'salon-booking-system'),
+			'close' => __('Close', 'salon-booking-system'),
+			'send' => __('Send test', 'salon-booking-system'),
+			'sending' => __('Sending…', 'salon-booking-system'),
+			'fakeTitle' => __('Test mode: customers receive nothing', 'salon-booking-system'),
+			'fakeText' => __('Choose a provider to start sending real messages.', 'salon-booking-system'),
+			'oldTitle' => __('Your SMS connection is out of date', 'salon-booking-system'),
+			'oldText' => __('Messages may not arrive until you change it.', 'salon-booking-system'),
+			/* translators: %s: name of the SMS provider */
+			'readyTitle' => __('%s details are filled in', 'salon-booking-system'),
+			/* translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is. */
+			'readyText' => __('%d of %total messages are on. Send a test to check that the details work.', 'salon-booking-system'),
+			'noneText' => __('No message is switched on yet.', 'salon-booking-system'),
+			/* translators: %s: name of the SMS provider */
+			'missingTitle' => __('Finish setting up %s', 'salon-booking-system'),
+			'missingText' => __('Fill in the details below, then send a test.', 'salon-booking-system'),
+			/* translators: %s: country code, used twice */
+			'zeroOff' => __('0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000.', 'salon-booking-system'),
+			/* translators: %s: country code */
+			'zeroOn' => __('0700 000000 is sent to %s 700 000000.', 'salon-booking-system'),
+			'testMail' => __('In test mode it arrives at your salon email.', 'salon-booking-system'),
+			'testReal' => __('It sends one real message, which your provider may charge for.', 'salon-booking-system'),
+			'needNumber' => __('Add a phone number and a message.', 'salon-booking-system'),
+			/* translators: %s: name of the SMS provider */
+			'needDetails' => __('Fill in the %s details first.', 'salon-booking-system'),
+			'notSent' => __('The test was not sent.', 'salon-booking-system'),
+			'failed' => __('Something went wrong. Check your connection and try again.', 'salon-booking-system'),
+			'sentMail' => __('Test sent to your salon email.', 'salon-booking-system'),
+			/* translators: %s: name of the SMS provider */
+			'sent' => __('%s accepted the message. Check that it arrived on the phone.', 'salon-booking-system'),
+			/* translators: 1: number of characters, 2: the limit */
+			'count' => __('%1$d of %2$d characters', 'salon-booking-system'),
+			/* translators: %d: number of characters */
+			'tooLong' => __('Too long. Customers would see it cut, as in the preview. Characters to remove: %d or more.', 'salon-booking-system'),
+		));
+	}
+
+	/** Texts with a preview in admin UI v2 (SLN_Admin_SettingsSection::message()). */
+	public static function enqueueMessageEditor()
+	{
+		wp_enqueue_script('salon-message-editor', SLN_PLUGIN_URL . '/js/admin/message-editor.js', array(), self::ASSETS_VERSION, true);
+	}
+
+	/** Booking rules in admin UI v2 (views/settings/_tab_booking_*.php). */
+	public static function enqueueBookingRules()
+	{
+		wp_enqueue_script('salon-booking-rules-settings', SLN_PLUGIN_URL . '/js/admin/booking-rules-settings.js', array('jquery', 'salon-customSettings'), self::ASSETS_VERSION, true);
+	}
+
+	/** Google Calendar, integrations and security in admin UI v2 (views/settings/_gcalendar_settings.php, _integrations_settings.php, _security_settings.php). */
+	public static function enqueueConnectionSettings()
+	{
+		wp_enqueue_script('salon-connection-settings', SLN_PLUGIN_URL . '/js/admin/connection-settings.js', array('jquery', 'salon-customSettings'), self::ASSETS_VERSION, true);
+		wp_localize_script('salon-connection-settings', 'slnConnections', array(
+			'url' => admin_url('admin-ajax.php'),
+			'show' => __('Show', 'salon-booking-system'),
+			'hide' => __('Hide', 'salon-booking-system'),
+			'copied' => __('Copied', 'salon-booking-system'),
+			'failed' => __('Something went wrong. Check your connection and try again.', 'salon-booking-system'),
+			'sync' => array(
+				'busy' => __('Adding…', 'salon-booking-system'),
+				'done' => __('Upcoming bookings are in Google Calendar.', 'salon-booking-system'),
+			),
+			'remove' => array(
+				'busy' => __('Removing…', 'salon-booking-system'),
+				'done' => __('The events were removed from Google Calendar.', 'salon-booking-system'),
+			),
+			'create' => array(
+				'busy' => __('Creating…', 'salon-booking-system'),
+				'done' => __('The app was created and its details are saved.', 'salon-booking-system'),
+				'failed' => __('OneSignal didn’t create the app. Try again later, or create it on their website and paste the details here.', 'salon-booking-system'),
+			),
+			'push' => array(
+				'off' => __('Notifications are off', 'salon-booking-system'),
+				'offText' => __('Switch them on to tell your team about new bookings.', 'salon-booking-system'),
+				'missing' => __('Finish setting up OneSignal', 'salon-booking-system'),
+				'missingText' => __('Notifications need an App ID and an API key.', 'salon-booking-system'),
+				'ready' => __('Notifications are on', 'salon-booking-system'),
+				'readyText' => __('Your team is told about every new confirmed or paid booking.', 'salon-booking-system'),
+			),
+			'address' => array(
+				'off' => __('Suggestions are off', 'salon-booking-system'),
+				'offText' => __('Add a Google key to switch them on.', 'salon-booking-system'),
+				'checking' => __('Checking the key with Google…', 'salon-booking-system'),
+				'checkingText' => __('Wait for the answer before you save.', 'salon-booking-system'),
+				'bad' => __('Google didn’t accept this key', 'salon-booking-system'),
+				'badText' => __('Suggestions stay off. Check the key, and that both APIs are enabled.', 'salon-booking-system'),
+				'ready' => __('Suggestions are on', 'salon-booking-system'),
+				'readyText' => __('Google accepted the key.', 'salon-booking-system'),
+			),
+			'captcha' => array(
+				'off' => __('Bot protection is off', 'salon-booking-system'),
+				'offText' => __('Switch it on and add your two keys.', 'salon-booking-system'),
+				'missing' => __('Add your keys to finish', 'salon-booking-system'),
+				'missingText' => __('Bookings are not checked until both keys are filled in.', 'salon-booking-system'),
+				'ready' => __('Bot protection is on', 'salon-booking-system'),
+				'readyText' => __('Bookings are checked by Google reCAPTCHA.', 'salon-booking-system'),
+			),
+		));
+	}
+
+	/** Booking emails, follow-ups and review requests in admin UI v2 (views/settings/_email_settings.php, _followups_settings.php). */
+	public static function enqueueFollowupsSettings()
+	{
+		wp_enqueue_script('salon-followups-settings', SLN_PLUGIN_URL . '/js/admin/followups-settings.js', array('jquery', 'salon-message-editor'), self::ASSETS_VERSION, true);
+		wp_localize_script('salon-followups-settings', 'slnFollowups', array(
+			'url' => admin_url('admin-ajax.php'),
+			/* translators: 1: number of characters, 2: the limit */
+			'count' => __('%1$d of %2$d characters', 'salon-booking-system'),
+			'reminder' => array(
+				'on' => __('Reminders are sent by email', 'salon-booking-system'),
+				'off' => __('Email reminders are off', 'salon-booking-system'),
+				'offText' => __('Switch them on to remind customers of their appointment.', 'salon-booking-system'),
+			),
+			'followup' => array(
+				'off' => __('Follow-ups are off', 'salon-booking-system'),
+				'offText' => __('Switch on email or SMS to start.', 'salon-booking-system'),
+				'email' => __('Follow-ups are sent by email', 'salon-booking-system'),
+				'sms' => __('Follow-ups are sent by SMS', 'salon-booking-system'),
+				'both' => __('Follow-ups are sent by email and SMS', 'salon-booking-system'),
+			),
+			'reviews' => array(
+				'off' => __('Review requests are off', 'salon-booking-system'),
+				'offText' => __('Switch on email or SMS to start.', 'salon-booking-system'),
+				'email' => __('Review requests are sent by email', 'salon-booking-system'),
+				'sms' => __('Review requests are sent by SMS', 'salon-booking-system'),
+				'both' => __('Review requests are sent by email and SMS', 'salon-booking-system'),
+			),
+			'linkOwn' => __('Customers are sent to your review page.', 'salon-booking-system'),
+			'linkSite' => __('Reviews are collected on this site.', 'salon-booking-system'),
+			'saveFirst' => __('Save your changes first: requests use the saved settings.', 'salon-booking-system'),
+			'needChannel' => __('Switch on email or SMS above and save first.', 'salon-booking-system'),
+			'checking' => __('Counting…', 'salon-booking-system'),
+			'sending' => __('Sending…', 'salon-booking-system'),
+			'nobody' => __('No bookings to ask right now.', 'salon-booking-system'),
+			'foundOne' => __('1 booking can be asked.', 'salon-booking-system'),
+			/* translators: %d: number of bookings */
+			'foundMany' => __('%d bookings can be asked.', 'salon-booking-system'),
+			'sendOne' => __('Send 1 request', 'salon-booking-system'),
+			/* translators: %d: number of requests */
+			'sendMany' => __('Send %d requests', 'salon-booking-system'),
+			'failed' => __('Something went wrong. Check your connection and try again.', 'salon-booking-system'),
+		));
 	}
 
 	private static function hasStockholmTransition()
@@ -287,6 +513,55 @@ class SLN_Action_InitScripts
         // enqueue opening hours preview functionality
         self::enqueueAvailabilityPreview();
     }
+
+	/** Unsaved changes bar of admin UI v2 (views/admin/settings/_save_bar.php). */
+	public static function enqueueSaveBar()
+	{
+		wp_enqueue_script('salon-save-bar', SLN_PLUGIN_URL . '/js/admin/save-bar.js', array(), self::ASSETS_VERSION, true);
+	}
+
+	/** Customer page in admin UI v2 (views/admin/_customer_v2.php). */
+	public static function enqueueCustomerPage()
+	{
+		self::enqueueSaveBar();
+		wp_enqueue_script('salon-customer-page', SLN_PLUGIN_URL . '/js/admin/customer-page.js', array('jquery', 'salon-admin-js', 'salon-save-bar'), self::ASSETS_VERSION, true);
+	}
+
+	/**
+	 * Service, assistant and discount edit pages in admin UI v2 (SLN_Admin_EntityForm).
+	 *
+	 * @param string[] $after scripts that switch related fields off and must run first
+	 */
+	public static function enqueueEntityForm(array $after = array('salon-customMetaService'))
+	{
+		self::enqueueSaveBar();
+		wp_enqueue_script(
+			'salon-entity-form',
+			SLN_PLUGIN_URL . '/js/admin/entity-form.js',
+			array_merge(array('jquery', 'salon-admin-js', 'salon-save-bar'), $after),
+			self::ASSETS_VERSION,
+			true
+		);
+	}
+
+	/** Availability rules of the salon in admin UI v2 (views/settings/_rule_editor.php). */
+	public static function enqueueRuleEditor()
+	{
+		self::enqueueCustomSliderRange();
+		wp_enqueue_script(
+			'salon-rule-editor',
+			SLN_PLUGIN_URL . '/js/admin/rule-editor.js',
+			array('jquery'),
+			self::ASSETS_VERSION,
+			true
+		);
+	}
+
+	/** Opening hours preview in admin UI v2 (views/settings/_week_preview.php). */
+	public static function enqueueWeekPreview()
+	{
+		wp_enqueue_script('salon-week-preview', SLN_PLUGIN_URL . '/js/admin/week-preview.js', array('jquery'), self::ASSETS_VERSION, true);
+	}
 
     public static function enqueueAvailabilityPreview()
     {
@@ -486,6 +761,192 @@ class SLN_Action_InitScripts
 		);
 	}
 
+	/**
+	 * Whether the redesigned admin UI (v2) is on. It is the default; for one
+	 * release the classic design stays available through the "Use the
+	 * classic admin design" setting (Style tab), define('SLN_ADMIN_UI_V2',
+	 * false) or the sln.admin.ui_v2 filter. The constant wins over the
+	 * setting, the filter wins over both.
+	 *
+	 * Code that runs while SLN_Plugin is being constructed must pass the
+	 * settings: SLN_Plugin::getInstance() would build a second plugin there.
+	 *
+	 * @param SLN_Settings|null $settings
+	 * @return bool
+	 */
+	public static function isAdminUiV2($settings = null)
+	{
+		if (defined('SLN_ADMIN_UI_V2')) {
+			$enabled = (bool) SLN_ADMIN_UI_V2;
+		} else {
+			if (!$settings) {
+				$settings = SLN_Plugin::getInstance()->getSettings();
+			}
+			$enabled = !$settings->get('admin_ui_classic');
+		}
+
+		return (bool) apply_filters('sln.admin.ui_v2', $enabled);
+	}
+
+	/**
+	 * Loads admin-v2.css after admin.css and adds the sbs-ui-v2 body class
+	 * that every v2 rule is scoped to. Runs once per request.
+	 */
+	public static function enqueueAdminUiV2()
+	{
+		if (!self::isAdminUiV2() || wp_style_is('salon-admin-v2', 'enqueued')) {
+			return;
+		}
+
+		$deps = array('salon-admin-css');
+		if (!SLN_Plugin::getInstance()->getSettings()->isGoogleFontsDisabled()) {
+			wp_enqueue_style(
+				'salon-admin-v2-fonts',
+				'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap',
+				array(),
+				null
+			);
+			$deps[] = 'salon-admin-v2-fonts';
+		}
+
+		wp_enqueue_style('salon-admin-v2', SLN_PLUGIN_URL . '/css/admin-v2.css', $deps, self::ASSETS_VERSION, 'all');
+		wp_style_add_data('salon-admin-v2', 'rtl', 'replace');
+
+		add_filter('admin_body_class', array(__CLASS__, 'addAdminUiV2BodyClass'));
+	}
+
+	/**
+	 * @param string $classes
+	 * @return string
+	 */
+	public static function addAdminUiV2BodyClass($classes)
+	{
+		if (strpos(' ' . $classes . ' ', ' sbs-ui-v2 ') !== false) {
+			return $classes;
+		}
+
+		return trim($classes) . ' sbs-ui-v2 ';
+	}
+
+	/**
+	 * Admin UI v2 list screens (plugin post types, Customers): the bar shown
+	 * when rows are selected. It drives the screen's own bulk-action select.
+	 */
+	public static function enqueueAdminUiV2ListScript()
+	{
+		$screen = function_exists('get_current_screen') ? get_current_screen() : null;
+		if (!$screen) {
+			return;
+		}
+		$isList = ($screen->base === 'edit' && strpos((string) $screen->post_type, 'sln_') === 0)
+			|| $screen->id === 'salon_page_salon-customers';
+		if (!$isList) {
+			return;
+		}
+		wp_enqueue_script('salon-admin-v2-list', SLN_PLUGIN_URL . '/js/admin/list-v2.js', array(), SLN_VERSION, true);
+		wp_localize_script('salon-admin-v2-list', 'slnListV2', array(
+			'quick' => apply_filters('sln.admin.list_bulk_quick_actions', array(
+				'sln_set_status_' . SLN_Enum_BookingStatus::CONFIRMED,
+				'sln_set_status_' . SLN_Enum_BookingStatus::CANCELED,
+				'trash',
+				'delete',
+			), $screen),
+			'danger' => array('sln_set_status_' . SLN_Enum_BookingStatus::CANCELED, 'trash', 'delete'),
+			'i18n' => array(
+				/* translators: %d: number of selected rows */
+				'selectedOne' => __('%d selected', 'salon-booking-system'),
+				/* translators: %d: number of selected rows */
+				'selectedMany' => __('%d selected', 'salon-booking-system'),
+				'clear' => __('Clear selection', 'salon-booking-system'),
+				'more' => __('More actions', 'salon-booking-system'),
+				/* translators: %s: booking status label */
+				'statusPrefix' => trim(sprintf(__('Set status: %s', 'salon-booking-system'), '')),
+				'declineConfirm' => __('Decline this booking? It will be canceled.', 'salon-booking-system'),
+				'quickError' => __('Error updating booking status. Please try again.', 'salon-booking-system'),
+			),
+			'ajaxUrl' => admin_url('admin-ajax.php'),
+			'nonce' => wp_create_nonce('ajax_post_validation'),
+			'instantSearch' => self::instantSearchConfig((string) $screen->post_type),
+			'liveSearch' => self::liveSearchConfig((string) $screen->post_type),
+		));
+	}
+
+	/**
+	 * Paged lists that search on the server while typing (list-v2.js): the
+	 * rows and the pagination are reloaded in place. Null on the other lists.
+	 *
+	 * @param string $postType
+	 * @return array|null
+	 */
+	private static function liveSearchConfig($postType)
+	{
+		$placeholders = array(
+			SLN_Plugin::POST_TYPE_BOOKING => __('Search by customer, phone, e-mail or booking number', 'salon-booking-system'),
+			// SLB_Discount_PostType_Discount::search_where() adds the coupon code to the title search.
+			SLB_Discount_Plugin::POST_TYPE_DISCOUNT => __('Search by name or coupon code', 'salon-booking-system'),
+		);
+		if (!isset($placeholders[$postType])) {
+			return null;
+		}
+
+		return array(
+			'minChars' => 2,
+			'delay' => 350,
+			'i18n' => array('placeholder' => $placeholders[$postType]),
+		);
+	}
+
+	/**
+	 * Services and assistants lists filter while typing (list-v2.js): the
+	 * columns searched and the texts. Null on the other lists.
+	 *
+	 * @param string $postType
+	 * @return array|null
+	 */
+	private static function instantSearchConfig($postType)
+	{
+		$base = array('.column-ID', '.column-title .row-title', '.column-title strong');
+		if ($postType === SLN_Plugin::POST_TYPE_SERVICE) {
+			return array(
+				'columns' => array_merge($base, array('.column-taxonomy-sln_service_category')),
+				'i18n' => array(
+					'placeholder' => __('Search by name, category or ID', 'salon-booking-system'),
+					/* translators: %s: what the merchant typed */
+					'none' => __('No services match “%s”.', 'salon-booking-system'),
+					/* translators: 1: services shown, 2: services on the page */
+					'count' => __('%1$d of %2$d services', 'salon-booking-system'),
+					'pageOnly' => __('Only this page is searched: press Enter to search all.', 'salon-booking-system'),
+					'clear' => __('Clear search', 'salon-booking-system'),
+				),
+			);
+		}
+		if ($postType === SLN_Plugin::POST_TYPE_ATTENDANT) {
+			return array(
+				'columns' => array_merge($base, array('.column-sln_services', '.column-sln_email', '.column-sln_phone')),
+				'i18n' => array(
+					'placeholder' => __('Search by name, service, e-mail or phone', 'salon-booking-system'),
+					/* translators: %s: what the merchant typed */
+					'none' => __('No assistants match “%s”.', 'salon-booking-system'),
+					/* translators: 1: assistants shown, 2: assistants on the page */
+					'count' => __('%1$d of %2$d assistants', 'salon-booking-system'),
+					'pageOnly' => __('Only this page is searched: press Enter to search all.', 'salon-booking-system'),
+					'clear' => __('Clear search', 'salon-booking-system'),
+				),
+			);
+		}
+
+		return null;
+	}
+
+	/**
+	 * @param string $classes
+	 * @return string
+	 */
+	public static function addAdminUiV2BodyClassOnSalonPages($classes)
+	{
+		return SLN_Func::isSalonPage() ? self::addAdminUiV2BodyClass($classes) : $classes;
+	}
+
 	public static function enqueueAdmin()
 	{
 		self::preloadScripts();
@@ -508,6 +969,14 @@ class SLN_Action_InitScripts
 
 		//Rtl support
 		wp_style_add_data('salon-admin-css', 'rtl', 'replace');
+
+		if (self::isAdminUiV2()) {
+			self::enqueueAdminUiV2();
+		} elseif (!SLN_Plugin::getInstance()->getSettings()->isGoogleFontsDisabled()) {
+			// admin.css no longer imports Open Sans itself, so the "Disable
+			// Google fonts" setting is respected on admin pages too.
+			wp_enqueue_style('salon-admin-fonts', 'https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700', array(), null);
+		}
 
 		// No-show toggle handler (shared between calendar and metabox)
 		wp_enqueue_script('salon-noshow-toggle', SLN_PLUGIN_URL . '/js/noshow-toggle.js', array('jquery'), self::ASSETS_VERSION, true);

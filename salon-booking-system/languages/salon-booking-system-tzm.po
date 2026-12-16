@@ -3117,7 +3117,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "ⵔⴳⵍ"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6570,7 +6570,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "ⴰⴹⴼⴼⵓⵕ"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6646,7 +6646,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "ⵃⴹⵓ"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12173,3 +12173,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "ⵎⴰⵢⴷ ⵉⵎⴰⵢⵏⵓⵏ"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ⵖⵓⵔⵙ ⵜⴰⵎⵓⴳⵉ ⵜⴰⵎⴰⵢⵏⵓⵜ"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "ⵜⵉⵎⵥⵍⴰⵢ ⵏⵏⵉ, ⴼⵙⵓⵙⵏⵜ ⵓⴳⴳⴰⵔ ⵉ ⵓⴼⴰⴷ. ⵀⴰ ⵎⴰ ⵉⵜⵜⵓⴱⴷⴷⵍⵏ:"
+
+msgid "Clearer pages"
+msgstr "ⵜⴰⵙⵏⵉⵡⵉⵏ ⵜⴼⵔⵏⵜ ⵓⴳⴳⴰⵔ"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "ⵜⵉⵏⴰⴼⵓⵜⵉⵏ, ⵉⵎⵄⴰⵡⵏⵏ, ⵉⵎⵙⵖⴰⵏ ⴷ ⵉⵙⵖⴰⵍⵏ ⴱⴹⴰⵏ ⵖ ⵜⴳⵣⵎⵉⵡⵉⵏ ⵍⵍⵉ ⵜⵔⵥⵎⵎ ⵜⵔⴳⵍⵎ, ⴽⵓ ⵜⴰⴳⵣⵣⵓⵎⵜ ⵙ ⵓⴳⵣⵓⵍ ⵉⵎⵥⵥⵉⵢⵏ."
+
+msgid "Search on every list"
+msgstr "ⴰⵔⵣⵣⵓ ⵖ ⴽⵓ ⵜⴰⵍⴳⴰⵎⵜ"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "ⵜⵉⵢⴰⴼⵓⵜⵉⵏ ⵜⵜⵓⵙⵎⴰⵢⵏⵓⵏⵜ ⵎⴽ ⵜⵜⴰⵔⴰⵎ. ⵉⵙⵙⵉⴼⴹⵏ ⵏ ⵓⵃⵟⵟⵓ ⵜⵜⵎⵓⵔⵙⵏ ⵖⵉⵍⴰⴷ ⵎⴽ ⵜⵏ ⵜⵙⵜⵉⵎ."
+
+msgid "Save without scrolling"
+msgstr "ⵃⴹⵓ ⴱⵍⴰ ⴰⵙⵙⵓⵢⵙⵔ"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "ⵎⴽ ⵜⵙⵏⴼⵍⵎ ⴽⵔⴰ, ⵜⴰⵇⴼⴼⴰⵍⵜ ⵃⴹⵓ ⵜⵇⵇⵉⵎ ⵖ ⵡⴰⴷⴷⴰⵢ ⵏ ⵓⴳⴷⵉⴷ."
+
+msgid "Old names are still shown"
+msgstr "ⵉⵙⵎⴰⵡⵏ ⵉⵇⴱⵓⵔⵏ ⵙⵓⵍ ⵜⵜⵓⵎⵍⴰⵏ"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "ⴰⵏⵙⴰ ⵍⵍⵉ ⵉⵜⵜⵓⵙⵏⴼⵍⵏ ⵉⵙⵎ ⵏⵏⵙ ⴰⵔ ⵉⵙⵎⵍⴰⵢ ⵉⵙⵎ ⵏⵏⵙ ⴰⵇⴱⵓⵔ, ⴰⵎ %s"
+
+msgid "Was “Hide prices”."
+msgstr "ⵉⴳⴰ ⵣⵉⴽ «ⵙⵏⵜⵍ ⵉⵜⵉⴳⵏ»."
+
+msgid "Can’t find a setting?"
+msgstr "ⵓⵔ ⵜⵓⴼⵉⵎ ⴰⵙⵖⴰⵍ?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ⵙⵇⵙⴰⵎ ⴰⵎⵄⴰⵡⵏ AI ⵖ ⵜⵖⵎⵔⵜ ⵏ ⴽⵓ ⵜⴰⵙⵏⴰ ⵏ ⵉⵙⵖⴰⵍⵏ. ⴰⴷ ⴰⵡⵏ ⵉⵎⵍ ⵎⴰⵏⵉ ⵉⵍⵍⴰ ⵓⵙⵖⴰⵍ, ⵏⵖ ⴰⴷ ⵜ ⵉⵙⵏⴼⵍ ⵖ ⵓⵎⴽⴰⵏ ⵏⵏⵓⵏ."
+
+msgid "Take a 1-minute tour"
+msgstr "ⴱⴷⵓ ⵜⵉⴽⵍⵉ ⵏ 1 ⵜⵓⵙⴷⵉⴷⵜ"
+
+msgid "Got it"
+msgstr "ⵡⴰⵅⵅⴰ"
+
+msgid "Prefer the old layout for now?"
+msgstr "ⵜⵔⵉⵎ ⴰⵙⵖⵉⵡⵙ ⴰⵇⴱⵓⵔ ⵖⵉⵍⴰⴷ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "ⵓⵖⵓⵍⴰⵜ ⵙⴳ ⵉⵙⵖⴰⵍⵏ → ⵜⴰⵖⴰⵔⴰ"
+
+msgid "New"
+msgstr "ⴰⵎⴰⵢⵏⵓ"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ⵜⴰⵙⵓⵔⵉⴼⵜ %1$d ⵙⴳ %2$d"
+
+msgid "Skip tour"
+msgstr "ⵣⴳⵔ ⵜⵉⴽⵍⵉ"
+
+msgid "Done"
+msgstr "ⵉⴽⵎⵍ"
+
+msgid "Close the tour"
+msgstr "ⵔⴳⵍ ⵜⵉⴽⵍⵉ"
+
+msgid "Pages are now in sections"
+msgstr "ⵜⴰⵙⵏⵉⵡⵉⵏ ⵍⵍⴰⵏⵜ ⵖⵉⵍⴰⴷ ⵖ ⵜⴳⵣⵎⵉⵡⵉⵏ"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "ⵙⵙⵏⵇⵔ ⵅⴼ ⵢⴰⵏ ⵓⵣⵡⵍ ⴰⴷ ⵜ ⵜⵔⵥⵎⵎ ⵏⵖ ⴰⴷ ⵜ ⵜⵔⴳⵍⵎ. ⵖ ⵜⵏⴰⴼⵓⵜⵉⵏ, ⵉⵎⵄⴰⵡⵏⵏ ⴷ ⵉⵎⵙⵖⴰⵏ, ⵜⴰⴳⵣⵣⵓⵎⵜ ⵉⵜⵜⵓⵔⴳⵍⵏ ⴰⵔ ⵜⵙⵎⵍⴰⵢ ⴰⴳⵣⵓⵍ ⵉⵎⵥⵥⵉⵢⵏ ⵏ ⵎⴰ ⵉⵍⵍⴰⵏ ⴳ ⵡⴰⵎⵎⴰⵙ ⵏⵏⵙ."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "ⵖⵉⵍⴰⴷ ⵎⴽ ⵜⵙⵏⴼⵍⵎ ⴽⵔⴰ, ⴰⴼⵔⴷⵉⵙ ⴰⴷ ⴰⵔ ⵉⵜⵜⴱⴰⵢⴰⵏ ⵖ ⵡⴰⴷⴷⴰⵢ ⵏ ⵓⴳⴷⵉⴷ. ⴰⵔ ⵉⵜⵜⵇⵇⵉⵎ ⵖⵉⵏⵏ ⴰⵔ ⵜⵃⴹⵓⵎ ⵏⵖ ⵜⴰⴳⵉⵎ."
+
+msgid "You have unsaved changes"
+msgstr "ⵖⵓⵔⵡⵏ ⵉⵙⵏⴼⵍⵏ ⵓⵔ ⵉⵜⵜⵓⵃⴹⴰⵏ"
+
+msgid "Discard"
+msgstr "ⴰⴳⵉ"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ⵙⵇⵙⴰⵎ ⴰⵎⵄⴰⵡⵏ AI ⵖⵉⴷ. ⴰⴷ ⴰⵡⵏ ⵉⵎⵍ ⵎⴰⵏⵉ ⵉⵍⵍⴰ ⵓⵙⵖⴰⵍ, ⵏⵖ ⴰⴷ ⵜ ⵉⵙⵏⴼⵍ ⵖ ⵓⵎⴽⴰⵏ ⵏⵏⵓⵏ."

@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Sabanjuré"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Simpen"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Apa sing anyar"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking duwé tampilan anyar"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Fitur padha, luwih gampang digolèki. Iki sing owah:"
+
+msgid "Clearer pages"
+msgstr "Kaca luwih cetha"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Layanan, asistèn, pelanggan lan setelan dipérang dadi bagéan sing bisa dibukak lan ditutup, saben bagéan nduwé ringkesan cendhak."
+
+msgid "Search on every list"
+msgstr "Golèk ing saben dhaptar"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Asil dianyari nalika panjenengan ngetik. Saringan pesenan langsung ditrapaké sawisé dipilih."
+
+msgid "Save without scrolling"
+msgstr "Simpen tanpa nggulung"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Yèn panjenengan ngowahi sawijining bab, tombol Simpen tetep ana ing ngisor layar."
+
+msgid "Old names are still shown"
+msgstr "Jeneng lawas isih ditampilaké"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Kolom sing diganti jenengé nampilaké label lawasé, kaya %s"
+
+msgid "Was “Hide prices”."
+msgstr "Biyèn “Dhelikaké rega”."
+
+msgid "Can’t find a setting?"
+msgstr "Ora nemokaké setelan?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Takon marang asistèn AI ing pojok saben kaca setelan. Asistèn iki nuduhaké ing ngendi setelané, utawa ngowahi kanggo panjenengan."
+
+msgid "Take a 1-minute tour"
+msgstr "Delengen tur 1 menit"
+
+msgid "Got it"
+msgstr "Ngerti"
+
+msgid "Prefer the old layout for now?"
+msgstr "Saiki luwih seneng tata letak lawas?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Bali menyang Setelan → Gaya"
+
+msgid "New"
+msgstr "Anyar"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Langkah %1$d saka %2$d"
+
+msgid "Skip tour"
+msgstr "Lewati tur"
+
+msgid "Done"
+msgstr "Rampung"
+
+msgid "Close the tour"
+msgstr "Tutup tur"
+
+msgid "Pages are now in sections"
+msgstr "Kaca saiki dipérang dadi bagéan"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik judhul kanggo mbukak utawa nutup. Ing layanan, asistèn lan pelanggan, bagéan sing ditutup nampilaké ringkesan cendhak isiné."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sanalika panjenengan ngowahi sawijining bab, bilah iki katon ing ngisor layar. Bilah iki tetep ana nganti panjenengan nyimpen utawa mbuang owahan."
+
+msgid "You have unsaved changes"
+msgstr "Ana owahan sing durung disimpen"
+
+msgid "Discard"
+msgstr "Buang"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Takon marang asistèn AI ing kéné. Asistèn iki nuduhaké ing ngendi setelané, utawa ngowahi kanggo panjenengan."

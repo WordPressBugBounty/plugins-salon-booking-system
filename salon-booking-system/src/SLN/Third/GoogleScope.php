@@ -322,13 +322,25 @@ class SLN_GoogleScope {
 
     public function delete_all_bookings_event($bookings = "") {
         $this->check_role();
+        if (!$this->is_connected()) {
+            // Nothing can be deleted: keep the event ids for when Google is connected again.
+            echo "KO|" . esc_html__("Google Client is not connected!", 'salon-booking-system');
+            die();
+        }
+
         $now = new SLN_DateTime();
         $booking_handler = new SLN_Bookings_Handle($now);
         $bookings = $booking_handler->getBookings();
 
         foreach ($bookings as $k => $post) {
             $event_id = get_post_meta($post->ID, '_sln_calendar_event_id', true);
+            if (empty($event_id)) {
+                continue;
+            }
             $this->delete_event_from_booking($event_id);
+            // Forget the event, as start_synch() does: otherwise the import from Google
+            // finds the deleted event and cancels its booking.
+            update_post_meta($post->ID, '_sln_calendar_event_id', '');
         }
         echo "OK";
         die;

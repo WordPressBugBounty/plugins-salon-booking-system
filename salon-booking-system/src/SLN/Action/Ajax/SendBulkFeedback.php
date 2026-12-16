@@ -17,6 +17,12 @@ class SLN_Action_Ajax_SendBulkFeedback extends SLN_Action_Ajax_Abstract
                 return;
             }
 
+            // With both off nothing is sent, but the bookings would be marked as asked.
+            if (!$this->plugin->getSettings()->get('feedback_email') && !$this->plugin->getSettings()->get('feedback_sms')) {
+                wp_send_json_error(__('Turn on email or SMS for review requests and save, then try again.', 'salon-booking-system'));
+                return;
+            }
+
             $this->plugin->addLog('Manual feedback trigger started');
 
             // Get bookings that would receive feedback

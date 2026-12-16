@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "닫기"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "다음"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "저장"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "새로운 기능"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking이 새롭게 바뀌었습니다"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "기능은 그대로, 더 쉽게 찾을 수 있습니다. 변경 사항은 다음과 같습니다."
+
+msgid "Clearer pages"
+msgstr "더 명확한 페이지"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "서비스, 직원, 고객, 설정이 열고 닫을 수 있는 섹션으로 나뉘며, 각 섹션에 간단한 요약이 표시됩니다."
+
+msgid "Search on every list"
+msgstr "모든 목록에서 검색"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "입력하는 동안 결과가 업데이트됩니다. 예약 필터는 선택하는 즉시 적용됩니다."
+
+msgid "Save without scrolling"
+msgstr "스크롤 없이 저장"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "무언가를 변경하면 저장 버튼이 화면 하단에 계속 표시됩니다."
+
+msgid "Old names are still shown"
+msgstr "이전 이름도 계속 표시됩니다"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "이름이 바뀐 필드에는 이전 레이블이 표시됩니다. 예: %s"
+
+msgid "Was “Hide prices”."
+msgstr "이전 이름: ‘가격 숨기기’."
+
+msgid "Can’t find a setting?"
+msgstr "설정을 찾을 수 없나요?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "설정 페이지 모서리에 있는 AI 어시스턴트에게 물어보세요. 설정 위치를 알려 주거나 대신 변경해 줍니다."
+
+msgid "Take a 1-minute tour"
+msgstr "1분 둘러보기"
+
+msgid "Got it"
+msgstr "확인"
+
+msgid "Prefer the old layout for now?"
+msgstr "당분간 이전 레이아웃을 사용하시겠어요?"
+
+msgid "Switch back in Settings → Style"
+msgstr "설정 → 스타일에서 되돌리기"
+
+msgid "New"
+msgstr "새 기능"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%2$d단계 중 %1$d단계"
+
+msgid "Skip tour"
+msgstr "둘러보기 건너뛰기"
+
+msgid "Done"
+msgstr "완료"
+
+msgid "Close the tour"
+msgstr "둘러보기 닫기"
+
+msgid "Pages are now in sections"
+msgstr "이제 페이지가 섹션으로 나뉩니다"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "제목을 클릭하면 섹션을 열거나 닫을 수 있습니다. 서비스, 직원, 고객 페이지에서는 닫힌 섹션에 내용의 간단한 요약이 표시됩니다."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "무언가를 변경하는 즉시 화면 하단에 이 막대가 나타납니다. 저장하거나 변경을 취소할 때까지 계속 표시됩니다."
+
+msgid "You have unsaved changes"
+msgstr "저장되지 않은 변경 사항이 있습니다"
+
+msgid "Discard"
+msgstr "변경 취소"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "여기에서 AI 어시스턴트에게 물어보세요. 설정 위치를 알려 주거나 대신 변경해 줍니다."

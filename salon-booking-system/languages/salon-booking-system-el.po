@@ -3128,7 +3128,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Κλείσιμο"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6660,7 +6660,7 @@ msgstr "Η Κράτηση αποθηκεύτηκε"
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Αποθήκευση"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12259,3 +12259,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "Απόκρυψη"
+
+msgid "What’s new"
+msgstr "Τι νέο υπάρχει"
+
+msgid "Salon Booking has a new look"
+msgstr "Το Salon Booking έχει νέα εμφάνιση"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Ίδιες λειτουργίες, πιο εύκολες στην εύρεση. Δείτε τι άλλαξε:"
+
+msgid "Clearer pages"
+msgstr "Πιο σαφείς σελίδες"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Οι υπηρεσίες, οι βοηθοί, οι πελάτες και οι ρυθμίσεις χωρίζονται σε ενότητες που ανοίγετε και κλείνετε, η καθεμία με μια σύντομη περίληψη."
+
+msgid "Search on every list"
+msgstr "Αναζήτηση σε κάθε λίστα"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Τα αποτελέσματα ενημερώνονται καθώς πληκτρολογείτε. Τα φίλτρα κρατήσεων εφαρμόζονται μόλις τα επιλέξετε."
+
+msgid "Save without scrolling"
+msgstr "Αποθήκευση χωρίς κύλιση"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Όταν αλλάζετε κάτι, το κουμπί Αποθήκευση παραμένει στο κάτω μέρος της οθόνης."
+
+msgid "Old names are still shown"
+msgstr "Τα παλιά ονόματα εμφανίζονται ακόμα"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ένα πεδίο που μετονομάστηκε εμφανίζει την παλιά του ετικέτα, όπως %s"
+
+msgid "Was “Hide prices”."
+msgstr "Παλαιότερα «Απόκρυψη τιμών»."
+
+msgid "Can’t find a setting?"
+msgstr "Δεν βρίσκετε μια ρύθμιση;"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Ρωτήστε τον βοηθό AI στη γωνία οποιασδήποτε σελίδας ρυθμίσεων. Σας δείχνει πού βρίσκεται η ρύθμιση ή την αλλάζει για εσάς."
+
+msgid "Take a 1-minute tour"
+msgstr "Κάντε μια περιήγηση 1 λεπτού"
+
+msgid "Got it"
+msgstr "Κατάλαβα"
+
+msgid "Prefer the old layout for now?"
+msgstr "Προτιμάτε την παλιά διάταξη προς το παρόν;"
+
+msgid "Switch back in Settings → Style"
+msgstr "Επαναφορά από Ρυθμίσεις → Στυλ"
+
+msgid "New"
+msgstr "Νέο"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Βήμα %1$d από %2$d"
+
+msgid "Skip tour"
+msgstr "Παράλειψη περιήγησης"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Close the tour"
+msgstr "Κλείσιμο περιήγησης"
+
+msgid "Pages are now in sections"
+msgstr "Οι σελίδες είναι πλέον σε ενότητες"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Κάντε κλικ σε έναν τίτλο για να ανοίξετε ή να κλείσετε την ενότητα. Στις υπηρεσίες, τους βοηθούς και τους πελάτες, μια κλειστή ενότητα δείχνει μια σύντομη περίληψη του περιεχομένου της."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Μόλις αλλάξετε κάτι, αυτή η γραμμή εμφανίζεται στο κάτω μέρος της οθόνης. Παραμένει εκεί μέχρι να αποθηκεύσετε ή να απορρίψετε τις αλλαγές."
+
+msgid "You have unsaved changes"
+msgstr "Έχετε μη αποθηκευμένες αλλαγές"
+
+msgid "Discard"
+msgstr "Απόρριψη"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Ρωτήστε εδώ τον βοηθό AI. Σας δείχνει πού βρίσκεται η ρύθμιση ή την αλλάζει για εσάς."

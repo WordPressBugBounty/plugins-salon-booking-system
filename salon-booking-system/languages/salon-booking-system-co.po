@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Chjode"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Seguente"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Arregistrà"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Nuvità"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hà un aspettu novu"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "E listesse funzioni, più faciule à truvà. Eccu ciò chì hè cambiatu:"
+
+msgid "Clearer pages"
+msgstr "Pagine più chjare"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "I servizii, l’assistenti, i clienti è i parametri sò spartuti in sezzioni chì vo pudete apre è chjode, ognuna cù un riassuntu cortu."
+
+msgid "Search on every list"
+msgstr "Ricerca in ogni lista"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "I risultati si mettenu à ghjornu mentre chì vo scrivite. I filtri di e riservazioni sò appiicati subitu chì vo i sceglite."
+
+msgid "Save without scrolling"
+msgstr "Arregistrà senza sfilà"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Quandu vo cambiate qualcosa, u buttone Arregistrà ferma in fondu di u screnu."
+
+msgid "Old names are still shown"
+msgstr "I vechji nomi sò sempre affissati"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un campu rinuminatu affisseghja a so vechja etichetta, per esempiu %s"
+
+msgid "Was “Hide prices”."
+msgstr "Era «Piattà i prezzi»."
+
+msgid "Can’t find a setting?"
+msgstr "Ùn truvate micca un parametru?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Dumandate à l’assistente IA in l’angulu di ogni pagina di parametri. Vi mostra induve si trova u parametru, o u cambia per voi."
+
+msgid "Take a 1-minute tour"
+msgstr "Fate una visita di 1 minuta"
+
+msgid "Got it"
+msgstr "Capitu"
+
+msgid "Prefer the old layout for now?"
+msgstr "Preferite u vechju aspettu per avà?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Turnate in daretu in Parametri → Stilu"
+
+msgid "New"
+msgstr "Novu"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Tappa %1$d di %2$d"
+
+msgid "Skip tour"
+msgstr "Saltà a visita"
+
+msgid "Done"
+msgstr "Fattu"
+
+msgid "Close the tour"
+msgstr "Chjode a visita"
+
+msgid "Pages are now in sections"
+msgstr "E pagine sò avà in sezzioni"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Cliccate nant’à un titulu per apre o chjode a sezzione. In i servizii, l’assistenti è i clienti, una sezzione chjosa affisseghja un riassuntu cortu di u so cuntenutu."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Subitu chì vo cambiate qualcosa, sta barra cumpare in fondu di u screnu. Ferma quì finu à chì vo arregistrate o abbandunate e mudificazioni."
+
+msgid "You have unsaved changes"
+msgstr "Avete mudificazioni micca arregistrate"
+
+msgid "Discard"
+msgstr "Abbandunà"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Dumandate quì à l’assistente IA. Vi mostra induve si trova u parametru, o u cambia per voi."

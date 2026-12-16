@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "ပိတ်ရန်"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "ရှေ့သို့"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "သိမ်းဆည်းရန်"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "အသစ်များ"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking တွင် ပုံစံအသစ် ရှိလာပါပြီ"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "လုပ်ဆောင်ချက်များ အတူတူပင်ဖြစ်ပြီး ရှာရ ပိုလွယ်ပါသည်။ ပြောင်းလဲမှုများမှာ -"
+
+msgid "Clearer pages"
+msgstr "ပိုမိုရှင်းလင်းသော စာမျက်နှာများ"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "ဝန်ဆောင်မှုများ၊ လက်ထောက်များ၊ ဖောက်သည်များနှင့် ဆက်တင်များကို ဖွင့်ပိတ်လုပ်နိုင်သော အပိုင်းများအဖြစ် ခွဲထားပြီး အပိုင်းတိုင်းတွင် အကျဉ်းချုပ်တိုတစ်ခု ပါဝင်သည်။"
+
+msgid "Search on every list"
+msgstr "စာရင်းတိုင်းတွင် ရှာဖွေနိုင်ခြင်း"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "စာရိုက်နေစဉ် ရလဒ်များ ချက်ချင်း ပြောင်းလဲပါသည်။ ဘိုကင် စစ်ထုတ်မှုများကို ရွေးလိုက်သည်နှင့် အသက်ဝင်ပါသည်။"
+
+msgid "Save without scrolling"
+msgstr "အောက်သို့ ဆွဲချစရာမလိုဘဲ သိမ်းဆည်းခြင်း"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "တစ်ခုခု ပြောင်းလဲသည့်အခါ သိမ်းဆည်းရန် ခလုတ်သည် မျက်နှာပြင်အောက်ခြေတွင် ရှိနေပါမည်။"
+
+msgid "Old names are still shown"
+msgstr "အမည်ဟောင်းများကို ဆက်ပြထားသည်"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "အမည်ပြောင်းထားသော အကွက်တွင် ၎င်း၏ အမည်ဟောင်းကို ပြသည်၊ ဥပမာ %s"
+
+msgid "Was “Hide prices”."
+msgstr "ယခင်က “ဈေးနှုန်းများ ဖျောက်ရန်”။"
+
+msgid "Can’t find a setting?"
+msgstr "ဆက်တင်ကို ရှာမတွေ့ဘူးလား။"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "မည်သည့် ဆက်တင်စာမျက်နှာမဆို ထောင့်ရှိ AI လက်ထောက်ကို မေးပါ။ ဆက်တင် ဘယ်မှာရှိသည်ကို ပြပေးမည် သို့မဟုတ် သင့်အတွက် ပြောင်းပေးပါမည်။"
+
+msgid "Take a 1-minute tour"
+msgstr "၁ မိနစ် လမ်းညွှန်ကို ကြည့်ပါ"
+
+msgid "Got it"
+msgstr "နားလည်ပါပြီ"
+
+msgid "Prefer the old layout for now?"
+msgstr "လောလောဆယ် ပုံစံဟောင်းကို ပိုကြိုက်ပါသလား။"
+
+msgid "Switch back in Settings → Style"
+msgstr "ဆက်တင်များ → ပုံစံ တွင် ပြန်ပြောင်းပါ"
+
+msgid "New"
+msgstr "အသစ်"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "အဆင့် %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "လမ်းညွှန်ကို ကျော်ရန်"
+
+msgid "Done"
+msgstr "ပြီးပါပြီ"
+
+msgid "Close the tour"
+msgstr "လမ်းညွှန်ကို ပိတ်ရန်"
+
+msgid "Pages are now in sections"
+msgstr "စာမျက်နှာများကို ယခု အပိုင်းများ ခွဲထားသည်"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "အပိုင်းကို ဖွင့်ရန် သို့မဟုတ် ပိတ်ရန် ခေါင်းစဉ်ကို နှိပ်ပါ။ ဝန်ဆောင်မှုများ၊ လက်ထောက်များနှင့် ဖောက်သည်များ စာမျက်နှာတွင် ပိတ်ထားသော အပိုင်းသည် ၎င်းအတွင်းရှိ အကြောင်းအရာ အကျဉ်းချုပ်ကို ပြသည်။"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "တစ်ခုခု ပြောင်းလိုက်သည်နှင့် ဤဘားသည် မျက်နှာပြင်အောက်ခြေတွင် ပေါ်လာမည်။ သိမ်းဆည်းခြင်း သို့မဟုတ် ပယ်ဖျက်ခြင်း မပြုမချင်း ထိုနေရာတွင် ရှိနေပါမည်။"
+
+msgid "You have unsaved changes"
+msgstr "မသိမ်းရသေးသော ပြောင်းလဲမှုများ ရှိသည်"
+
+msgid "Discard"
+msgstr "ပယ်ဖျက်ရန်"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ဤနေရာတွင် AI လက်ထောက်ကို မေးပါ။ ဆက်တင် ဘယ်မှာရှိသည်ကို ပြပေးမည် သို့မဟုတ် သင့်အတွက် ပြောင်းပေးပါမည်။"

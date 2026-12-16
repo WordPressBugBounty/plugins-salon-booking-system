@@ -127,7 +127,7 @@ class SLN_Helper_CalendarEvent implements ArrayAccess{
 		$bookingStartAt = new DateTime($booking->getStartsAt('UTC'));
 		$bookingEndAt = new DateTime($booking->getEndsAt('UTC'));
 
-		foreach ($settings->get('availabilities') as $date) {
+		foreach ($settings->get('availabilities') ?: array() as $date) {
 		  if (!isset($date['days'][$bookingStartAt->format('w') + 1])) {
 		    continue;
 		  }

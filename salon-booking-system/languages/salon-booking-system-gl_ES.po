@@ -3121,7 +3121,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6650,7 +6650,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Gardar"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12186,3 +12186,92 @@ msgstr ""
 
 #~ msgid "Hide"
 #~ msgstr "Ocultar"
+
+msgid "What’s new"
+msgstr "Novidades"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ten un novo aspecto"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "As mesmas funcións, máis fáciles de atopar. Isto é o que cambiou:"
+
+msgid "Clearer pages"
+msgstr "Páxinas máis claras"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Servizos, asistentes, clientes e configuración divídense en seccións que podes abrir e pechar, cada unha cun breve resumo."
+
+msgid "Search on every list"
+msgstr "Busca en todas as listas"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Os resultados actualízanse mentres escribes. Os filtros de reservas aplícanse en canto os escolles."
+
+msgid "Save without scrolling"
+msgstr "Garda sen desprazarte"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Cando cambias algo, o botón Gardar permanece na parte inferior da pantalla."
+
+msgid "Old names are still shown"
+msgstr "Os nomes antigos seguen visibles"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un campo renomeado mostra a súa etiqueta anterior, como %s"
+
+msgid "Was “Hide prices”."
+msgstr "Antes «Ocultar prezos»."
+
+msgid "Can’t find a setting?"
+msgstr "Non atopas unha opción?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Pregúntalle ao asistente de IA na esquina de calquera páxina de configuración. Móstrache onde está a opción ou cámbiaa por ti."
+
+msgid "Take a 1-minute tour"
+msgstr "Fai un percorrido de 1 minuto"
+
+msgid "Got it"
+msgstr "Entendido"
+
+msgid "Prefer the old layout for now?"
+msgstr "Prefires o deseño anterior polo de agora?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Volve a el en Configuración → Estilo"
+
+msgid "New"
+msgstr "Novo"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Paso %1$d de %2$d"
+
+msgid "Skip tour"
+msgstr "Saltar o percorrido"
+
+msgid "Done"
+msgstr "Feito"
+
+msgid "Close the tour"
+msgstr "Pechar o percorrido"
+
+msgid "Pages are now in sections"
+msgstr "Agora as páxinas están en seccións"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Fai clic nun título para abrir ou pechar a sección. En servizos, asistentes e clientes, unha sección pechada mostra un breve resumo do seu contido."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "En canto cambias algo, esta barra aparece na parte inferior da pantalla. Permanece aí ata que gardes ou descartes os cambios."
+
+msgid "You have unsaved changes"
+msgstr "Tes cambios sen gardar"
+
+msgid "Discard"
+msgstr "Descartar"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Pregúntalle ao asistente de IA aquí. Móstrache onde está a opción ou cámbiaa por ti."

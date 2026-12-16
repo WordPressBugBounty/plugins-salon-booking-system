@@ -3127,7 +3127,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Cau"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6590,7 +6590,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Nesaf"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6666,7 +6666,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Cadw"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12199,3 +12199,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Beth sy'n newydd"
+
+msgid "Salon Booking has a new look"
+msgstr "Mae gwedd newydd i Salon Booking"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Yr un nodweddion, yn haws i'w canfod. Dyma beth sydd wedi newid:"
+
+msgid "Clearer pages"
+msgstr "Tudalennau cliriach"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Mae gwasanaethau, cynorthwywyr, cwsmeriaid a gosodiadau wedi'u rhannu'n adrannau rydych chi'n eu hagor a'u cau, pob un gyda chrynodeb byr."
+
+msgid "Search on every list"
+msgstr "Chwilio ar bob rhestr"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Mae'r canlyniadau'n diweddaru wrth i chi deipio. Mae hidlwyr archebion yn cael eu rhoi ar waith cyn gynted ag y byddwch yn eu dewis."
+
+msgid "Save without scrolling"
+msgstr "Cadw heb sgrolio"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Pan fyddwch yn newid rhywbeth, mae'r botwm Cadw yn aros ar waelod y sgrin."
+
+msgid "Old names are still shown"
+msgstr "Mae'r hen enwau'n dal i gael eu dangos"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Mae maes sydd wedi'i ailenwi yn dangos ei hen label, fel %s"
+
+msgid "Was “Hide prices”."
+msgstr "Arferai fod yn “Cuddio prisiau”."
+
+msgid "Can’t find a setting?"
+msgstr "Methu dod o hyd i osodiad?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Gofynnwch i'r cynorthwyydd AI yng nghornel unrhyw dudalen gosodiadau. Mae'n dangos i chi ble mae'r gosodiad, neu'n ei newid ar eich rhan."
+
+msgid "Take a 1-minute tour"
+msgstr "Cymryd taith 1 munud"
+
+msgid "Got it"
+msgstr "Wedi deall"
+
+msgid "Prefer the old layout for now?"
+msgstr "Mae'n well gennych yr hen gynllun am nawr?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Newid yn ôl yn Gosodiadau → Arddull"
+
+msgid "New"
+msgstr "Newydd"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Cam %1$d o %2$d"
+
+msgid "Skip tour"
+msgstr "Hepgor y daith"
+
+msgid "Done"
+msgstr "Gorffen"
+
+msgid "Close the tour"
+msgstr "Cau'r daith"
+
+msgid "Pages are now in sections"
+msgstr "Mae tudalennau nawr mewn adrannau"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Cliciwch ar deitl i'w agor neu ei gau. Ar wasanaethau, cynorthwywyr a chwsmeriaid, mae adran sydd ar gau yn dangos crynodeb byr o'r hyn sydd ynddi."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Cyn gynted ag y byddwch yn newid rhywbeth, mae'r bar hwn yn ymddangos ar waelod y sgrin. Mae'n aros yno nes i chi gadw neu waredu'r newidiadau."
+
+msgid "You have unsaved changes"
+msgstr "Mae gennych newidiadau heb eu cadw"
+
+msgid "Discard"
+msgstr "Gwaredu"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Gofynnwch i'r cynorthwyydd AI yma. Mae'n dangos i chi ble mae'r gosodiad, neu'n ei newid ar eich rhan."

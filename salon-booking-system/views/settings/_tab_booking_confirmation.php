@@ -6,6 +6,24 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  */
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	SLN_Admin_SettingsSection::open('sln-booking_manual_confirmation', __('Booking manual confirmation', 'salon-booking-system'), __('Decide if you want to approve each booking yourself.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<div class="sbs-sms__sets is-first">
+		<?php
+		SLN_Admin_SettingsSection::set('confirmation', $helper->getOpt('confirmation'), array(
+			'label' => __('Confirm each booking yourself', 'salon-booking-system'),
+			'help' => __('New online bookings wait until you confirm them.', 'salon-booking-system'),
+			'was' => __('Booking confirmation', 'salon-booking-system'),
+		));
+		?>
+	</div>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
 <div id="sln-booking_manual_confirmation" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Booking manual confirmation', 'salon-booking-system');?></h2>
     <div class="collapse sln-box__panelcollapse">

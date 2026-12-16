@@ -21,6 +21,11 @@
 	var voiceLastFinalAt = 0;
 	var VOICE_LANG_KEY = 'slnAiSpeechLang';
 	var AUTO_OPEN_KEY = 'slnAiCalendarAutoOpened';
+	// Settings / service / assistant pages (js/admin/ai-page-bridge.js).
+	var PAGE_SESSION_KEY = 'slnAiPageSession';
+	var PAGE_OPEN_KEY = 'slnAiPageOpen';
+	var PAGE_APPLY_KEY = 'slnAiPageApply';
+	var pendingChanges = null;
 	var SPEECH_LANG_MAP = {
 		it: 'it-IT',
 		es: 'es-ES',
@@ -64,6 +69,37 @@
 
 	function i18n(key, fallback) {
 		return (cfg.i18n && cfg.i18n[key]) || fallback || '';
+	}
+
+	function pageMode() {
+		return !!(cfg.page && window.slnAiPage);
+	}
+
+	function store(key, value) {
+		try {
+			if (value === null) {
+				window.sessionStorage.removeItem(key);
+			} else {
+				window.sessionStorage.setItem(key, value);
+			}
+		} catch (e) {
+			// Storage unavailable: the conversation restarts after a save.
+		}
+	}
+
+	function stored(key) {
+		try {
+			return window.sessionStorage.getItem(key);
+		} catch (e) {
+			return null;
+		}
+	}
+
+	function setSession(id) {
+		sessionId = id;
+		if (pageMode() && id) {
+			store(PAGE_SESSION_KEY, id);
+		}
 	}
 
 	function isFreeEdition() {
@@ -900,7 +936,35 @@
 		$el('#sln-ai-setup-messages .sln-ai-setup__msg--thinking').remove();
 	}
 
+	function renderChanges(changes, shop) {
+		var $list = $('<ul/>').addClass('sln-ai-setup__changes');
+		$.each(changes, function (_, c) {
+			var $li = $('<li/>').addClass('sln-ai-setup__change');
+			$li.append($('<span/>').addClass('sln-ai-setup__change-label').text(c.label));
+			if (c.section) {
+				$li.append($('<span/>').addClass('sln-ai-setup__change-section').text(c.section));
+			}
+			$li.append(
+				$('<span/>')
+					.addClass('sln-ai-setup__change-values')
+					.append($('<del/>').text(c.before_label))
+					.append(document.createTextNode(' → '))
+					.append($('<ins/>').text(c.after_label))
+			);
+			$list.append($li);
+		});
+		var $wrap = $('<div/>').append($list);
+		if (shop) {
+			$wrap.append($('<p/>').addClass('sln-ai-setup__change-note').text(i18n('shopNote', 'Shop: %s').replace('%s', shop)));
+		}
+		if (document.body.classList.contains('sbs-has-changes')) {
+			$wrap.append($('<p/>').addClass('sln-ai-setup__change-note').text(i18n('dirtyNote', '')));
+		}
+		return $wrap;
+	}
+
 	function hidePreview() {
+		pendingChanges = null;
 		pendingPreviewId = null;
 		$el('#sln-ai-setup-preview').attr('hidden', true);
 		$el('#sln-ai-setup-preview .sln-ai-setup__preview-body').empty();
@@ -912,12 +976,19 @@
 			return;
 		}
 		pendingPreviewId = preview.id;
+		pendingChanges = preview.changes && preview.changes.length ? preview.changes : null;
 		var $p = $el('#sln-ai-setup-preview');
 		$p.find('.sln-ai-setup__preview-title').text(
-			(cfg.i18n && cfg.i18n.previewTitle) || 'Proposed change'
+			pendingChanges ? i18n('pageChange', 'Change on this page') : i18n('previewTitle', 'Proposed change')
 		);
-		$p.find('.sln-ai-setup__preview-body').html(formatRichText(preview.summary || ''));
-		$p.find('#sln-ai-setup-confirm').text((cfg.i18n && cfg.i18n.confirm) || 'Confirm');
+		if (pendingChanges) {
+			$p.find('.sln-ai-setup__preview-body').empty().append(renderChanges(pendingChanges, preview.shop));
+		} else {
+			$p.find('.sln-ai-setup__preview-body').html(formatRichText(preview.summary || ''));
+		}
+		$p.find('#sln-ai-setup-confirm').text(
+			pendingChanges ? i18n('applySave', 'Apply and save') : i18n('confirm', 'Confirm')
+		);
 		$p.find('#sln-ai-setup-cancel').text((cfg.i18n && cfg.i18n.cancel) || 'Cancel');
 		$p.removeAttr('hidden');
 		scrollTranscript($p);
@@ -971,8 +1042,12 @@
 			if ($welcome.length) {
 				$welcome.attr('hidden', true).text('');
 			}
-			if (text && !$el('#sln-ai-setup-messages .sln-ai-setup__msg--assistant').length) {
-				appendMessage('assistant', text);
+			if (text && !$el('#sln-ai-setup-messages .sln-ai-setup__msg--assistant:not(.sln-ai-setup__msg--typing)').length) {
+				if (pageMode()) {
+					typeWelcome(text);
+				} else {
+					appendMessage('assistant', text);
+				}
 			}
 			return;
 		}
@@ -982,12 +1057,74 @@
 		$welcome.text(text || '');
 	}
 
+	// Page panel: the greeting is "typed" (dots, then the text a few letters at a time), then the suggestions appear.
+	function typeWelcome(text) {
+		var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		if (reduced) {
+			$el('#sln-ai-setup-messages .sln-ai-setup__msg--typing').remove();
+			appendMessage('assistant', text);
+			showSuggestions();
+			return;
+		}
+		var $typing = showTyping();
+		var shown = Date.now() - ($typing.data('since') || Date.now());
+		window.setTimeout(function () {
+			$typing.remove();
+			appendMessage('assistant', '');
+			var $body = $el('#sln-ai-setup-messages .sln-ai-setup__msg--assistant .sln-ai-setup__msg-body').last();
+			var words = String(text).split(/(\s+)/);
+			var i = 0;
+			(function next() {
+				if (!$body.closest('body').length) {
+					return;
+				}
+				i++;
+				$body.text(words.slice(0, i).join(''));
+				scrollTranscript();
+				if (i < words.length) {
+					window.setTimeout(next, /\s/.test(words[i - 1]) ? 0 : 45);
+				} else {
+					$body.html(formatRichText(text));
+					window.setTimeout(showSuggestions, 150);
+				}
+			})();
+		}, Math.max(300, 900 - shown));
+	}
+
+	function showTyping() {
+		var $typing = $el('#sln-ai-setup-messages .sln-ai-setup__msg--typing');
+		if ($typing.length) {
+			return $typing;
+		}
+		$typing = $('<div/>')
+			.addClass('sln-ai-setup__msg sln-ai-setup__msg--assistant sln-ai-setup__msg--typing')
+			.attr('aria-hidden', 'true')
+			.data('since', Date.now())
+			.append(
+				$('<div/>').addClass('sln-ai-setup__msg-body').append(
+					$('<span/>').addClass('sln-ai-setup__dots').append('<i></i><i></i><i></i>')
+				)
+			);
+		$el('#sln-ai-setup-messages').append($typing);
+		scrollTranscript();
+		return $typing;
+	}
+
+	function showSuggestions() {
+		var $wrap = $el('#sln-ai-setup-suggestions');
+		if (!$wrap.children().length || $el('#sln-ai-setup-messages .sln-ai-setup__msg--user').length) {
+			return;
+		}
+		$wrap.removeAttr('hidden').addClass('is-entering');
+		scrollTranscript();
+	}
+
 	function handleChatResponse(data) {
 		if (!data) {
 			return;
 		}
 		if (data.session_id) {
-			sessionId = data.session_id;
+			setSession(data.session_id);
 		}
 		if (data.backend) {
 			updateBackend(data.backend);
@@ -1024,6 +1161,9 @@
 		rememberSpeechLang(detectSpeechLangFromText(text));
 		stopVoiceInput();
 		appendMessage('user', text);
+		if (pageMode()) {
+			$el('#sln-ai-setup-suggestions').attr('hidden', true);
+		}
 		$el('#sln-ai-setup-input').val('');
 		hidePreview();
 		setBusy(true);
@@ -1031,7 +1171,8 @@
 
 		rest('/chat', 'POST', {
 			session_id: sessionId,
-			message: text
+			message: text,
+			page: pageMode() ? window.slnAiPage.collect() : undefined
 		})
 			.done(function (data) {
 				removeThinking();
@@ -1062,11 +1203,16 @@
 		}
 		$wrap.empty();
 		var items = cfg.suggestions || [];
-		if (!items.length || isWidget()) {
+		if (!items.length || (isWidget() && !pageMode())) {
 			$wrap.attr('hidden', true);
 			return;
 		}
-		$wrap.removeAttr('hidden');
+		// Page panel: the suggestions wait for the greeting (showSuggestions).
+		if (pageMode()) {
+			$wrap.attr('hidden', true);
+		} else {
+			$wrap.removeAttr('hidden');
+		}
 		$.each(items, function (_, label) {
 			var $chip = $('<button type="button"/>')
 				.addClass('sln-ai-setup__chip')
@@ -1089,10 +1235,21 @@
 		if (currentUsage) {
 			updateUsage(currentUsage);
 		}
-		rest('/session', 'GET')
+		var resumeId = pageMode() ? stored(PAGE_SESSION_KEY) : null;
+		if (pageMode() && !resumeId && cfg.welcome) {
+			showTyping();
+		}
+		rest('/session' + (resumeId ? '?session_id=' + encodeURIComponent(resumeId) : ''), 'GET')
 			.done(function (data) {
 				if (data && data.session_id) {
-					sessionId = data.session_id;
+					setSession(data.session_id);
+				}
+				if (data && data.history && data.history.length) {
+					$el('#sln-ai-setup-messages .sln-ai-setup__msg--typing').remove();
+					$.each(data.history, function (_, m) {
+						appendMessage(m.role, m.text);
+					});
+					$el('#sln-ai-setup-suggestions').attr('hidden', true);
 				}
 				if (data && data.backend) {
 					updateBackend(data.backend);
@@ -1107,6 +1264,9 @@
 					setWelcome(cfg.welcome);
 				} else if (data && data.welcome) {
 					setWelcome(data.welcome);
+				}
+				if (pageMode()) {
+					verifyPageApply();
 				}
 			})
 			.fail(function () {
@@ -1123,6 +1283,9 @@
 	}
 
 	function setPanelOpen(open) {
+		if (pageMode()) {
+			store(PAGE_OPEN_KEY, open ? '1' : null);
+		}
 		var $panel = $el('#sln-ai-calendar-panel');
 		var $fab = $el('#sln-ai-calendar-fab');
 		$root.toggleClass('is-open', !!open);
@@ -1190,6 +1353,10 @@
 
 		$el('#sln-ai-setup-confirm').on('click', function () {
 			if (!pendingPreviewId) {
+				return;
+			}
+			if (pendingChanges) {
+				startPageApply();
 				return;
 			}
 			setBusy(true);
@@ -1277,6 +1444,123 @@
 		});
 	}
 
+	function pageError(xhr) {
+		var msg = i18n('error', 'Error');
+		if (xhr && xhr.responseJSON && xhr.responseJSON.message) {
+			msg = xhr.responseJSON.message;
+		}
+		appendMessage('error', msg);
+	}
+
+	/** Fill the page with an approved change (or an undo) and save it. */
+	function fillAndSave(changes, undo) {
+		var missing = window.slnAiPage.apply(changes);
+		if (missing.length) {
+			appendMessage('error', i18n('fieldMissing', '%s').replace('%s', missing.join(', ')));
+			return;
+		}
+		store(PAGE_APPLY_KEY, JSON.stringify({ key: window.slnAiPage.key(), undo: !!undo }));
+		appendMessage('system', i18n('saving', 'Saving…'));
+		setBusy(true);
+		// Let the page's scripts see the new values before the save.
+		window.setTimeout(function () {
+			if (!window.slnAiPage.save()) {
+				store(PAGE_APPLY_KEY, null);
+				setBusy(false);
+				appendMessage('error', i18n('error', 'Error'));
+			}
+		}, 400);
+	}
+
+	function startPageApply() {
+		var changes = pendingChanges;
+		var previewId = pendingPreviewId;
+		setBusy(true);
+		rest('/page-apply', 'POST', {
+			session_id: sessionId,
+			step: 'start',
+			preview_id: previewId,
+			page: window.slnAiPage.collect()
+		})
+			.done(function (data) {
+				hidePreview();
+				setBusy(false);
+				fillAndSave((data && data.changes) || changes, false);
+			})
+			.fail(function (xhr) {
+				hidePreview();
+				setBusy(false);
+				pageError(xhr);
+			});
+	}
+
+	function undoPageChange($btn) {
+		$btn.prop('disabled', true);
+		rest('/page-apply', 'POST', {
+			session_id: sessionId,
+			step: 'undo',
+			page: window.slnAiPage.collect()
+		})
+			.done(function (data) {
+				$btn.remove();
+				fillAndSave((data && data.changes) || [], true);
+			})
+			.fail(function (xhr) {
+				$btn.prop('disabled', false);
+				pageError(xhr);
+			});
+	}
+
+	function appendUndoAction() {
+		var $body = $el('#sln-ai-setup-messages .sln-ai-setup__msg--assistant .sln-ai-setup__msg-body').last();
+		if (!$body.length) {
+			return;
+		}
+		var $btn = $('<button type="button"/>')
+			.addClass('button sln-ai-setup__undo-change')
+			.text(i18n('undoChange', 'Undo change'));
+		$btn.on('click', function () {
+			undoPageChange($btn);
+		});
+		$body.append($('<p/>').append($btn));
+	}
+
+	/** After the page reloads from a save started here: tell the server what was kept. */
+	function verifyPageApply() {
+		var raw = stored(PAGE_APPLY_KEY);
+		if (!raw) {
+			return;
+		}
+		store(PAGE_APPLY_KEY, null);
+		var pending = null;
+		try {
+			pending = JSON.parse(raw);
+		} catch (e) {
+			return;
+		}
+		if (!pending || pending.key !== window.slnAiPage.key()) {
+			return;
+		}
+		setBusy(true);
+		rest('/page-apply', 'POST', {
+			session_id: sessionId,
+			step: 'verify',
+			page: window.slnAiPage.collect()
+		})
+			.done(function (data) {
+				if (data && data.message) {
+					appendMessage(data.ok ? 'assistant' : 'error', data.message);
+					if (data.ok && data.can_undo && !pending.undo) {
+						appendUndoAction();
+					}
+				}
+			})
+			.fail(pageError)
+			.always(function () {
+				setBusy(false);
+			});
+	}
+
 	function hasAutoOpened() {
 		try {
 			return window.localStorage.getItem(AUTO_OPEN_KEY) === '1';
@@ -1337,7 +1621,11 @@
 		}
 		bindChatHandlers();
 
-		if (isWidget()) {
+		if (pageMode()) {
+			bindWidgetChrome();
+			// Opens by itself only to continue: after a save, or when it was left open.
+			setPanelOpen(stored(PAGE_OPEN_KEY) === '1' || !!stored(PAGE_APPLY_KEY));
+		} else if (isWidget()) {
 			bindWidgetChrome();
 			if (hasAutoOpened()) {
 				setPanelOpen(false);

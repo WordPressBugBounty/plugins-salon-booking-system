@@ -2,13 +2,6 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
  // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 <?php
-// Resolve rescheduling window in hours; migrate legacy day-based stored values.
-$sln_reschedule_raw          = $plugin->getSettings()->get('days_before_rescheduling');
-$sln_reschedule_legacy_hours = array('1' => 24, '2' => 48, '3' => 72, '7' => 168, '14' => 336);
-$sln_reschedule_hours        = isset($sln_reschedule_legacy_hours[$sln_reschedule_raw])
-	? $sln_reschedule_legacy_hours[$sln_reschedule_raw]
-	: (int) $sln_reschedule_raw;
-
 $sln_variant      = isset($data['table_data']['variant']) ? $data['table_data']['variant'] : 'compact';
 $sln_status_class = array(
 	SLN_Enum_BookingStatus::CONFIRMED       => 'confirmed',
@@ -185,7 +178,7 @@ $sln_status_class = array(
                         <?php } ?>
                     <?php } ?>
 
-                    <?php if(!$plugin->getSettings()->get('rescheduling_disabled') && ($booking->getStartsAt()->getTimestamp() - time()) >= ($sln_reschedule_hours * 3600) && in_array($item['status_code'], array(SLN_Enum_BookingStatus::CONFIRMED, SLN_Enum_BookingStatus::PAY_LATER, SLN_Enum_BookingStatus::PAID,))):
+                    <?php if(SLN_Action_Ajax_RescheduleBookingCheckDate::getRefusal($plugin, $booking) === ''):
                         $date = $plugin->getSettings()->isDisplaySlotsCustomerTimezone() && $data['customer_timezone']
                             ? $booking->getStartsAt()->setTimezone(new DateTimezone($data['customer_timezone']))
                             : $booking->getStartsAt(); ?> 
@@ -199,7 +192,7 @@ $sln_status_class = array(
                         <?php $datepicker = ob_get_clean();
                         
                         ob_start(); ?>
-                        <?php SLN_Form::fieldJSTime('_sln_booking_time', $date, array('inline' => true, 'interval' => $plugin->getSettings()->get('interval'),)); ?>
+                        <?php SLN_Form::fieldJSTime('_sln_booking_time', $date, array('inline' => true, 'interval' => $plugin->getSettings()->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL,)); ?>
                         <input name="_sln_booking_time" type="hidden" value="<?php echo esc_attr($plugin->format()->time($date)); ?>">
                         <?php $timepicker = ob_get_clean(); ?>
                         

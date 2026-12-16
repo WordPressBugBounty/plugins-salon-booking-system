@@ -1,8 +1,6 @@
 <?php
 // phpcs:ignoreFile WordPress.DB.PreparedSQL.NotPrepared
 // phpcs:ignoreFile WordPress.Security.NonceVerification.Recommended
-use SLB_API_Mobile\Helper\UserRoleHelper;
-
 class SLN_Action_Ajax_SearchUser extends SLN_Action_Ajax_Abstract
 {
     public function execute()
@@ -87,21 +85,24 @@ class SLN_Action_Ajax_SearchUser extends SLN_Action_Ajax_Abstract
 
         // Check cache first (5-minute TTL). The version segment lets us
         // invalidate cheaply (see clearSearchCache) instead of scanning wp_options.
-        $cache_key = 'sln_user_search_' . self::getCacheVersion() . '_' . md5(strtolower($search));
+        // Who may not see email or phone gets other results than an administrator.
+        $hide_email = SLN_Helper_HiddenContacts::isHidden('email');
+        $hide_phone = SLN_Helper_HiddenContacts::isHidden('phone');
+        $cache_key  = 'sln_user_search_' . self::getCacheVersion() . '_' . (int) $hide_email . (int) $hide_phone . '_' . md5(strtolower($search));
         $cached = get_transient($cache_key);
 
         if ($cached !== false) {
             return $cached;
         }
 
-        $user_role_helper = new UserRoleHelper();
-        $hide_email = $user_role_helper->is_hide_customer_email();
         $search_like = '%' . $wpdb->esc_like($search) . '%';
 
         // STEP 1: Search WordPress native fields (uses built-in indexes).
         // - Restricted to the customer role to match the Customers list page.
         // - count_total disabled: we only need rows, not SQL_CALC_FOUND_ROWS.
-        $user_query = new WP_User_Query(array(
+        // - Skipped when the email is hidden: login and display name often are the
+        //   email, and finding a customer by it would reveal it.
+        $user_query = $hide_email ? null : new WP_User_Query(array(
             'search'         => '*' . $search . '*',
             'search_columns' => array('user_login', 'user_email', 'user_nicename', 'display_name'),
             'role'           => SLN_Plugin::USER_ROLE_CUSTOMER,
@@ -111,7 +112,7 @@ class SLN_Action_Ajax_SearchUser extends SLN_Action_Ajax_Abstract
         ));
 
         $user_ids = array();
-        foreach ($user_query->get_results() as $user) {
+        foreach ($user_query ? $user_query->get_results() : array() as $user) {
             $user_ids[] = $user->ID;
         }
 
@@ -122,10 +123,10 @@ class SLN_Action_Ajax_SearchUser extends SLN_Action_Ajax_Abstract
             $meta_results = $wpdb->get_col($wpdb->prepare("
                 SELECT DISTINCT user_id 
                 FROM {$wpdb->usermeta}
-                WHERE meta_key IN ('first_name', 'last_name', '_sln_phone')
+                WHERE meta_key IN ('first_name', 'last_name', %s)
                 AND meta_value LIKE %s
                 LIMIT 50
-            ", $search_like));
+            ", $hide_phone ? 'last_name' : '_sln_phone', $search_like));
 
             $user_ids = array_unique(array_merge($user_ids, $meta_results));
         }

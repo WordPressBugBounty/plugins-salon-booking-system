@@ -10,5 +10,7 @@ $customer = $booking->getCustomer();
 $custom_url = $plugin->getSettings()->get('custom_feedback_url');
 $feedback_url = !empty($custom_url) ? $custom_url : home_url() . '?sln_customer_login=' . $customer->getHash() . '&feedback_id=' . $booking->getId();
 $msg = $plugin->getSettings()->get('feedback_message') . "\r\n" . $feedback_url;
-$msg = str_replace(array('[NAME]', '[SALON NAME]'), array($customer->getName(), $plugin->getSettings()->getSalonName($booking)), $msg);
-echo $plugin->getSettings()->get('sms_ascii_mode') ? remove_accents($msg) : $msg;
+// Guests have no customer record: use the name on the booking.
+$name = $customer->isEmpty() ? trim($booking->getDisplayName()) : $customer->getName();
+$msg = str_replace(array('[NAME]', '[SALON NAME]'), array($name, $plugin->getSettings()->getSalonName($booking)), $msg);
+echo SLN_Service_Sms::prepareText($msg, false);

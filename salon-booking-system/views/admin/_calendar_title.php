@@ -5,7 +5,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /** @var SLN_Wrapper_Booking $booking */
 $format = SLN_Plugin::getInstance()->format();
 $customer = empty($customer) ? $booking->getCustomer() : new SLN_Wrapper_Customer($customer, false);
-$booking_phone = esc_html($booking->getPhone());
+$booking_phone = SLN_Helper_HiddenContacts::isHidden('phone') ? '' : esc_html($booking->getPhone());
 ?><strong>
 </strong>
 <div class='sln-tooltip-header'>

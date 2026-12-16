@@ -49,6 +49,28 @@ abstract class SLN_Metabox_Abstract
 
     abstract protected function getFieldList();
 
+    /**
+     * Saving erases every field the form did not send. Some fields are left out of
+     * the form on purpose (edition, availability mode, a service that does not
+     * answer): keep their saved value instead.
+     *
+     * @param array $fields
+     * @param string[] $keys fields that are always sent when the form shows them
+     *                       (never checkboxes: an unticked one is not sent either)
+     * @return array
+     */
+    protected function withoutUnsentFields($fields, array $keys)
+    {
+        foreach ($keys as $key) {
+            // phpcs:ignore WordPress.Security.NonceVerification.Missing -- the nonce is checked in isValidRequest()
+            if (!isset($_POST[SLN_Metabox_Helper::getFieldName($this->getPostType(), $key)])) {
+                unset($fields[$key]);
+            }
+        }
+
+        return $fields;
+    }
+
     public function may_save_post($post_id, $post)
     {
         $pt = $this->getPostType();

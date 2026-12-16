@@ -132,7 +132,7 @@ $preferNewCustomerTab = !empty($bb->get('skip_forecast'))
 
     <form method="post" action="<?php echo esc_url($formAction) ?>" role="form" enctype="multipart/form-data">
         <?php
-        $fields = SLN_Enum_CheckoutFields::forDetailsStep()->filter('booking_hidden',false);
+        $fields = SLN_Enum_CheckoutFields::forDetailsStep();
         foreach($fields as $field) { //remove excessive quotes escaping
             if(!$field->isDefault()) {
                 $field->offsetSet('default_value', stripcslashes($field->offsetGet('default_value')));

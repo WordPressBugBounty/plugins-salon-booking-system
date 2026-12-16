@@ -16,6 +16,22 @@ class SLN_AI_Access
 	/** Tools that expose customer profiles. */
 	private static $customerTools = array('find_customer');
 
+	/** Write tools on bookings: the calendar's own access (manage_salon). */
+	private static $bookingTools = array('create_booking', 'create_bookings', 'update_booking', 'assign_bookings_assistant');
+
+	/** Write tools on posts: tool => post type key (see postTypeFor()). */
+	private static $postTypeTools = array(
+		'upsert_service'               => 'service',
+		'set_service_pricing'          => 'service',
+		'set_service_availabilities'   => 'service',
+		'set_service_assistants'       => 'service',
+		'upsert_assistant'             => 'attendant',
+		'set_assistant_availabilities' => 'attendant',
+		'set_assistant_holidays'       => 'attendant',
+		'upsert_resource'              => 'resource',
+		'upsert_discount'              => 'discount',
+	);
+
 	/**
 	 * @return array option key => current bool value
 	 */
@@ -107,18 +123,73 @@ class SLN_AI_Access
 	 */
 	public static function filterCatalog(array $catalog)
 	{
-		if (! self::restrictsCustomerData()) {
-			return $catalog;
-		}
+		$restrict = self::restrictsCustomerData();
 
 		return array_values(
 			array_filter(
 				$catalog,
-				function ($tool) {
-					return ! in_array($tool['name'], self::$customerTools, true);
+				function ($tool) use ($restrict) {
+					if ($restrict && in_array($tool['name'], self::$customerTools, true)) {
+						return false;
+					}
+
+					return self::canUseTool($tool);
 				}
 			)
 		);
+	}
+
+	/**
+	 * Write tools need the right to make the same change in the admin: the
+	 * salon settings capability for settings, the post type's edit rights for
+	 * services, assistants, resources and discounts. Lookups and booking tools
+	 * keep the assistant's own access check (manage_salon).
+	 *
+	 * Filtering the catalog is enough: the agent, confirm and undo only run
+	 * tools that are in it.
+	 *
+	 * @param array $tool name, tier
+	 * @return bool
+	 */
+	public static function canUseTool(array $tool)
+	{
+		$name = isset($tool['name']) ? (string) $tool['name'] : '';
+		$tier = isset($tool['tier']) ? (string) $tool['tier'] : 'apply';
+		if ($tier === 'guidance' || in_array($name, self::$bookingTools, true)) {
+			return true;
+		}
+		// Checked against the open page by SLN_AI_PageContext.
+		if (in_array($name, array('propose_page_changes', 'get_page_fields'), true)) {
+			return (bool) SLN_AI_PageContext::current();
+		}
+		if (isset(self::$postTypeTools[ $name ])) {
+			$type = self::postTypeFor(self::$postTypeTools[ $name ]);
+			$obj  = $type ? get_post_type_object($type) : null;
+
+			return $obj && current_user_can($obj->cap->edit_others_posts);
+		}
+
+		return current_user_can(apply_filters('salonviews/settings/capability', 'manage_salon_settings'));
+	}
+
+	/**
+	 * @param string $key
+	 * @return string
+	 */
+	private static function postTypeFor($key)
+	{
+		switch ($key) {
+			case 'service':
+				return SLN_Plugin::POST_TYPE_SERVICE;
+			case 'attendant':
+				return SLN_Plugin::POST_TYPE_ATTENDANT;
+			case 'resource':
+				return SLN_Plugin::POST_TYPE_RESOURCE;
+			case 'discount':
+				return class_exists('SLB_Discount_Plugin') ? SLB_Discount_Plugin::POST_TYPE_DISCOUNT : 'sln_discount';
+		}
+
+		return '';
 	}
 
 	/**

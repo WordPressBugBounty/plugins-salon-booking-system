@@ -86,14 +86,32 @@ class SLN_Wrapper_Customer {
 			$count    = count($bookings);
 
 			if (!empty($period)) {
-				$customer_time = SLN_TimeFunc::getPostTimestamp($this->object);
-				$current_time  = time();
+				// Below one the average would read as "no bookings".
+				$count /= $this->getActivePeriod($bookings) / $period;
 
-				$count /= ($current_time - $customer_time) / $period;
+				return round($count, 1);
 			}
 		}
 
 		return round($count);
+	}
+
+	/**
+	 * Seconds since the customer's first booking or registration, whichever is
+	 * older: accounts created by an import are younger than their bookings.
+	 * At least a month, so that a first visit isn't read as "30 a month".
+	 *
+	 * @param SLN_Wrapper_Booking[] $bookings
+	 * @return int
+	 */
+	private function getActivePeriod($bookings) {
+		$since = strtotime($this->object->user_registered . ' UTC');
+		$since = $since > 0 ? $since : time();
+		foreach ($bookings as $booking) {
+			$since = min($since, $booking->getStartsAt()->getTimestamp());
+		}
+
+		return max(time() - $since, MONTH_IN_SECONDS);
 	}
 
 	/**
@@ -112,10 +130,7 @@ class SLN_Wrapper_Customer {
 			}
 
 			if (!empty($period)) {
-				$customer_time = SLN_TimeFunc::getPostTimestamp($this->object);
-				$current_time  = time();
-
-				$amount /= ($current_time - $customer_time) / $period;
+				$amount /= $this->getActivePeriod($bookings) / $period;
 			}
 		}
 

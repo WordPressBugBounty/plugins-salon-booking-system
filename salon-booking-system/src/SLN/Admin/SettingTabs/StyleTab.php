@@ -13,7 +13,18 @@ class SLN_Admin_SettingTabs_StyleTab extends SLN_Admin_SettingTabs_AbstractTab {
 		'disable_google_fonts',
 		'hide_service_duration',
 		'disable_forecast_screen',
+		'admin_ui_classic',
 	);
+
+	protected function validate() {
+		// The form sends the three main colors; the lighter shades are worked out here.
+		if (!empty($this->submitted['style_colors']) && is_array($this->submitted['style_colors'])) {
+			$this->submitted['style_colors'] = SLN_Helper_CustomColorsCss::getPalette(
+				$this->submitted['style_colors'],
+				$this->settings->get('style_colors')
+			);
+		}
+	}
 
 	protected function postProcess() {
 		$this->settings->save();

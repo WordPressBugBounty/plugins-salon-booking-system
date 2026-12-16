@@ -57,6 +57,11 @@ class SLN_Action_Ajax_SetBookingStatus extends SLN_Action_Ajax_Abstract
 		if ($statusForLabel == SLN_Enum_BookingStatus::CONFIRMED || $statusForLabel == SLN_Enum_BookingStatus::PAID) $weight = 'bold';
 		$statusLabel = '<div style="width:14px !important; height:14px; border-radius:14px; border:2px solid '.$color.'; float:left; margin-top:2px;"></div> &nbsp;<span style="color:'.$color.'; font-weight:'.$weight.';">' . $status . '</span>';
 
+		if (SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Admin_BookingsOverview::flushKpis();
+			$statusLabel = SLN_Admin_BookingsOverview::badge($statusForLabel);
+		}
+
 		return array('success' => 1, 'status' => $statusLabel);
 	}
 }

@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </div>
 <br/>
 <div class="row">
-	<div class="col-xs-8"><input type="text" id="resend-notification" class="sln-input sln-input--text" value="<?php echo esc_attr($booking->getEmail()); ?>"/></div>
+	<div class="col-xs-8"><input type="text" id="resend-notification" class="sln-input sln-input--text" value="<?php echo esc_attr(SLN_Helper_HiddenContacts::show('email', $booking->getEmail())); ?>"/></div>
 	<div class="col-xs-4"><div class="row"><button class="button" id="resend-notification-submit"
 	                               value="submit"><?php echo esc_html__('Send', 'salon-booking-system') ?></button></div></div>
 </div>
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <?php if($settings->isPayEnabled() && $settings->get('pay')): ?>
 	<h3><?php esc_html_e('Re-send payment link', 'salon-booking-system') ?></h3>
 	<div class="row">
-		<div class="col-xs-8"><input type="text" id="resend-payment" class="sln-input sln-input--text" value="<?php echo esc_attr($booking->getEmail()); ?>"/></div>
+		<div class="col-xs-8"><input type="text" id="resend-payment" class="sln-input sln-input--text" value="<?php echo esc_attr(SLN_Helper_HiddenContacts::show('email', $booking->getEmail())); ?>"/></div>
 		<div class="col-xs-4"><div class="row"><button class="button" id="resend-payment-submit"
 		                      value="submit"><?php echo esc_html__('Send', 'salon-booking-system') ?></button></div></div>
 	</div>

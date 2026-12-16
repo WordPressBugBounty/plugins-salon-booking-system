@@ -9,4 +9,4 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 $msg = $plugin->getSettings()->get('follow_up_message') . "\r\n" . home_url() . '?sln_customer_login=' . $customer->getHash();
 $msg = str_replace(array('[NAME]', '[SALON NAME]'), array($customer->getName(), $plugin->getSettings()->getSalonName()), $msg);
-echo $plugin->getSettings()->get('sms_ascii_mode') ? remove_accents($msg) : $msg;
+echo SLN_Service_Sms::prepareText($msg, false);

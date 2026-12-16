@@ -11,6 +11,45 @@ $nested_enabled    = $plugin->getSettings()->get('nested_bookings_enabled');
 $sequential_strict = $plugin->getSettings()->get('do_not_nest_same_booking_services');
 $hold_assistants   = SLN_Helper_Availability_MultiAttendantHold::isEnabled();
 ?>
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	SLN_Admin_SettingsSection::open('sln-nesting_logic_options', __('Nesting logic options', 'salon-booking-system'), __('What happens during a break, and in bookings with more than one service.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<section class="sbs-sms__part is-first" aria-labelledby="sbs-nest-others">
+		<h3 class="sbs-sub__title" id="sbs-nest-others"><?php esc_html_e('Other customers', 'salon-booking-system'); ?></h3>
+		<div class="sbs-sms__sets">
+			<?php
+			SLN_Admin_SettingsSection::set('nested_bookings_enabled', $nested_enabled, array(
+				'label' => __('Take other bookings during a break', 'salon-booking-system'),
+				'help' => __('For every service that has a break. Example: a service from 16:00 to 18:00 has a break at 17:00. At 17:00 another customer can start.', 'salon-booking-system'),
+				'was' => __('Nested bookings using service break', 'salon-booking-system'),
+				'pro' => true,
+			));
+			?>
+		</div>
+	</section>
+	<section class="sbs-sms__part" aria-labelledby="sbs-nest-same">
+		<h3 class="sbs-sub__title" id="sbs-nest-same"><?php esc_html_e('Several services in one booking', 'salon-booking-system'); ?></h3>
+		<div class="sbs-sms__sets">
+			<?php
+			SLN_Admin_SettingsSection::set('do_not_nest_same_booking_services', $sequential_strict, array(
+				'label' => __('Wait for the break to end', 'salon-booking-system'),
+				'help' => __('The next service starts only after the one before it and its break are over. If two services must start together, use parallel execution on the service page.', 'salon-booking-system'),
+				'was' => __('Do not nest same booking services', 'salon-booking-system'),
+			));
+			SLN_Admin_SettingsSection::set('multi_attendant_hold', $hold_assistants, array(
+				'label' => __('Keep all assistants busy for the whole booking', 'salon-booking-system'),
+				'help' => __('When off, each assistant is busy only during their own services. Example: a haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until 17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30.', 'salon-booking-system'),
+				'was' => __('Hold all assistants for the whole booking', 'salon-booking-system'),
+			));
+			?>
+		</div>
+	</section>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
 <div id="sln-nesting_logic_options" class="sln-box sln-box--main sln-box--haspanel">
 	<h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Nesting logic options', 'salon-booking-system'); ?>
 		<span><?php esc_html_e('High-end mode: control how breaks interact with other bookings and with multiple services in one booking.', 'salon-booking-system'); ?></span>

@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "بستن"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "بعد"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "ذخیره کردن"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "تازه‌ها"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ظاهر تازه‌ای دارد"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "همان امکانات، با دسترسی آسان‌تر. این‌ها تغییر کرده‌اند:"
+
+msgid "Clearer pages"
+msgstr "صفحه‌های واضح‌تر"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "خدمات، دستیاران، مشتریان و تنظیمات به بخش‌هایی تقسیم شده‌اند که می‌توانید باز و بسته کنید و هر کدام خلاصه‌ای کوتاه دارد."
+
+msgid "Search on every list"
+msgstr "جستجو در همه فهرست‌ها"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "نتایج هم‌زمان با تایپ شما به‌روز می‌شوند. فیلترهای رزرو به محض انتخاب اعمال می‌شوند."
+
+msgid "Save without scrolling"
+msgstr "ذخیره بدون پیمایش"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "وقتی چیزی را تغییر می‌دهید، دکمه «ذخیره کردن» در پایین صفحه باقی می‌ماند."
+
+msgid "Old names are still shown"
+msgstr "نام‌های قدیمی هنوز نمایش داده می‌شوند"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "فیلدی که نامش تغییر کرده، برچسب قدیمی‌اش را نشان می‌دهد، مانند %s"
+
+msgid "Was “Hide prices”."
+msgstr "قبلاً «پنهان کردن قیمت‌ها»."
+
+msgid "Can’t find a setting?"
+msgstr "تنظیمی را پیدا نمی‌کنید؟"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "از دستیار هوش مصنوعی در گوشه هر صفحه تنظیمات بپرسید. جای تنظیم را به شما نشان می‌دهد یا آن را برایتان تغییر می‌دهد."
+
+msgid "Take a 1-minute tour"
+msgstr "یک تور ۱ دقیقه‌ای ببینید"
+
+msgid "Got it"
+msgstr "متوجه شدم"
+
+msgid "Prefer the old layout for now?"
+msgstr "فعلاً چیدمان قدیمی را ترجیح می‌دهید؟"
+
+msgid "Switch back in Settings → Style"
+msgstr "بازگشت از تنظیمات → استایل"
+
+msgid "New"
+msgstr "جدید"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "مرحله %1$d از %2$d"
+
+msgid "Skip tour"
+msgstr "رد کردن تور"
+
+msgid "Done"
+msgstr "تمام"
+
+msgid "Close the tour"
+msgstr "بستن تور"
+
+msgid "Pages are now in sections"
+msgstr "صفحه‌ها اکنون بخش‌بندی شده‌اند"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "برای باز یا بسته کردن یک بخش، روی عنوان آن کلیک کنید. در خدمات، دستیاران و مشتریان، بخش بسته خلاصه‌ای کوتاه از محتوایش را نشان می‌دهد."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "به محض اینکه چیزی را تغییر دهید، این نوار در پایین صفحه ظاهر می‌شود و تا وقتی ذخیره یا لغو کنید همان‌جا می‌ماند."
+
+msgid "You have unsaved changes"
+msgstr "تغییرات ذخیره‌نشده دارید"
+
+msgid "Discard"
+msgstr "لغو تغییرات"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "از دستیار هوش مصنوعی اینجا بپرسید. جای تنظیم را به شما نشان می‌دهد یا آن را برایتان تغییر می‌دهد."

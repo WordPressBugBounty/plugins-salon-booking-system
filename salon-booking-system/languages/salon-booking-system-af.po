@@ -3121,7 +3121,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Maak toe"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6650,7 +6650,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Stoor"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12183,3 +12183,92 @@ msgstr ""
 
 #~ msgid "Publish"
 #~ msgstr "Publiseer"
+
+msgid "What’s new"
+msgstr "Wat is nuut"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking het 'n nuwe voorkoms"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Dieselfde funksies, makliker om te vind. Dit is wat verander het:"
+
+msgid "Clearer pages"
+msgstr "Duideliker bladsye"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Dienste, assistente, kliënte en instellings is in afdelings verdeel wat jy oop- en toemaak, elk met 'n kort opsomming."
+
+msgid "Search on every list"
+msgstr "Soek op elke lys"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Resultate word bygewerk terwyl jy tik. Besprekingsfilters word toegepas sodra jy hulle kies."
+
+msgid "Save without scrolling"
+msgstr "Stoor sonder om te blaai"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Wanneer jy iets verander, bly die Stoor-knoppie onderaan die skerm."
+
+msgid "Old names are still shown"
+msgstr "Ou name word steeds gewys"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "'n Hernoemde veld wys sy ou etiket, soos %s"
+
+msgid "Was “Hide prices”."
+msgstr "Was “Versteek pryse”."
+
+msgid "Can’t find a setting?"
+msgstr "Kan jy nie 'n instelling vind nie?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Vra die KI-assistent in die hoek van enige instellingsbladsy. Dit wys jou waar die instelling is, of verander dit vir jou."
+
+msgid "Take a 1-minute tour"
+msgstr "Neem 'n toer van 1 minuut"
+
+msgid "Got it"
+msgstr "Verstaan"
+
+msgid "Prefer the old layout for now?"
+msgstr "Verkies jy vir eers die ou uitleg?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Skakel terug in Instellings → Styl"
+
+msgid "New"
+msgstr "Nuut"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Stap %1$d van %2$d"
+
+msgid "Skip tour"
+msgstr "Slaan toer oor"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Close the tour"
+msgstr "Maak die toer toe"
+
+msgid "Pages are now in sections"
+msgstr "Bladsye is nou in afdelings"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik op 'n titel om dit oop of toe te maak. By dienste, assistente en kliënte wys 'n toe afdeling 'n kort opsomming van wat daarin is."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sodra jy iets verander, verskyn hierdie balk onderaan die skerm. Dit bly daar totdat jy stoor of weggooi."
+
+msgid "You have unsaved changes"
+msgstr "Jy het ongestoorde veranderinge"
+
+msgid "Discard"
+msgstr "Gooi weg"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Vra die KI-assistent hier. Dit wys jou waar die instelling is, of verander dit vir jou."

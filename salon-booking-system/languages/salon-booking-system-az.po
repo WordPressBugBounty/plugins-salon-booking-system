@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Bağla"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Növbəti"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Yadda saxla"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Yeniliklər"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking yeni görünüşdədir"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Eyni imkanlar, daha asan tapılır. Dəyişikliklər bunlardır:"
+
+msgid "Clearer pages"
+msgstr "Daha aydın səhifələr"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Xidmətlər, işçilər, müştərilər və tənzimləmələr açıb-bağlaya biləcəyiniz bölmələrə ayrılıb, hər birinin qısa xülasəsi var."
+
+msgid "Search on every list"
+msgstr "Hər siyahıda axtarış"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Nəticələr siz yazdıqca yenilənir. Rezervasiya filtrləri seçilən kimi tətbiq olunur."
+
+msgid "Save without scrolling"
+msgstr "Sürüşdürmədən yadda saxlayın"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Nəyisə dəyişdikdə «Yadda saxla» düyməsi ekranın aşağısında qalır."
+
+msgid "Old names are still shown"
+msgstr "Köhnə adlar hələ də göstərilir"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Adı dəyişdirilmiş sahə köhnə adını göstərir, məsələn, %s"
+
+msgid "Was “Hide prices”."
+msgstr "Əvvəl «Qiymətləri gizlət» idi."
+
+msgid "Can’t find a setting?"
+msgstr "Tənzimləməni tapa bilmirsiniz?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "İstənilən tənzimləmələr səhifəsinin küncündəki Sİ köməkçisindən soruşun. O, tənzimləmənin harada olduğunu göstərir və ya onu sizin üçün dəyişir."
+
+msgid "Take a 1-minute tour"
+msgstr "1 dəqiqəlik tura başlayın"
+
+msgid "Got it"
+msgstr "Aydındır"
+
+msgid "Prefer the old layout for now?"
+msgstr "Hələlik köhnə görünüşə üstünlük verirsiniz?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Tənzimləmələr → Üslub bölməsində geri qayıdın"
+
+msgid "New"
+msgstr "Yeni"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Addım %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Turu keç"
+
+msgid "Done"
+msgstr "Hazırdır"
+
+msgid "Close the tour"
+msgstr "Turu bağla"
+
+msgid "Pages are now in sections"
+msgstr "Səhifələr indi bölmələrə ayrılıb"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Açmaq və ya bağlamaq üçün başlığa klikləyin. Xidmətlər, işçilər və müştərilər səhifələrində bağlı bölmə içindəkilərin qısa xülasəsini göstərir."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Nəyisə dəyişən kimi bu panel ekranın aşağısında görünür. Siz yadda saxlayana və ya ləğv edənə qədər orada qalır."
+
+msgid "You have unsaved changes"
+msgstr "Yadda saxlanılmamış dəyişiklikləriniz var"
+
+msgid "Discard"
+msgstr "Ləğv et"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Burada Sİ köməkçisindən soruşun. O, tənzimləmənin harada olduğunu göstərir və ya onu sizin üçün dəyişir."

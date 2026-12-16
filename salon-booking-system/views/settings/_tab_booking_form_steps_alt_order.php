@@ -8,6 +8,24 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 ?>
 
+<?php if (SLN_Action_InitScripts::isAdminUiV2()) :
+	SLN_Admin_SettingsSection::open('sln-booking_steps_order', __('Booking steps order', 'salon-booking-system'), __('What customers choose first on the booking form.', 'salon-booking-system'));
+	?>
+<div class="sbs-sms sbs-rules-set">
+	<div class="sbs-sms__sets is-first">
+		<?php
+		SLN_Admin_SettingsSection::set('form_steps_alt_order', $helper->getOpt('form_steps_alt_order'), array(
+			'label' => __('Choose the date and time last', 'salon-booking-system'),
+			'help' => __('On: services, assistant, date and time. Off: date and time, services, assistant.', 'salon-booking-system'),
+			'was' => __('Change order', 'salon-booking-system'),
+		));
+		?>
+	</div>
+</div>
+	<?php
+	SLN_Admin_SettingsSection::close();
+	return;
+endif; ?>
     <div id="sln-booking_steps_order" class="sln-box sln-box--main sln-box--haspanel">
         <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('Booking steps order', 'salon-booking-system');?></h2>
         <div class="collapse sln-box__panelcollapse">

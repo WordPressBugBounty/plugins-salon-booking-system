@@ -10,6 +10,12 @@ sum(
 	// link anchor, link text
 );
 ?>
+<?php
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+    include $this->plugin->getViewFile('settings/_support');
+    return;
+}
+?>
 <div class="sln-box sln-box--pb sln-box--main">
     <div class="row">
         <div class="col-xs-12">

@@ -3111,7 +3111,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Сап"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6559,7 +6559,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Салгыы"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6635,7 +6635,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Уур"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12159,3 +12159,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Туох саҥа"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking саҥа көстүүлэннэ"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Оннук кыахтар, ол эрээри булар судургу. Маннык уларыйыылар:"
+
+msgid "Clearer pages"
+msgstr "Ордук өйдөнөр сирэйдэр"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Өҥөлөр, көмөлөһөөччүлэр, клиеннэр уонна туруоруулар аһыллар-сабыллар салааларга араарылыннылар, хас биирдиэлэрэ кылгас ис хоһоонноох."
+
+msgid "Search on every list"
+msgstr "Хас биирдии испииһэккэ көрдөөһүн"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Суруйа олордоххуна түмүктэр саҥардыллаллар. Бронь сиидэлэрэ талбытыҥ кытта үлэлииллэр."
+
+msgid "Save without scrolling"
+msgstr "Сыҕарыппакка ууруу"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Туох эмэни уларыттаххына, «Уур» тимэх экран аллараа өттүгэр турар."
+
+msgid "Old names are still shown"
+msgstr "Эргэ ааттар өссө көстөллөр"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Аата уларыйбыт хонуу эргэ аатын көрдөрөр, холобур %s"
+
+msgid "Was “Hide prices”."
+msgstr "Урут: «Сыанаҕы кистээ»."
+
+msgid "Can’t find a setting?"
+msgstr "Туруорууну булбаккын дуо?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Ханнык баҕарар туруоруу сирэйин муннугар баар AI көмөлөһөөччүттэн ыйыт. Кини туруоруу ханна баарын көрдөрөр эбэтэр эн оннугар уларытар."
+
+msgid "Take a 1-minute tour"
+msgstr "1 мүнүүтэлээх билиһиннэриини көр"
+
+msgid "Got it"
+msgstr "Өйдөөтүм"
+
+msgid "Prefer the old layout for now?"
+msgstr "Билигин эргэ көстүүнү ордороҕун дуо?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Туруоруулар → Истиил иһигэр төнүн"
+
+msgid "New"
+msgstr "Саҥа"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Хардыы %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Билиһиннэриини көтүт"
+
+msgid "Done"
+msgstr "Бэлэм"
+
+msgid "Close the tour"
+msgstr "Билиһиннэриини сап"
+
+msgid "Pages are now in sections"
+msgstr "Сирэйдэр билигин салааларга араарыллыбыттар"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Салааны аһарга эбэтэр сабарга аатын баттаа. Өҥөлөр, көмөлөһөөччүлэр уонна клиеннэр сирэйдэригэр сабыллыбыт салаа иһинээҕитин кылгастык көрдөрөр."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Туох эмэни уларыттаҕыҥ кытта бу строка экран аллараа өттүгэр көстөр. Ууруоххар эбэтэр сотуоххар диэри онно турар."
+
+msgid "You have unsaved changes"
+msgstr "Ууруллубатах уларытыылар бааллар"
+
+msgid "Discard"
+msgstr "Сот"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Манна AI көмөлөһөөччүттэн ыйыт. Кини туруоруу ханна баарын көрдөрөр эбэтэр эн оннугар уларытар."

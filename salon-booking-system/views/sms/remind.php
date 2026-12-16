@@ -33,12 +33,8 @@ if ($template) {
 	$template
     );
 
-    if (strlen($message) > 160) {
-	$more_string = __('...more details in the email confirmation', 'salon-booking-system');
-	$message     = substr($message, 0, ( 159 - strlen($more_string))) . $more_string;
-    }
 
-    echo $plugin->getSettings()->get('sms_ascii_mode') ? remove_accents($message) : $message;
+    echo SLN_Service_Sms::prepareText($message);
 
     return;
 }
@@ -61,8 +57,4 @@ foreach($booking->getBookingServices()->getItems() as $bookingService){
 					$bookingService->getService()->getTitle()).' ';
 }
 $message .= __('Price','salon-booking-system') .': '. $booking->getAmount();
-if(strlen($message)>160){
-	$more_string = __('...more details in the email confirmation','salon-booking-system');
-	$message = substr($message, 0, ( 159 - strlen($more_string))).$more_string;
-}
-echo $plugin->getSettings()->get('sms_ascii_mode') ? remove_accents($message) : $message;
+echo SLN_Service_Sms::prepareText($message);

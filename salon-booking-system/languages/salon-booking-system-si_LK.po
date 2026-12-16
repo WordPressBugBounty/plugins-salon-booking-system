@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "වසන්න"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "ඊළඟ"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "සුරකින්න"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "අලුත් දේ"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking නව පෙනුමක් ලබා ඇත"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "එම විශේෂාංගම, සොයා ගැනීමට පහසුයි. වෙනස් වූ දේ මෙන්න:"
+
+msgid "Clearer pages"
+msgstr "වඩා පැහැදිලි පිටු"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "සේවා, සහායකයින්, පාරිභෝගිකයින් සහ සැකසුම් ඔබට විවෘත කර වසා දැමිය හැකි කොටස්වලට බෙදා ඇති අතර, සෑම එකකම කෙටි සාරාංශයක් ඇත."
+
+msgid "Search on every list"
+msgstr "සෑම ලැයිස්තුවකම සෙවීම"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "ඔබ ටයිප් කරන විට ප්‍රතිඵල යාවත්කාලීන වේ. වෙන්කිරීම් පෙරහන් ඔබ තෝරාගත් වහාම යෙදේ."
+
+msgid "Save without scrolling"
+msgstr "අනුචලනය නොකර සුරකින්න"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "ඔබ යමක් වෙනස් කළ විට, සුරකින්න බොත්තම තිරයේ පහළින් රැඳී පවතී."
+
+msgid "Old names are still shown"
+msgstr "පැරණි නම් තවමත් පෙන්වයි"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "නම වෙනස් කළ ක්ෂේත්‍රයක් එහි පැරණි ලේබලය පෙන්වයි, උදා. %s"
+
+msgid "Was “Hide prices”."
+msgstr "පෙර “මිල ගණන් සඟවන්න”."
+
+msgid "Can’t find a setting?"
+msgstr "සැකසුමක් සොයාගත නොහැකිද?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ඕනෑම සැකසුම් පිටුවක කෙළවරේ ඇති AI සහායකයාගෙන් අසන්න. එය සැකසුම කොහිද යන්න ඔබට පෙන්වයි, නැතහොත් ඔබ වෙනුවෙන් එය වෙනස් කරයි."
+
+msgid "Take a 1-minute tour"
+msgstr "මිනිත්තු 1ක මඟපෙන්වීමක් බලන්න"
+
+msgid "Got it"
+msgstr "තේරුණා"
+
+msgid "Prefer the old layout for now?"
+msgstr "දැනට පැරණි පිරිසැලසුමට කැමතිද?"
+
+msgid "Switch back in Settings → Style"
+msgstr "සැකසුම් → විලාසය තුළ ආපසු මාරු කරන්න"
+
+msgid "New"
+msgstr "නව"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "පියවර %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "මඟපෙන්වීම මඟ හරින්න"
+
+msgid "Done"
+msgstr "නිමයි"
+
+msgid "Close the tour"
+msgstr "මඟපෙන්වීම වසන්න"
+
+msgid "Pages are now in sections"
+msgstr "පිටු දැන් කොටස්වලට බෙදා ඇත"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "කොටසක් විවෘත කිරීමට හෝ වැසීමට මාතෘකාවක් ක්ලික් කරන්න. සේවා, සහායකයින් සහ පාරිභෝගිකයින් පිටුවල, වසා ඇති කොටසක් එහි අන්තර්ගතයේ කෙටි සාරාංශයක් පෙන්වයි."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "ඔබ යමක් වෙනස් කළ වහාම, මෙම තීරුව තිරයේ පහළින් දිස් වේ. ඔබ සුරකින තුරු හෝ වෙනස්කම් ඉවත ලන තුරු එය එහි රැඳී පවතී."
+
+msgid "You have unsaved changes"
+msgstr "ඔබට නොසුරකින ලද වෙනස්කම් ඇත"
+
+msgid "Discard"
+msgstr "ඉවතලන්න"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "AI සහායකයාගෙන් මෙතැනින් අසන්න. එය සැකසුම කොහිද යන්න ඔබට පෙන්වයි, නැතහොත් ඔබ වෙනුවෙන් එය වෙනස් කරයි."

@@ -30,6 +30,24 @@ class SLB_Discount_Metabox_Discount extends SLN_Metabox_Abstract
     public function add_meta_boxes()
     {
         $postType = $this->getPostType();
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            // One box with sections (views/discount/metabox/discount_v2.php). Its id is
+            // the one the v2 styles of the service and assistant pages use.
+            add_meta_box(
+                'sln_service-details',
+                __('Discount details', 'salon-booking-system'),
+                array($this, 'v2_meta_box'),
+                $postType,
+                'normal',
+                'high'
+            );
+            // The classic page puts its first box in place of WordPress' excerpt box
+            // (same id), so the excerpt was never in the form: keep it out.
+            remove_meta_box('postexcerpt', $postType, 'normal');
+            remove_meta_box('postexcerpt', $postType, 'side');
+            remove_meta_box('postimagediv', $postType, 'side');
+            return;
+        }
         add_meta_box(
             'postexcerpt',
             __('Discount details', 'salon-booking-system'),
@@ -66,6 +84,43 @@ class SLB_Discount_Metabox_Discount extends SLN_Metabox_Abstract
                 $postType,
                 'normal'
             );
+        }
+    }
+
+    /**
+     * Admin UI v2: every section in one box. The hooks of the four classic boxes
+     * still fire, in the same order and with the same arguments.
+     */
+    public function v2_meta_box($object, $box)
+    {
+        global $pagenow;
+        $html = $this->getPlugin()->loadView(
+            'metabox/discount_v2',
+            array(
+                'metabox'  => $this,
+                'settings' => $this->getPlugin()->getSettings(),
+                'discount' => SLB_Discount_Plugin::getInstance()->createDiscount($object),
+                'postType' => $this->getPostType(),
+                'helper'   => new SLN_Metabox_Helper(),
+            )
+        );
+        echo $html; // escaped in the view
+        $pt = $this->getPostType();
+        do_action($pt.'_details_meta_box', $object, $box);
+        do_action($pt.'_advanced_meta_box', $object, $box);
+        do_action($pt.'_exclusion_rules_meta_box', $object, $box);
+        if ($pagenow === 'post.php') {
+            // The classic history box is there when editing.
+            do_action($pt.'_history_meta_box', $object, $box);
+        }
+    }
+
+    protected function enqueueAssets()
+    {
+        parent::enqueueAssets();
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            // After admin-discount.js has taken the new-rule template out of the form.
+            SLN_Action_InitScripts::enqueueEntityForm(array('admin-discount'));
         }
     }
 

@@ -38,6 +38,7 @@ class SLN_AI_ToolRegistry
 		require_once $dir . 'ExtendedSettings.php';
 		require_once $dir . 'Catalog.php';
 		require_once $dir . 'StyleNotify.php';
+		require_once $dir . 'PageFields.php';
 		self::$loaded = true;
 	}
 
@@ -695,7 +696,7 @@ class SLN_AI_ToolRegistry
 				'name'        => 'set_booking_style_colors',
 				'tier'        => 'confirm',
 				'class'       => 'SLN_AI_Tools_SetBookingStyleColors',
-				'description' => 'Update style_shortcode / style_colors_enabled / style_colors map.',
+				'description' => 'Update style_shortcode (booking form size: small, medium or large) / style_colors_enabled / style_colors map. Color keys: main-a, text-a, background-a, as #RRGGBB or rgba(). Send only the ones to change; lighter shades are worked out automatically.',
 				'parameters'  => array(
 					'type'       => 'object',
 					'properties' => array(
@@ -820,7 +821,60 @@ class SLN_AI_ToolRegistry
 			),
 		);
 
+		if (SLN_AI_PageContext::current()) {
+			$catalog = array_merge($this->pageTools(), $catalog);
+		}
+
 		return SLN_AI_Access::filterCatalog($catalog);
+	}
+
+	/**
+	 * Tools on the admin page the panel is open on.
+	 *
+	 * @return array[]
+	 */
+	private function pageTools()
+	{
+		return array(
+			array(
+				'name'        => 'propose_page_changes',
+				'tier'        => 'confirm',
+				'class'       => 'SLN_AI_Tools_ProposePageChanges',
+				'description' => 'Change fields of the open page (PAGE): exact field names, checkbox true/false, select option values. Shows a before/after card.',
+				'parameters'  => array(
+					'type'       => 'object',
+					'required'   => array('changes'),
+					'properties' => array(
+						'changes' => array(
+							'type'     => 'array',
+							'minItems' => 1,
+							'maxItems' => SLN_AI_PageContext::MAX_CHANGES,
+							'items'    => array(
+								'type'       => 'object',
+								'required'   => array('field', 'value'),
+								'properties' => array(
+									'field' => array('type' => 'string', 'description' => 'Field name from PAGE'),
+									'value' => array('type' => array('string', 'number', 'boolean')),
+								),
+							),
+						),
+						'reason'  => array('type' => 'string', 'description' => 'One short sentence on why, in the merchant\'s language'),
+					),
+				),
+			),
+			array(
+				'name'        => 'get_page_fields',
+				'tier'        => 'guidance',
+				'class'       => 'SLN_AI_Tools_GetPageFields',
+				'description' => 'List fields of one section of the open page when PAGE says some were not listed.',
+				'parameters'  => array(
+					'type'       => 'object',
+					'properties' => array(
+						'section' => array('type' => 'string', 'description' => 'Section name as in PAGE'),
+					),
+				),
+			),
+		);
 	}
 
 	/**
@@ -1074,6 +1128,33 @@ class SLN_AI_ToolRegistry
 			. 'Human support: when the merchant asks to contact/email/talk to support or a person, or the problem needs the team (bug, license, billing, still broken after the documented steps), call contact_support with a summary of the conversation. It only shows a button: never say the message was sent, never ask for their email. '
 			. 'Add-ons are guidance-only (never invent install/license steps that write secrets). '
 			. SLN_AI_Edition::instructionsSnippet() . ' '
-			. SLN_AI_Multishop::instructionsSnippet();
+			. SLN_AI_Multishop::instructionsSnippet()
+			. self::pageInstructions();
+	}
+
+	/**
+	 * Rules and PAGE block when the panel is open on a settings, service or
+	 * assistant page. Empty elsewhere (calendar, AI Setup page).
+	 *
+	 * @return string
+	 */
+	public static function pageInstructions()
+	{
+		$page = SLN_AI_PageContext::current();
+		if (! $page) {
+			return '';
+		}
+
+		return "\n\nPAGE RULES (the merchant is on an admin page; PAGE below lists its fields):\n"
+			. "1. A question about something on this page: answer from PAGE (label, help, current value). Say in one or two sentences what the setting does for their salon and where it is (section name).\n"
+			. "2. A request to change something on this page: call propose_page_changes with the exact field names of PAGE. Never use other write tools (set_*, upsert_*) for fields that are on this page, and never invent field names. Only the fields the request needs; keep related fields consistent (e.g. turn on the switch that enables a value you set).\n"
+			. "3. When the request is clear, call propose_page_changes at once; mention optional extras (a message text, a related setting) in the reason instead of asking first. Ask one short question only when the value itself is unclear (which option, how many minutes, which day) or the change would not work without another choice the merchant must make (e.g. a deposit needs online payments and a payment method). Prefer an option of the list; quote its label.\n"
+			. "4. Checkbox values are true/false and mean what the label says (\"Hide…\" on = hidden). Durations and times are HH:MM. Prices use a dot for decimals.\n"
+			. "5. Fields of type secret (API keys, tokens, passwords, licence keys) are never read, written or repeated: tell the merchant which field to paste it into. If the merchant pastes a secret in the chat, do not repeat it.\n"
+			. "6. LOCKED fields cannot be changed through you; do not propose them. Say why in plain words: PRO = needs the PRO edition (upgrade); manager = only the salon's managers can change it; secret = paste it yourself in that field; people list = choose the user account yourself from that field's list on this page; disabled = turn on the setting it depends on first. Do not call a LOCKED field on or off unless PAGE shows it.\n"
+			. "7. Something that lives on another page (salon opening hours or holidays while on a service, a booking, another service): use the matching tool as usual, and say it is saved on that page.\n"
+			. "8. Weekly hours, holidays and other rule editors of this service or assistant: use set_service_availabilities / set_assistant_availabilities / set_assistant_holidays (they check the salon hours), not propose_page_changes. Which assistants do a service: set_service_assistants.\n"
+			. "9. After the card, the merchant presses Apply and save; the tool result on the next message says if it was saved. If the form has unsaved changes, warn that saving will keep them too.\n\n"
+			. $page->promptBlock();
 	}
 }

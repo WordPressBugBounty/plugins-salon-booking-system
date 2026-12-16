@@ -344,7 +344,8 @@ class SLN_Plugin
             $admin_users = get_users(array(
                 'role' => 'administrator'
             ));
-            wp_mail($settings['to'], $settings['subject'], $content, $headers, $settings['attachments']);
+            // Subjects are stored escaped, but an email subject is plain text.
+            wp_mail($settings['to'], SLN_Service_Sms::plainText($settings['subject']), $content, $headers, $settings['attachments']);
 
             remove_filter('wp_mail_content_type', 'sln_html_content_type');
         } finally {

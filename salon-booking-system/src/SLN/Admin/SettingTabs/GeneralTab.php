@@ -3,6 +3,10 @@
 
 class SLN_Admin_SettingTabs_GeneralTab extends SLN_Admin_SettingTabs_AbstractTab
 {
+	const DEFAULT_NEW_BOOKING_SUBJECT = 'Your booking for [DATE] at [TIME] at [SALON NAME]';
+	const DEFAULT_REMINDER_SUBJECT = 'Your booking reminder for [DATE] at [TIME] at [SALON NAME]';
+	const DEFAULT_BOOKING_EMAIL = "Hi [NAME],\r\ntake note of the details of your reservation at [SALON NAME]";
+
 	protected $fields = array(
 		'gen_name',
 		'gen_email',
@@ -139,30 +143,28 @@ class SLN_Admin_SettingTabs_GeneralTab extends SLN_Admin_SettingTabs_AbstractTab
 
 		$this->submitted['email_subject'] = !empty($this->submitted['email_subject']) ?
 		esc_html($this->submitted['email_subject']) :
-		'Your booking reminder for [DATE] at [TIME] at [SALON NAME]';
+		self::DEFAULT_REMINDER_SUBJECT;
 		$this->submitted['booking_update_message'] = !empty($this->submitted['booking_update_message']) ?
 		esc_html($this->submitted['booking_update_message']) :
-		'Hi [NAME],\r\ntake note of the details of your reservation at [SALON NAME]';
+		self::DEFAULT_BOOKING_EMAIL;
 		$this->submitted['email_nb_subject'] = !empty($this->submitted['email_nb_subject']) ?
 		esc_html($this->submitted['email_nb_subject']) :
-		'Your booking for [DATE] at [TIME] at [SALON NAME]';
+		self::DEFAULT_NEW_BOOKING_SUBJECT;
 		$this->submitted['new_booking_message'] = !empty($this->submitted['new_booking_message']) ?
 		esc_html($this->submitted['new_booking_message']) :
-		'Hi [NAME],\r\ntake note of the details of your reservation at [SALON NAME]';
-		$this->submitted['follow_up_message'] = !empty($this->submitted['follow_up_message']) ?
-		esc_html($this->submitted['follow_up_message']) :
-		'Hi [NAME],\r\nIt\'s been a while since your last visit, would you like to book a new appointment with us?\r\n\r\nWe look forward to seeing you again.';
-		$this->submitted['follow_up_message'] = substr(esc_html($this->submitted['follow_up_message']), 0, 500);
-		$this->submitted['feedback_message'] = !empty($this->submitted['feedback_message']) ?
-		esc_html($this->submitted['feedback_message']) :
-		'Hi [NAME],\r\nwould you like to leave a review on your last appointment at [SALON NAME]?\r\nYour feedback we\'ll help us improving our services and providing you a better experience in the future.';
-		$this->submitted['feedback_message'] = substr(esc_html($this->submitted['feedback_message']), 0, 500);
+		self::DEFAULT_BOOKING_EMAIL;
+		$this->submitted['follow_up_message'] = self::limitText(!empty($this->submitted['follow_up_message']) ?
+			$this->submitted['follow_up_message'] :
+			self::getDefaultFollowUpMessage());
+		$this->submitted['feedback_message'] = self::limitText(!empty($this->submitted['feedback_message']) ?
+			$this->submitted['feedback_message'] :
+			self::getDefaultFeedbackMessage());
 		$this->submitted['feedback_email_subject'] = $this->submitted['feedback_email_subject'] ? esc_html($this->submitted['feedback_email_subject']) :
 		$this->plugin->getSettings()->getSalonName();
 		if ($this->submitted['sms_test_number'] && $this->submitted['sms_test_message']) {
 			$this->sendTestSms(
 				$this->submitted['sms_test_number'],
-				esc_html($this->submitted['sms_test_message'])
+				$this->submitted['sms_test_message']
 			);
 		}
 		$this->submitted['sms_test_number'] = '';
@@ -259,9 +261,9 @@ class SLN_Admin_SettingTabs_GeneralTab extends SLN_Admin_SettingTabs_AbstractTab
     protected function sendTestSms($number, $message)
     {
 		$sms = $this->plugin->sms();
-		$sms->send($number, $message);
-		if ($sms->hasError()) {
-			$this->showAlert('error', $sms->getError());
+		// This runs before the settings are saved: test what was typed, not the old details.
+		if (!$sms->sendTest($number, $message, $this->submitted)) {
+			$this->showAlert('error', esc_html($sms->getError()));
 		} else {
 			$this->showAlert(
 				'success',
@@ -283,6 +285,29 @@ class SLN_Admin_SettingTabs_GeneralTab extends SLN_Admin_SettingTabs_AbstractTab
 	public static function getDefaultSmsNotificationMessageCanceled() {
         return __("Hi [NAME],\r\nyour reservation at [SALON NAME] on [DATE] at [TIME] has been canceled.\r\nThank you.","salon-booking-system");
 	}
+
+    /**
+     * Message of at most 500 characters, escaped as it is stored.
+     *
+     * Counts characters, not bytes: half an accented letter at the end makes the
+     * database refuse the whole settings option, and nothing on the page is saved.
+     */
+    private static function limitText($text)
+    {
+        $text = str_replace("\r\n", "\n", SLN_Service_Sms::plainText($text));
+
+        return str_replace("\n", "\r\n", esc_html(mb_substr($text, 0, 500, 'UTF-8')));
+    }
+
+    public static function getDefaultFollowUpMessage()
+    {
+        return __("Hi [NAME],\r\nIt's been a while since your last visit, would you like to book a new appointment with us?\r\n\r\nWe look forward to seeing you again.", 'salon-booking-system');
+    }
+
+    public static function getDefaultFeedbackMessage()
+    {
+        return __("Hi [NAME],\r\nwould you like to leave a review on your last appointment at [SALON NAME]?\r\nYour feedback will help us improve our services and give you a better experience in the future.", 'salon-booking-system');
+    }
 
     public static function getDefaultOnesignalNotificationMessage()
     {

@@ -3133,7 +3133,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Закрыць"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6596,7 +6596,7 @@ msgstr "Папярэдні"
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr "Наступны"
+msgstr "Далей"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6672,7 +6672,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Захаваць"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12211,3 +12211,92 @@ msgstr ""
 
 #~ msgid "Publish"
 #~ msgstr "Апублікаваць"
+
+msgid "What’s new"
+msgstr "Што новага"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking мае новы выгляд"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Тыя ж функцыі, але іх лягчэй знайсці. Вось што змянілася:"
+
+msgid "Clearer pages"
+msgstr "Больш зразумелыя старонкі"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Паслугі, асістэнты, кліенты і налады падзелены на раздзелы, якія можна адкрываць і закрываць, і ў кожнага ёсць кароткі агляд."
+
+msgid "Search on every list"
+msgstr "Пошук у кожным спісе"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Вынікі абнаўляюцца падчас уводу. Фільтры браніраванняў ужываюцца адразу пасля выбару."
+
+msgid "Save without scrolling"
+msgstr "Захаванне без пракруткі"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Калі вы нешта змяняеце, кнопка «Захаваць» застаецца ўнізе экрана."
+
+msgid "Old names are still shown"
+msgstr "Старыя назвы па-ранейшаму паказваюцца"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Перайменаванае поле паказвае сваю старую назву, напрыклад %s"
+
+msgid "Was “Hide prices”."
+msgstr "Раней: «Схаваць цэны»."
+
+msgid "Can’t find a setting?"
+msgstr "Не можаце знайсці наладу?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Спытайце ШІ-асістэнта ў куце любой старонкі налад. Ён пакажа, дзе знаходзіцца налада, або зменіць яе за вас."
+
+msgid "Take a 1-minute tour"
+msgstr "Прайсці 1-хвілінны тур"
+
+msgid "Got it"
+msgstr "Зразумела"
+
+msgid "Prefer the old layout for now?"
+msgstr "Пакуль аддаяце перавагу старому выгляду?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Вярнуцца можна ў Налады → Стыль"
+
+msgid "New"
+msgstr "Новае"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Крок %1$d з %2$d"
+
+msgid "Skip tour"
+msgstr "Прапусціць тур"
+
+msgid "Done"
+msgstr "Гатова"
+
+msgid "Close the tour"
+msgstr "Закрыць тур"
+
+msgid "Pages are now in sections"
+msgstr "Старонкі цяпер падзелены на раздзелы"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Націсніце на загаловак, каб адкрыць або закрыць раздзел. На старонках паслуг, асістэнтаў і кліентаў закрыты раздзел паказвае кароткі агляд змесціва."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Як толькі вы нешта зменіце, унізе экрана з’явіцца гэтая панэль. Яна застаецца там, пакуль вы не захаваеце або не адхіліце змены."
+
+msgid "You have unsaved changes"
+msgstr "У вас ёсць незахаваныя змены"
+
+msgid "Discard"
+msgstr "Адхіліць"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Спытайце ШІ-асістэнта тут. Ён пакажа, дзе знаходзіцца налада, або зменіць яе за вас."

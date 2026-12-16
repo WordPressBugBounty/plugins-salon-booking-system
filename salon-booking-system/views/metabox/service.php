@@ -32,7 +32,7 @@ $helper->showNonce($postType);
             </div>
             <div class="col-xs-12 col-sm-3 col-md-3 col-lg-3 form-group sln-select">
                 <label><?php esc_html_e('Duration', 'salon-booking-system'); ?></label>
-                <?php SLN_Form::fieldTime($helper->getFieldName($postType, 'duration'), $pagenow === 'post-new.php' ? current(array_slice(SLN_Func::getMinutesIntervals(), 1)) : $service->getDuration()); ?>
+                <?php SLN_Form::fieldTime($helper->getFieldName($postType, 'duration'), $pagenow === 'post-new.php' ? current(array_slice(SLN_Func::getMinutesIntervals(), 1)) : SLN_Metabox_Service::getSavedDuration($service)); ?>
             </div>
             <div class="sln-clear"></div>
         </div>
@@ -340,88 +340,7 @@ $helper->showNonce($postType);
                 </div>
                 <div class="clearfix"></div>
                 <?php SLN_Action_InitScripts::enqueueServiceBreakSliderRange(); ?>
-                <div
-                    class="col-xs-12 col-sm-8- form-group sln-select-- sln-slider-break-duration-wrapper <?php echo SLN_Func::getMinutesFromDuration($service->getBreakDuration()) ? '' : 'hide' ?>">
-                    <div class="row sln-slider sln-slider--break">
-                        <div class="col col-time">
-                            <input type="text"
-                                   name="<?php echo esc_attr($helper->getFieldName($postType, 'break_duration_data')) ?>[from]"
-                                   id=""
-                                   value="<?php echo esc_attr($service->getBreakDurationData()['from']) ?>"
-                                   class="sln-slider--break-time-input-from hidden">
-                            <input type="text"
-                                   name="<?php echo esc_attr($helper->getFieldName($postType, 'break_duration_data')) ?>[to]"
-                                   id=""
-                                   value="<?php echo esc_attr($service->getBreakDurationData()['to']) ?>"
-                                   class="sln-slider--break-time-input-to hidden">
-                        </div>
-                        <div class="col-xs-12 col-sm-4">
-                            <div class="sln-slider--break-length">
-                                <label><?php esc_html_e('Break length', 'salon-booking-system'); ?></label>
-                                <div class="sln-slider--break-length__actions">
-                                    <div class="sln-slider--break-length--minus"></div>
-                                    <?php $break_duration = SLN_Func::getMinutesFromDuration($service->getBreakDuration()); ?>
-                                    <input class="sln-slider--break-length--input"
-                                           type="text"
-                                           id="<?php echo esc_attr($helper->getFieldName($postType, 'break_duration')) ?>"
-                                           name="<?php echo esc_attr($helper->getFieldName($postType, 'break_duration')) ?>"
-                                           value="<?php echo $break_duration ? esc_attr($break_duration) : $settings->getInterval() ?>"
-                                           step="<?php echo esc_attr($settings->getInterval()) ?>" min="0" readonly="">
-                                    <div class="sln-slider--break-length--plus"></div>
-                                </div>
-                                <p class="sln-input-help"><?php echo esc_html_x('The time minimum breke is', 'part of:The time minimum breke is 30\' with increase of 30\' each', 'salon-booking-system');
-                                    echo ' ', $settings->getInterval(), '\' ';
-                                    echo esc_html_x('with increase of', 'part of: The time minimum breke is 30\' with increase of 30\' each', 'salon-booking-system');
-                                    echo ' ' . $settings->getInterval() . '\' ' . esc_html_x('each', 'part of: The time minimum breke is 30\' with increase of 30\' each', 'salon-booking-system');
-                                    ?></p>
-                            </div>
-                        </div>
-                        <div class="col-xs-12 col-sm-8">
-                            <div class="sln-slider--break-time">
-                                <label><?php esc_html_e('Break position', 'salon-booking-system'); ?></label>
-                                <div class="sln-slider--break__wrapper">
-                                    <div class="sliders_step1 col col-slider">
-                                        <div
-                                            class="service-break-slider-range ui-slider ui-corner-all ui-slider-horizontal ui-widget ui-widget-content">
-                                            <div class="ui-slider-range ui-corner-all ui-widget-header"
-                                                 style="width: 0%; left: 0%;">
-                                                <div class="sln-slider--break-time-break"></div>
-                                            </div>
-                                            <span tabindex="0">
-                                                <div
-                                                    class="sln-slider--break-time-range-min sln-slider--break-time-range-value">
-                                                    <div class="sln-slider--break-time-from">
-                                                        <div
-                                                            class="sln-slider--break-time-from-value"><?php echo esc_attr($service->getBreakDurationData()['from']) ?></div>'
-                                                    </div>
-                                                </div>
-                                            </span>
-                                            <span tabindex="0">
-                                                <div
-                                                    class="sln-slider--break-time-range-max sln-slider--break-time-range-value">
-                                                    <div class="sln-slider--break-time-to">
-                                                        <div
-                                                            class="sln-slider--break-time-to-value"><?php echo esc_attr($service->getBreakDurationData()['to']) ?></div>'
-                                                    </div>
-                                                </div>
-                                            </span>
-                                        </div>
-                                    </div>
-                                    <div class="sln-slider--break-time-limits">
-                                        <span class="sln-slider--break-time-min"><span
-                                                class="sln-slider--break-time-min-value">0</span>'</span>
-                                        <span class="sln-slider--break-time-max"><span
-                                                class="sln-slider--break-time-max-value"><?php echo SLN_Func::getMinutesFromDuration($service->getTotalDuration()) ?></span>'</span>
-                                    </div>
-                                </div>
-
-                                <p class="sln-input-help"><?php esc_html_e('Drug the slider to set the break position', 'salon-booking-system') ?></p>
-                            </div>
-                        </div>
-                        <div class="clearfix"></div>
-                    </div>
-
-                </div>
+                <?php echo $plugin->loadView('metabox/_service_break', compact('service', 'settings', 'helper', 'postType')); ?>
             <?php endif; ?>
         </div>
 
@@ -435,6 +354,8 @@ $helper->showNonce($postType);
             'availabilities' => $service->getMeta('availabilities'),
             'base' => '_sln_service_availabilities',
             'show_specific_dates' => true,
+            'rule_editor' => true,
+            'empty_note' => __('No rules yet: this service can be booked whenever the salon is open.', 'salon-booking-system'),
         )
     ); ?>
     <?php echo $plugin->loadView(
@@ -442,6 +363,11 @@ $helper->showNonce($postType);
         array(
             'availabilities' => $service->getMeta('availabilities'),
             'base' => '_sln_service_availabilities',
+            'week_preview' => array(
+                'type' => 'service',
+                'id' => $service->getId(),
+                'fields' => array('availabilities' => '_sln_service_availabilities', 'duration' => '_sln_service_duration'),
+            ),
         )
     ); ?>
 </div>
@@ -523,7 +449,7 @@ $helper->showNonce($postType);
                                 <?php echo esc_attr($attendant->getTitle()) ?>
                             </div>
                             <div class="col-xs-4 sln-input--simple">
-                                <?php SLN_Form::fieldText($helper->getFieldName($postType, 'variable_price[' . $attendant->getId() . ']'), $service->getVariablePrice($attendant->getId())); ?>
+                                <?php SLN_Form::fieldText($helper->getFieldName($postType, 'variable_price[' . $attendant->getId() . ']'), SLN_Metabox_Service::getOwnAssistantPrice($service, $attendant->getId()), array('attrs' => array('placeholder' => esc_attr($service->getPrice()), 'class' => 'sln-input sln-input--text'))); ?>
                             </div>
                         </div>
                     <?php endforeach; ?>

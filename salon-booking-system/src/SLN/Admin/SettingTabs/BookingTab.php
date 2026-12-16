@@ -27,6 +27,8 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 		'multiple_customers_for_assistant',
 		'rescheduling_disabled',
 		'days_before_rescheduling',
+		'enabled_one_click_booking', // never saved means on
+		'one_click_min_bookings',
 	);
 
 	protected function validate() {
@@ -46,8 +48,10 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 		}
 
 		// Unset means ON (see SLN_Helper_Availability_MultiAttendantHold::isEnabled()):
-		// only a High-end save with the switch off stores 0.
-		if ($availability_mode !== 'highend') {
+		// only a High-end save with the switch off stores 0. The switch is on the page
+		// once High-end is saved, so a save that turns the mode on can't have it.
+		if ($availability_mode !== 'highend'
+			|| ($this->settings->getAvailabilityMode() !== 'highend' && !isset($this->submitted['multi_attendant_hold']))) {
 			$this->submitted['multi_attendant_hold'] = $this->settings->get('multi_attendant_hold');
 		} elseif (!isset($this->submitted['multi_attendant_hold'])) {
 			$this->submitted['multi_attendant_hold'] = 0;

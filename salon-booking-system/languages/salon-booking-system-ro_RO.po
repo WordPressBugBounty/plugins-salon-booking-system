@@ -3130,7 +3130,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Închide"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -4102,7 +4102,7 @@ msgstr "Căte persone pot fii servite in acelasi timp/sesiune?"
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr ""
+msgstr "Program de funcționare"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -6589,7 +6589,7 @@ msgstr "Precedent"
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr "Pasul următor"
+msgstr "Următorul"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6665,7 +6665,7 @@ msgstr "Rezervare salvată"
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Salvează"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12224,6 +12224,5234 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Noutăți"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking are un aspect nou"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Aceleași funcții, mai ușor de găsit. Iată ce s-a schimbat:"
+
+msgid "Clearer pages"
+msgstr "Pagini mai clare"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"Serviciile, asistenții, clienții și setările sunt împărțite în secțiuni pe "
+"care le deschizi și le închizi, fiecare cu un scurt rezumat."
+
+msgid "Search on every list"
+msgstr "Căutare în fiecare listă"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"Rezultatele se actualizează pe măsură ce scrii. Filtrele pentru rezervări se "
+"aplică imediat ce le alegi."
+
+msgid "Save without scrolling"
+msgstr "Salvează fără derulare"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr ""
+"Când modifici ceva, butonul Salvează rămâne în partea de jos a ecranului."
+
+msgid "Old names are still shown"
+msgstr "Numele vechi sunt încă afișate"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Un câmp redenumit își afișează eticheta veche, de exemplu %s"
+
+msgid "Was “Hide prices”."
+msgstr "Era „Ascunde prețurile”."
+
+msgid "Can’t find a setting?"
+msgstr "Nu găsești o setare?"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"Întreabă asistentul AI din colțul oricărei pagini de setări. Îți arată unde "
+"se află setarea sau o modifică pentru tine."
+
+msgid "Take a 1-minute tour"
+msgstr "Fă un tur de 1 minut"
+
+msgid "Got it"
+msgstr "Am înțeles"
+
+msgid "Prefer the old layout for now?"
+msgstr "Preferi deocamdată aspectul vechi?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Revino din Setări → Stil"
+
+msgid "New"
+msgstr "Nou"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Pasul %1$d din %2$d"
+
+msgid "Skip tour"
+msgstr "Sari peste tur"
+
+msgid "Done"
+msgstr "Gata"
+
+msgid "Close the tour"
+msgstr "Închide turul"
+
+msgid "Pages are now in sections"
+msgstr "Paginile sunt acum împărțite în secțiuni"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"Dă clic pe un titlu pentru a deschide sau a închide secțiunea. La servicii, "
+"asistenți și clienți, o secțiune închisă afișează un scurt rezumat al "
+"conținutului."
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"Imediat ce modifici ceva, această bară apare în partea de jos a ecranului. "
+"Rămâne acolo până când salvezi sau renunți la modificări."
+
+msgid "You have unsaved changes"
+msgstr "Ai modificări nesalvate"
+
+msgid "Discard"
+msgstr "Renunță"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"Întreabă aici asistentul AI. Îți arată unde se află setarea sau o modifică "
+"pentru tine."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d client șters."
+msgstr[1] "%d clienți șterși."
+msgstr[2] "%d de clienți șterși."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d client nu a fost șters: nu poți șterge conturile care au și un alt rol."
+msgstr[1] ""
+"%d clienți nu au fost șterși: nu poți șterge conturile care au și un alt rol."
+msgstr[2] ""
+"%d de clienți nu au fost șterși: nu poți șterge conturile care au și un alt "
+"rol."
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "Ascuns"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "(obligatoriu)"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "Niciun fișier încărcat."
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr "Ascuns din setările salonului. La salvare rămâne neschimbat."
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "Client nou"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "Fără nume"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "Toți clienții"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "Client salvat."
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "Nu s-a salvat nimic. Ce ai scris este încă aici."
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "Client din %s"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "De obicei %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "Sună"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "Rezervare nouă"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "Următoarea rezervare"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "%s pe lună"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "Cheltuit"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "%s per rezervare"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "Neprezentări"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "din %s rezervare trecută"
+msgstr[1] "din %s rezervări trecute"
+msgstr[2] "din %s de rezervări trecute"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "%d modificare nesalvată"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "%d modificări nesalvate"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "Ai modificări nesalvate. Părăsești pagina?"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "Filtrează rezervările"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "%d din 5 stele"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "Avans %s"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "Pagini de rezervări"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s din %2$s"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "Încă nu există rezervări."
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "Nicio rezervare de acum înainte."
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "Nicio rezervare ratată."
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "Mai multe cifre"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "Lunar"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "Săptămânal"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "Servicii per rezervare"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "Date de contact"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "Adaugă client"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "E-mail și cont de utilizator"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "Descriere scurtă"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "Opțional. Clienții o văd când aleg asistentul."
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "Servicii pe care le poate face acest asistent"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"Nu selecta nimic dacă poate face toate serviciile, inclusiv pe cele pe care "
+"le adaugi mai târziu."
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr ""
+"Zile libere și absențe mai lungi. Clienții nu pot rezerva acest asistent în "
+"aceste perioade."
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "Afișează în rezervarea online"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"Când este dezactivat, clienții nu văd acest asistent și nu îl primesc "
+"niciodată automat. Îl poți alege în continuare din back-end."
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "Poate servi mai mulți clienți simultan"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr ""
+"Rezervările lui se pot suprapune, până la numărul din „Rezervări în același "
+"timp” al fiecărui serviciu."
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "Afișează telefonul în e-mailurile de rezervare"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "Clientul vede telefonul lângă numele asistentului."
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"Pentru a limita ce vede acest asistent după autentificare, alege mai întâi e-"
+"mailul contului său de utilizator la „Profil”."
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "Vede doar propriile rezervări"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "În calendar, în lista de rezervări și în aplicația mobilă."
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "Vede doar calendarul"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"Celelalte pagini sunt eliminate din meniul său. Pentru utilizatorii cu rolul "
+"„Salon staff”."
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "Începe să scrii un nume pentru a găsi un client."
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr ""
+"Încă nu există reguli: acest serviciu poate fi rezervat oricând salonul este "
+"deschis."
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "Nu se folosește cât timp metoda de disponibilitate este „Basic”."
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr "Nici asistentul care l-a efectuat nu este disponibil."
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"Ceilalți asistenți și celelalte servicii nu sunt afectați, iar asistentul "
+"poate prelua între timp un alt serviciu."
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "De bază"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"Metoda ta de disponibilitate este „Basic”: duratele sunt păstrate, dar nu "
+"sunt folosite."
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "Schimbă acum"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "Ore și minute."
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "Opțional. Clienții o văd când aleg serviciul."
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "Cum îl rezervă clienții"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr ""
+"Când este dezactivat, doar tu și personalul tău îl puteți rezerva, din back-"
+"end."
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "Clienții pot rezerva o sesiune mai lungă"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "Aleg de 1, 2, 3… ori durata. Prețul crește corespunzător."
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "Cea mai lungă sesiune"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "Era „%s”."
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "Clienții pot rezerva mai multe"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr ""
+"De exemplu, o tunsoare pentru un părinte și un copil. Timpul și prețul se "
+"înmulțesc."
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "Serviciu suplimentar"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"Oferit după ce clientul a ales un serviciu principal, de exemplu un design "
+"de unghii după o manichiură."
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "Când să fie oferit"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "Cu fiecare serviciu principal"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "Cu serviciile principale din aceeași categorie"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "Cu serviciile principale pe care le aleg eu"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "Servicii principale"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "Trebuie rezervat separat"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr "Clienții nu pot adăuga un alt serviciu în aceeași rezervare."
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "Echipă"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "Necesită un asistent"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr ""
+"Când este dezactivat, poate fi rezervat chiar dacă nimeni nu este liber."
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "Necesită mai mulți asistenți simultan"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "De exemplu, un masaj la patru mâini."
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "Mai mulți asistenți"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "Câți asistenți"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "De fiecare dată se rezervă exact atâția."
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "Preț diferit pentru fiecare asistent"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "Setează prețurile în lista de mai jos."
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "Cine poate face acest serviciu"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "Alegi asta pe pagina fiecărui asistent."
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "Lasă un preț gol pentru a folosi prețul principal."
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "Încă nimeni."
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "Deschide asistenții"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "face toate serviciile"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "Preț cu %1$s (%2$s)"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "Timp și capacitate"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "Rezervări în același timp"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"Câte rezervări ale acestui serviciu se pot suprapune. Necesită suficienți "
+"asistenți liberi."
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "Pauză în timpul serviciului"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "Disponibil cu metoda de disponibilitate „High end”."
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"O pauză de %d minute este salvată și face rezervarea mai lungă. Pentru a o "
+"modifica, folosește metoda de disponibilitate „High end”."
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "Vezi metodele de disponibilitate"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr ""
+"De exemplu, cât timp se fixează vopseaua. Pauza face rezervarea mai lungă."
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "Timp liber după serviciu"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "Serviciul nu poate fi rezervat din nou în acest interval."
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "Cât timp"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "Blochează acest serviciu înainte și după fiecare rezervare"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr ""
+"Pentru pauze lungi: nimeni nu îl poate rezerva în orele dinainte și de după "
+"o rezervare."
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "Cât timp pe fiecare parte"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "Când este rezervat împreună cu alte servicii"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "Ordine"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr "1 se face primul. Ordinea decide când este nevoie de fiecare asistent."
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "Poate avea loc în același timp cu alte servicii"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"Ambele încep împreună, deci vizita este mai scurtă. Fiecare are nevoie de "
+"propriul asistent."
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "Doar cu aceste servicii"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"Lasă gol pentru toate serviciile. Setează aceeași pereche și pe celălalt "
+"serviciu."
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "Link direct de rezervare"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "Copiază linkul"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr "Deschide pagina de rezervare cu acest serviciu deja selectat."
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "Trage glisorul pentru a seta poziția pauzei"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr ""
+"Încă nu există reguli: acest asistent este disponibil oricând salonul este "
+"deschis."
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "E-mail pentru rezervare nouă"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "Memento prin e-mail"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "Cereri de recenzie"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "Notificări push"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "Limită de încercări de rezervare"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "Permite clienților să plătească atunci când rezervă."
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "Acceptă plăți online"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "Trebuie să configurezi și una dintre metodele de plată de mai jos."
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "Cum sunt scrise prețurile."
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr "Nu este în listă? Scrie la support@salonbookingsystem.com."
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "Poziția simbolului"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "Dimensiunea formularului de rezervare"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "Culorile formularului de rezervare"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "Designul panoului de administrare"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "Cum arată paginile pluginului în panoul de control WordPress"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "Folosește designul clasic de administrare"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"Revino la aspectul anterior al paginilor de setări și de liste. Designul "
+"clasic va fi eliminat într-o versiune viitoare."
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "O coloană. Pentru bare laterale și coloane înguste."
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr ""
+"O coloană, cu datele de contact una lângă alta. Se potrivește pe majoritatea "
+"paginilor."
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr ""
+"Pe computere, butoanele stau lângă formular. Pentru pagini pe toată lățimea."
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "Titluri, butoane, pictograme și data selectată."
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "Alege culoarea principală"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "Descrieri, detalii și celelalte texte."
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "Alege culoarea textului"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "În spatele formularului. Și textul de pe butoane."
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "Alege culoarea de fundal"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"Alege dimensiunea potrivită spațiului de pe pagina ta. Pe telefoane, fiecare "
+"dimensiune folosește o singură coloană."
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "până la %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"O anumită pagină poate folosi altă dimensiune: adaug-o în shortcode, de "
+"exemplu"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "Potrivește formularul de rezervare cu site-ul tău."
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "Folosește culorile mele"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr ""
+"Folosite în formularul de rezervare, pe pagina Contul meu și în programul "
+"săptămânal."
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "Introdu o culoare precum #0277BD."
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr ""
+"Pentru o culoare transparentă, scrie codul ei cu opacitatea la final, de "
+"exemplu"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "Folosește culorile standard"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"Formularul folosește culorile standard. Culorile tale sunt păstrate pentru "
+"când activezi din nou această opțiune."
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "Coafat cu föhn"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr "Încă nu ai ales pagina de cont a clienților tăi. Fă-o în %s."
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "Pagini"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "Clienți în același timp"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "Numărul maxim de clienți care pot rezerva aceeași oră."
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr ""
+"Timpul dintre o oră de început și următoarea în formularul de rezervare."
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "Alege durata celui mai scurt serviciu al tău."
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"Ce completează clienții tăi pentru a rezerva. Deschide un câmp pentru a-l "
+"modifica sau trage-l pentru a schimba ordinea."
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "Anulează modificarea"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "Adaugă câmp"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"Simplificat, cu modificările tale nesalvate. Pe telefoane, fiecare câmp are "
+"lățime completă."
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "Text scurt"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "Text lung"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "Listă de opțiuni"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "Încărcare fișier"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "Text informativ (HTML)"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "Încă nesalvat"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "Nu este afișat la finalizarea rezervării"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "Câmpul"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "Dă un nume câmpului."
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "Câmp standard: tipul nu se poate schimba."
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "Opțiuni"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "Adaugă o opțiune"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "Fișiere pe care clienții le pot încărca"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "Nu selecta nimic pentru a accepta toate tipurile de fișiere obișnuite."
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "Deja completat cu"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "Opțional. Clienții îl pot modifica."
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "Deja ales"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "Text de afișat"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"Clienții îl citesc în formular. Nu completează nimic. Poți folosi HTML."
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "Deja bifat"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "Lățimea în formular"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "Adresa ocupă întotdeauna toată lățimea."
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "Folosit pe computere și tablete."
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "La finalizarea rezervării"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "Afișează la finalizarea rezervării"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "Clienții văd acest câmp când rezervă."
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"Clienții văd acest câmp când rezervă. Când este dezactivat, răspunsul nu "
+"apare nici în e-mailurile de rezervare."
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "Întotdeauna afișat: rezervarea este confirmată prin e-mail."
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "Această opțiune nu se poate schimba pentru acest câmp."
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "Clienții nu pot rezerva fără el."
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"Clienții nu pot rezerva fără să îl completeze. Este obligatoriu și pe pagina "
+"rezervării și în profilul clientului."
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "Întotdeauna obligatoriu: rezervarea este confirmată prin e-mail."
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "Unde se folosește răspunsul"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "Afișează în rezervări"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "Tu și personalul tău îl vedeți pe pagina rezervării."
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"Tu și personalul tău vedeți răspunsul pe pagina rezervării și în aplicația "
+"mobilă. Apare și în e-mailurile de rezervare."
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "Afișat întotdeauna în rezervări."
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "Salvează în profilul clientului"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"Păstrat pentru rezervările următoare. Îl poți modifica pe pagina clientului, "
+"iar clienții în Contul meu."
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "Această opțiune nu se poate schimba pentru câmpurile standard."
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "Include în exportul rezervărilor"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "Adaugă o coloană în fișierul CSV."
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "Mută în sus"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "Mută în jos"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "Șterge câmpul"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "Câmpurile standard nu pot fi șterse."
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "Creează reduceri și coduri de cupon pentru clienții tăi."
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "Folosește reduceri"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "Adaugă pagina Reduceri în meniul Salon."
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "Câte servicii poate alege un client într-o singură rezervare."
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "Servicii suplimentare"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr "Oferite după cele principale. Se numeau servicii secundare."
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "Serviciile suplimentare sunt obligatorii"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr ""
+"Clientul trebuie să aleagă exact numărul de servicii suplimentare setat mai "
+"sus."
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "Termeni și condiții, afișate înainte ca clientul să confirme."
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "Text la pasul de rezumat"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"Dacă întârziați, vă păstrăm locul 15 minute. După aceea, îl putem oferi "
+"altcuiva."
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "Folosește un text de exemplu"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr "Fără text: clienții văd doar titlul „Termeni și condiții”."
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "Sub titlul „Termeni și condiții”"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "Este adăugat și în e-mailurile de rezervare, ca „Note importante”."
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "Ce citește clientul după rezervare."
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"Clienții nu văd acest text acum. Cât timp confirmi tu fiecare rezervare, ei "
+"citesc în schimb un mesaj standard. Îl poți modifica în %s."
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "Text pe pagina „Mulțumim”"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"Veți primi o confirmare a rezervării prin e-mail. Dacă nu o primiți în 5 "
+"minute, verificați folderul de spam.\n"
+"\n"
+"Pentru a modifica rezervarea, vă rugăm să sunați la [SALON PHONE] sau să "
+"scrieți la [SALON EMAIL]."
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"Salonul tău nu are încă un număr de telefon, așa că textul are un gol. "
+"Adaugă-l în General."
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "Cu datele tale de contact"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "Un scor care crește cu fiecare rezervare."
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "Acordă clienților un scor"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr ""
+"În funcție de cât cheltuiesc, cât de des vin și de cât timp sunt clienți."
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr ""
+"Cele 15 secunde înainte ca clientul să fie trimis la pagina „Mulțumim”."
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "Dezactivează numărătoarea inversă"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr ""
+"Clienții rămân la pasul de confirmare și nu sunt trimiși la pagina "
+"„Mulțumim”."
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "Subiectul e-mailului"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "Adaugă un detaliu:"
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "Folosește subiectul standard"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "Textul e-mailului"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "Folosește textul standard"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "Cu detalii de exemplu"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr ""
+"Logoul tău, detaliile rezervării și butoanele pentru gestionarea rezervării "
+"sunt adăugate în jurul textului."
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "E-mailul pe care clienții îl primesc imediat ce rezervă."
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr ""
+"Dacă o rezervare așteaptă confirmarea ta, e-mailul menționează acest lucru "
+"sub textul tău."
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "Conturi noi"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "Trimite un e-mail de bun venit clienților noi"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"Când se creează un cont, clientul primește un link pentru a-și alege o "
+"parolă, iar administratorul site-ului primește o notificare."
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "cu %s înainte"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "Amintește-le clienților de programare prin e-mail."
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "Când se trimite"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "Trimite un memento prin e-mail"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "Pentru rezervările confirmate, plătite și cu plata mai târziu."
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "Trimite mementoul"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr ""
+"Cine rezervă mai târziu de atât primește mementoul la scurt timp după "
+"rezervare."
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"Același text este folosit și în e-mailul pe care clienții îl primesc când "
+"rezervarea lor este modificată, chiar și cu mementourile dezactivate."
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "La %d lună după ultima vizită"
+msgstr[1] "La %d luni după ultima vizită"
+msgstr[2] "La %d de luni după ultima vizită"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "La %d săptămână după ultima vizită"
+msgstr[1] "La %d săptămâni după ultima vizită"
+msgstr[2] "La %d de săptămâni după ultima vizită"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "La %d zi după ultima vizită"
+msgstr[1] "La %d zile după ultima vizită"
+msgstr[2] "La %d de zile după ultima vizită"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "Cu 2 zile înainte de următoarea vizită estimată"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "Trimite prin e-mail"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "Trimite prin SMS"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS-ul este în modul de test: clienții nu primesc aceste mesaje."
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "Configurează SMS"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr ""
+"Un text atât de lung este trimis ca mai multe SMS-uri, ceea ce poate costa "
+"mai mult."
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr "Invită clienții să rezerve din nou la ceva timp după ultima vizită."
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "Cum și când"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "Numele salonului tău este subiectul e-mailului."
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "Doar clienților cu număr de telefon."
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "Mesajele sunt trimise o dată pe zi."
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr ""
+"Următoarea vizită este estimată pentru fiecare client în funcție de cât de "
+"des vine de obicei."
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "Același text este folosit pentru e-mail și SMS."
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "Text de follow-up"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "Un SMS se termină cu un link către site-ul tău."
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "Cere clienților o recenzie a doua zi după vizită."
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "Cum se cere"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"Fiecare rezervare primește o singură cerere. Sunt întrebate doar rezervările "
+"confirmate, plătite și cu plata mai târziu."
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "Cu un buton care deschide pagina de recenzii."
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr ""
+"Cu un link către pagina de recenzii. Doar clienților cu număr de telefon."
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "Linkul paginii de recenzii"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"De exemplu, pagina ta de recenzii Google. Lasă gol pentru a colecta "
+"recenziile pe acest site."
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "Lasă gol pentru a folosi numele salonului."
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"Fără link, clienții care au rezervat ca vizitatori nu sunt întrebați: doar "
+"clienții înregistrați pot lăsa o recenzie pe acest site."
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "Textul cererii de recenzie"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "Linkul către pagina de recenzii este adăugat după text."
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "Întreabă acum clienții recenți"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"Pentru rezervările din ultimele 30 de zile care nu au fost încă întrebate. "
+"Nu se trimite nimic până nu confirmi."
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "Vezi câte"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar este conectat"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "Rezervările sunt adăugate în „%s”."
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "Alege un calendar"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr ""
+"Google este conectat, dar rezervările nu sunt adăugate până nu alegi unde să "
+"ajungă."
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Conectează-ți contul Google"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"Datele sunt salvate. Acum permite-i lui Google ca acest site să-ți "
+"folosească calendarul."
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendar nu poate fi accesat"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"Este posibil ca rezervările noi să nu fie adăugate. Reîncarcă această pagină "
+"și conectează-te din nou dacă problema persistă."
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Finalizează configurarea Google Calendar"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr "Adaugă Client ID și Client Secret primite de la Google, apoi salvează."
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar este dezactivat"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "Activează-l pentru a-ți vedea rezervările în Google Calendar."
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr "Vezi-ți rezervările în Google Calendar, pe telefon sau pe computer."
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "Detalii tehnice"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Folosește Google Calendar"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"Dezactivarea deconectează contul tău Google. Evenimentele deja existente în "
+"calendar rămân acolo."
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Contul tău Google"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"Creezi aceste date o singură dată, pe site-ul Google. Este gratuit și "
+"durează aproximativ 10 minute."
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "Cum le obții, pas cu pas"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "Deschide %s și creează un proiect."
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "consola Google Cloud"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr "În biblioteca de API-uri, caută „Google Calendar API” și activează-l."
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"Configurează ecranul de consimțământ cu numele salonului și e-mailul tău. "
+"Apoi publică aplicația: cât timp este în testare, Google o deconectează după "
+"7 zile."
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"La „Credentials”, creează un „OAuth client ID” pentru „Web application”. "
+"Lipește adresa de redirecționare de pe această pagină la „Authorized "
+"redirect URIs”."
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Copiază Client ID și Client Secret în câmpurile de mai jos, activează "
+"„Folosește Google Calendar” și salvează."
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"Apasă „Conectează Google” pe această pagină și permite accesul. Apoi alege "
+"calendarul și salvează din nou."
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "Adresa de redirecționare"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr "Google o cere la pasul 4. Se numea „Redirect URI”."
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "Se termină cu „.apps.googleusercontent.com”."
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Afișat lângă Client ID."
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "Conectează din nou"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Conectează Google"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"Salvarea acestei modificări deconectează Google. Apasă din nou „Conectează "
+"Google” după ce salvezi."
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr "Salvează mai întâi modificările. Apoi poți conecta Google."
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "Unde ajung rezervările și care dintre ele."
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Poți alege calendarul după ce Google este conectat."
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "Adaugă rezervările în"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "Adaugă rezervările care așteaptă plata"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"Când este dezactivat, o rezervare apare în calendar după ce este plătită sau "
+"confirmată."
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "Blochează intervalele ocupate în Google"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"Clienții nu pot rezerva cât timp ai un alt eveniment în acest calendar, de "
+"exemplu o programare personală."
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "Rezervări deja existente în salon"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"Rezervările noi sunt adăugate automat. Folosește aceste butoane după ce "
+"conectezi sau schimbi calendarul."
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"Ai ales un alt calendar. Salvează pentru a-l folosi, apoi adaugă "
+"rezervările. Evenimentele deja adăugate rămân în calendarul vechi: dacă vrei "
+"să le elimini, fă-o înainte de a salva noul calendar."
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "Adaugă rezervările viitoare"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Elimină-le din Google…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"Aceasta elimină din calendarul de mai sus evenimentele rezervărilor de azi "
+"și viitoare. Rezervările rămân în salon, iar evenimentele tale personale nu "
+"sunt atinse."
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "Elimină evenimentele"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"Anunță-ți echipa despre rezervările noi pe telefon. Era „Onesignal "
+"Notifications service”."
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "Anunță echipa despre rezervările noi"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr ""
+"Ajunge la fiecare membru al echipei care a permis notificările în aplicația "
+"web mobilă."
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "Aplicația OneSignal"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal este serviciul care livrează notificările. Creează aici o "
+"aplicație pentru acest site sau lipește datele uneia pe care o ai deja."
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "În OneSignal: Settings, apoi „Keys & IDs”."
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "Cheie API"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "Pe aceeași pagină, „App API Key”. Era „REST API Key”."
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "Creează aplicația pentru mine"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "Creează o aplicație nouă…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"Aplicația nouă înlocuiește imediat App ID și cheia API. Echipa ta trebuie să "
+"permită din nou notificările pe telefoane."
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "Înlocuiește aplicația"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "Ce citește echipa ta pe telefon."
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "Notificare"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "Google sugerează adrese în timp ce clienții o scriu pe a lor."
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "Cheie API Google Places"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "Las-o goală pentru a dezactiva sugestiile."
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"Creează cheia în %s: activează „Maps JavaScript API” și „Places API”, apoi "
+"limitează cheia la site-ul tău. Google poate percepe taxe pentru multe "
+"căutări."
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr ""
+"Trimite rezervările noi către alte aplicații, precum Google Sheets sau "
+"Mailchimp."
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr "Zapier cere aceste două date când îți conectezi salonul."
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "Adresa site-ului"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "Era „Site Url”."
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr "Păstreaz-o privată. Dacă o schimbi, actualizeaz-o și în Zapier."
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "Permite clienților să plătească la salon în loc de online."
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "Oferă „Plătește mai târziu”"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr "Clienții pot rezerva acum și plăti când ajung la salon."
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "Cere online o parte din preț, restul la salon."
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "Procent din totalul rezervării sau o sumă fixă."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "Sumă fixă (%s)"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "Folosită când avansul este setat la „fix”."
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "Folosește reguli avansate"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"Modifică avansul în funcție de totalul rezervării sau de dată. Setează "
+"regulile în secțiunea „Reguli avansate”, afișată chiar dedesubt când "
+"opțiunea este activă."
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "Permite clienților să adauge un bacșiș la rezervare."
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "Cere un bacșiș"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr ""
+"Adaugă un câmp pentru bacșiș în rezumat, înainte ca clientul să confirme."
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "Adaugă un cost suplimentar la fiecare rezervare cu preț."
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "Valoarea taxei"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "Doar numărul, fără simbol. Lasă gol pentru nicio taxă."
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "Tipul taxei"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "Un procent din total sau aceeași sumă de fiecare dată."
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "Afișează sau ascunde prețurile în formularul de rezervare."
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "Ascunde prețurile"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"Clienții nu văd niciun preț. Dacă ascunzi prețurile, dezactivează și plata "
+"online."
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr "E-mailul trimis cât timp o rezervare încă trebuie plătită."
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "Nu trimite primul e-mail"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr ""
+"Clientul nu primește e-mailul „plată în așteptare” imediat după rezervare."
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "Refuză rezervările online sub un anumit total."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "Sumă minimă (%s)"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "Doar numărul, fără simbol. Lasă gol pentru niciun minim."
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr "Eliberează intervalul când o rezervare nu este plătită la timp."
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "Anulează automat rezervările neplătite"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "Anulează și rezervările care încă așteaptă confirmarea ta."
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "Anulează după"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr ""
+"Rezervările în așteptare sunt anulate după acest timp, socotit de la "
+"momentul în care au fost făcute."
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "Afișează taxa în rezervările tale."
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "Calculează taxa"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "Folosit pentru fiecare serviciu."
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "Prețurile tale"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "Cota de taxă (%)"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "În fiecare zi"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "Nicio zi deschisă"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s și %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "Tot anul"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "De la %1$s la %2$s"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "Afișează din 5 în 5 minute"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "miezul nopții"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "A doua tură începe înainte să se termine prima."
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "Această tură se termină înainte să înceapă."
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "Data de sfârșit este înaintea datei de început."
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "Alege ambele date."
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "Regula %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "Regula %1$d a fost eliminată: %2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "Încă nu există reguli: clienții pot rezerva oricând."
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "Doar în aceste date"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "Nicio dată aleasă"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s și încă %2$d"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "Elimină %s"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "Orice serviciu"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "Orice resursă"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "Nu mai este disponibil"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr ""
+"Clienții pot rezerva când oricare dintre regulile tale pentru tot anul este "
+"deschisă."
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"Clienții nu pot rezerva în afara datelor acestor reguli. Adaugă o regulă "
+"pentru tot anul pentru programul tău obișnuit."
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr ""
+"Fiecare regulă stabilește zilele și orele în care clienții pot rezerva."
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "Duplică regula"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "În fiecare săptămână"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "Luna anterioară"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "Luna următoare"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "Alege cel puțin o dată."
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "Lun.–Vin."
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "Această regulă nu are zile deschise."
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "Program"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "Începutul primei ture"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "Sfârșitul primei ture"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "Începutul celei de-a doua ture"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "Sfârșitul celei de-a doua ture"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "Elimină a doua tură"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "Adaugă o pauză"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "Adaugă a doua tură"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"Alege și un serviciu: resursa doar restrânge lista de servicii, nu limitează "
+"această regulă."
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "Valabilă"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "Între date"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"În această perioadă regulile tale pentru tot anul sunt suspendate: se aplică "
+"doar regulile cu date."
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr ""
+"Google reCAPTCHA verifică în fundal dacă o rezervare vine de la o persoană."
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "Verifică rezervările cu reCAPTCHA"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "Clienții nu trebuie să rezolve puzzle-uri."
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"Rezervările suspecte trimise prin API sunt refuzate. În formularul tău de "
+"rezervare sunt doar notate în jurnal, iar rezervarea se face."
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "Cheile tale"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s și alege „Score based (v3)”. Sunt gratuite."
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Obține cheile de la Google"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "Cheia site-ului"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "Cât de strict este"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr ""
+"Google dă fiecărei rezervări un scor de la 0 (un bot) la 1 (o persoană)."
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "Scorul minim acceptat"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"0.5 este potrivit pentru majoritatea saloanelor. Un scor mai mare este mai "
+"strict. Era „Score Threshold”."
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "Acceptă rezervările care nu pot fi verificate"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"De exemplu, când Google nu răspunde. Unii boți sar intenționat peste "
+"verificare, așa că este mai sigur să lași opțiunea dezactivată."
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr ""
+"Împiedică pe cineva să trimită multe rezervări la rând. Era „Evaluare”."
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "Limitează încercările de rezervare"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"După %1$d încercări de pe aceeași conexiune la internet, următoarea trebuie "
+"să aștepte %2$d minute. Tu și echipa ta nu sunteți niciodată limitați. "
+"Recomandat."
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "Mod de test (mesajele ajung pe e-mailul tău)"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS (conexiune veche, SOAP)"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS (conexiune veche, HTTP)"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "În Twilio Console, la Account Info."
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Lângă Account SID."
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "Numărul tău de telefon Twilio, cu prefixul țării."
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "Pe prima pagină a consolei Plivo."
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Lângă Auth ID."
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "Numărul tău de telefon Plivo, cu prefixul țării."
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr ""
+"Trebuie să fie înregistrat în portalul IP1SMS. Mai întâi prefixul țării, "
+"fără +."
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "Parolă sau token"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "Numărul sau numele primit de la furnizorul tău."
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "Imediat ce este făcută"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "Rezervare modificată"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "Când i se modifică detaliile"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "Rezervare anulată"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "Când este anulată"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "Memento"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "Mesaje text către clienții tăi și echipa ta."
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "Furnizor SMS"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"Compania care livrează mesajele tale. Ai nevoie de un cont la ea și poate "
+"percepe o taxă pentru fiecare mesaj."
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "Furnizor"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"Nimeni nu primește SMS în modul de test. Fiecare mesaj este trimis în schimb "
+"pe e-mailul salonului, ca să poți verifica mai întâi textele."
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "Această conexiune IP1SMS este învechită."
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"Alege „IP1SMS” din listă și adaugă noua cheie API. Expeditorul și prefixul "
+"țării sunt păstrate."
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr ""
+"În %1$s, deschide %2$s, apoi %3$s și alege %4$s. Lipește aici noua cheie."
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "portalul IP1SMS"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "Afișează"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "Creată în portalul IP1SMS."
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "Expeditor"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "Adăugat la numerele de telefon salvate fără prefix."
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "Elimină primul 0 din numerele de telefon"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "Trimite pe WhatsApp în loc de SMS"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"Toate mesajele trec prin WhatsApp. Expeditorul tău trebuie mai întâi aprobat "
+"pentru WhatsApp în Twilio."
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "Trimite un test"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "Folosește datele de mai sus, chiar înainte să le salvezi."
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "Număr de telefon"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "Salut de la %s"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "Trimite testul"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "Cine primește un mesaj"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr ""
+"Alege cine este anunțat la fiecare eveniment. Deschide un rând pentru a-i "
+"modifica textul."
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "Clientul și numărul salonului"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s: mesaj către client"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s: mesaj către client și către numărul salonului"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "Nu se trimite asistenților"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s: mesaj către asistent"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "Editează textul"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "Text: %s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr ""
+"Clienții a căror rezervare așteaptă confirmarea ta primesc în schimb un text "
+"fix."
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "Numărul salonului"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"Primește o copie a rezervărilor noi, modificate și anulate. Lasă gol pentru "
+"a trimite mesaje doar clienților."
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"Dacă un client nu are număr de telefon sau a cerut să nu primească mesaje, "
+"numărul salonului primește mementoul."
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr "Asistenții primesc mesaje pe numărul de mobil salvat pe pagina lor."
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "Înlocuiește literele cu diacritice"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr "„ă” devine „a”. Literele cu diacritice pot face un mesaj mai scump."
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "Verificarea telefonului pentru clienții noi"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "Cere un cod clienților noi"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"La prima înregistrare, clienții introduc un cod primit prin mesaj. Astfel se "
+"evită rezervările false."
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"În modul de test clienții nu primesc codul, deci clienții noi nu pot "
+"finaliza rezervarea."
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "Fiecare funcție, pas cu pas."
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "Vezi cum se face."
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "Răspunsuri la problemele frecvente."
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "Începe de aici când ceva nu funcționează."
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "Ghiduri"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "Se deschid într-o filă nouă."
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "Obține ajutor sau raportează o eroare"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "Ediția PRO"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "Scrie la"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "Ediția gratuită"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "Publică pe"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "forumul wordpress.org"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "Opțiuni de asistență"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr ""
+"Activează-le doar dacă echipa noastră de asistență îți cere acest lucru."
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "Afișează detalii în formularul de rezervare"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr ""
+"Explică de ce o dată sau o oră nu este disponibilă. O văd doar "
+"administratorii."
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "Păstrează un jurnal detaliat"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr "Salvat în wp-content/plugins/salon-booking-system/log.txt."
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr ""
+"Adaugă un rol de utilizator WordPress pentru persoanele care lucrează la "
+"salon."
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "Mai mult"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "Asistent de configurare"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "Parcurge din nou primii pași."
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Ești mulțumit de Salon Booking System? O recenzie pe wordpress.org ajută "
+"alte saloane să îl găsească."
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "Ține evidența celor care au venit și a celor care nu au venit."
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "Întreabă dacă clientul a venit"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"După o programare o poți marca drept prezent sau neprezentare. Primești și "
+"un memento în calendar și rapoarte despre veniturile pierdute."
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr "Oferă ore de început care urmează durata serviciului."
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "Aliniază intervalele orare"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"Un serviciu de 2 ore este oferit la 09:00, 11:00 și 13:00, nu la fiecare 15 "
+"minute. Astfel rămân mai puține goluri între rezervări."
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "Ore de început dacă deschizi la 09:00"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "Cu mai multe servicii, se folosește durata totală."
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"O rezervare ocupă doar ora de început. Durata ei nu este luată în calcul, "
+"deci două rezervări se pot suprapune."
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "Avansat"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "O rezervare ocupă toată durata ei, de la început până la sfârșit."
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "High end"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr ""
+"Analizează separat fiecare serviciu al unei rezervări, cu durata, ordinea și "
+"pauza lui."
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "Cum decide pluginul dacă o oră este încă liberă."
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "Când este ocupată o oră?"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"Salvează pentru a vedea opțiunile High end: apar într-o secțiune nouă mai "
+"jos, „Nesting logic options”."
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d serviciu are o pauză. Dacă salvezi acest mod, pauza este ștearsă și nu o "
+"mai poți recupera."
+msgstr[1] ""
+"%d servicii au o pauză. Dacă salvezi acest mod, pauzele sunt șterse și nu le "
+"mai poți recupera."
+msgstr[2] ""
+"%d de servicii au o pauză. Dacă salvezi acest mod, pauzele sunt șterse și nu "
+"le mai poți recupera."
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "Permite clienților să anuleze singuri și alege până când."
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "Clienții își pot anula rezervările"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr ""
+"Din pagina contului lor, după autentificare. Tu și clientul primiți un e-"
+"mail."
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "Cu cât timp înainte de programare"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr "După aceea, clienții trebuie să te contacteze. Era „Time in advance”."
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "Mută rezervările anulate în coșul de gunoi"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"Și pe cele pe care le anulezi tu. Dispar din calendar; le poți restaura din "
+"coșul de gunoi."
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "Decide dacă vrei să aprobi personal fiecare rezervare."
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "Confirmă personal fiecare rezervare"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "Rezervările online noi așteaptă până când le confirmi."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "Ce aleg clienții mai întâi în formularul de rezervare."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "Alege data și ora la final"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"Activat: servicii, asistent, dată și oră. Dezactivat: dată și oră, servicii, "
+"asistent."
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "Zile și ore în care nimeni nu poate rezerva."
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr ""
+"Adaugă zilele în care salonul este închis sau doar câteva ore dintr-o zi."
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "Adaugă zi liberă"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr ""
+"Ce se întâmplă în timpul unei pauze și în rezervările cu mai multe servicii."
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "Alți clienți"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "Acceptă alte rezervări în timpul unei pauze"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"Pentru fiecare serviciu care are o pauză. Exemplu: un serviciu de la 16:00 "
+"la 18:00 are o pauză la 17:00. La 17:00 poate începe un alt client."
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "Mai multe servicii într-o rezervare"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "Așteaptă sfârșitul pauzei"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"Următorul serviciu începe doar după ce s-au terminat cel dinainte și pauza "
+"lui. Dacă două servicii trebuie să înceapă împreună, folosește execuția în "
+"paralel pe pagina serviciului."
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "Ține toți asistenții ocupați pe toată durata rezervării"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"Când este dezactivat, fiecare asistent este ocupat doar în timpul propriilor "
+"servicii. Exemplu: o tunsoare cu Mario de la 16:00 la 17:30, apoi un toner "
+"cu Emanuela până la 17:50. Activat: Emanuela este ocupată de la 16:00. "
+"Dezactivat: Emanuela este liberă până la 17:30."
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "Timp liber după fiecare rezervare, de exemplu pentru curățenie."
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "Lasă puțin timp între rezervări"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "Nimeni nu poate rezerva în acest timp."
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "Socotit de la sfârșitul fiecărei rezervări."
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "Oferă clienților care revin o rezervare ca cea obișnuită."
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"Clienții nu văd acest lucru acum, deoarece ecranul de previziune a "
+"rezervărilor este dezactivat în %s."
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "Sugerează o rezervare clienților care revin"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"Formularul de rezervare se deschide cu un serviciu și o oră sugerate, iar "
+"clienții confirmă cu un singur clic. Pot cere și un e-mail de memento când "
+"este timpul să rezerve din nou."
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "Rezervări anterioare necesare"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"Câte rezervări finalizate are nevoie un client înainte să vadă o sugestie. "
+"Era „Minimum past bookings required”."
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr "Permite clienților să mute o rezervare la altă oră și alege până când."
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "Clienții își pot muta rezervările"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"Din pagina contului lor, pentru rezervările confirmate sau plătite. Tu și "
+"clientul primiți un e-mail."
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "Camere, scaune sau aparate de care au nevoie serviciile tale."
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "Folosește resurse"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr "O oră este oferită doar când resursa serviciului este liberă."
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "Oprește rezervările online pentru o vreme, de exemplu în concediu."
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "Pune pe pauză rezervările online"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "Clienții văd mesajul tău în locul formularului de rezervare."
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "Mesaj pentru clienții tăi"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "În locul formularului de rezervare"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "Cât de devreme și cât de târziu pot rezerva clienții."
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "Preaviz minim"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"Cea mai apropiată oră pe care o pot rezerva clienții, socotită de acum. Era "
+"„Range starts”."
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "Cât de departe în viitor"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"Cea mai îndepărtată oră pe care o pot rezerva clienții, socotită de acum. "
+"Era „Range ends”."
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"Cu aceste valori clienții nu pot rezerva nicio oră. „Cât de departe în "
+"viitor” trebuie să fie mai lung decât „Preaviz minim”."
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"Previzualizarea nu a putut fi actualizată. Este posibil să nu arate ultimele "
+"tale modificări."
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "Previzualizarea disponibilității"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "Săptămână cu săptămână, cu modificările tale nesalvate."
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"Acesta este programul de funcționare. Rezervările, personalul și durata unui "
+"serviciu pot lăsa mai puține ore libere."
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr "Rezervările și durata unui serviciu pot lăsa mai puține ore libere."
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"Orele de început lasă loc pentru durata serviciului. Rezervările și "
+"personalul pot lăsa mai puține ore libere."
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "Vezi orele pentru un serviciu"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "Înapoi la această săptămână"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "Săptămâna aceasta"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "Acest program este prea scurt pentru acest serviciu."
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr ""
+"Deschis, dar prea scurt pentru o oră de început cu intervalul tău de "
+"rezervare."
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"Rezervările pot începe de la %1$s la %2$s: %3$d oră de început, la fiecare "
+"%4$d minute."
+msgstr[1] ""
+"Rezervările pot începe de la %1$s la %2$s: %3$d ore de început, la fiecare "
+"%4$d minute."
+msgstr[2] ""
+"Rezervările pot începe de la %1$s la %2$s: %3$d de ore de început, la "
+"fiecare %4$d minute."
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "Text informativ"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "Lățime completă"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "Jumătate de lățime"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "Un sfert din lățime"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "Câmp nou"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "Salvat în profil"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "Nu este afișat în rezervări"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s este obligatoriu"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "Opțiune"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "Elimină opțiunea"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr ""
+"Mementourile și follow-up-urile prin SMS se opresc cât timp telefonul este "
+"ascuns."
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"Nu este afișat la finalizarea rezervării, deci se aplică doar paginii "
+"rezervării și profilului clientului."
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"Finalizarea ca vizitator este mereu activă, deci clienții nu văd câmpurile "
+"personalizate salvate în profil."
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "Textul tău"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "Alege un fișier"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "Neafișat: %s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s mutat: %2$d din %3$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"„%s” eliminat. După ce salvezi, răspunsurile deja colectate sunt păstrate, "
+"dar nu mai sunt afișate."
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "„%s” eliminat."
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"Titlurile și textele butoanelor sunt greu de citit. Alege o culoare "
+"principală care iese mai mult în evidență față de fundal."
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "Textele sunt greu de citit pe acest fundal."
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "Și textul de pe butoane este transparent."
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "Simplificat, cu modificările tale nesalvate."
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "Simplificat, cu culorile standard."
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "Se trimite…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "Mod de test: clienții nu primesc nimic"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "Alege un furnizor pentru a începe să trimiți mesaje reale."
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "Conexiunea ta SMS este învechită"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "Este posibil ca mesajele să nu ajungă până nu o schimbi."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "Datele %s sunt completate"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr ""
+"%d din %total mesaje sunt active. Trimite un test pentru a verifica dacă "
+"datele funcționează."
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "Încă niciun mesaj nu este activat."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "Finalizează configurarea %s"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "Completează datele de mai jos, apoi trimite un test."
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 este trimis la %s 0700 000000. Activează pentru a trimite la %s "
+"700 000000."
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 este trimis la %s 700 000000."
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "În modul de test ajunge pe e-mailul salonului."
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr "Trimite un mesaj real, pe care furnizorul tău îl poate taxa."
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "Adaugă un număr de telefon și un mesaj."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "Completează mai întâi datele %s."
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "Testul nu a fost trimis."
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr "Ceva nu a funcționat. Verifică-ți conexiunea și încearcă din nou."
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "Test trimis pe e-mailul salonului."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr "%s a acceptat mesajul. Verifică dacă a ajuns pe telefon."
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d din %2$d caractere"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"Prea lung. Clienții l-ar vedea tăiat, ca în previzualizare. Caractere de "
+"eliminat: %d sau mai multe."
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "Se adaugă…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "Rezervările viitoare sunt în Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "Se elimină…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Evenimentele au fost eliminate din Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "Se creează…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "Aplicația a fost creată, iar datele ei sunt salvate."
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal nu a creat aplicația. Încearcă din nou mai târziu sau creeaz-o pe "
+"site-ul lor și lipește datele aici."
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "Notificările sunt dezactivate"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "Activează-le pentru a-ți anunța echipa despre rezervările noi."
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "Finalizează configurarea OneSignal"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "Notificările au nevoie de un App ID și de o cheie API."
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "Notificările sunt active"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr ""
+"Echipa ta este anunțată despre fiecare rezervare nouă confirmată sau plătită."
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "Sugestiile sunt dezactivate"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Adaugă o cheie Google pentru a le activa."
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Se verifică cheia la Google…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "Așteaptă răspunsul înainte să salvezi."
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google nu a acceptat această cheie"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr ""
+"Sugestiile rămân dezactivate. Verifică cheia și dacă ambele API-uri sunt "
+"activate."
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "Sugestiile sunt active"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google a acceptat cheia."
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "Protecția împotriva boților este dezactivată"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "Activeaz-o și adaugă cele două chei."
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "Adaugă cheile pentru a finaliza"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "Rezervările nu sunt verificate până nu sunt completate ambele chei."
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "Protecția împotriva boților este activă"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "Rezervările sunt verificate de Google reCAPTCHA."
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "Mementourile sunt trimise prin e-mail"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "Mementourile prin e-mail sunt dezactivate"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "Activează-le pentru a le aminti clienților de programare."
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "Follow-up-urile sunt dezactivate"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "Activează e-mailul sau SMS-ul pentru a începe."
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "Follow-up-urile sunt trimise prin e-mail"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "Follow-up-urile sunt trimise prin SMS"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "Follow-up-urile sunt trimise prin e-mail și SMS"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "Cererile de recenzie sunt dezactivate"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "Cererile de recenzie sunt trimise prin e-mail"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "Cererile de recenzie sunt trimise prin SMS"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "Cererile de recenzie sunt trimise prin e-mail și SMS"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "Clienții sunt trimiși la pagina ta de recenzii."
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "Recenziile sunt colectate pe acest site."
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr "Salvează mai întâi modificările: cererile folosesc setările salvate."
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "Activează mai întâi e-mailul sau SMS-ul mai sus și salvează."
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "Se numără…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "Nicio rezervare de întrebat acum."
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "1 rezervare poate fi întrebată."
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "%d rezervări pot fi întrebate."
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "Trimite 1 cerere"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "Trimite %d cereri"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "%d selectate"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "Golește selecția"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "Mai multe acțiuni"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "Refuzi această rezervare? Va fi anulată."
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr "Eroare la actualizarea stării rezervării. Încearcă din nou."
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "Caută după client, telefon, e-mail sau numărul rezervării"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "Caută după nume sau codul cuponului"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "Caută după nume, categorie sau ID"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "Niciun serviciu nu corespunde cu „%s”."
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%1$d din %2$d servicii"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr "Se caută doar pe această pagină: apasă Enter pentru a căuta peste tot."
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "Caută după nume, serviciu, e-mail sau telefon"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "Niciun asistent nu corespunde cu „%s”."
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%1$d din %2$d asistenți"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr "Nu ești sigur de o setare? Întreabă-mă și o fac eu pentru tine."
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr ""
+"Nu știi sigur cum să configurezi acest serviciu? Întreabă-mă și o fac eu "
+"pentru tine."
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"Nu știi sigur cum să configurezi acest asistent? Întreabă-mă și o fac eu "
+"pentru tine."
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "Întreabă despre această pagină…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "Aplică și salvează"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "Modifică pe această pagină"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr ""
+"Această pagină are și alte modificări nesalvate: vor fi salvate și ele."
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "Se salvează pagina…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "Anulează modificarea"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr "Nu am găsit aceste câmpuri pe pagină: %s. Nu s-a salvat nimic."
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "Această modificare ține de o altă pagină."
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "Explică opțiunile acestui serviciu"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "Setează durata acestui serviciu la 45 de minute"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "Ascunde acest serviciu din rezervarea online"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "Explică opțiunile acestei pagini"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "Ce servicii face acest asistent?"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "Ascunde acest asistent din rezervarea online"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "Ce setări de aici ar trebui să verific mai întâi?"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "Permite clienților să anuleze cu până la 24 de ore înainte"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "Fă numărul de telefon obligatoriu"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "Cum iau un avans online?"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "Potrivește formularul de rezervare cu culoarea brandului meu"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "Explică această pagină în cuvinte simple"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "Confirmă rezervarea %d"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "Refuză rezervarea %d"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "Refuză"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "Rezervările pe scurt"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "De confirmat"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "De verificat"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "Neprezentări (30 de zile)"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "Acest client nu mai există."
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"Ștergi clienții selectați (%d)? Rezervările lor rămân în calendar, dar nu "
+"mai sunt legate de un client. Acțiunea nu poate fi anulată."
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "Doar managerii salonului pot modifica această secțiune."
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "Rezervabil online"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "Ascuns din rezervarea online"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1 serviciu"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "%d servicii"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "Afișează doar cele selectate"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "Afișează toate serviciile"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1 zi liberă"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "%d zile libere"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "Indisponibil în această locație"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "Oricând salonul este deschis"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1 regulă"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "%d reguli"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "Caută categorii"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "Nicio categorie găsită"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "Disponibilitate principală"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "Toate serviciile"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr "Nimic selectat: acest asistent poate face toate serviciile."
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "Mai mulți clienți simultan"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "Telefon în e-mailurile de rezervare"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "Cont de utilizator asociat"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "Fără cont de utilizator"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr "Asociat unui cont de utilizator: acest asistent se poate autentifica."
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"Niciun cont de utilizator nu are acest e-mail: acest asistent nu se poate "
+"autentifica."
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"Alege e-mailul unui cont de utilizator dacă acest asistent trebuie să se "
+"autentifice."
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"E-mailul s-a schimbat, așa că limitele de la „Acces” au fost dezactivate. "
+"Setează-le din nou dacă ai nevoie de ele."
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "Doar propriile rezervări"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "Doar calendarul"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "Oricând locația este deschisă"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "Fără durată"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "Gratuit"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "Implicit"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "1 rezervare odată"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "Până la %d rezervări odată"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "Nu necesită asistent"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "Încă nimeni nu îl poate face"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "1 asistent îl poate face"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "%d asistenți îl pot face"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "Necesită %d simultan"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "Prețuri diferite"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "Până la %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "Până la %d per rezervare"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "Rezervat separat"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "Pauză de %s"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "%s liber după"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "Blocat %s înainte și după"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "Rulează cu alte servicii"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "Ordinea %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "%1$d × durata: până la %2$s."
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr ""
+"Exemplu: după o rezervare care se termină la %1$s, următoarea poate începe "
+"la %2$s."
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"Fără durată poate fi doar un serviciu suplimentar, așa că „Serviciu "
+"suplimentar” este acum activat."
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"„Clienții pot rezerva mai multe” a fost dezactivat: doar una dintre cele "
+"două opțiuni poate fi activă."
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"„Clienții pot rezerva o sesiune mai lungă” a fost dezactivat: doar una "
+"dintre cele două opțiuni poate fi activă."
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "Până la %d, numărul setat în „Rezervări în același timp”."
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"Indisponibil cât timp serviciul necesită mai mulți asistenți: toți au prețul "
+"principal."
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr ""
+"Fără efect cât timp „Blochează acest serviciu înainte și după fiecare "
+"rezervare” este activat."
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "Cupon %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "Automat"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "Valabil %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "Valabil de la %s"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "Valabil oricând"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "Fără limită"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1 utilizare"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "%d utilizări"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "%d per client"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1 asistent"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "%d asistenți"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1 locație"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "%d locații"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "Fără excluderi"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "În Contul meu"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "Ascuns din Contul meu"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "În e-mailurile de rezervare"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "Încă nefolosit"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "Folosit o dată"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "Folosit de %d ori"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "folosit %1$d din %2$d"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "Încă nu există servicii."
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "Fără categorie"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "Caută servicii"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "Niciun serviciu găsit"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d oră"
+msgstr[1] "%d ore"
+msgstr[2] "%d de ore"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d săptămână"
+msgstr[1] "%d săptămâni"
+msgstr[2] "%d de săptămâni"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d zi"
+msgstr[1] "%d zile"
+msgstr[2] "%d de zile"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "Afacere"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "Mesaje"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "Finalizare și plăți"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "Site web"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "Conexiuni"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "Ajutor"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "E-mail și SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "Follow-up și recenzii"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "Integrări"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "Securitate"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "Nicio setare nu corespunde"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "Nicio oră de început nu se potrivește acestui serviciu în această zi."
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "Previzualizarea nu a putut fi încărcată."
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "Astăzi clienții pot rezerva de la %1$s la %2$s."
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d min"
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"Acest serviciu nu are nicio oră de început în intervalul de rezervare. "
+"Verifică programul de funcționare, zilele libere și durata serviciului."
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "și încă %d"
+msgstr[1] "și încă %d"
+msgstr[2] "și încă %d"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s este ascunsă: un serviciu de %2$d minute s-ar suprapune cu o pauză sau "
+"cu ora de închidere."
+msgstr[1] ""
+"%1$s sunt ascunse: un serviciu de %2$d minute s-ar suprapune cu o pauză sau "
+"cu ora de închidere."
+msgstr[2] ""
+"%1$s sunt ascunse: un serviciu de %2$d de minute s-ar suprapune cu o pauză "
+"sau cu ora de închidere."
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"Orele de început urmează durata serviciului (%d min), deoarece „Aliniază "
+"intervalele orare” este activat."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] ""
+"%s este în afara intervalului de rezervare (preaviz minim sau cât de departe "
+"în viitor)."
+msgstr[1] ""
+"%s sunt în afara intervalului de rezervare (preaviz minim sau cât de departe "
+"în viitor)."
+msgstr[2] ""
+"%s sunt în afara intervalului de rezervare (preaviz minim sau cât de departe "
+"în viitor)."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s este în afara programului propriu al acestui serviciu."
+msgstr[1] "%s sunt în afara programului propriu al acestui serviciu."
+msgstr[2] "%s sunt în afara programului propriu al acestui serviciu."
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "Închis printr-o regulă de zile libere."
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "O regulă de zile libere închide o parte din această zi."
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "Închis printr-o regulă de zile libere a salonului."
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "O regulă de zile libere a salonului închide o parte din această zi."
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "Închis printr-o regulă de zile libere a locației."
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "O regulă de zile libere a locației închide o parte din această zi."
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr ""
+"Închis printr-o regulă de zile libere din setările principale ale acestui "
+"asistent."
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr ""
+"O regulă de zile libere din setările principale ale acestui asistent închide "
+"o parte din această zi."
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "Zi liberă"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "Blocat"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "Această zi este blocată în calendar."
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "O parte din această zi este blocată în calendar."
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "Nicio regulă nu deschide această zi."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr "Regula %s se aplică la această dată și nu are ore pentru această zi."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr "Regulile %s se aplică la această dată și nu au ore pentru această zi."
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "Salonul este închis în această zi."
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "Locația este închisă în această zi."
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "Reguli principale"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "Programul salonului"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "Programul locației"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "Regula %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "Regulile %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "Regula are ore pentru această zi, dar salonul este închis."
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "Regula are ore pentru această zi, dar locația este închisă."
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "Regula indică %1$s, dar salonul este deschis doar %2$s."
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "Regula indică %1$s, dar locația este deschisă doar %2$s."
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "Disponibil toată ziua"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "Indisponibil săptămâna aceasta."
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "Disponibil în fiecare zi, la orice oră."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "Disponibil %s, cu program diferit."
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "Disponibil %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "Indisponibil %s."
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "Închis"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "Deschis toată ziua"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "Închis toată săptămâna."
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "Deschis în fiecare zi, la orice oră."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "Deschis %s, cu program diferit."
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "Deschis %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "Închis %s."
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "Dimineața"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "După-amiaza"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "Seara"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "în fiecare zi"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr ""
+"Aici nu există reguli, deci acesta este programul de funcționare al "
+"salonului."
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr ""
+"Aici nu există reguli, deci acesta este programul de funcționare al locației."
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr ""
+"Această locație nu are reguli pentru acest asistent, deci se aplică regulile "
+"principale."
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr ""
+"Această locație nu are reguli proprii, deci urmează programul de funcționare "
+"al salonului."
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "Regula %d înlocuiește săptămâna aceasta regulile tale pentru tot anul."
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "Regula %1$d înlocuiește regulile tale pentru tot anul în %2$s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"Nicio regulă nu acoperă %s: toate regulile tale au date, deci celelalte zile "
+"sunt închise."
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "săptămâna aceasta"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "Regula %1$d este doar pentru un serviciu: %2$s."
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "Următoarea schimbare: %1$s (%2$s)"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "Activat"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "Dezactivat"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "Caută în setări"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "Secțiunile setărilor"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "Ai nevoie de ajutor?"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "Scrie-ne pe chat"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "Ascunde previzualizarea"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "Previzualizarea intervalelor"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "Ziua deschisă anterioară"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "Ziua deschisă următoare"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr "Adaugă un serviciu pentru a-i previzualiza orele de început."
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr ""
+"Se actualizează pe măsură ce editezi. Modificările devin active când salvezi."
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "Rezervările și programul personalului se adaugă peste acestea"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"Orele deja rezervate, capacitatea completă și programul propriu al "
+"asistenților pot ascunde și alte intervale în formularul de rezervare."
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "Verifică programul personalului"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "Ce văd clienții"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "Alege un asistent"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "Modificări nesalvate"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "Tipul reducerii"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "Clienții o primesc introducând un cod."
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr ""
+"Acordată fără cod când rezervarea îndeplinește regulile de la „Când se "
+"aplică”."
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "Clienții îl introduc la finalizarea rezervării."
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "Unitate"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "Scăzută din totalul rezervării."
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "Era „%1$s” și „%2$s”."
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "Când se aplică"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "Ambele zile incluse."
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "Se aplică automat când"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "Toate regulile trebuie să fie îndeplinite."
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "Rezervările clientului"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "Totalul cheltuit de client"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "Perioadă"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "Cel puțin acest număr de rezervări"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "Cel puțin această sumă cheltuită (%s)"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "Cel puțin acest număr de puncte"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "Limite"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "Utilizări totale"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "Utilizări per client"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "Gol înseamnă fără limită."
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"Nu selecta nimic pentru a o folosi la toate serviciile, inclusiv la cele pe "
+"care le adaugi mai târziu."
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "Nimic selectat: se aplică la toate serviciile."
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "Nu selecta nimic pentru a o folosi cu toți asistenții."
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "Locații"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "Nu selecta nimic pentru a o folosi în toate locațiile."
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "Excluderi"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr "Reducerea nu se acordă pentru rezervările din aceste zile sau ore."
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "Vizibilitate și e-mailuri"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "Afișează în Contul meu"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "Clienții văd această ofertă pe pagina contului lor."
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "Adaugă în e-mailurile de rezervare ca ofertă specială"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "Afișată în e-mailurile de rezervare pe care le primesc clienții."
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "Anunță această reducere prin e-mail"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "Istoricul utilizării"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "Rezervările care au folosit această reducere."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "Nicio zi"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "Excluderea %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "Excluderea %1$d a fost eliminată: %2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr "Fără excluderi: reducerea poate fi folosită în orice zi, la orice oră."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "Adaugă excludere"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "Weekend"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "Nicio zi aleasă: această regulă nu exclude nimic."
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "Doar anumite ore"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "În afara acestor date regula nu exclude nimic."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"Reprogramarea online nu este disponibilă. Vă rugăm să ne contactați pentru a "
+"vă muta rezervarea."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr "Această rezervare nu poate fi mutată. Vă rugăm să ne contactați."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr ""
+"Este prea târziu pentru a muta această rezervare online. Vă rugăm să ne "
+"contactați."
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"Activează e-mailul sau SMS-ul pentru cererile de recenzie și salvează, apoi "
+"încearcă din nou."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Sesiunea ta a expirat. Reîncarcă pagina și încearcă din nou."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "Alege mai întâi un furnizor."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio nu a recunoscut datele tale. Copiază din nou Account SID și Auth "
+"Token."
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "Clientul %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "Ultima vizită"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "Nevăzuți de ceva timp"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "Cu neprezentări"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "Adăugați în ultimele %d zile, fără rezervări mai vechi."
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "Ultima vizită acum mai mult de %d zile și nimic rezervat."
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "Au ratat cel puțin o rezervare fără să o anuleze."
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "Ultima vizită, cele mai recente primele"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "Ultima vizită, cele mai vechi primele"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "Nume, A–Z"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "Nume, Z–A"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "Cei care au cheltuit cel mai mult"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "Cele mai multe rezervări"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "Caută după nume, e-mail sau telefon"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "Caută după nume sau e-mail"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "Caută după nume sau telefon"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "Caută după nume"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "Caută"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "Sortează după"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"Încă nu există clienți. Sunt adăugați automat la prima lor rezervare sau "
+"poți adăuga unul acum."
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "Momentan nu există clienți aici."
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"Niciun client nu corespunde cu „%s”. Verifică ortografia sau încearcă doar o "
+"parte din nume."
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "Încă nicio vizită"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s rezervare"
+msgstr[1] "%s rezervări"
+msgstr[2] "%s de rezervări"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "%s neprezentare"
+msgstr[1] "%s neprezentări"
+msgstr[2] "%s de neprezentări"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "mai puțin de 1"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "Nu s-a prezentat"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "Nu s-a prezentat. Marcat pe %s."
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "Nu s-a prezentat. Marcat pe %1$s de %2$s."
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "Deschide"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "Mută în coșul de gunoi"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"Bună [NAME],\r\n"
+"a trecut ceva timp de la ultima vizită. Doriți să faceți o nouă programare "
+"la noi?\r\n"
+"\r\n"
+"Abia așteptăm să vă revedem."
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"Bună [NAME],\r\n"
+"doriți să lăsați o recenzie despre ultima programare la [SALON NAME]?\r\n"
+"Părerea dumneavoastră ne va ajuta să ne îmbunătățim serviciile și să vă "
+"oferim o experiență mai bună în viitor."
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr ""
+"Această modificare este salvată de pagina însăși: folosește „Aplică și "
+"salvează”."
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr ""
+"Deschide pagina unde a fost făcută modificarea și folosește acolo „Anulează "
+"modificarea”."
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "Această conversație a expirat. Trimite un mesaj nou."
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"Valorile anterioare nu au putut fi salvate. Verifică câmpurile evidențiate "
+"și salvează din nou."
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "Modificare anulată și salvată."
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"Pagina nu s-a salvat: %s. Verifică mesajul din partea de sus a paginii, "
+"corectează câmpul și salvează din nou."
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "modificarea"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "Salvat."
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "Acest instrument nu modifică nimic."
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"Această modificare este salvată de pagina însăși: folosește „Aplică și "
+"salvează” pe pagina unde a fost propusă."
 
 #~ msgid "Time to growth"
 #~ msgstr "Format timp"

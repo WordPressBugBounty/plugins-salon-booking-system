@@ -812,4 +812,18 @@ class SLN_Func
             return SLN_TimeFunc::getWpTimezone();
         }
     }
+
+    /**
+     * Text written in a settings field: its line breaks are kept, unless it already
+     * sets its lines with HTML. js/admin/message-editor.js previews it the same way.
+     *
+     * @param string $text
+     * @return string
+     */
+    public static function textWithBreaks($text)
+    {
+        $text = (string) $text;
+
+        return preg_match('/<(br|p|div|ul|ol|li|table)\b/i', $text) ? $text : nl2br(trim($text));
+    }
 }

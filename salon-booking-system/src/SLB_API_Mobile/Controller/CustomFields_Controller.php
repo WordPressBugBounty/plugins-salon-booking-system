@@ -62,7 +62,7 @@ class CustomFields_Controller extends REST_Controller
                 continue;
             }
             $options[] = array(
-                'value' => trim($value, "\r\n"),
+                'value' => trim($value),
                 'label' => trim($label, "\r\n"),
             );
         }

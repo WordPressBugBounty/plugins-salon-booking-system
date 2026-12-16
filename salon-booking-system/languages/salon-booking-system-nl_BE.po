@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Sluiten"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Volgende"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Opslaan"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Wat is er nieuw"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking heeft een nieuw uiterlijk"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Dezelfde functies, makkelijker te vinden. Dit is er veranderd:"
+
+msgid "Clearer pages"
+msgstr "Overzichtelijkere pagina’s"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Behandelingen, werknemers, klanten en instellingen zijn verdeeld in secties die je kunt openen en sluiten, elk met een korte samenvatting."
+
+msgid "Search on every list"
+msgstr "Zoeken in elke lijst"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Resultaten worden bijgewerkt terwijl je typt. Boekingsfilters worden toegepast zodra je ze kiest."
+
+msgid "Save without scrolling"
+msgstr "Opslaan zonder scrollen"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Als je iets wijzigt, blijft de knop Opslaan onderaan het scherm staan."
+
+msgid "Old names are still shown"
+msgstr "Oude namen worden nog getoond"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Een hernoemd veld toont zijn oude label, zoals %s"
+
+msgid "Was “Hide prices”."
+msgstr "Was ‘Prijzen verbergen’."
+
+msgid "Can’t find a setting?"
+msgstr "Kun je een instelling niet vinden?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Vraag het aan de AI-assistent in de hoek van elke instellingenpagina. Die laat zien waar de instelling staat, of past hem voor je aan."
+
+msgid "Take a 1-minute tour"
+msgstr "Volg een rondleiding van 1 minuut"
+
+msgid "Got it"
+msgstr "Begrepen"
+
+msgid "Prefer the old layout for now?"
+msgstr "Voorlopig liever de oude indeling?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Schakel terug via Instellingen → Stijl"
+
+msgid "New"
+msgstr "Nieuw"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Stap %1$d van %2$d"
+
+msgid "Skip tour"
+msgstr "Rondleiding overslaan"
+
+msgid "Done"
+msgstr "Klaar"
+
+msgid "Close the tour"
+msgstr "Rondleiding sluiten"
+
+msgid "Pages are now in sections"
+msgstr "Pagina’s zijn nu verdeeld in secties"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik op een titel om de sectie te openen of te sluiten. Bij behandelingen, werknemers en klanten toont een gesloten sectie een korte samenvatting van de inhoud."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Zodra je iets wijzigt, verschijnt deze balk onderaan het scherm. Hij blijft staan tot je opslaat of de wijzigingen negeert."
+
+msgid "You have unsaved changes"
+msgstr "Je hebt niet-opgeslagen wijzigingen"
+
+msgid "Discard"
+msgstr "Negeren"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Vraag het hier aan de AI-assistent. Die laat zien waar de instelling staat, of past hem voor je aan."

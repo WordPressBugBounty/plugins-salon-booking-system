@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Slute"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Folgjende"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Bewarje"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Wat is der nij"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hat in nij uterlik"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Deselde funksjes, makliker te finen. Dit is der feroare:"
+
+msgid "Clearer pages"
+msgstr "Dúdliker siden"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tsjinsten, assistinten, klanten en ynstellingen binne ferdield yn seksjes dy’t jo iepenje en slute kinne, elk mei in koarte gearfetting."
+
+msgid "Search on every list"
+msgstr "Sykje yn elke list"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Resultaten wurde bywurke wylst jo type. Boekingsfilters wurde tapast sa gau as jo se kieze."
+
+msgid "Save without scrolling"
+msgstr "Bewarje sûnder te skowen"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "As jo wat wizigje, bliuwt de knop Bewarje ûnderoan it skerm."
+
+msgid "Old names are still shown"
+msgstr "Âlde nammen wurde noch toand"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "In omneamd fjild toant syn âlde label, lykas %s"
+
+msgid "Was “Hide prices”."
+msgstr "Wie ‘Prizen ferstopje’."
+
+msgid "Can’t find a setting?"
+msgstr "Kinne jo in ynstelling net fine?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Freegje de KI-assistint yn de hoeke fan elke ynstellingenside. Hy lit jo sjen wêr’t de ynstelling stiet, of wiziget dy foar jo."
+
+msgid "Take a 1-minute tour"
+msgstr "Folgje in rûnlieding fan 1 minút"
+
+msgid "Got it"
+msgstr "Begrepen"
+
+msgid "Prefer the old layout for now?"
+msgstr "Foarearst leaver de âlde yndieling?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Wikselje werom yn Ynstellingen → Styl"
+
+msgid "New"
+msgstr "Nij"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Stap %1$d fan %2$d"
+
+msgid "Skip tour"
+msgstr "Rûnlieding oerslaan"
+
+msgid "Done"
+msgstr "Dien"
+
+msgid "Close the tour"
+msgstr "Rûnlieding slute"
+
+msgid "Pages are now in sections"
+msgstr "Siden binne no ferdield yn seksjes"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Klik op in titel om de seksje te iepenjen of te sluten. By tsjinsten, assistinten en klanten toant in sletten seksje in koarte gearfetting fan de ynhâld."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Sa gau as jo wat wizigje, ferskynt dizze balke ûnderoan it skerm. Hy bliuwt dêr oant jo de wizigingen bewarje of ferwerpe."
+
+msgid "You have unsaved changes"
+msgstr "Jo hawwe net-bewarre wizigingen"
+
+msgid "Discard"
+msgstr "Ferwerpe"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Freegje de KI-assistint hjir. Hy lit jo sjen wêr’t de ynstelling stiet, of wiziget dy foar jo."

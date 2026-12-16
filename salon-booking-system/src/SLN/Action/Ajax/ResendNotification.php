@@ -7,7 +7,9 @@ class SLN_Action_Ajax_ResendNotification extends SLN_Action_Ajax_Abstract
     {
        if(!$this->authorizeSalonAjax()) throw new Exception('not allowed');
         $booking = new SLN_Wrapper_Booking(intval($_POST['post_id']));
-        $mail =  sanitize_email(wp_unslash($_POST['emailto']));
+        $mail = isset($_POST['emailto']) ? sanitize_text_field(wp_unslash($_POST['emailto'])) : '';
+        // The placeholder of a hidden address: the booking has the real one.
+        $mail = sanitize_email(SLN_Helper_HiddenContacts::isMask($mail) ? $booking->getEmail() : $mail);
         if(isset($mail)){
             $p = $this->plugin;
 

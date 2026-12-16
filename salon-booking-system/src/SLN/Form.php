@@ -283,7 +283,7 @@ foreach ($items as $key => $label) {
 }
 	static public function fieldFile($name, $value, $settings){?>
 		<div class="sln-input-file sln-file__content" data-target="<?php echo self::makeID($name); ?>">
-		<input class="sln-input-file--input sln-file__act" id="<?php echo self::makeID($name); ?>" <?php echo ($settings['required'] ? 'required' : '') ?> data-required="<?php echo ($settings['required'] ? 'true' : 'false') ?>" type="file" name="<?php echo $name. '[]' ?>" multiple accept="<?php echo is_array($settings['accept']) ? implode(',', $settings['accept']) : $settings['accept']; ?>" data-role="drag-drop-container">
+		<input class="sln-input-file--input sln-file__act" id="<?php echo esc_attr(self::makeID($name)); ?>" <?php echo ($settings['required'] ? 'required' : '') ?> data-required="<?php echo ($settings['required'] ? 'true' : 'false') ?>" type="file" name="<?php echo esc_attr($name . '[]') ?>" multiple accept="<?php echo esc_attr(implode(',', isset($settings['accept']) ? (array) $settings['accept'] : array())); ?>" data-role="drag-drop-container">
 		<label class="sln-file__droparea" for="<?php echo self::makeID($name); ?>">
 			<span class="sln-file__text sln-file__text--drag"><?php esc_html_e('Drag and drop files here', 'salon-booking-system') ?></span>
 			<span class="sln-file__text sln-file__text--or"><?php esc_html_e('or', 'salon-booking-system') ?></span>

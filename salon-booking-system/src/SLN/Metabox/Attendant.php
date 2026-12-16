@@ -45,6 +45,11 @@ class SLN_Metabox_Attendant extends SLN_Metabox_Abstract {
             );
         }
         remove_meta_box('postexcerpt', $postType, 'side');
+        if (SLN_Action_InitScripts::isAdminUiV2()) {
+            // The description is a field of the Profile section.
+            remove_meta_box('postexcerpt', $postType, 'normal');
+            return;
+        }
         add_meta_box(
             'postexcerpt',
             __('Assistant description', 'salon-booking-system'),
@@ -67,7 +72,7 @@ class SLN_Metabox_Attendant extends SLN_Metabox_Abstract {
 
 	public function details_meta_box($object, $box) {
 		echo $this->getPlugin()->loadView(
-			'metabox/attendant',
+			SLN_Action_InitScripts::isAdminUiV2() ? 'metabox/attendant_v2' : 'metabox/attendant',
 			array(
 				'metabox' => $this,
 				'settings' => $this->getPlugin()->getSettings(),
@@ -80,7 +85,17 @@ class SLN_Metabox_Attendant extends SLN_Metabox_Abstract {
 	}
 
 	protected function getFieldList() {
-		return apply_filters('sln.metabox.attendant.getFieldList', $this->fields);
+		$fields = apply_filters('sln.metabox.attendant.getFieldList', $this->fields);
+		if (!defined('SLN_VERSION_PAY')) {
+			// Locked in the free edition: keep what was set with PRO for a later upgrade.
+			unset($fields['limit_staff_member_to_assigned_bookings_only']);
+		}
+
+		return $this->withoutUnsentFields(
+			$fields,
+			// Not in the form when Google does not return the list of calendars.
+			array('google_calendar')
+		);
 	}
 
 	public function save_post($post_id, $post) {
@@ -116,5 +131,8 @@ class SLN_Metabox_Attendant extends SLN_Metabox_Abstract {
 		parent::enqueueAssets();
 		SLN_Action_InitScripts::enqueueCustomSliderRange();
 		SLN_Action_InitScripts::enqueueCustomMetaService();
+		if (SLN_Action_InitScripts::isAdminUiV2()) {
+			SLN_Action_InitScripts::enqueueEntityForm();
+		}
 	}
 }

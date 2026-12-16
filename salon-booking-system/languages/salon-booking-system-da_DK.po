@@ -4108,7 +4108,7 @@ msgstr "Hvor mange personer kan du betjene under en enkel tid/session?"
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr "Send din anmeldelse"
+msgstr "Åbningstider"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -12429,6 +12429,5152 @@ msgstr ""
 "Du vil nå bookinggrænsen for den gratis version af Salon Booking. <a "
 "href=\"http://salonbookingsystem.com/salon-booking-plugin-pricing/\" "
 "target=\"blank\">Opgrader venligst Salon Booking til en PRO-version </a>."
+
+msgid "What’s new"
+msgstr "Nyheder"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking har fået et nyt udseende"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Samme funktioner, nemmere at finde. Her er, hvad der er ændret:"
+
+msgid "Clearer pages"
+msgstr "Mere overskuelige sider"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"Tjenester, assistenter, kunder og indstillinger er delt op i sektioner, du "
+"kan åbne og lukke, hver med et kort resumé."
+
+msgid "Search on every list"
+msgstr "Søgning på alle lister"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"Resultaterne opdateres, mens du skriver. Bookingfiltre anvendes, så snart du "
+"vælger dem."
+
+msgid "Save without scrolling"
+msgstr "Gem uden at scrolle"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr "Når du ændrer noget, bliver knappen Gem stående nederst på skærmen."
+
+msgid "Old names are still shown"
+msgstr "Gamle navne vises stadig"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Et omdøbt felt viser sin gamle betegnelse, f.eks. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Hed tidligere »Skjul priser«."
+
+msgid "Can’t find a setting?"
+msgstr "Kan du ikke finde en indstilling?"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"Spørg AI-assistenten i hjørnet af enhver indstillingsside. Den viser dig, "
+"hvor indstillingen er, eller ændrer den for dig."
+
+msgid "Take a 1-minute tour"
+msgstr "Tag en rundvisning på 1 minut"
+
+msgid "Got it"
+msgstr "Forstået"
+
+msgid "Prefer the old layout for now?"
+msgstr "Foretrækker du det gamle layout indtil videre?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Skift tilbage under Indstillinger → Stil"
+
+msgid "New"
+msgstr "Ny"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Trin %1$d af %2$d"
+
+msgid "Skip tour"
+msgstr "Spring rundvisning over"
+
+msgid "Done"
+msgstr "Færdig"
+
+msgid "Close the tour"
+msgstr "Luk rundvisningen"
+
+msgid "Pages are now in sections"
+msgstr "Siderne er nu opdelt i sektioner"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"Klik på en titel for at åbne eller lukke sektionen. På tjenester, "
+"assistenter og kunder viser en lukket sektion et kort resumé af indholdet."
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"Så snart du ændrer noget, vises denne bjælke nederst på skærmen. Den bliver "
+"der, indtil du gemmer eller kasserer ændringerne."
+
+msgid "You have unsaved changes"
+msgstr "Du har ændringer, der ikke er gemt"
+
+msgid "Discard"
+msgstr "Kassér"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"Spørg AI-assistenten her. Den viser dig, hvor indstillingen er, eller ændrer "
+"den for dig."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d kunde slettet."
+msgstr[1] "%d kunder slettet."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d kunde blev ikke slettet: du kan ikke slette konti, der også har en anden "
+"rolle."
+msgstr[1] ""
+"%d kunder blev ikke slettet: du kan ikke slette konti, der også har en anden "
+"rolle."
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "Skjult"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "(påkrævet)"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "Ingen fil uploadet."
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr ""
+"Skjult af salonens indstillinger. Når du gemmer, forbliver det uændret."
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "Ny kunde"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "Intet navn"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "Alle kunder"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "Kunde gemt."
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "Intet blev gemt. Det, du skrev, er her stadig."
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "Kunde siden %s"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "Normalt %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "Ring"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "Ny booking"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "Næste booking"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "%s om måneden"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "Brugt"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "%s pr. booking"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "Udeblivelser"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "ud af %s tidligere booking"
+msgstr[1] "ud af %s tidligere bookinger"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "%d ændring ikke gemt"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "%d ændringer ikke gemt"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "Du har ændringer, der ikke er gemt. Vil du forlade siden?"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "Filtrer bookinger"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "%d ud af 5 stjerner"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "%s depositum"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "Sider med bookinger"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "Side %1$s af %2$s"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "Ingen bookinger endnu."
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "Intet booket fremover."
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "Ingen udeblivelser."
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "Flere tal"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "Hver måned"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "Hver uge"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "Tjenester pr. booking"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "Kontaktoplysninger"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "Tilføj kunde"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "E-mail og brugerkonto"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "Kort beskrivelse"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "Valgfrit. Kunderne ser den, når de vælger assistenten."
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "Tjenester, denne assistent kan udføre"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"Vælg ingen, hvis assistenten kan udføre alle tjenester, også dem du tilføjer "
+"senere."
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr ""
+"Fridage og længere fravær. Kunderne kan ikke booke denne assistent i disse "
+"perioder."
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "Vis i onlinebooking"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"Når den er slået fra, ser kunderne ikke denne assistent og får den aldrig "
+"tildelt automatisk. Du kan stadig vælge assistenten fra back-end."
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "Kan betjene flere kunder på én gang"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr ""
+"Assistentens bookinger kan overlappe, op til antallet i ”Bookinger på samme "
+"tid” for hver tjeneste."
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "Vis telefon i booking-e-mails"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "Kunden ser telefonnummeret ved siden af assistentens navn."
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"For at begrænse, hvad denne assistent ser efter login, skal du først vælge e-"
+"mailen for assistentens brugerkonto under ”Profil”."
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "Ser kun egne bookinger"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "I kalenderen, bookinglisten og mobilappen."
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "Ser kun kalenderen"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"De andre sider fjernes fra assistentens menu. For brugere med rollen ”Salon "
+"ansatte”."
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "Begynd at skrive et navn for at finde en kunde."
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr "Ingen regler endnu: denne tjeneste kan bookes, når salonen har åbent."
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "Bruges ikke, mens din tilgængelighedsmetode er ”Basic”."
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr "Assistenten, der udførte den, er heller ikke tilgængelig."
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"Andre assistenter og tjenester påvirkes ikke, og assistenten kan tage en "
+"anden tjeneste imens."
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "Grundlæggende"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"Din tilgængelighedsmetode er ”Basic”: varigheder gemmes, men bruges ikke."
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "Skift nu"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "Timer og minutter."
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "Valgfrit. Kunderne ser den, når de vælger tjenesten."
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "Sådan booker kunderne den"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr ""
+"Når den er slået fra, kan kun du og dit personale booke den fra back-end."
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "Kunderne kan booke en længere session"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "De vælger 1, 2, 3… gange varigheden. Prisen stiger tilsvarende."
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "Længste session"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "Var ”%s”."
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "Kunderne kan booke mere end én"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr ""
+"For eksempel en klipning til en forælder og et barn. Tid og pris ganges."
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "Ekstra tjeneste"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"Tilbydes, når kunden har valgt en hovedtjeneste, for eksempel neglekunst "
+"efter en manicure."
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "Hvornår den tilbydes"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "Med alle hovedtjenester"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "Med hovedtjenester i samme kategori"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "Med de hovedtjenester, jeg vælger"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "Hovedtjenester"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "Skal bookes alene"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr "Kunderne kan ikke tilføje en anden tjeneste til samme booking."
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "Team"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "Kræver en assistent"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr "Når den er slået fra, kan den bookes, selv om ingen er ledige."
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "Kræver mere end én assistent på én gang"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "For eksempel en firehåndsmassage."
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "Flere assistenter"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "Hvor mange assistenter"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "Præcis så mange bookes hver gang."
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "Forskellig pris pr. assistent"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "Angiv priserne i listen nedenfor."
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "Hvem kan udføre denne tjeneste"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "Du vælger det på siden for hver assistent."
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "Lad en pris være tom for at bruge hovedprisen."
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "Ingen endnu."
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "Åbn assistenter"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "udfører alle tjenester"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "Pris med %1$s (%2$s)"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "Tid og kapacitet"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "Bookinger på samme tid"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"Hvor mange bookinger af denne tjeneste der kan overlappe. Det kræver nok "
+"ledige assistenter."
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "Pause under tjenesten"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "Tilgængelig med tilgængelighedsmetoden ”High end”."
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"En pause på %d minutter er gemt og gør bookingen længere. Brug "
+"tilgængelighedsmetoden ”High end” for at ændre den."
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "Se tilgængelighedsmetoder"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr "For eksempel mens en farve virker. Pausen gør bookingen længere."
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "Fri tid efter tjenesten"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "Tjenesten kan ikke bookes igen i dette tidsrum."
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "Hvor længe"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "Bloker denne tjeneste før og efter hver booking"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr ""
+"Til lange pauser: ingen kan booke den i timerne før og efter en booking."
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "Hvor længe på hver side"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "Når den bookes sammen med andre tjenester"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "Rækkefølge"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr ""
+"1 udføres først. Rækkefølgen afgør, hvornår hver assistent er nødvendig."
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "Kan køre samtidig med andre tjenester"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"Begge starter samtidig, så besøget bliver kortere. Hver kræver sin egen "
+"assistent."
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "Kun med disse tjenester"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"Lad være tom for alle tjenester. Angiv også det samme par på den anden "
+"tjeneste."
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "Direkte bookinglink"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "Kopier link"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr "Åbner bookingsiden med denne tjeneste allerede valgt."
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "Træk skyderen for at placere pausen"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr ""
+"Ingen regler endnu: denne assistent er tilgængelig, når salonen har åbent."
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "E-mail ved ny booking"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "Påmindelse via e-mail"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "Anmodninger om anmeldelser"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "Push-notifikationer"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "Grænse for bookingforsøg"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "Lad kunderne betale, når de booker."
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "Accepter onlinebetalinger"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "Du skal også konfigurere en af betalingsmetoderne nedenfor."
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "Sådan skrives priser."
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr "Ikke på listen? Skriv til support@salonbookingsystem.com."
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "Symbolets placering"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "Bookingformularens størrelse"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "Bookingformularens farver"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "Admin-design"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "Sådan ser plugin-siderne ud i WordPress-kontrolpanelet"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "Brug det klassiske admin-design"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"Skift tilbage til det tidligere udseende af indstillings- og listesiderne. "
+"Det klassiske design fjernes i en kommende version."
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "Én kolonne. Til sidebjælker og smalle kolonner."
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr ""
+"Én kolonne med kontaktoplysninger side om side. Passer til de fleste sider."
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr ""
+"På computere sidder knapperne ved siden af formularen. Til sider i fuld "
+"bredde."
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "Titler, knapper, ikoner og den valgte dato."
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "Vælg hovedfarven"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "Beskrivelser, detaljer og de øvrige tekster."
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "Vælg tekstfarven"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "Bag formularen. Også teksten på knapper."
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "Vælg baggrundsfarven"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"Vælg den størrelse, der passer til pladsen på din side. På telefoner bruger "
+"alle størrelser én kolonne."
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "op til %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"En enkelt side kan bruge en anden størrelse: tilføj den til shortcoden, for "
+"eksempel"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "Tilpas bookingformularen til din hjemmeside."
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "Brug mine egne farver"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr "Bruges på bookingformularen, siden Min konto og ugeskemaet."
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "Indtast en farve som #0277BD."
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr ""
+"For en gennemsigtig farve skal du skrive koden med gennemsigtigheden til "
+"sidst, for eksempel"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "Brug standardfarverne"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"Formularen bruger standardfarverne. Dine egne farver gemmes, til du slår "
+"dette til igen."
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "Føntørring"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr "Du har endnu ikke valgt dine kunders kontoside. Gør det i %s."
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "Sider"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "Kunder på samme tid"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "Det højeste antal kunder, der kan booke samme tidspunkt."
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr "Tiden mellem ét starttidspunkt og det næste på bookingformularen."
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "Vælg længden på din korteste tjeneste."
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"Det, dine kunder udfylder for at booke. Åbn et felt for at ændre det, eller "
+"træk det for at ændre rækkefølgen."
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "Fortryd"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "Tilføj felt"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"Forenklet, med dine ændringer, der ikke er gemt. På telefoner har alle "
+"felter fuld bredde."
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "Kort tekst"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "Lang tekst"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "Liste med valg"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "Filupload"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "Informationstekst (HTML)"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "Ikke gemt endnu"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "Vises ikke ved kassen"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "Feltet"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "Giv feltet et navn."
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "Standardfelt: typen kan ikke ændres."
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "Valg"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "Tilføj et valg"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "Filer, kunderne kan uploade"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "Vælg ingen for at acceptere alle almindelige filtyper."
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "Allerede udfyldt med"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "Valgfrit. Kunderne kan ændre det."
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "Allerede valgt"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "Tekst, der vises"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"Kunderne læser den på formularen. De udfylder ikke noget. Du kan bruge HTML."
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "Allerede markeret"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "Bredde på formularen"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "Adressen fylder altid hele bredden."
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "Bruges på computere og tablets."
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "Ved kassen"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "Vis ved kassen"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "Kunderne ser dette felt, når de booker."
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"Kunderne ser dette felt, når de booker. Når det er slået fra, udelades "
+"svaret også fra booking-e-mails."
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "Vises altid: bookingen bekræftes via e-mail."
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "Denne indstilling kan ikke ændres for dette felt."
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "Kunderne kan ikke booke uden det."
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"Kunderne kan ikke booke uden at udfylde det. Det er også påkrævet på "
+"bookingsiden og i kundens profil."
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "Altid påkrævet: bookingen bekræftes via e-mail."
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "Hvor svaret bruges"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "Vis i bookinger"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "Du og dit personale ser det på bookingsiden."
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"Du og dit personale ser svaret på bookingsiden og i mobilappen. Det står "
+"også i booking-e-mails."
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "Vises altid i bookinger."
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "Gem i kundens profil"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"Gemmes til de næste bookinger. Du kan ændre det på kundens side, og kunderne "
+"kan gøre det i Min konto."
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "Denne indstilling kan ikke ændres for standardfelter."
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "Medtag i eksport af bookinger"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "Tilføjer en kolonne til CSV-filen."
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "Flyt op"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "Flyt ned"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "Slet felt"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "Standardfelter kan ikke slettes."
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "Opret rabatter og kuponkoder til dine kunder."
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "Brug rabatter"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "Tilføjer siden Rabatter til Salon-menuen."
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "Hvor mange tjenester en kunde kan vælge i én booking."
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "Ekstra tjenester"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr "Tilbydes efter hovedtjenesterne. De hed tidligere sekundære tjenester."
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "Ekstra tjenester er påkrævet"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr ""
+"Kunden skal vælge præcis det antal ekstra tjenester, der er angivet ovenfor."
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "Vilkår og betingelser, vist før kunden bekræfter."
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "Tekst på oversigtstrinnet"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"Hvis du kommer for sent, holder vi din plads i 15 minutter. Derefter kan vi "
+"give den til en anden."
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "Brug en eksempeltekst"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr "Ingen tekst: kunderne ser kun titlen ”Vilkår og betingelser”."
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "Under titlen ”Vilkår og betingelser”"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "Den tilføjes også til booking-e-mails som ”Vigtige notater”."
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "Det, kunden læser efter bookingen."
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"Kunderne ser ikke denne tekst nu. Mens du selv bekræfter hver booking, læser "
+"de en standardbesked i stedet. Du kan ændre det i %s."
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "Tekst på ”Tak”-siden"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"Du modtager en bookingbekræftelse via e-mail. Hvis du ikke modtager den "
+"inden for 5 minutter, så tjek din spammappe.\n"
+"\n"
+"For at ændre din reservation skal du ringe til [SALON PHONE] eller skrive "
+"til [SALON EMAIL]."
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"Din salon har endnu intet telefonnummer, så teksten har et hul. Tilføj det "
+"under Generelt."
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "Med dine kontaktoplysninger"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "En score, der stiger med hver booking."
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "Giv kunderne en score"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr ""
+"Baseret på hvor meget de bruger, hvor ofte de kommer, og hvor længe de har "
+"været kunder."
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr "De 15 sekunder, før kunden sendes til ”Tak”-siden."
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "Slå nedtællingen fra"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr "Kunderne bliver på bekræftelsestrinnet og sendes ikke til ”Tak”-siden."
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "E-mailens emne"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "Tilføj en detalje:"
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "Brug standardemnet"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "E-mailens tekst"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "Brug standardteksten"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "Med eksempeldetaljer"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr ""
+"Dit logo, bookingdetaljerne og knapperne til at administrere bookingen "
+"tilføjes omkring teksten."
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "Den e-mail, kunderne får, så snart de booker."
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr ""
+"Hvis en booking venter på din bekræftelse, står det i e-mailen under din "
+"tekst."
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "Nye konti"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "Send en velkomst-e-mail til nye kunder"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"Når en konto oprettes, får kunden et link til at vælge en adgangskode, og "
+"webstedets administrator får besked."
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "%s før"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "Mind kunderne om deres aftale via e-mail."
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "Hvornår den sendes"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "Send en påmindelse via e-mail"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "For bekræftede, betalte og betal-senere-bookinger."
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "Send påmindelsen"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr ""
+"Den, der booker senere end dette, får påmindelsen kort efter bookingen."
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"Den samme tekst bruges også i den e-mail, kunderne får, når deres booking "
+"ændres, også når påmindelser er slået fra."
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "%d måned efter sidste besøg"
+msgstr[1] "%d måneder efter sidste besøg"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "%d uge efter sidste besøg"
+msgstr[1] "%d uger efter sidste besøg"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "%d dag efter sidste besøg"
+msgstr[1] "%d dage efter sidste besøg"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "2 dage før det næste forventede besøg"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "Send via e-mail"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "Send via SMS"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS er i testtilstand: kunderne modtager ikke disse beskeder."
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "Konfigurer SMS"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr "En så lang tekst sendes som mere end én SMS, hvilket kan koste mere."
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr ""
+"Inviter kunderne til at booke igen et stykke tid efter deres sidste besøg."
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "Hvordan og hvornår"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "Dit salonnavn er e-mailens emne."
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "Kun til kunder med et telefonnummer."
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "Beskederne sendes én gang om dagen."
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr ""
+"Det næste besøg beregnes for hver kunde ud fra, hvor ofte kunden plejer at "
+"komme."
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "Den samme tekst bruges til e-mail og SMS."
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "Opfølgningstekst"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "En SMS slutter med et link til dit websted."
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "Bed kunderne om en anmeldelse dagen efter deres besøg."
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "Sådan spørger du"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"Hver booking får én anmodning. Kun bekræftede, betalte og betal-senere-"
+"bookinger bliver spurgt."
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "Med en knap, der åbner anmeldelsessiden."
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr "Med et link til anmeldelsessiden. Kun til kunder med et telefonnummer."
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "Link til anmeldelsessiden"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"For eksempel din side med Google-anmeldelser. Lad være tom for at indsamle "
+"anmeldelser på dette websted."
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "Lad være tom for at bruge dit salonnavn."
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"Uden et link bliver kunder, der har booket som gæster, ikke spurgt: kun "
+"registrerede kunder kan skrive en anmeldelse på dette websted."
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "Tekst til anmodning om anmeldelse"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "Linket til anmeldelsessiden tilføjes efter teksten."
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "Spørg nylige kunder nu"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"For bookinger fra de sidste 30 dage, der ikke er blevet spurgt endnu. Intet "
+"sendes, før du bekræfter."
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "Se hvor mange"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar er forbundet"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "Bookinger tilføjes til ”%s”."
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "Vælg en kalender"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr ""
+"Google er forbundet, men bookinger tilføjes ikke, før du vælger, hvor de "
+"skal hen."
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Forbind din Google-konto"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"Oplysningerne er gemt. Giv nu Google besked om, at dette websted må bruge "
+"din kalender."
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendar kan ikke nås"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"Nye bookinger bliver måske ikke tilføjet. Genindlæs siden, og forbind igen, "
+"hvis problemet fortsætter."
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Gør opsætningen af Google Calendar færdig"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr ""
+"Tilføj det Client ID og den Client Secret, du har fået fra Google, og gem."
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar er slået fra"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "Slå den til for at se dine bookinger i Google Calendar."
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr "Se dine bookinger i Google Calendar på din telefon eller computer."
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "Tekniske detaljer"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Brug Google Calendar"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"Når den slås fra, afbrydes forbindelsen til din Google-konto. Begivenheder, "
+"der allerede er i kalenderen, bliver der."
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Din Google-konto"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"Du opretter disse oplysninger én gang på Googles websted. Det er gratis og "
+"tager cirka 10 minutter."
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "Sådan får du dem, trin for trin"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "Åbn %s, og opret et projekt."
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "Google Cloud-konsollen"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr "Søg efter ”Google Calendar API” i API-biblioteket, og aktivér det."
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"Konfigurer samtykkeskærmen med dit salonnavn og din e-mail. Udgiv derefter "
+"appen: mens den er i test, afbryder Google forbindelsen efter 7 dage."
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"Under ”Credentials” skal du oprette et ”OAuth client ID” til en ”Web "
+"application”. Indsæt omdirigeringsadressen fra denne side under ”Authorized "
+"redirect URIs”."
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Kopiér Client ID og Client Secret til felterne nedenfor, slå ”Brug Google "
+"Calendar” til, og gem."
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"Tryk på ”Forbind Google” på denne side, og giv adgang. Vælg derefter din "
+"kalender, og gem igen."
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "Omdirigeringsadresse"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr "Google beder om den i trin 4. Den hed ”Redirect URI”."
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "Slutter med ”.apps.googleusercontent.com”."
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Vises ved siden af Client ID."
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "Forbind igen"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Forbind Google"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"Når du gemmer denne ændring, afbrydes forbindelsen til Google. Tryk på "
+"”Forbind Google” igen, når du har gemt."
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr "Gem først dine ændringer. Derefter kan du forbinde Google."
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "Hvor bookingerne skal hen, og hvilke."
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Du kan vælge kalenderen, når Google er forbundet."
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "Tilføj bookinger til"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "Tilføj bookinger, der venter på betaling"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"Når den er slået fra, vises en booking i kalenderen, når den er betalt eller "
+"bekræftet."
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "Bloker tider, der er optaget i Google"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"Kunderne kan ikke booke, mens du har en anden begivenhed i denne kalender, "
+"for eksempel en privat aftale."
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "Bookinger, der allerede er i din salon"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"Nye bookinger tilføjes automatisk. Brug disse knapper, når du har forbundet "
+"eller skiftet kalenderen."
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"Du har valgt en anden kalender. Gem for at bruge den, og tilføj derefter "
+"dine bookinger. Begivenheder, der allerede er tilføjet, bliver i den gamle "
+"kalender: hvis du vil fjerne dem, skal du gøre det, før du gemmer den nye."
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "Tilføj kommende bookinger"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Fjern dem fra Google…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"Dette fjerner begivenhederne for dagens og fremtidige bookinger fra "
+"kalenderen ovenfor. Bookingerne bliver i din salon, og dine egne "
+"begivenheder røres ikke."
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "Fjern begivenhederne"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"Giv dit team besked om nye bookinger på deres telefoner. Hed ”Onesignal-"
+"notificationstjeneste”."
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "Giv teamet besked om nye bookinger"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr ""
+"Sendes til alle teammedlemmer, der har tilladt notifikationer i mobil-"
+"webappen."
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "OneSignal-app"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal er den tjeneste, der leverer notifikationerne. Opret en app til "
+"dette websted her, eller indsæt oplysningerne for en, du allerede har."
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "I OneSignal: Settings og derefter ”Keys & IDs”."
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "API-nøgle"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "På samme side, ”App API Key”. Hed ”REST API Key”."
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "Opret appen for mig"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "Opret en ny app…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"Den nye app erstatter App ID og API-nøglen med det samme. Dit team skal "
+"tillade notifikationer igen på deres telefoner."
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "Erstat appen"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "Det, dit team læser på telefonen."
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "Notifikation"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "Google foreslår adresser, mens kunderne skriver deres."
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "Google Places API-nøgle"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "Lad den være tom for at slå forslag fra."
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"Opret nøglen i %s: aktivér ”Maps JavaScript API” og ”Places API”, og begræns "
+"derefter nøglen til dit websted. Google kan tage betaling for mange "
+"søgninger."
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr "Send nye bookinger til andre apps, som Google Sheets eller Mailchimp."
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr "Zapier beder om disse to oplysninger, når du forbinder din salon."
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "Webstedets adresse"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "Hed ”Side Url”."
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr ""
+"Hold den privat. Hvis du ændrer den, skal du også opdatere den i Zapier."
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "Lad kunderne betale i salonen i stedet for online."
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "Tilbyd ”Betal senere”"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr "Kunderne kan booke nu og betale, når de er i din salon."
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "Bed om en del af prisen online og resten i salonen."
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "Andel af bookingens total eller et fast beløb."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "Fast beløb (%s)"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "Bruges, når depositummet er sat til ”fast”."
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "Brug avancerede regler"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"Ændr depositummet efter bookingens total eller efter dato. Angiv reglerne i "
+"afsnittet ”Avancerede regler”, der vises lige nedenfor, når dette er slået "
+"til."
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "Lad kunderne tilføje drikkepenge til deres booking."
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "Bed om drikkepenge"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr "Tilføjer et felt til drikkepenge i oversigten, før kunden bekræfter."
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "Tilføj et ekstra gebyr til hver booking med en pris."
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "Gebyrets beløb"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "Kun tallet, uden symbol. Lad være tom for intet gebyr."
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "Gebyrtype"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "En andel af totalen eller det samme beløb hver gang."
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "Vis eller skjul priser på bookingformularen."
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "Skjul priser"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"Kunderne ser ingen priser. Hvis du skjuler priser, skal du også slå "
+"onlinebetaling fra."
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr "Den e-mail, der sendes, mens en booking stadig skal betales."
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "Send ikke den første e-mail"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr "Kunden får ingen e-mail om ”afventende betaling” lige efter bookingen."
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "Afvis onlinebookinger under en bestemt total."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "Minimumsbeløb (%s)"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "Kun tallet, uden symbol. Lad være tom for intet minimum."
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr "Frigør tiden, når en booking ikke betales i tide."
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "Annuller ubetalte bookinger automatisk"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "Annullerer også bookinger, der stadig venter på din bekræftelse."
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "Annuller efter"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr ""
+"Afventende bookinger annulleres efter dette tidsrum, regnet fra da de blev "
+"oprettet."
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "Vis moms på dine bookinger."
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "Beregn moms"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "Bruges for alle tjenester."
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "Dine priser"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "Momssats (%)"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "Hver dag"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "Ingen åbne dage"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s og %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "Hele året"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "Fra %1$s til %2$s"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "Vis hvert 5. minut"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "midnat"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "Den anden vagt starter, før den første slutter."
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "Denne vagt slutter, før den starter."
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "Slutdatoen er før startdatoen."
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "Vælg begge datoer."
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "Regel %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "Regel %1$d fjernet: %2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "Ingen regler endnu: kunderne kan booke når som helst."
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "Kun på disse datoer"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "Ingen datoer valgt"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s og %2$d mere"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "Fjern %s"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "Enhver tjeneste"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "Enhver ressource"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "Ikke længere tilgængelig"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr "Kunderne kan booke, når en af dine helårsregler har åbent."
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"Kunderne kan ikke booke uden for datoerne i disse regler. Tilføj en "
+"helårsregel for dine normale åbningstider."
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr "Hver regel angiver de dage og tidspunkter, hvor kunderne kan booke."
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "Dupliker regel"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "Hver uge"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "Forrige måned"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "Næste måned"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "Vælg mindst én dato."
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "Man til fre"
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "Denne regel har ingen åbne dage."
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "Åbningstid"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "Første vagt starter"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "Første vagt slutter"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "Anden vagt starter"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "Anden vagt slutter"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "Fjern anden vagt"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "Tilføj en pause"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "Tilføj en anden vagt"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"Vælg også en tjeneste: ressourcen gør kun listen over tjenester kortere, den "
+"begrænser ikke denne regel."
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "Gælder"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "Mellem datoer"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"I denne periode er dine helårsregler sat på pause: kun regler med datoer "
+"gælder."
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr ""
+"Google reCAPTCHA tjekker i baggrunden, om en booking kommer fra en person."
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "Tjek bookinger med reCAPTCHA"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "Kunderne skal ikke løse opgaver."
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"Mistænkelige bookinger sendt via API'en afvises. På din bookingformular "
+"noteres de kun i loggen, og bookingen gennemføres."
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "Dine nøgler"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s, og vælg ”Score based (v3)”. De er gratis."
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Hent dine nøgler fra Google"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "Webstedsnøgle"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "Hvor streng den er"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr "Google giver hver booking en score fra 0 (en bot) til 1 (en person)."
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "Laveste accepterede score"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"0,5 passer til de fleste saloner. En højere score er strengere. Hed ”Score "
+"Threshold”."
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "Accepter bookinger, der ikke kan tjekkes"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"For eksempel når Google ikke svarer. Nogle bots springer tjekket over med "
+"vilje, så det er mere sikkert at lade dette være slået fra."
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr "Forhindrer nogen i at sende mange bookinger i træk. Hed ”Karakter”."
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "Begræns bookingforsøg"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"Efter %1$d forsøg fra den samme internetforbindelse skal det næste vente "
+"%2$d minutter. Du og dit team begrænses aldrig. Anbefales."
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "Testtilstand (beskeder sendes til din e-mail)"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS (gammel forbindelse, SOAP)"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS (gammel forbindelse, HTTP)"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "I Twilio Console under Account Info."
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Ved siden af Account SID."
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "Dit Twilio-telefonnummer med landekode."
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "På første side i Plivo-konsollen."
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Ved siden af Auth ID."
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "Dit Plivo-telefonnummer med landekode."
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr "Skal være registreret i IP1SMS-portalen. Landekode først, uden +."
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "Adgangskode eller token"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "Det nummer eller navn, din udbyder har givet dig."
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "Så snart den er oprettet"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "Ændret booking"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "Når dens detaljer ændres"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "Annulleret booking"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "Når den annulleres"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "Påmindelse"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "Sms'er til dine kunder og dit team."
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "SMS-udbyder"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"Den virksomhed, der leverer dine beskeder. Du skal have en konto hos dem, og "
+"de kan tage betaling for hver besked."
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "Udbyder"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"Ingen modtager SMS i testtilstand. Hver besked sendes i stedet til salonens "
+"e-mail, så du kan tjekke teksterne først."
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "Denne IP1SMS-forbindelse er forældet."
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"Vælg ”IP1SMS” på listen, og tilføj din nye API-nøgle. Din afsender og "
+"landekode bevares."
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr ""
+"I %1$s skal du åbne %2$s og derefter %3$s og vælge %4$s. Indsæt den nye "
+"nøgle her."
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "IP1SMS-portalen"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "Vis"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "Oprettet i IP1SMS-portalen."
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "Afsender"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "Tilføjes til telefonnumre, der er gemt uden landekode."
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "Fjern det første 0 fra telefonnumre"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "Send via WhatsApp i stedet for SMS"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"Alle beskeder går via WhatsApp. Din afsender skal først være godkendt til "
+"WhatsApp i Twilio."
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "Send en test"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "Bruger oplysningerne ovenfor, også før du gemmer dem."
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "Hej fra %s"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "Send test"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "Hvem får en besked"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr ""
+"Vælg, hvem der får besked om hver hændelse. Åbn en række for at ændre dens "
+"tekst."
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "Kunde og salonnummer"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s: send besked til kunden"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s: send besked til kunden og salonnummeret"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "Sendes ikke til assistenter"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s: send besked til assistenten"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "Rediger tekst"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "Tekst: %s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr ""
+"Kunder, hvis booking venter på din bekræftelse, får i stedet en fast tekst."
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "Salonnummer"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"Får en kopi af nye, ændrede og annullerede bookinger. Lad være tom for kun "
+"at sende til kunderne."
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"Hvis en kunde ikke har et telefonnummer eller har fravalgt beskeder, får "
+"salonnummeret påmindelsen."
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr ""
+"Assistenterne får besked på det mobilnummer, der er gemt på deres egen side."
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "Erstat bogstaver med accenter"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr "”è” bliver til ”e”. Bogstaver med accenter kan gøre en besked dyrere."
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "Telefontjek for nye kunder"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "Bed nye kunder om en kode"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"Første gang de registrerer sig, indtaster kunderne en kode, de modtager i en "
+"besked. Det holder falske bookinger ude."
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"I testtilstand modtager kunderne ikke koden, så nye kunder kan ikke "
+"gennemføre bookingen."
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "Alle funktioner, trin for trin."
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "Se, hvordan det gøres."
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "Svar på almindelige problemer."
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "Start her, når noget ikke virker."
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "Vejledninger"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "De åbnes i en ny fane."
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "Få hjælp, eller rapporter en fejl"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "PRO-udgave"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "Skriv til"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "Gratis udgave"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "Skriv det i"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "wordpress.org-forummet"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "Supportindstillinger"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr "Slå kun disse til, hvis vores supportteam beder dig om det."
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "Vis detaljer på bookingformularen"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr ""
+"Forklarer, hvorfor en dato eller et tidspunkt ikke er tilgængeligt. Kun "
+"administratorer ser det."
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "Før en detaljeret log"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr "Gemmes i wp-content/plugins/salon-booking-system/log.txt."
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr ""
+"Tilføjer en WordPress-brugerrolle til personer, der arbejder i salonen."
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "Mere"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "Opsætningsguide"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "Gå de første trin igennem igen."
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Glad for Salon Booking System? En anmeldelse på wordpress.org hjælper andre "
+"saloner med at finde det."
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "Hold styr på, hvem der kom, og hvem der ikke gjorde."
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "Spørg, om kunden kom"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"Efter en aftale kan du markere den som fremmødt eller udeblevet. Du får også "
+"en påmindelse i kalenderen og rapporterne om tabt indtægt."
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr "Tilbyd starttidspunkter, der følger tjenestens længde."
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "Juster tidsintervaller"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"En tjeneste på 2 timer tilbydes kl. 09:00, 11:00 og 13:00, ikke hvert 15. "
+"minut. Det giver færre huller mellem bookingerne."
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "Starttidspunkter, hvis du åbner kl. 09:00"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "Med mere end én tjeneste bruges den samlede længde."
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"En booking optager kun sit starttidspunkt. Dens længde tælles ikke med, så "
+"to bookinger kan overlappe."
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "Avanceret"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "En booking optager hele sin længde, fra start til slut."
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "High end"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr ""
+"Ser på hver tjeneste i en booking for sig, med dens længde, rækkefølge og "
+"pause."
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "Sådan afgør pluginnet, om et tidspunkt stadig er ledigt."
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "Hvornår er et tidspunkt optaget?"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"Gem for at se High end-indstillingerne: de vises i et nyt afsnit nedenfor, "
+"”Nesting logic options”."
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d tjeneste har en pause. Hvis du gemmer denne tilstand, slettes pausen, og "
+"du kan ikke få den tilbage."
+msgstr[1] ""
+"%d tjenester har en pause. Hvis du gemmer denne tilstand, slettes pauserne, "
+"og du kan ikke få dem tilbage."
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "Lad kunderne selv annullere, og vælg, indtil hvornår."
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "Kunderne kan annullere deres bookinger"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr "Fra deres kontoside, når de er logget ind. Du og kunden får en e-mail."
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "Indtil hvor længe før aftalen"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr "Derefter skal kunderne kontakte dig. Hed ”Tid i forvejen”."
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "Flyt annullerede bookinger til papirkurven"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"Også dem, du annullerer. De forsvinder fra kalenderen; du kan gendanne dem "
+"fra papirkurven."
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "Bestem, om du selv vil godkende hver booking."
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "Bekræft selv hver booking"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "Nye onlinebookinger venter, indtil du bekræfter dem."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "Hvad kunderne vælger først på bookingformularen."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "Vælg dato og tidspunkt til sidst"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"Til: tjenester, assistent, dato og tidspunkt. Fra: dato og tidspunkt, "
+"tjenester, assistent."
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "Dage og timer, hvor ingen kan booke."
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr "Tilføj dine lukkedage, eller kun nogle timer af en dag."
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "Tilføj feriedag"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr "Hvad der sker under en pause og i bookinger med mere end én tjeneste."
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "Andre kunder"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "Tag imod andre bookinger under en pause"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"For hver tjeneste, der har en pause. Eksempel: en tjeneste fra 16:00 til "
+"18:00 har en pause kl. 17:00. Kl. 17:00 kan en anden kunde starte."
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "Flere tjenester i én booking"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "Vent på, at pausen slutter"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"Den næste tjeneste starter først, når den forrige og dens pause er slut. "
+"Hvis to tjenester skal starte samtidig, så brug parallel udførelse på "
+"tjenestens side."
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "Hold alle assistenter optaget i hele bookingen"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"Når den er slået fra, er hver assistent kun optaget under sine egne "
+"tjenester. Eksempel: en klipning hos Mario fra 16:00 til 17:30, derefter en "
+"toning hos Emanuela til 17:50. Til: Emanuela er optaget fra 16:00. Fra: "
+"Emanuela er ledig til 17:30."
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "Fri tid efter hver booking, for eksempel til oprydning."
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "Hav lidt tid mellem bookingerne"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "Ingen kan booke i dette tidsrum."
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "Regnet fra slutningen af hver booking."
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "Tilbyd tilbagevendende kunder en booking som deres sædvanlige."
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"Kunderne ser ikke dette nu, fordi skærmen med bookingprognoser er slået fra "
+"i %s."
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "Foreslå en booking til tilbagevendende kunder"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"Bookingformularen åbner med en foreslået tjeneste og et foreslået tidspunkt, "
+"og kunderne bekræfter med ét klik. De kan også bede om en påmindelse via e-"
+"mail, når det er tid til at booke igen."
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "Nødvendige tidligere bookinger"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"Hvor mange gennemførte bookinger en kunde skal have, før kunden ser et "
+"forslag. Hed ”Minimum past bookings required”."
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr ""
+"Lad kunderne flytte en booking til et andet tidspunkt, og vælg, indtil "
+"hvornår."
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "Kunderne kan flytte deres bookinger"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"Fra deres kontoside, for bekræftede eller betalte bookinger. Du og kunden "
+"får en e-mail."
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "Lokaler, stole eller maskiner, som dine tjenester kræver."
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "Brug ressourcer"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr "Et tidspunkt tilbydes kun, når tjenestens ressource er ledig."
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "Stop onlinebookinger i en periode, for eksempel under en ferie."
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "Sæt onlinebookinger på pause"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "Kunderne ser din besked i stedet for bookingformularen."
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "Besked til dine kunder"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "I stedet for bookingformularen"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "Hvor tidligt og hvor sent kunderne kan booke."
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "Korteste varsel"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"Det tidligste tidspunkt, kunderne kan booke, regnet fra nu. Hed ”Varigheden "
+"starter”."
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "Hvor langt frem"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"Det seneste tidspunkt, kunderne kan booke, regnet fra nu. Hed ”Varigheden "
+"slutter”."
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"Med disse værdier kan kunderne ikke booke noget tidspunkt. ”Hvor langt frem” "
+"skal være længere end ”Korteste varsel”."
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"Forhåndsvisningen kunne ikke opdateres. Den viser måske ikke dine seneste "
+"ændringer."
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "Forhåndsvisning af tilgængelighed"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "Uge for uge, med dine ændringer, der ikke er gemt."
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"Dette er åbningstider. Bookinger, personale og en tjenestes længde kan give "
+"færre tidspunkter."
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr "Bookinger og en tjenestes længde kan give færre tidspunkter."
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"Starttidspunkterne giver plads til tjenestens længde. Bookinger og personale "
+"kan give færre tidspunkter."
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "Se tidspunkterne for en tjeneste"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "Tilbage til denne uge"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "Denne uge"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "Disse timer er for korte til denne tjeneste."
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr "Åbent, men for kort til et starttidspunkt med dit bookinginterval."
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"Bookinger kan starte fra %1$s til %2$s: %3$d starttidspunkt, hvert %4$d. "
+"minut."
+msgstr[1] ""
+"Bookinger kan starte fra %1$s til %2$s: %3$d starttidspunkter, hvert %4$d. "
+"minut."
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "Informationstekst"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "Fuld bredde"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "Halv bredde"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "Kvart bredde"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "Nyt felt"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "Gemt i profil"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "Vises ikke i bookinger"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s er påkrævet"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "Valg"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "Fjern valg"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr "SMS-påmindelser og opfølgninger stopper, mens telefonen er skjult."
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"Vises ikke ved kassen, så dette gælder kun bookingsiden og kundens profil."
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"Gæstebooking er altid slået til, så kunderne ser ikke brugerdefinerede "
+"felter, der gemmes i profilen."
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "Din tekst"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "Vælg en fil"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "Vises ikke: %s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s flyttet: %2$d af %3$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"”%s” fjernet. Når du gemmer, bevares svar, der allerede er indsamlet, men de "
+"vises ikke længere."
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "”%s” fjernet."
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"Titler og knaptekster er svære at læse. Vælg en hovedfarve, der skiller sig "
+"mere ud fra baggrunden."
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "Teksterne er svære at læse på denne baggrund."
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "Teksten på knapperne er også gennemsigtig."
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "Forenklet, med dine ændringer, der ikke er gemt."
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "Forenklet, med standardfarverne."
+
+#: src/SLN/Action/InitScripts.php:301, src/SLN/Action/InitScripts.php:358
+msgid "Hide"
+msgstr "Skjul"
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "Sender…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "Testtilstand: kunderne modtager intet"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "Vælg en udbyder for at begynde at sende rigtige beskeder."
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "Din SMS-forbindelse er forældet"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "Beskederne når måske ikke frem, før du ændrer den."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "%s-oplysningerne er udfyldt"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr ""
+"%d af %total beskeder er slået til. Send en test for at tjekke, at "
+"oplysningerne virker."
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "Ingen beskeder er slået til endnu."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "Gør opsætningen af %s færdig"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "Udfyld oplysningerne nedenfor, og send derefter en test."
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 sendes til %s 0700 000000. Slå til for at sende til %s 700 "
+"000000."
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 sendes til %s 700 000000."
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "I testtilstand kommer den til salonens e-mail."
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr "Den sender én rigtig besked, som din udbyder kan tage betaling for."
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "Tilføj et telefonnummer og en besked."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "Udfyld først %s-oplysningerne."
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "Testen blev ikke sendt."
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr "Noget gik galt. Tjek din forbindelse, og prøv igen."
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "Test sendt til salonens e-mail."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr "%s accepterede beskeden. Tjek, at den er kommet frem på telefonen."
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d af %2$d tegn"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"For lang. Kunderne ville se den afkortet, som i forhåndsvisningen. Tegn, der "
+"skal fjernes: %d eller flere."
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "Tilføjer…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "Kommende bookinger er i Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "Fjerner…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Begivenhederne blev fjernet fra Google Calendar."
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "Opretter…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "Appen blev oprettet, og dens oplysninger er gemt."
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal oprettede ikke appen. Prøv igen senere, eller opret den på deres "
+"websted, og indsæt oplysningerne her."
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "Notifikationer er slået fra"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "Slå dem til for at give dit team besked om nye bookinger."
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "Gør opsætningen af OneSignal færdig"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "Notifikationer kræver et App ID og en API-nøgle."
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "Notifikationer er slået til"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr "Dit team får besked om hver ny bekræftet eller betalt booking."
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "Forslag er slået fra"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Tilføj en Google-nøgle for at slå dem til."
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Tjekker nøglen hos Google…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "Vent på svaret, før du gemmer."
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google accepterede ikke denne nøgle"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr ""
+"Forslag forbliver slået fra. Tjek nøglen, og at begge API'er er aktiveret."
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "Forslag er slået til"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google accepterede nøglen."
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "Bot-beskyttelse er slået fra"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "Slå den til, og tilføj dine to nøgler."
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "Tilføj dine nøgler for at afslutte"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "Bookinger tjekkes ikke, før begge nøgler er udfyldt."
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "Bot-beskyttelse er slået til"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "Bookinger tjekkes af Google reCAPTCHA."
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "Påmindelser sendes via e-mail"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "Påmindelser via e-mail er slået fra"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "Slå dem til for at minde kunderne om deres aftale."
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "Opfølgninger er slået fra"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "Slå e-mail eller SMS til for at starte."
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "Opfølgninger sendes via e-mail"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "Opfølgninger sendes via SMS"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "Opfølgninger sendes via e-mail og SMS"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "Anmodninger om anmeldelser er slået fra"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "Anmodninger om anmeldelser sendes via e-mail"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "Anmodninger om anmeldelser sendes via SMS"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "Anmodninger om anmeldelser sendes via e-mail og SMS"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "Kunderne sendes til din anmeldelsesside."
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "Anmeldelser indsamles på dette websted."
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr "Gem først dine ændringer: anmodningerne bruger de gemte indstillinger."
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "Slå e-mail eller SMS til ovenfor, og gem først."
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "Tæller…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "Ingen bookinger at spørge lige nu."
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "1 booking kan spørges."
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "%d bookinger kan spørges."
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "Send 1 anmodning"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "Send %d anmodninger"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "%d valgt"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "Ryd valg"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "Flere handlinger"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "Vil du afvise denne booking? Den bliver annulleret."
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr "Fejl ved opdatering af bookingstatus. Prøv igen."
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "Søg efter kunde, telefon, e-mail eller bookingnummer"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "Søg efter navn eller kuponkode"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "Søg efter navn, kategori eller ID"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "Ingen tjenester matcher ”%s”."
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%1$d af %2$d tjenester"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr "Kun denne side gennemsøges: tryk på Enter for at søge i alle."
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "Søg efter navn, tjeneste, e-mail eller telefon"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "Ingen assistenter matcher ”%s”."
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%1$d af %2$d assistenter"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr "Usikker på en indstilling? Spørg mig, så gør jeg det for dig."
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr ""
+"Usikker på, hvordan denne tjeneste skal sættes op? Spørg mig, så gør jeg det "
+"for dig."
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"Usikker på, hvordan denne assistent skal sættes op? Spørg mig, så gør jeg "
+"det for dig."
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "Spørg om denne side…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "Anvend og gem"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "Ændr på denne side"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr "Denne side har andre ændringer, der ikke er gemt: de bliver også gemt."
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "Gemmer siden…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "Fortryd ændring"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr "Jeg kunne ikke finde disse felter på siden: %s. Intet blev gemt."
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "Denne ændring hører til en anden side."
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "Forklar indstillingerne for denne tjeneste"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "Gør denne tjeneste 45 minutter lang"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "Skjul denne tjeneste fra onlinebooking"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "Forklar indstillingerne på denne side"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "Hvilke tjenester udfører denne assistent?"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "Skjul denne assistent fra onlinebooking"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "Hvilke indstillinger her bør jeg tjekke først?"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "Lad kunderne annullere op til 24 timer før"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "Gør telefonnummeret påkrævet"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "Hvordan tager jeg et depositum online?"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "Tilpas bookingformularen til mine brandfarver"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "Forklar denne side med enkle ord"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "Bekræft booking %d"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "Afvis booking %d"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "Afvis"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "Bookinger i overblik"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "Skal bekræftes"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "Gennemse"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "Udeblivelser (30 dage)"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "Denne kunde findes ikke længere."
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"Vil du slette de valgte kunder (%d)? Deres bookinger bliver i din kalender, "
+"men er ikke længere knyttet til en kunde. Dette kan ikke fortrydes."
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "Kun salonens ledere kan ændre dette afsnit."
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "Kan bookes online"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "Skjult fra onlinebooking"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1 tjeneste"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "%d tjenester"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "Vis kun valgte"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "Vis alle tjenester"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1 feriedag"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "%d feriedage"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "Ikke tilgængelig i denne butik"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "Når salonen har åbent"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1 regel"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "%d regler"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "Søg i kategorier"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "Ingen kategori fundet"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "Hovedtilgængelighed"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "Alle tjenester"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr "Ingen valgt: denne assistent kan udføre alle tjenester."
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "Flere kunder på én gang"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "Telefon i booking-e-mails"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "Brugerkonto tilknyttet"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "Ingen brugerkonto"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr "Tilknyttet en brugerkonto: denne assistent kan logge ind."
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"Ingen brugerkonto har denne e-mail: denne assistent kan ikke logge ind."
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"Vælg e-mailen for en brugerkonto, hvis denne assistent skal kunne logge ind."
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"E-mailen er ændret, så begrænsningerne under ”Adgang” er slået fra. Angiv "
+"dem igen, hvis du har brug for dem."
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "Kun egne bookinger"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "Kun kalenderen"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "Når butikken har åbent"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "Ingen varighed"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "Gratis"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "Standard"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "1 booking ad gangen"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "Op til %d bookinger ad gangen"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "Ingen assistent nødvendig"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "Ingen kan udføre den endnu"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "1 assistent kan udføre den"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "%d assistenter kan udføre den"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "Kræver %d på én gang"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "Forskellige priser"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "Op til %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "Op til %d pr. booking"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "Bookes alene"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "%s pause"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "%s fri efter"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "Blokeret %s før og efter"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "Kører med andre tjenester"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "Rækkefølge %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "%1$d × varigheden: op til %2$s."
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr ""
+"Eksempel: efter en booking, der slutter kl. %1$s, kan den næste starte kl. "
+"%2$s."
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"Uden varighed kan den kun være en ekstra tjeneste, så ”Ekstra tjeneste” er "
+"nu slået til."
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"”Kunderne kan booke mere end én” blev slået fra: kun én af de to kan være "
+"slået til."
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"”Kunderne kan booke en længere session” blev slået fra: kun én af de to kan "
+"være slået til."
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "Op til %d, det antal, der er angivet i ”Bookinger på samme tid”."
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"Ikke tilgængelig, mens tjenesten kræver mere end én assistent: alle har "
+"hovedprisen."
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr ""
+"Ingen effekt, mens ”Bloker denne tjeneste før og efter hver booking” er "
+"slået til."
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "Kupon %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "Automatisk"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "Gyldig %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "Gyldig fra %s"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "Altid gyldig"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "Ingen grænse"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1 brug"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "%d brug"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "%d pr. kunde"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1 assistent"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "%d assistenter"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1 butik"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "%d butikker"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "Ingen undtagelser"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "I Min konto"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "Skjult fra Min konto"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "I booking-e-mails"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "Ikke brugt endnu"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "Brugt én gang"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "Brugt %d gange"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "brugt %1$d af %2$d"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "Der er ingen tjenester endnu."
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "Ingen kategori"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "Søg i tjenester"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "Ingen tjeneste fundet"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d time"
+msgstr[1] "%d timer"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d uge"
+msgstr[1] "%d uger"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d dag"
+msgstr[1] "%d dage"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "Virksomhed"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "Beskeder"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "Kasse og betalinger"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "Websted"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "Forbindelser"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "Hjælp"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "E-mail og SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "Opfølgninger og anmeldelser"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "Integrationer"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "Sikkerhed"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "Ingen indstillinger matcher"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "Intet starttidspunkt passer til denne tjeneste på denne dag."
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "Forhåndsvisningen kunne ikke indlæses."
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "I dag kan kunderne booke fra %1$s til %2$s."
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d min."
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"Denne tjeneste har intet starttidspunkt i bookingvinduet. Tjek "
+"åbningstiderne, feriedagene og tjenestens længde."
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "og %d mere"
+msgstr[1] "og %d mere"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s er skjult: en tjeneste på %2$d minutter ville løbe ind i en pause eller "
+"lukketid."
+msgstr[1] ""
+"%1$s er skjulte: en tjeneste på %2$d minutter ville løbe ind i en pause "
+"eller lukketid."
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"Starttidspunkterne følger tjenestens længde (%d min.), fordi ”Juster "
+"tidsintervaller automatisk” er slået til."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] ""
+"%s er uden for bookingvinduet (korteste varsel eller hvor langt frem)."
+msgstr[1] ""
+"%s er uden for bookingvinduet (korteste varsel eller hvor langt frem)."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s er uden for denne tjenestes egne tider."
+msgstr[1] "%s er uden for denne tjenestes egne tider."
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "Lukket af en ferieregel."
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "En ferieregel lukker en del af denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "Lukket af en ferieregel for salonen."
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "En ferieregel for salonen lukker en del af denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "Lukket af en ferieregel for butikken."
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "En ferieregel for butikken lukker en del af denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr "Lukket af en ferieregel i denne assistents hovedindstillinger."
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr ""
+"En ferieregel i denne assistents hovedindstillinger lukker en del af denne "
+"dag."
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "Feriedag"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "Låst"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "Denne dag er låst i kalenderen."
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "En del af denne dag er låst i kalenderen."
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "Ingen regel åbner denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr "Regel %s gælder på denne dato og har ingen tider for denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr "Reglerne %s gælder på denne dato og har ingen tider for denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "Salonen er lukket denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "Butikken er lukket denne dag."
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "Hovedregler"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "Salonens åbningstider"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "Butikkens åbningstider"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "Regel %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "Regler %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "Reglen har tider for denne dag, men salonen er lukket."
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "Reglen har tider for denne dag, men butikken er lukket."
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "Reglen siger %1$s, men salonen har kun åbent %2$s."
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "Reglen siger %1$s, men butikken har kun åbent %2$s."
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "Tilgængelig hele dagen"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "Ikke tilgængelig denne uge."
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "Tilgængelig hver dag, når som helst."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "Tilgængelig %s, med forskellige tider."
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "Tilgængelig %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "Ikke tilgængelig %s."
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "Lukket"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "Åbent hele dagen"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "Lukket hele ugen."
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "Åbent hver dag, når som helst."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "Åbent %s, med forskellige tider."
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "Åbent %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "Lukket %s."
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "Morgen"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "Eftermiddag"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "Aften"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "hver dag"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr "Der er ingen regler her, så dette er salonens åbningstider."
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr "Der er ingen regler her, så dette er butikkens åbningstider."
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr ""
+"Denne butik har ingen regler for denne assistent, så hovedreglerne gælder."
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr ""
+"Denne butik har ingen egne regler, så den følger salonens åbningstider."
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "Regel %d erstatter dine helårsregler denne uge."
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "Regel %1$d erstatter dine helårsregler %2$s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"Ingen regel dækker %s: alle dine regler har datoer, så andre dage er lukket."
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "denne uge"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "Regel %1$d gælder kun for én tjeneste: %2$s."
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "Næste ændring: %1$s (%2$s)"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "Til"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "Fra"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "Søg i indstillinger"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "Indstillingsafsnit"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "Brug for hjælp?"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "Chat med support"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "Skjul forhåndsvisning"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "Forhåndsvisning af tider"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "Forrige åbne dag"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "Næste åbne dag"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr "Tilføj en tjeneste for at se dens starttidspunkter."
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr ""
+"Opdateres, mens du redigerer. Ændringerne træder i kraft, når du gemmer."
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "Bookinger og personalets tider kommer oveni"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"Tidspunkter, der allerede er booket, fuld kapacitet og assistenternes egne "
+"tider kan skjule flere tider på bookingformularen."
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "Tjek personalets tider"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "Hvad kunderne ser"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "Vælg en assistent"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "Ændringer, der ikke er gemt"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "Rabattype"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "Kunderne får den ved at indtaste en kode."
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr ""
+"Gives uden kode, når bookingen opfylder reglerne under ”Hvornår den gælder”."
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "Kunderne indtaster den ved kassen."
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "Enhed"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "Trækkes fra bookingens total."
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "Hed ”%1$s” og ”%2$s”."
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "Hvornår den gælder"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "Begge dage inklusive."
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "Gælder automatisk, når"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "Alle regler skal være opfyldt."
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "Kundens bookinger"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "Kundens samlede forbrug"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "Datoperiode"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "Mindst så mange bookinger"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "Mindst så meget brugt (%s)"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "Mindst så mange point"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "Begrænsninger"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "Antal anvendelser i alt"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "Anvendelser pr. kunde"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "Tom betyder ingen grænse."
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"Vælg ingen for at bruge den på alle tjenester, også dem du tilføjer senere."
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "Ingen valgt: den gælder for alle tjenester."
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "Vælg ingen for at bruge den med alle assistenter."
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "Butikker"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "Vælg ingen for at bruge den i alle butikker."
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "Undtagelser"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr "Rabatten gives ikke for bookinger på disse dage eller tidspunkter."
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "Synlighed og e-mails"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "Vis i Min konto"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "Kunderne ser dette tilbud på deres kontoside."
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "Tilføj til booking-e-mails som et særligt tilbud"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "Vises i de booking-e-mails, kunderne modtager."
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "Giv besked om denne rabat via e-mail"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "Anvendelseshistorik"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "Bookinger, der har brugt denne rabat."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "Ingen dage"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "Undtagelse %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "Undtagelse %1$d fjernet: %2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr "Ingen undtagelser: rabatten kan bruges alle dage, når som helst."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "Tilføj undtagelse"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "Weekend"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "Ingen dage valgt: denne regel udelukker intet."
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "Kun nogle timer"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "Uden for disse datoer udelukker reglen intet."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"Online ombooking er ikke tilgængelig. Kontakt os for at flytte din booking."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr "Denne booking kan ikke flyttes. Kontakt os."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr "Det er for sent at flytte denne booking online. Kontakt os."
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"Slå e-mail eller SMS til for anmodninger om anmeldelser, og gem, og prøv så "
+"igen."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Din session er udløbet. Genindlæs siden, og prøv igen."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "Vælg først en udbyder."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio genkendte ikke dine oplysninger. Kopiér Account SID og Auth Token "
+"igen."
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "Kunde %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "Sidste besøg"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "Ikke set i et stykke tid"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "Med udeblivelser"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "Tilføjet inden for de sidste %d dage, uden ældre bookinger."
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "Sidste besøg for mere end %d dage siden og intet booket."
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "Er udeblevet fra mindst én booking uden at annullere den."
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "Sidste besøg, nyeste først"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "Sidste besøg, ældste først"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "Navn, A til Å"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "Navn, Å til A"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "Mest brugt"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "Flest bookinger"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "Søg efter navn, e-mail eller telefon"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "Søg efter navn eller e-mail"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "Søg efter navn eller telefon"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "Søg efter navn"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "Søg"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "Sorter efter"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"Ingen kunder endnu. De tilføjes automatisk ved deres første booking, eller "
+"du kan tilføje en nu."
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "Ingen kunder her lige nu."
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"Ingen kunder matcher ”%s”. Tjek stavningen, eller prøv en del af navnet."
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "Ingen besøg endnu"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s booking"
+msgstr[1] "%s bookinger"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "%s udeblivelse"
+msgstr[1] "%s udeblivelser"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "under 1"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "Mødte ikke op"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "Mødte ikke op. Markeret den %s."
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "Mødte ikke op. Markeret den %1$s af %2$s."
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "Åbn"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "Flyt til papirkurven"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"Hej [NAME],\r\n"
+"Det er et stykke tid siden dit sidste besøg. Vil du booke en ny aftale hos "
+"os?\r\n"
+"\r\n"
+"Vi glæder os til at se dig igen."
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"Hej [NAME],\r\n"
+"vil du skrive en anmeldelse af din seneste aftale hos [SALON NAME]?\r\n"
+"Din feedback hjælper os med at forbedre vores tjenester og give dig en bedre "
+"oplevelse fremover."
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr "Denne ændring gemmes af selve siden: brug ”Anvend og gem”."
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr ""
+"Åbn den side, hvor ændringen blev foretaget, og brug ”Fortryd ændring” der."
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "Denne samtale er udløbet. Send en ny besked."
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"De tidligere værdier kunne ikke gemmes. Tjek de markerede felter, og gem "
+"igen."
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "Ændringen er fortrudt og gemt."
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"Siden blev ikke gemt: %s. Tjek beskeden øverst på siden, ret feltet, og gem "
+"igen."
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "ændringen"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "Gemt."
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "Dette værktøj ændrer ikke noget."
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"Denne ændring gemmes af selve siden: brug ”Anvend og gem” på den side, hvor "
+"den blev foreslået."
 
 #~ msgid "Upcoming reservations"
 #~ msgstr "Ubetalte reservationer"

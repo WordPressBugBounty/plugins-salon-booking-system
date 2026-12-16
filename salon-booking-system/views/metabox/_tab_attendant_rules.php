@@ -6,6 +6,17 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * @var $plugin SLN_Plugin
  * @var $availabilities array
  */
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+	echo $plugin->loadView('settings/_rule_editor', array(
+		'availabilities' => $availabilities,
+		'base' => $base,
+		'show_specific_dates' => !empty($show_specific_dates),
+		'day_service' => true,
+		'embedded' => !empty($embedded),
+		'empty_note' => __('No rules yet: this assistant is available whenever the salon is open.', 'salon-booking-system'),
+	));
+	return;
+}
 
 $label = __('On-line booking available days', 'salon-booking-system');
 $block = __(

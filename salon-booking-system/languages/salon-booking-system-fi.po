@@ -4113,7 +4113,7 @@ msgstr ""
 
 #: src/SLN/Data/FeatureIndex.php:37
 msgid "Opening hours"
-msgstr "Lähetä arvostelusi"
+msgstr "Aukioloajat"
 
 #: src/SLN/Data/FeatureIndex.php:39
 msgid "Set your open days and time ranges for online booking."
@@ -12455,6 +12455,5165 @@ msgstr ""
 "Aiot saavuttaa Salon Booking -ilmaisversion varausrajan. <a href=\"http://"
 "salonbookingsystem.com/salon-booking-plugin-pricing/\" "
 "target=\"blank\">Päivitä Salon Booking PRO - versioon</a> ."
+
+msgid "What’s new"
+msgstr "Mitä uutta"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking on saanut uuden ilmeen"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Samat ominaisuudet, helpommin löydettävissä. Tässä muutokset:"
+
+msgid "Clearer pages"
+msgstr "Selkeämmät sivut"
+
+msgid ""
+"Services, assistants, customers and settings are split into sections you "
+"open and close, each with a short summary."
+msgstr ""
+"Palvelut, henkilöt, asiakkaat ja asetukset on jaettu avattaviin ja "
+"suljettaviin osioihin, joissa jokaisessa on lyhyt yhteenveto."
+
+msgid "Search on every list"
+msgstr "Haku jokaisessa listassa"
+
+msgid ""
+"Results update as you type. Booking filters apply as soon as you pick them."
+msgstr ""
+"Tulokset päivittyvät kirjoittaessasi. Varaussuodattimet otetaan käyttöön "
+"heti, kun valitset ne."
+
+msgid "Save without scrolling"
+msgstr "Tallenna vierittämättä"
+
+msgid ""
+"When you change something, the Save button stays at the bottom of the screen."
+msgstr "Kun muutat jotain, Tallenna-painike pysyy näytön alareunassa."
+
+msgid "Old names are still shown"
+msgstr "Vanhat nimet näytetään edelleen"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Uudelleennimetty kenttä näyttää vanhan nimensä, esimerkiksi %s"
+
+msgid "Was “Hide prices”."
+msgstr "Aiemmin ”Piilota hinnat”."
+
+msgid "Can’t find a setting?"
+msgstr "Etkö löydä asetusta?"
+
+msgid ""
+"Ask the AI assistant in the corner of any settings page. It shows you where "
+"the setting is, or changes it for you."
+msgstr ""
+"Kysy tekoälyavustajalta minkä tahansa asetussivun kulmassa. Se näyttää, "
+"missä asetus on, tai muuttaa sen puolestasi."
+
+msgid "Take a 1-minute tour"
+msgstr "Katso 1 minuutin esittely"
+
+msgid "Got it"
+msgstr "Selvä"
+
+msgid "Prefer the old layout for now?"
+msgstr "Haluatko toistaiseksi vanhan asettelun?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Vaihda takaisin kohdassa Asetukset → Tyyli"
+
+msgid "New"
+msgstr "Uusi"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Vaihe %1$d/%2$d"
+
+msgid "Skip tour"
+msgstr "Ohita esittely"
+
+msgid "Done"
+msgstr "Valmis"
+
+msgid "Close the tour"
+msgstr "Sulje esittely"
+
+msgid "Pages are now in sections"
+msgstr "Sivut on nyt jaettu osioihin"
+
+msgid ""
+"Click a title to open or close it. On services, assistants and customers, a "
+"closed section shows a short summary of what’s inside."
+msgstr ""
+"Avaa tai sulje osio napsauttamalla sen otsikkoa. Palveluissa, henkilöissä ja "
+"asiakkaissa suljettu osio näyttää lyhyen yhteenvedon sisällöstään."
+
+msgid ""
+"As soon as you change something, this bar appears at the bottom of the "
+"screen. It stays there until you save or discard."
+msgstr ""
+"Heti kun muutat jotain, tämä palkki ilmestyy näytön alareunaan. Se pysyy "
+"siinä, kunnes tallennat tai hylkäät muutokset."
+
+msgid "You have unsaved changes"
+msgstr "Sinulla on tallentamattomia muutoksia"
+
+msgid "Discard"
+msgstr "Hylkää"
+
+msgid ""
+"Ask the AI assistant here. It shows you where the setting is, or changes it "
+"for you."
+msgstr ""
+"Kysy tekoälyavustajalta täällä. Se näyttää, missä asetus on, tai muuttaa sen "
+"puolestasi."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:20
+msgid "%d customer deleted."
+msgid_plural "%d customers deleted."
+msgstr[0] "%d asiakas poistettu."
+msgstr[1] "%d asiakasta poistettu."
+
+#. translators: %d: number of customers
+#: views/admin/customers.php:26
+msgid ""
+"%d customer was not deleted: you can't delete accounts that also have "
+"another role."
+msgid_plural ""
+"%d customers were not deleted: you can't delete accounts that also have "
+"another role."
+msgstr[0] ""
+"%d asiakasta ei poistettu: et voi poistaa tilejä, joilla on myös jokin muu "
+"rooli."
+msgstr[1] ""
+"%d asiakasta ei poistettu: et voi poistaa tilejä, joilla on myös jokin muu "
+"rooli."
+
+#: views/admin/_customer.php:62
+msgid "Hidden"
+msgstr "Piilotettu"
+
+#: views/admin/_customer_field_v2.php:57
+msgid "(required)"
+msgstr "(pakollinen)"
+
+#: views/admin/_customer_field_v2.php:49
+msgid "No file uploaded."
+msgstr "Tiedostoa ei ole ladattu."
+
+#: views/admin/_customer_field_v2.php:23
+msgid "Hidden by the salon’s settings. Saving keeps it as it is."
+msgstr "Piilotettu salongin asetuksissa. Tallennus säilyttää sen ennallaan."
+
+#: views/admin/_customer_v2.php:22
+msgid "New customer"
+msgstr "Uusi asiakas"
+
+#: views/admin/_customer_v2.php:22, src/SLN/Admin/Customers/ListV2.php:253
+msgid "No name"
+msgstr "Ei nimeä"
+
+#: views/admin/_customer_v2.php:40
+msgid "All customers"
+msgstr "Kaikki asiakkaat"
+
+#: views/admin/_customer_v2.php:48
+msgid "Customer saved."
+msgstr "Asiakas tallennettu."
+
+#: views/admin/_customer_v2.php:46
+msgid "Nothing was saved. What you typed is still here."
+msgstr "Mitään ei tallennettu. Kirjoittamasi teksti on yhä tallessa."
+
+#. translators: %s: month and year
+#: views/admin/_customer_v2.php:63
+msgid "Customer since %s"
+msgstr "Asiakkaana %s alkaen"
+
+#. translators: %s: week day and time
+#: views/admin/_customer_v2.php:66
+msgid "Usually %s"
+msgstr "Yleensä %s"
+
+#: views/admin/_customer_v2.php:75
+msgid "Call"
+msgstr "Soita"
+
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+msgid "New booking"
+msgstr "Uusi varaus"
+
+#: views/admin/_customer_v2.php:94, src/SLN/Admin/Customers/ListV2.php:32,
+#: src/SLN/Admin/Customers/ListV2.php:122
+msgid "Next booking"
+msgstr "Seuraava varaus"
+
+#. translators: %s: average number, or "less than 1"
+#: views/admin/_customer_v2.php:108
+msgid "%s a month"
+msgstr "%s kuukaudessa"
+
+#: views/admin/_customer_v2.php:113, src/SLN/Admin/Customers/ListV2.php:33
+msgid "Spent"
+msgstr "Käyttänyt"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:118
+msgid "%s per booking"
+msgstr "%s varausta kohden"
+
+#: views/admin/_customer_v2.php:123
+msgid "No-shows"
+msgstr "Saapumatta jääneet"
+
+#. translators: %s: number of past bookings
+#: views/admin/_customer_v2.php:128
+msgid "out of %s past booking"
+msgid_plural "out of %s past bookings"
+msgstr[0] "%s menneestä varauksesta"
+msgstr[1] "%s menneestä varauksesta"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:143, src/SLN/Admin/EntityForm.php:127,
+#: src/SLN/Admin/SettingsShell.php:242
+msgid "%d unsaved change"
+msgstr "%d tallentamaton muutos"
+
+#. translators: %d: number of changes
+#. translators: %d: number of changed settings
+#: views/admin/_customer_v2.php:145, src/SLN/Admin/EntityForm.php:129,
+#: src/SLN/Admin/SettingsShell.php:244
+msgid "%d unsaved changes"
+msgstr "%d tallentamatonta muutosta"
+
+#: views/admin/_customer_v2.php:146, src/SLN/Admin/EntityForm.php:130,
+#: src/SLN/Admin/SettingsShell.php:247
+msgid "You have unsaved changes. Leave this page?"
+msgstr "Sinulla on tallentamattomia muutoksia. Poistutaanko sivulta?"
+
+#: views/admin/_customer_v2.php:174
+msgid "Filter bookings"
+msgstr "Suodata varauksia"
+
+#. translators: %d: stars from 1 to 5
+#: views/admin/_customer_v2.php:215
+msgid "%d out of 5 stars"
+msgstr "%d / 5 tähteä"
+
+#. translators: %s: amount of money
+#: views/admin/_customer_v2.php:230
+msgid "%s deposit"
+msgstr "%s ennakkomaksu"
+
+#: views/admin/_customer_v2.php:237
+msgid "Pages of bookings"
+msgstr "Varausten sivut"
+
+#. translators: 1: page shown, 2: number of pages
+#: views/admin/_customer_v2.php:243
+msgid "Page %1$s of %2$s"
+msgstr "Sivu %1$s / %2$s"
+
+#: views/admin/_customer_v2.php:186
+msgid "No bookings yet."
+msgstr "Ei vielä varauksia."
+
+#: views/admin/_customer_v2.php:184
+msgid "Nothing booked from now on."
+msgstr "Ei tulevia varauksia."
+
+#: views/admin/_customer_v2.php:182
+msgid "No missed bookings."
+msgstr "Ei väliin jääneitä varauksia."
+
+#: views/admin/_customer_v2.php:259
+msgid "More figures"
+msgstr "Lisää lukuja"
+
+#: views/admin/_customer_v2.php:261
+msgid "Each month"
+msgstr "Joka kuukausi"
+
+#: views/admin/_customer_v2.php:262
+msgid "Each week"
+msgstr "Joka viikko"
+
+#: views/admin/_customer_v2.php:263
+msgid "Services per booking"
+msgstr "Palveluja varausta kohden"
+
+#: views/admin/_customer_v2.php:273
+msgid "Contact details"
+msgstr "Yhteystiedot"
+
+#: views/admin/_customer_v2.php:296
+msgid "Add customer"
+msgstr "Lisää asiakas"
+
+#: views/metabox/attendant_v2.php:46
+msgid "E-mail and user account"
+msgstr "Sähköposti ja käyttäjätili"
+
+#: views/metabox/attendant_v2.php:61, views/metabox/service_v2.php:96
+msgid "Short description"
+msgstr "Lyhyt kuvaus"
+
+#: views/metabox/attendant_v2.php:63
+msgid "Optional. Customers see it when they choose the assistant."
+msgstr "Valinnainen. Asiakkaat näkevät sen valitessaan henkilön."
+
+#: views/metabox/attendant_v2.php:68
+msgid "Services this assistant can do"
+msgstr "Palvelut, joita tämä henkilö tekee"
+
+#: views/metabox/attendant_v2.php:69
+msgid "Select none if they can do every service, also the ones you add later."
+msgstr ""
+"Älä valitse mitään, jos hän tekee kaikkia palveluja, myös myöhemmin "
+"lisättäviä."
+
+#: views/metabox/attendant_v2.php:96
+msgid ""
+"Days off and longer absences. Customers can’t book this assistant in these "
+"periods."
+msgstr ""
+"Vapaapäivät ja pidemmät poissaolot. Asiakkaat eivät voi varata tätä henkilöä "
+"näinä aikoina."
+
+#: views/metabox/attendant_v2.php:119, views/metabox/service_v2.php:108
+msgid "Show in online booking"
+msgstr "Näytä verkkovarauksessa"
+
+#: views/metabox/attendant_v2.php:120
+msgid ""
+"When off, customers don’t see this assistant and never get them "
+"automatically. You can still choose them from the back-end."
+msgstr ""
+"Kun pois päältä, asiakkaat eivät näe tätä henkilöä eikä häntä valita heille "
+"automaattisesti. Voit silti valita hänet hallinnasta."
+
+#: views/metabox/attendant_v2.php:126
+msgid "Can serve several customers at once"
+msgstr "Voi palvella useita asiakkaita kerralla"
+
+#: views/metabox/attendant_v2.php:127
+msgid ""
+"Their bookings can overlap, up to the number in “Bookings at the same time” "
+"of each service."
+msgstr ""
+"Hänen varauksensa voivat mennä päällekkäin, enintään kunkin palvelun "
+"kohdassa “Varauksia samaan aikaan” asetetun määrän verran."
+
+#: views/metabox/attendant_v2.php:133
+msgid "Show phone in booking e-mails"
+msgstr "Näytä puhelinnumero varaussähköposteissa"
+
+#: views/metabox/attendant_v2.php:134
+msgid "The customer sees the phone next to the assistant’s name."
+msgstr "Asiakas näkee puhelinnumeron henkilön nimen vieressä."
+
+#: views/metabox/attendant_v2.php:141
+msgid ""
+"To limit what this assistant sees after logging in, first choose the e-mail "
+"of their user account under “Profile”."
+msgstr ""
+"Jos haluat rajata, mitä tämä henkilö näkee kirjauduttuaan, valitse ensin "
+"hänen käyttäjätilinsä sähköposti kohdassa “Profiili”."
+
+#: views/metabox/attendant_v2.php:148
+msgid "Sees only their own bookings"
+msgstr "Näkee vain omat varauksensa"
+
+#: views/metabox/attendant_v2.php:149
+msgid "In the calendar, the bookings list and the mobile app."
+msgstr "Kalenterissa, varauslistassa ja mobiilisovelluksessa."
+
+#: views/metabox/attendant_v2.php:155
+msgid "Sees only the calendar"
+msgstr "Näkee vain kalenterin"
+
+#: views/metabox/attendant_v2.php:156
+msgid ""
+"The other pages are removed from their menu. For users with the “Salon "
+"staff” role."
+msgstr ""
+"Muut sivut poistetaan hänen valikostaan. Käyttäjille, joilla on rooli "
+"“Henkilökunta”."
+
+#: views/metabox/booking.php:252
+msgid "Start typing a name to find a customer."
+msgstr "Ala kirjoittaa nimeä löytääksesi asiakkaan."
+
+#: views/metabox/service.php:358, views/metabox/service_v2.php:371
+msgid "No rules yet: this service can be booked whenever the salon is open."
+msgstr ""
+"Ei vielä sääntöjä: tämän palvelun voi varata aina, kun salonki on auki."
+
+#: views/metabox/service_v2.php:54
+msgid "Not used while your availability method is “Basic”."
+msgstr "Ei käytössä, kun saatavuustapasi on “Basic”."
+
+#: views/metabox/service_v2.php:52
+msgid "The assistant who did it is not available either."
+msgstr "Myöskään sen tehnyt henkilö ei ole vapaana."
+
+#: views/metabox/service_v2.php:50
+msgid ""
+"Other assistants and services are not affected, and the assistant can take "
+"another service meanwhile."
+msgstr ""
+"Muut henkilöt ja palvelut eivät muutu, ja henkilö voi tehdä sillä välin "
+"toista palvelua."
+
+#: views/metabox/service_v2.php:76
+msgid "Basics"
+msgstr "Perustiedot"
+
+#: views/metabox/service_v2.php:79
+msgid "Your availability method is “Basic”: durations are kept but not used."
+msgstr ""
+"Saatavuustapasi on “Basic”: kestot säilytetään, mutta niitä ei käytetä."
+
+#: views/metabox/service_v2.php:80
+msgid "Change now"
+msgstr "Vaihda nyt"
+
+#: views/metabox/service_v2.php:91
+msgid "Hours and minutes."
+msgstr "Tunnit ja minuutit."
+
+#: views/metabox/service_v2.php:98
+msgid "Optional. Customers see it when they choose the service."
+msgstr "Valinnainen. Asiakkaat näkevät sen valitessaan palvelun."
+
+#: views/metabox/service_v2.php:102
+msgid "How customers book it"
+msgstr "Miten asiakkaat varaavat sen"
+
+#: views/metabox/service_v2.php:109
+msgid "When off, only you and your staff can book it, from the back-end."
+msgstr ""
+"Kun pois päältä, vain sinä ja henkilökuntasi voitte varata sen hallinnasta."
+
+#: views/metabox/service_v2.php:116
+msgid "Customers can book a longer session"
+msgstr "Asiakkaat voivat varata pidemmän käynnin"
+
+#: views/metabox/service_v2.php:117
+msgid "They choose 1, 2, 3… times the duration. The price grows with it."
+msgstr "He valitsevat 1, 2, 3… kertaa keston. Hinta kasvaa samassa suhteessa."
+
+#: views/metabox/service_v2.php:124
+msgid "Longest session"
+msgstr "Pisin käynti"
+
+#. translators: %s: name the option had in older versions
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88,
+#: views/settings/_followups_settings.php:117,
+#: views/settings/_followups_settings.php:141,
+#: src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+msgid "Was “%s”."
+msgstr "Oli “%s”."
+
+#: views/metabox/service_v2.php:134
+msgid "Customers can book more than one"
+msgstr "Asiakkaat voivat varata useamman"
+
+#: views/metabox/service_v2.php:135
+msgid ""
+"For example a haircut for a parent and a child. Time and price are "
+"multiplied."
+msgstr ""
+"Esimerkiksi hiustenleikkuu vanhemmalle ja lapselle. Aika ja hinta kerrotaan."
+
+#: views/metabox/service_v2.php:142, src/SLN/Admin/EntityForm.php:182
+msgid "Extra service"
+msgstr "Lisäpalvelu"
+
+#: views/metabox/service_v2.php:143
+msgid ""
+"Offered after the customer has chosen a main service, for example a nail "
+"design after a manicure."
+msgstr ""
+"Tarjotaan, kun asiakas on valinnut pääpalvelun, esimerkiksi kynsikoristelu "
+"manikyyrin jälkeen."
+
+#: views/metabox/service_v2.php:150
+msgid "When to offer it"
+msgstr "Milloin sitä tarjotaan"
+
+#: views/metabox/service_v2.php:154
+msgid "With every main service"
+msgstr "Jokaisen pääpalvelun kanssa"
+
+#: views/metabox/service_v2.php:155
+msgid "With main services of the same category"
+msgstr "Saman kategorian pääpalvelujen kanssa"
+
+#: views/metabox/service_v2.php:156
+msgid "With the main services I choose"
+msgstr "Valitsemieni pääpalvelujen kanssa"
+
+#: views/metabox/service_v2.php:164, views/settings/_checkout_options.php:29
+msgid "Main services"
+msgstr "Pääpalvelut"
+
+#: views/metabox/service_v2.php:172
+msgid "Must be booked alone"
+msgstr "Varattava yksinään"
+
+#: views/metabox/service_v2.php:173
+msgid "Customers can’t add another service to the same booking."
+msgstr "Asiakkaat eivät voi lisätä toista palvelua samaan varaukseen."
+
+#: views/metabox/service_v2.php:179
+msgid "Team"
+msgstr "Tiimi"
+
+#: views/metabox/service_v2.php:185
+msgid "Needs an assistant"
+msgstr "Tarvitsee henkilön"
+
+#: views/metabox/service_v2.php:186
+msgid "When off, it can be booked even if nobody is free."
+msgstr "Kun pois päältä, sen voi varata, vaikka kukaan ei olisi vapaana."
+
+#: views/metabox/service_v2.php:193
+msgid "Needs more than one assistant at once"
+msgstr "Tarvitsee useamman henkilön yhtä aikaa"
+
+#: views/metabox/service_v2.php:194
+msgid "For example a four-hands massage."
+msgstr "Esimerkiksi neljän käden hieronta."
+
+#: views/metabox/service_v2.php:195
+msgid "Multiple attendants"
+msgstr "Useita henkilöitä"
+
+#: views/metabox/service_v2.php:202
+msgid "How many assistants"
+msgstr "Montako henkilöä"
+
+#: views/metabox/service_v2.php:204
+msgid "Exactly this many are booked each time."
+msgstr "Joka kerta varataan täsmälleen näin monta."
+
+#: views/metabox/service_v2.php:212
+msgid "Different price per assistant"
+msgstr "Eri hinta henkilöittäin"
+
+#: views/metabox/service_v2.php:213
+msgid "Set the prices in the list below."
+msgstr "Aseta hinnat alla olevaan listaan."
+
+#: views/metabox/service_v2.php:219
+msgid "Who can do this service"
+msgstr "Kuka voi tehdä tämän palvelun"
+
+#: views/metabox/service_v2.php:220
+msgid "You choose it on the page of each assistant."
+msgstr "Valitset sen kunkin henkilön sivulla."
+
+#: views/metabox/service_v2.php:220
+msgid "Leave a price empty to use the main price."
+msgstr "Jätä hinta tyhjäksi käyttääksesi päähintaa."
+
+#: views/metabox/service_v2.php:246
+msgid "Nobody yet."
+msgstr "Ei vielä ketään."
+
+#: views/metabox/service_v2.php:247
+msgid "Open assistants"
+msgstr "Avaa henkilöt"
+
+#: views/metabox/service_v2.php:232
+msgid "does every service"
+msgstr "tekee kaikkia palveluja"
+
+#: views/metabox/service_v2.php:238
+msgid "Price with %1$s (%2$s)"
+msgstr "Hinta henkilöllä %1$s (%2$s)"
+
+#: views/metabox/service_v2.php:252
+msgid "Time and capacity"
+msgstr "Aika ja kapasiteetti"
+
+#: views/metabox/service_v2.php:254
+msgid "Bookings at the same time"
+msgstr "Varauksia samaan aikaan"
+
+#: views/metabox/service_v2.php:256
+msgid ""
+"How many bookings of this service can overlap. It needs enough free "
+"assistants."
+msgstr ""
+"Montako tämän palvelun varausta voi mennä päällekkäin. Vapaita henkilöitä on "
+"oltava riittävästi."
+
+#: views/metabox/service_v2.php:272, views/metabox/service_v2.php:264
+msgid "Pause during the service"
+msgstr "Tauko palvelun aikana"
+
+#: views/metabox/service_v2.php:279
+msgid "Available with the “High end” availability method."
+msgstr "Käytettävissä saatavuustavalla “Huipputaso”."
+
+#: views/metabox/service_v2.php:277
+msgid ""
+"A pause of %d minutes is saved and makes the booking longer. To change it, "
+"use the “High end” availability method."
+msgstr ""
+"%d minuutin tauko on tallennettu ja pidentää varausta. Muuttaaksesi sitä "
+"käytä saatavuustapaa “Huipputaso”."
+
+#: views/metabox/service_v2.php:282
+msgid "See availability methods"
+msgstr "Katso saatavuustavat"
+
+#: views/metabox/service_v2.php:265
+msgid "For example while a colour sets. The pause makes the booking longer."
+msgstr "Esimerkiksi värin vaikuttaessa. Tauko pidentää varausta."
+
+#: views/metabox/service_v2.php:291
+msgid "Free time after the service"
+msgstr "Vapaa aika palvelun jälkeen"
+
+#: views/metabox/service_v2.php:292
+msgid "The service can’t be booked again during this time."
+msgstr "Palvelua ei voi varata uudelleen tänä aikana."
+
+#: views/metabox/service_v2.php:310, views/settings/_tab_booking_offset.php:35
+msgid "How long"
+msgstr "Kuinka kauan"
+
+#: views/metabox/service_v2.php:320
+msgid "Block this service before and after each booking"
+msgstr "Estä tämä palvelu ennen kutakin varausta ja sen jälkeen"
+
+#: views/metabox/service_v2.php:321
+msgid ""
+"For long gaps: nobody can book it for the hours before and after a booking."
+msgstr ""
+"Pitkiä välejä varten: kukaan ei voi varata sitä varausta edeltävinä ja "
+"seuraavina tunteina."
+
+#: views/metabox/service_v2.php:332
+msgid "How long on each side"
+msgstr "Kuinka kauan kummallakin puolella"
+
+#: views/metabox/service_v2.php:339
+msgid "When booked together with other services"
+msgstr "Kun varataan yhdessä muiden palvelujen kanssa"
+
+#: views/metabox/service_v2.php:341
+msgid "Order"
+msgstr "Järjestys"
+
+#: views/metabox/service_v2.php:343
+msgid "1 is done first. The order decides when each assistant is needed."
+msgstr ""
+"1 tehdään ensin. Järjestys ratkaisee, milloin kutakin henkilöä tarvitaan."
+
+#: views/metabox/service_v2.php:349
+msgid "Can run at the same time as other services"
+msgstr "Voidaan tehdä samaan aikaan muiden palvelujen kanssa"
+
+#: views/metabox/service_v2.php:350
+msgid ""
+"Both start together, so the visit is shorter. Each needs its own assistant."
+msgstr ""
+"Molemmat alkavat yhtä aikaa, joten käynti on lyhyempi. Kumpikin tarvitsee "
+"oman henkilönsä."
+
+#: views/metabox/service_v2.php:356
+msgid "Only with these services"
+msgstr "Vain näiden palvelujen kanssa"
+
+#: views/metabox/service_v2.php:358
+msgid ""
+"Leave empty for every service. Set the same pair on the other service too."
+msgstr ""
+"Jätä tyhjäksi kaikille palveluille. Aseta sama pari myös toiselle palvelulle."
+
+#: views/metabox/service_v2.php:388, views/metabox/service_v2.php:397
+msgid "Direct booking link"
+msgstr "Suora varauslinkki"
+
+#: views/metabox/service_v2.php:399
+msgid "Copy link"
+msgstr "Kopioi linkki"
+
+#: views/metabox/service_v2.php:401
+msgid "Opens the booking page with this service already selected."
+msgstr "Avaa varaussivun, jolla tämä palvelu on jo valittuna."
+
+#: views/metabox/_service_break.php:87
+msgid "Drag the slider to set the break position"
+msgstr "Vedä liukusäädintä asettaaksesi tauon kohdan"
+
+#: views/metabox/_tab_attendant_rules.php:16
+msgid "No rules yet: this assistant is available whenever the salon is open."
+msgstr "Ei vielä sääntöjä: tämä henkilö on vapaana aina, kun salonki on auki."
+
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+msgid "New booking email"
+msgstr "Uuden varauksen sähköposti"
+
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+msgid "Email reminder"
+msgstr "Sähköpostimuistutus"
+
+#: views/settings/tab_general.php:17,
+#: views/settings/_followups_settings.php:130
+msgid "Review requests"
+msgstr "Arvostelupyynnöt"
+
+#: views/settings/tab_general.php:18,
+#: views/settings/_integrations_settings.php:21
+msgid "Push notifications"
+msgstr "Push-ilmoitukset"
+
+#: views/settings/tab_general.php:22, views/settings/_security_settings.php:85
+msgid "Booking attempts limit"
+msgstr "Varausyritysten raja"
+
+#: views/settings/tab_payments_pro.php:30
+msgid "Let customers pay when they book."
+msgstr "Anna asiakkaiden maksaa varatessaan."
+
+#: views/settings/tab_payments_pro.php:32
+msgid "Accept online payments"
+msgstr "Hyväksy verkkomaksut"
+
+#: views/settings/tab_payments_pro.php:33
+msgid "You also need to set up one of the payment methods below."
+msgstr "Sinun on myös otettava käyttöön jokin alla olevista maksutavoista."
+
+#: views/settings/tab_payments_pro.php:66
+msgid "How prices are written."
+msgstr "Miten hinnat kirjoitetaan."
+
+#: views/settings/tab_payments_pro.php:72
+msgid "Not in the list? Write to support@salonbookingsystem.com."
+msgstr ""
+"Puuttuuko listasta? Kirjoita osoitteeseen support@salonbookingsystem.com."
+
+#: views/settings/tab_payments_pro.php:77
+msgid "Symbol position"
+msgstr "Symbolin paikka"
+
+#: views/settings/tab_style.php:14, views/settings/_booking_form_style.php:49,
+#: views/settings/_booking_form_style.php:54
+msgid "Booking form size"
+msgstr "Varauslomakkeen koko"
+
+#: views/settings/tab_style.php:15, views/settings/_booking_form_style.php:74
+msgid "Booking form colors"
+msgstr "Varauslomakkeen värit"
+
+#: views/settings/tab_style.php:18, views/settings/tab_style.php:222
+msgid "Admin design"
+msgstr "Hallinnan ulkoasu"
+
+#: views/settings/tab_style.php:223
+msgid "How the plugin pages look in the WordPress dashboard"
+msgstr "Miltä lisäosan sivut näyttävät WordPressin hallintapaneelissa"
+
+#: views/settings/tab_style.php:229
+msgid "Use the classic admin design"
+msgstr "Käytä klassista hallinnan ulkoasua"
+
+#: views/settings/tab_style.php:232
+msgid ""
+"Switch back to the previous look of the settings and list pages. The classic "
+"design will be removed in a future release."
+msgstr ""
+"Palaa asetus- ja listasivujen aiempaan ulkoasuun. Klassinen ulkoasu "
+"poistetaan tulevassa versiossa."
+
+#: views/settings/_booking_form_style.php:18
+msgid "One column. For sidebars and narrow columns."
+msgstr "Yksi palsta. Sivupalkkeihin ja kapeisiin palstoihin."
+
+#: views/settings/_booking_form_style.php:19
+msgid "One column, with contact details side by side. Fits most pages."
+msgstr "Yksi palsta, yhteystiedot rinnakkain. Sopii useimmille sivuille."
+
+#: views/settings/_booking_form_style.php:20
+msgid "On computers, the buttons sit beside the form. For full-width pages."
+msgstr ""
+"Tietokoneilla painikkeet ovat lomakkeen vieressä. Täysleveille sivuille."
+
+#: views/settings/_booking_form_style.php:25
+msgid "Titles, buttons, icons and the selected date."
+msgstr "Otsikot, painikkeet, kuvakkeet ja valittu päivä."
+
+#: views/settings/_booking_form_style.php:26
+msgid "Pick the main color"
+msgstr "Valitse pääväri"
+
+#: views/settings/_booking_form_style.php:30
+msgid "Descriptions, details and the other texts."
+msgstr "Kuvaukset, tiedot ja muut tekstit."
+
+#: views/settings/_booking_form_style.php:31
+msgid "Pick the text color"
+msgstr "Valitse tekstin väri"
+
+#: views/settings/_booking_form_style.php:35
+msgid "Behind the form. Also the text on buttons."
+msgstr "Lomakkeen takana. Myös painikkeiden teksti."
+
+#: views/settings/_booking_form_style.php:36
+msgid "Pick the background color"
+msgstr "Valitse taustaväri"
+
+#: views/settings/_booking_form_style.php:50
+msgid ""
+"Choose the size that fits the space on your page. On phones every size uses "
+"one column."
+msgstr ""
+"Valitse koko, joka sopii sivusi tilaan. Puhelimissa kaikki koot käyttävät "
+"yhtä palstaa."
+
+#. translators: %d: width in pixels
+#: views/settings/_booking_form_style.php:62
+msgid "up to %dpx"
+msgstr "enintään %dpx"
+
+#: views/settings/_booking_form_style.php:68
+msgid ""
+"A single page can use another size: add it to the shortcode, for example"
+msgstr ""
+"Yksittäinen sivu voi käyttää eri kokoa: lisää se lyhytkoodiin, esimerkiksi"
+
+#: views/settings/_booking_form_style.php:75
+msgid "Match the booking form to your website."
+msgstr "Sovita varauslomake verkkosivustoosi."
+
+#: views/settings/_booking_form_style.php:84
+msgid "Use my own colors"
+msgstr "Käytä omia värejäni"
+
+#: views/settings/_booking_form_style.php:85
+msgid "Used on the booking form, the My Account page and the weekly schedule."
+msgstr "Käytetään varauslomakkeessa, Oma tili -sivulla ja viikkoaikataulussa."
+
+#: views/settings/_booking_form_style.php:106
+msgid "Enter a color like #0277BD."
+msgstr "Anna väri muodossa #0277BD."
+
+#: views/settings/_booking_form_style.php:110
+msgid ""
+"For a see-through color, type its code with the opacity at the end, for "
+"example"
+msgstr ""
+"Läpikuultavaa väriä varten kirjoita sen koodi ja peittävyys loppuun, "
+"esimerkiksi"
+
+#: views/settings/_booking_form_style.php:111
+msgid "Use the standard colors"
+msgstr "Käytä vakiovärejä"
+
+#: views/settings/_booking_form_style.php:113
+msgid ""
+"The form uses the standard colors. Your own colors are kept for when you "
+"switch this on again."
+msgstr ""
+"Lomake käyttää vakiovärejä. Omat värisi säilytetään, jos otat tämän taas "
+"käyttöön."
+
+#: views/settings/_booking_form_style.php:126
+msgid "Blow dry"
+msgstr "Föönaus"
+
+#. translators: %s: link to the Pages settings
+#: views/settings/_booking_no_account_page.php:11
+msgid "You haven’t chosen the account page of your customers yet. Do it in %s."
+msgstr "Et ole vielä valinnut asiakkaidesi tilisivua. Tee se kohdassa %s."
+
+#: views/settings/_booking_no_account_page.php:12,
+#: src/SLN/Admin/SettingsShell.php:118
+msgid "Pages"
+msgstr "Sivut"
+
+#: views/settings/_booking_sessions.php:11
+msgid "Customers at the same time"
+msgstr "Asiakkaita samaan aikaan"
+
+#: views/settings/_booking_sessions.php:12
+msgid "The most customers who can book the same time."
+msgstr "Suurin määrä asiakkaita, jotka voivat varata saman ajan."
+
+#: views/settings/_booking_sessions.php:17
+msgid "The time between one start time and the next on the booking form."
+msgstr "Aika yhdestä alkamisajasta seuraavaan varauslomakkeella."
+
+#: views/settings/_booking_sessions.php:21
+msgid "Choose the length of your shortest service."
+msgstr "Valitse lyhimmän palvelusi kesto."
+
+#: views/settings/_checkout_fields.php:16
+msgid ""
+"What your customers fill in to book. Open a field to change it, or drag it "
+"to change the order."
+msgstr ""
+"Mitä asiakkaasi täyttävät varatessaan. Avaa kenttä muuttaaksesi sitä tai "
+"vedä sitä muuttaaksesi järjestystä."
+
+#: views/settings/_checkout_fields.php:31, views/settings/_rule_editor.php:102,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:76
+msgid "Undo"
+msgstr "Kumoa"
+
+#: views/settings/_checkout_fields.php:35
+msgid "Add field"
+msgstr "Lisää kenttä"
+
+#: views/settings/_checkout_fields.php:43
+msgid ""
+"Simplified, with your unsaved changes. On phones every field is full width."
+msgstr ""
+"Yksinkertaistettu, tallentamattomine muutoksineen. Puhelimissa jokainen "
+"kenttä on täysleveä."
+
+#: views/settings/_checkout_field_row.php:23,
+#: src/SLN/Action/InitScripts.php:242
+msgid "Short text"
+msgstr "Lyhyt teksti"
+
+#: views/settings/_checkout_field_row.php:24,
+#: src/SLN/Action/InitScripts.php:243
+msgid "Long text"
+msgstr "Pitkä teksti"
+
+#: views/settings/_checkout_field_row.php:26,
+#: src/SLN/Action/InitScripts.php:245
+msgid "List of choices"
+msgstr "Valintalista"
+
+#: views/settings/_checkout_field_row.php:27,
+#: src/SLN/Action/InitScripts.php:246
+msgid "File upload"
+msgstr "Tiedoston lataus"
+
+#: views/settings/_checkout_field_row.php:28
+msgid "Information text (HTML)"
+msgstr "Infoteksti (HTML)"
+
+#: views/settings/_checkout_field_row.php:74
+msgid "Not saved yet"
+msgstr "Ei vielä tallennettu"
+
+#: views/settings/_checkout_field_row.php:75
+msgid "Not shown at checkout"
+msgstr "Ei näytetä kassalla"
+
+#: views/settings/_checkout_field_row.php:88
+msgid "The field"
+msgstr "Kenttä"
+
+#: views/settings/_checkout_field_row.php:93
+msgid "Give the field a name."
+msgstr "Anna kentälle nimi."
+
+#: views/settings/_checkout_field_row.php:103
+msgid "Standard field: the type can’t change."
+msgstr "Vakiokenttä: tyyppiä ei voi muuttaa."
+
+#: views/settings/_checkout_field_row.php:110
+msgid "Choices"
+msgstr "Vaihtoehdot"
+
+#: views/settings/_checkout_field_row.php:114
+msgid "Add a choice"
+msgstr "Lisää vaihtoehto"
+
+#: views/settings/_checkout_field_row.php:118
+msgid "Files customers can upload"
+msgstr "Tiedostot, joita asiakkaat voivat ladata"
+
+#: views/settings/_checkout_field_row.php:127
+msgid "Select none to accept all common file types."
+msgstr "Älä valitse mitään hyväksyäksesi kaikki tavalliset tiedostotyypit."
+
+#: views/settings/_checkout_field_row.php:130,
+#: views/settings/_checkout_field_row.php:151
+msgid "Already filled in with"
+msgstr "Valmiiksi täytetty arvolla"
+
+#: views/settings/_checkout_field_row.php:132,
+#: views/settings/_checkout_field_row.php:153
+msgid "Optional. Customers can change it."
+msgstr "Valinnainen. Asiakkaat voivat muuttaa sitä."
+
+#: views/settings/_checkout_field_row.php:135
+msgid "Already chosen"
+msgstr "Valmiiksi valittu"
+
+#: views/settings/_checkout_field_row.php:139
+msgid "Text to show"
+msgstr "Näytettävä teksti"
+
+#: views/settings/_checkout_field_row.php:141
+msgid ""
+"Customers read it on the form. They don’t fill in anything. You can use HTML."
+msgstr ""
+"Asiakkaat lukevat sen lomakkeelta. He eivät täytä mitään. Voit käyttää "
+"HTML:ää."
+
+#: views/settings/_checkout_field_row.php:146
+msgid "Already ticked"
+msgstr "Valmiiksi rastitettu"
+
+#: views/settings/_checkout_field_row.php:157
+msgid "Width on the form"
+msgstr "Leveys lomakkeella"
+
+#: views/settings/_checkout_field_row.php:165
+msgid "The address always takes the full width."
+msgstr "Osoite vie aina koko leveyden."
+
+#: views/settings/_checkout_field_row.php:166
+msgid "Used on computers and tablets."
+msgstr "Käytetään tietokoneilla ja tableteilla."
+
+#: views/settings/_checkout_field_row.php:172
+msgid "At checkout"
+msgstr "Kassalla"
+
+#: views/settings/_checkout_field_row.php:176
+msgid "Show at checkout"
+msgstr "Näytä kassalla"
+
+#: views/settings/_checkout_field_row.php:178
+msgid "Customers see this field when they book."
+msgstr "Asiakkaat näkevät tämän kentän varatessaan."
+
+#: views/settings/_checkout_field_row.php:179
+msgid ""
+"Customers see this field when they book. When off, the answer is left out of "
+"the booking e-mails too."
+msgstr ""
+"Asiakkaat näkevät tämän kentän varatessaan. Kun pois päältä, vastaus "
+"jätetään pois myös varaussähköposteista."
+
+#: views/settings/_checkout_field_row.php:182
+msgid "Always shown: the booking is confirmed by e-mail."
+msgstr "Näytetään aina: varaus vahvistetaan sähköpostitse."
+
+#: views/settings/_checkout_field_row.php:182,
+#: views/settings/_checkout_field_row.php:192
+msgid "This option can’t change for this field."
+msgstr "Tätä asetusta ei voi muuttaa tälle kentälle."
+
+#: views/settings/_checkout_field_row.php:188
+msgid "Customers can’t book without it."
+msgstr "Asiakkaat eivät voi varata ilman sitä."
+
+#: views/settings/_checkout_field_row.php:189
+msgid ""
+"Customers can’t book without filling it in. It’s also required on the "
+"booking page and in the customer’s profile."
+msgstr ""
+"Asiakkaat eivät voi varata täyttämättä sitä. Se on pakollinen myös "
+"varaussivulla ja asiakkaan profiilissa."
+
+#: views/settings/_checkout_field_row.php:192
+msgid "Always required: the booking is confirmed by e-mail."
+msgstr "Aina pakollinen: varaus vahvistetaan sähköpostitse."
+
+#: views/settings/_checkout_field_row.php:198
+msgid "Where the answer is used"
+msgstr "Missä vastausta käytetään"
+
+#: views/settings/_checkout_field_row.php:202
+msgid "Show in bookings"
+msgstr "Näytä varauksissa"
+
+#: views/settings/_checkout_field_row.php:204
+msgid "You and your staff see it on the booking page."
+msgstr "Sinä ja henkilökuntasi näette sen varaussivulla."
+
+#: views/settings/_checkout_field_row.php:205
+msgid ""
+"You and your staff see the answer on the booking page and in the mobile app. "
+"It’s also in the booking e-mails."
+msgstr ""
+"Sinä ja henkilökuntasi näette vastauksen varaussivulla ja "
+"mobiilisovelluksessa. Se on myös varaussähköposteissa."
+
+#: views/settings/_checkout_field_row.php:208
+msgid "Always shown in bookings."
+msgstr "Näytetään aina varauksissa."
+
+#: views/settings/_checkout_field_row.php:212
+msgid "Save to the customer’s profile"
+msgstr "Tallenna asiakkaan profiiliin"
+
+#: views/settings/_checkout_field_row.php:213
+msgid ""
+"Kept for the next bookings. You can change it on the customer’s page, and "
+"customers can in My Account."
+msgstr ""
+"Säilytetään seuraavia varauksia varten. Voit muuttaa sitä asiakkaan sivulla, "
+"ja asiakkaat voivat muuttaa sitä Oma tili -sivulla."
+
+#: views/settings/_checkout_field_row.php:216
+msgid "This option can’t change for standard fields."
+msgstr "Tätä asetusta ei voi muuttaa vakiokentille."
+
+#: views/settings/_checkout_field_row.php:220
+msgid "Include in the bookings export"
+msgstr "Sisällytä varausten vientiin"
+
+#: views/settings/_checkout_field_row.php:221
+msgid "Adds a column to the CSV file."
+msgstr "Lisää sarakkeen CSV-tiedostoon."
+
+#: views/settings/_checkout_field_row.php:229
+msgid "Move up"
+msgstr "Siirrä ylös"
+
+#: views/settings/_checkout_field_row.php:230
+msgid "Move down"
+msgstr "Siirrä alas"
+
+#: views/settings/_checkout_field_row.php:234
+msgid "Delete field"
+msgstr "Poista kenttä"
+
+#: views/settings/_checkout_field_row.php:232
+msgid "Standard fields can’t be deleted."
+msgstr "Vakiokenttiä ei voi poistaa."
+
+#: views/settings/_checkout_options.php:14
+msgid "Create discounts and coupon codes for your customers."
+msgstr "Luo alennuksia ja kuponkikoodeja asiakkaillesi."
+
+#: views/settings/_checkout_options.php:16
+msgid "Use discounts"
+msgstr "Käytä alennuksia"
+
+#: views/settings/_checkout_options.php:17
+msgid "Adds the Discounts page to the Salon menu."
+msgstr "Lisää Alennukset-sivun Salon-valikkoon."
+
+#: views/settings/_checkout_options.php:24
+msgid "How many services a customer can choose in one booking."
+msgstr "Montako palvelua asiakas voi valita yhteen varaukseen."
+
+#: views/settings/_checkout_options.php:32
+msgid "Extra services"
+msgstr "Lisäpalvelut"
+
+#: views/settings/_checkout_options.php:33
+msgid "Offered after the main ones. They were called secondary services."
+msgstr ""
+"Tarjotaan pääpalvelujen jälkeen. Niitä kutsuttiin aiemmin toissijaisiksi "
+"palveluiksi."
+
+#: views/settings/_checkout_options.php:40
+msgid "Extra services are required"
+msgstr "Lisäpalvelut ovat pakollisia"
+
+#: views/settings/_checkout_options.php:41
+msgid ""
+"The customer must choose exactly the number of extra services set above."
+msgstr "Asiakkaan on valittava täsmälleen yllä asetettu määrä lisäpalveluja."
+
+#: views/settings/_checkout_options.php:47
+msgid "Terms and conditions, shown before the customer confirms."
+msgstr "Käyttöehdot, jotka näytetään ennen kuin asiakas vahvistaa."
+
+#: views/settings/_checkout_options.php:52
+msgid "Text on the summary step"
+msgstr "Teksti yhteenvetovaiheessa"
+
+#: views/settings/_checkout_options.php:53
+msgid ""
+"If you are late, we keep your place for 15 minutes. After that, we may give "
+"it to someone else."
+msgstr ""
+"Jos myöhästyt, pidämme paikkasi 15 minuuttia. Sen jälkeen voimme antaa sen "
+"jollekulle toiselle."
+
+#: views/settings/_checkout_options.php:54
+msgid "Use an example text"
+msgstr "Käytä esimerkkitekstiä"
+
+#: views/settings/_checkout_options.php:55
+msgid "No text: customers see only the title “Terms & Conditions”."
+msgstr "Ei tekstiä: asiakkaat näkevät vain otsikon “Käyttöehdot”."
+
+#: views/settings/_checkout_options.php:57
+msgid "Under the title “Terms & Conditions”"
+msgstr "Otsikon “Käyttöehdot” alla"
+
+#: views/settings/_checkout_options.php:58
+msgid "It is also added to booking emails, as “Important notes”."
+msgstr "Se lisätään myös varaussähköposteihin nimellä “Tärkeää”."
+
+#: views/settings/_checkout_options.php:66
+msgid "What the customer reads after booking."
+msgstr "Mitä asiakas lukee varauksen jälkeen."
+
+#. translators: %s: link to the setting
+#: views/settings/_checkout_options.php:73
+msgid ""
+"Customers don’t see this text now. While you confirm each booking yourself, "
+"they read a standard message instead. You can change it in %s."
+msgstr ""
+"Asiakkaat eivät nyt näe tätä tekstiä. Kun vahvistat jokaisen varauksen itse, "
+"he lukevat sen sijaan vakioviestin. Voit muuttaa tätä kohdassa %s."
+
+#: views/settings/_checkout_options.php:80
+msgid "Text on the “Thank you” page"
+msgstr "Teksti “Kiitos”-sivulla"
+
+#: views/settings/_checkout_options.php:81
+msgid ""
+"You will receive a booking confirmation by email. If you do not receive it "
+"in 5 minutes, check your spam folder.\n"
+"\n"
+"To change your reservation, please call [SALON PHONE] or write to [SALON "
+"EMAIL]."
+msgstr ""
+"Saat varausvahvistuksen sähköpostitse. Jos et saa sitä 5 minuutin kuluessa, "
+"tarkista roskapostikansiosi.\n"
+"\n"
+"Jos haluat muuttaa varaustasi, soita numeroon [SALON PHONE] tai kirjoita "
+"osoitteeseen [SALON EMAIL]."
+
+#: views/settings/_checkout_options.php:90
+msgid ""
+"Your salon has no phone number yet, so the text has a gap. Add it in General."
+msgstr ""
+"Salongillasi ei ole vielä puhelinnumeroa, joten tekstissä on aukko. Lisää se "
+"kohdassa Yleiset."
+
+#: views/settings/_checkout_options.php:92
+msgid "With your contacts"
+msgstr "Yhteystietojesi kanssa"
+
+#: views/settings/_checkout_options.php:99
+msgid "A score that grows with each booking."
+msgstr "Pisteet, jotka kasvavat jokaisen varauksen myötä."
+
+#: views/settings/_checkout_options.php:101
+msgid "Give customers a score"
+msgstr "Anna asiakkaille pisteet"
+
+#: views/settings/_checkout_options.php:102
+msgid ""
+"Based on how much they spend, how often they come and for how long they have "
+"been customers."
+msgstr ""
+"Perustuu siihen, kuinka paljon he käyttävät rahaa, kuinka usein he käyvät ja "
+"kuinka kauan he ovat olleet asiakkaita."
+
+#: views/settings/_checkout_options.php:106
+msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+msgstr "15 sekuntia ennen kuin asiakas ohjataan “Kiitos”-sivulle."
+
+#: views/settings/_checkout_options.php:108
+msgid "Turn off the countdown"
+msgstr "Poista lähtölaskenta käytöstä"
+
+#: views/settings/_checkout_options.php:109
+msgid ""
+"Customers stay on the confirmation step and are not sent to the “Thank you” "
+"page."
+msgstr ""
+"Asiakkaat jäävät vahvistusvaiheeseen eikä heitä ohjata “Kiitos”-sivulle."
+
+#: views/settings/_email_settings.php:49,
+#: views/settings/_followups_settings.php:158,
+#: src/SLN/Admin/SettingsSection.php:167
+msgid "Email subject"
+msgstr "Sähköpostin aihe"
+
+#: views/settings/_email_settings.php:52,
+#: views/settings/_email_settings.php:59,
+#: views/settings/_followups_settings.php:67,
+#: views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170,
+#: src/SLN/Admin/SettingsSection.php:182
+msgid "Add a detail:"
+msgstr "Lisää tieto:"
+
+#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+msgid "Use the standard subject"
+msgstr "Käytä vakioaihetta"
+
+#: views/settings/_email_settings.php:56
+msgid "Email text"
+msgstr "Sähköpostin teksti"
+
+#: views/settings/_email_settings.php:60,
+#: views/settings/_followups_settings.php:68,
+#: views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+msgid "Use the standard text"
+msgstr "Käytä vakiotekstiä"
+
+#: views/settings/_email_settings.php:66,
+#: views/settings/_followups_settings.php:78,
+#: views/settings/_integrations_settings.php:92,
+#: views/settings/_sms_settings.php:332
+msgid "With example details"
+msgstr "Esimerkkitiedoilla"
+
+#: views/settings/_email_settings.php:71
+msgid ""
+"Your logo, the booking details and the buttons to manage the booking are "
+"added around the text."
+msgstr ""
+"Logosi, varauksen tiedot ja varauksen hallintapainikkeet lisätään tekstin "
+"ympärille."
+
+#: views/settings/_email_settings.php:80
+msgid "The email customers get as soon as they book."
+msgstr "Sähköposti, jonka asiakkaat saavat heti varattuaan."
+
+#: views/settings/_email_settings.php:86
+msgid ""
+"If a booking waits for your confirmation, the email says so under your text."
+msgstr ""
+"Jos varaus odottaa vahvistustasi, sähköposti kertoo siitä tekstisi alla."
+
+#: views/settings/_email_settings.php:100
+msgid "New accounts"
+msgstr "Uudet tilit"
+
+#: views/settings/_email_settings.php:107
+msgid "Send a welcome email to new customers"
+msgstr "Lähetä tervetuloviesti uusille asiakkaille"
+
+#: views/settings/_email_settings.php:108
+msgid ""
+"When an account is created, the customer gets a link to choose a password "
+"and the site administrator gets a notice."
+msgstr ""
+"Kun tili luodaan, asiakas saa linkin salasanan valitsemiseen ja sivuston "
+"ylläpitäjä saa ilmoituksen."
+
+#. translators: %s: length of time, for example "24 hours"
+#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+msgid "%s before"
+msgstr "%s ennen"
+
+#: views/settings/_email_settings.php:132
+msgid "Remind customers of their appointment by email."
+msgstr "Muistuta asiakkaita heidän ajastaan sähköpostitse."
+
+#: views/settings/_email_settings.php:141,
+#: views/settings/_followups_settings.php:111
+msgid "When to send it"
+msgstr "Milloin se lähetetään"
+
+#: views/settings/_email_settings.php:148
+msgid "Send a reminder by email"
+msgstr "Lähetä muistutus sähköpostitse"
+
+#: views/settings/_email_settings.php:149
+msgid "For confirmed, paid and pay-later bookings."
+msgstr "Vahvistetuille, maksetuille ja myöhemmin maksettaville varauksille."
+
+#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+msgid "Send the reminder"
+msgstr "Lähetä muistutus"
+
+#: views/settings/_email_settings.php:158
+msgid "Whoever books later than this gets the reminder soon after booking."
+msgstr "Myöhemmin varaava saa muistutuksen pian varauksen jälkeen."
+
+#: views/settings/_email_settings.php:166
+msgid ""
+"The same text is also used in the email customers get when their booking is "
+"changed, even with reminders off."
+msgstr ""
+"Samaa tekstiä käytetään myös sähköpostissa, jonka asiakkaat saavat "
+"varauksensa muuttuessa, vaikka muistutukset olisivat pois päältä."
+
+#. translators: %d: number of months
+#: views/settings/_followups_settings.php:32
+msgid "%d month after the last visit"
+msgid_plural "%d months after the last visit"
+msgstr[0] "%d kuukausi viimeisen käynnin jälkeen"
+msgstr[1] "%d kuukautta viimeisen käynnin jälkeen"
+
+#: views/settings/_followups_settings.php:29
+msgid "%d week after the last visit"
+msgid_plural "%d weeks after the last visit"
+msgstr[0] "%d viikko viimeisen käynnin jälkeen"
+msgstr[1] "%d viikkoa viimeisen käynnin jälkeen"
+
+#: views/settings/_followups_settings.php:26
+msgid "%d day after the last visit"
+msgid_plural "%d days after the last visit"
+msgstr[0] "%d päivä viimeisen käynnin jälkeen"
+msgstr[1] "%d päivää viimeisen käynnin jälkeen"
+
+#: views/settings/_followups_settings.php:37
+msgid "2 days before the next expected visit"
+msgstr "2 päivää ennen seuraavaa odotettua käyntiä"
+
+#: views/settings/_followups_settings.php:48
+msgid "Send by email"
+msgstr "Lähetä sähköpostitse"
+
+#: views/settings/_followups_settings.php:49
+msgid "Send by SMS"
+msgstr "Lähetä tekstiviestinä"
+
+#: views/settings/_followups_settings.php:53
+msgid "SMS is in test mode: customers do not receive these messages."
+msgstr "SMS on testitilassa: asiakkaat eivät saa näitä viestejä."
+
+#: views/settings/_followups_settings.php:53
+msgid "Set up SMS"
+msgstr "Määritä SMS"
+
+#: views/settings/_followups_settings.php:82
+msgid "A text this long is sent as more than one SMS, which can cost more."
+msgstr ""
+"Näin pitkä teksti lähetetään useampana tekstiviestinä, mikä voi maksaa "
+"enemmän."
+
+#: views/settings/_followups_settings.php:91
+msgid "Invite customers to book again some time after their last visit."
+msgstr ""
+"Kutsu asiakkaita varaamaan uudelleen jonkin aikaa viimeisen käynnin jälkeen."
+
+#: views/settings/_followups_settings.php:100
+msgid "How and when"
+msgstr "Miten ja milloin"
+
+#: views/settings/_followups_settings.php:104
+msgid "Your salon name is the subject of the email."
+msgstr "Salonkisi nimi on sähköpostin aihe."
+
+#: views/settings/_followups_settings.php:105
+msgid "Only to customers with a phone number."
+msgstr "Vain asiakkaille, joilla on puhelinnumero."
+
+#: views/settings/_followups_settings.php:112
+msgid "Messages go out once a day."
+msgstr "Viestit lähtevät kerran päivässä."
+
+#: views/settings/_followups_settings.php:117
+msgid ""
+"The next visit is worked out for each customer from how often they usually "
+"come."
+msgstr ""
+"Seuraava käynti lasketaan kullekin asiakkaalle sen mukaan, kuinka usein hän "
+"yleensä käy."
+
+#: views/settings/_followups_settings.php:121,
+#: views/settings/_followups_settings.php:169
+msgid "The same text is used for email and SMS."
+msgstr "Samaa tekstiä käytetään sähköpostissa ja tekstiviestissä."
+
+#: views/settings/_followups_settings.php:122
+msgid "Follow-up text"
+msgstr "Jälkiviestin teksti"
+
+#: views/settings/_followups_settings.php:122
+msgid "An SMS ends with a link to your site."
+msgstr "Tekstiviestin lopussa on linkki sivustollesi."
+
+#: views/settings/_followups_settings.php:131
+msgid "Ask customers for a review the day after their visit."
+msgstr "Pyydä asiakkailta arvostelua käyntiä seuraavana päivänä."
+
+#: views/settings/_followups_settings.php:140
+msgid "How to ask"
+msgstr "Miten pyydetään"
+
+#: views/settings/_followups_settings.php:141
+msgid ""
+"Each booking gets one request. Only confirmed, paid and pay-later bookings "
+"are asked."
+msgstr ""
+"Jokaisesta varauksesta lähetetään yksi pyyntö. Vain vahvistetuista, "
+"maksetuista ja myöhemmin maksettavista varauksista pyydetään."
+
+#: views/settings/_followups_settings.php:145
+msgid "With a button that opens the review page."
+msgstr "Painikkeella, joka avaa arvostelusivun."
+
+#: views/settings/_followups_settings.php:146
+msgid "With a link to the review page. Only to customers with a phone number."
+msgstr "Linkillä arvostelusivulle. Vain asiakkaille, joilla on puhelinnumero."
+
+#: views/settings/_followups_settings.php:152
+msgid "Review page link"
+msgstr "Arvostelusivun linkki"
+
+#: views/settings/_followups_settings.php:153
+msgid ""
+"For example your Google reviews page. Leave empty to collect reviews on this "
+"site."
+msgstr ""
+"Esimerkiksi Google-arvostelusivusi. Jätä tyhjäksi kerätäksesi arvostelut "
+"tällä sivustolla."
+
+#: views/settings/_followups_settings.php:159
+msgid "Leave empty to use your salon name."
+msgstr "Jätä tyhjäksi käyttääksesi salonkisi nimeä."
+
+#: views/settings/_followups_settings.php:165
+msgid ""
+"Without a link, customers who booked as guests are not asked: only "
+"registered customers can leave a review on this site."
+msgstr ""
+"Ilman linkkiä vieraina varanneilta asiakkailta ei pyydetä: vain "
+"rekisteröityneet asiakkaat voivat jättää arvostelun tällä sivustolla."
+
+#: views/settings/_followups_settings.php:170
+msgid "Review request text"
+msgstr "Arvostelupyynnön teksti"
+
+#: views/settings/_followups_settings.php:170
+msgid "The link to the review page is added after the text."
+msgstr "Linkki arvostelusivulle lisätään tekstin perään."
+
+#: views/settings/_followups_settings.php:173
+msgid "Ask recent customers now"
+msgstr "Pyydä viimeaikaisilta asiakkailta nyt"
+
+#: views/settings/_followups_settings.php:174
+msgid ""
+"For bookings of the last 30 days that have not been asked yet. Nothing is "
+"sent until you confirm."
+msgstr ""
+"Viimeisen 30 päivän varauksille, joista ei ole vielä pyydetty. Mitään ei "
+"lähetetä ennen kuin vahvistat."
+
+#: views/settings/_followups_settings.php:176
+msgid "See how many"
+msgstr "Katso montako"
+
+#: views/settings/_gcalendar_settings.php:52
+msgid "Google Calendar is connected"
+msgstr "Google Calendar on yhdistetty"
+
+#. translators: %s: name of the calendar
+#: views/settings/_gcalendar_settings.php:54
+msgid "Bookings are added to “%s”."
+msgstr "Varaukset lisätään kalenteriin “%s”."
+
+#: views/settings/_gcalendar_settings.php:49
+msgid "Choose a calendar"
+msgstr "Valitse kalenteri"
+
+#: views/settings/_gcalendar_settings.php:50
+msgid ""
+"Google is connected, but bookings are not added until you choose where they "
+"go."
+msgstr ""
+"Google on yhdistetty, mutta varauksia ei lisätä ennen kuin valitset, minne "
+"ne menevät."
+
+#: views/settings/_gcalendar_settings.php:46
+msgid "Connect your Google account"
+msgstr "Yhdistä Google-tilisi"
+
+#: views/settings/_gcalendar_settings.php:47
+msgid ""
+"The details are saved. Now let Google know that this site may use your "
+"calendar."
+msgstr ""
+"Tiedot on tallennettu. Anna nyt Googlelle lupa siihen, että tämä sivusto saa "
+"käyttää kalenteriasi."
+
+#: views/settings/_gcalendar_settings.php:43
+msgid "Google Calendar can’t be reached"
+msgstr "Google Calendariin ei saada yhteyttä"
+
+#: views/settings/_gcalendar_settings.php:44
+msgid ""
+"New bookings may not be added. Reload this page, and connect again if the "
+"problem stays."
+msgstr ""
+"Uusia varauksia ei ehkä lisätä. Lataa tämä sivu uudelleen ja yhdistä "
+"uudelleen, jos ongelma jatkuu."
+
+#: views/settings/_gcalendar_settings.php:40
+msgid "Finish setting up Google Calendar"
+msgstr "Viimeistele Google Calendarin käyttöönotto"
+
+#: views/settings/_gcalendar_settings.php:41
+msgid "Add the Client ID and the Client Secret you got from Google, then save."
+msgstr "Lisää Googlelta saamasi Client ID ja Client Secret ja tallenna."
+
+#: views/settings/_gcalendar_settings.php:37
+msgid "Google Calendar is off"
+msgstr "Google Calendar on pois päältä"
+
+#: views/settings/_gcalendar_settings.php:38
+msgid "Switch it on to see your bookings in Google Calendar."
+msgstr "Ota se käyttöön nähdäksesi varauksesi Google Calendarissa."
+
+#: views/settings/_gcalendar_settings.php:63
+msgid "See your bookings in Google Calendar, on your phone or computer."
+msgstr "Näe varauksesi Google Calendarissa puhelimella tai tietokoneella."
+
+#: views/settings/_gcalendar_settings.php:71
+msgid "Technical details"
+msgstr "Tekniset tiedot"
+
+#: views/settings/_gcalendar_settings.php:79
+msgid "Use Google Calendar"
+msgstr "Käytä Google Calendaria"
+
+#: views/settings/_gcalendar_settings.php:80
+msgid ""
+"Switching it off disconnects your Google account. Events already in the "
+"calendar stay there."
+msgstr ""
+"Poistaminen käytöstä katkaisee yhteyden Google-tiliisi. Kalenterissa jo "
+"olevat tapahtumat jäävät sinne."
+
+#: views/settings/_gcalendar_settings.php:87
+msgid "Your Google account"
+msgstr "Google-tilisi"
+
+#: views/settings/_gcalendar_settings.php:88
+msgid ""
+"You create these details once, on Google’s website. It is free and takes "
+"about 10 minutes."
+msgstr ""
+"Luot nämä tiedot kerran Googlen sivustolla. Se on ilmaista ja vie noin 10 "
+"minuuttia."
+
+#: views/settings/_gcalendar_settings.php:90
+msgid "How to get them, step by step"
+msgstr "Miten ne saadaan, vaihe vaiheelta"
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_gcalendar_settings.php:95
+msgid "Open the %s and create a project."
+msgstr "Avaa %s ja luo projekti."
+
+#: views/settings/_gcalendar_settings.php:96,
+#: views/settings/_integrations_settings.php:123
+msgid "Google Cloud console"
+msgstr "Google Cloud -konsoli"
+
+#: views/settings/_gcalendar_settings.php:99
+msgid "In the library of APIs, look for “Google Calendar API” and enable it."
+msgstr "Etsi API-kirjastosta “Google Calendar API” ja ota se käyttöön."
+
+#: views/settings/_gcalendar_settings.php:100
+msgid ""
+"Set up the consent screen with your salon name and email. Then publish the "
+"app: while it is in testing, Google disconnects it after 7 days."
+msgstr ""
+"Määritä suostumusnäkymä salonkisi nimellä ja sähköpostilla. Julkaise sitten "
+"sovellus: niin kauan kuin se on testivaiheessa, Google katkaisee yhteyden 7 "
+"päivän kuluttua."
+
+#: views/settings/_gcalendar_settings.php:101
+msgid ""
+"Under “Credentials”, create an “OAuth client ID” for a “Web application”. "
+"Paste the redirect address from this page under “Authorized redirect URIs”."
+msgstr ""
+"Luo kohdassa “Credentials” “OAuth client ID” tyypille “Web application”. "
+"Liitä tämän sivun uudelleenohjausosoite kohtaan “Authorized redirect URIs”."
+
+#: views/settings/_gcalendar_settings.php:102
+msgid ""
+"Copy the Client ID and the Client Secret into the fields below, switch on "
+"“Use Google Calendar” and save."
+msgstr ""
+"Kopioi Client ID ja Client Secret alla oleviin kenttiin, ota käyttöön “Käytä "
+"Google Calendaria” ja tallenna."
+
+#: views/settings/_gcalendar_settings.php:103
+msgid ""
+"Press “Connect Google” on this page and allow access. Then choose your "
+"calendar and save again."
+msgstr ""
+"Paina tällä sivulla “Yhdistä Google” ja salli käyttö. Valitse sitten "
+"kalenterisi ja tallenna uudelleen."
+
+#: views/settings/_gcalendar_settings.php:109
+msgid "Redirect address"
+msgstr "Uudelleenohjausosoite"
+
+#: views/settings/_gcalendar_settings.php:110
+msgid "Google asks for it in step 4. It was called “Redirect URI”."
+msgstr "Google kysyy sitä vaiheessa 4. Sen nimi oli “Redirect URI”."
+
+#: views/settings/_gcalendar_settings.php:114
+msgid "Client ID"
+msgstr "Client ID"
+
+#: views/settings/_gcalendar_settings.php:115
+msgid "Ends with “.apps.googleusercontent.com”."
+msgstr "Päättyy “.apps.googleusercontent.com”."
+
+#: views/settings/_gcalendar_settings.php:119
+msgid "Client Secret"
+msgstr "Client Secret"
+
+#: views/settings/_gcalendar_settings.php:120
+msgid "Shown next to the Client ID."
+msgstr "Näytetään Client ID:n vieressä."
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect again"
+msgstr "Yhdistä uudelleen"
+
+#: views/settings/_gcalendar_settings.php:126
+msgid "Connect Google"
+msgstr "Yhdistä Google"
+
+#: views/settings/_gcalendar_settings.php:130
+msgid ""
+"Saving this change disconnects Google. Press “Connect Google” again after "
+"you save."
+msgstr ""
+"Tämän muutoksen tallentaminen katkaisee yhteyden Googleen. Paina "
+"tallennuksen jälkeen uudelleen “Yhdistä Google”."
+
+#: views/settings/_gcalendar_settings.php:131
+msgid "Save your changes first. Then you can connect Google."
+msgstr "Tallenna ensin muutoksesi. Sen jälkeen voit yhdistää Googlen."
+
+#: views/settings/_gcalendar_settings.php:136
+msgid "Where bookings go, and which ones."
+msgstr "Minne varaukset menevät ja mitkä."
+
+#: views/settings/_gcalendar_settings.php:147
+msgid "You can choose the calendar once Google is connected."
+msgstr "Voit valita kalenterin, kun Google on yhdistetty."
+
+#: views/settings/_gcalendar_settings.php:140
+msgid "Add bookings to"
+msgstr "Lisää varaukset kalenteriin"
+
+#: views/settings/_gcalendar_settings.php:152
+msgid "Add bookings that wait for payment"
+msgstr "Lisää maksua odottavat varaukset"
+
+#: views/settings/_gcalendar_settings.php:153
+msgid ""
+"When off, a booking appears in the calendar once it is paid or confirmed."
+msgstr ""
+"Kun pois päältä, varaus näkyy kalenterissa, kun se on maksettu tai "
+"vahvistettu."
+
+#: views/settings/_gcalendar_settings.php:157
+msgid "Block times that are busy in Google"
+msgstr "Estä Googlessa varatut ajat"
+
+#: views/settings/_gcalendar_settings.php:158
+msgid ""
+"Customers can’t book while you have another event in this calendar, for "
+"example a private appointment."
+msgstr ""
+"Asiakkaat eivät voi varata, kun sinulla on toinen tapahtuma tässä "
+"kalenterissa, esimerkiksi yksityinen meno."
+
+#: views/settings/_gcalendar_settings.php:168
+msgid "Bookings already in your salon"
+msgstr "Salongissasi jo olevat varaukset"
+
+#: views/settings/_gcalendar_settings.php:169
+msgid ""
+"New bookings are added on their own. Use these buttons after you connect or "
+"change the calendar."
+msgstr ""
+"Uudet varaukset lisätään automaattisesti. Käytä näitä painikkeita, kun olet "
+"yhdistänyt tai vaihtanut kalenterin."
+
+#: views/settings/_gcalendar_settings.php:170
+msgid ""
+"You chose another calendar. Save to use it, then add your bookings. Events "
+"already added stay in the old calendar: to remove them, do it before you "
+"save the new one."
+msgstr ""
+"Valitsit toisen kalenterin. Tallenna ottaaksesi sen käyttöön ja lisää sitten "
+"varauksesi. Jo lisätyt tapahtumat jäävät vanhaan kalenteriin: jos haluat "
+"poistaa ne, tee se ennen kuin tallennat uuden."
+
+#: views/settings/_gcalendar_settings.php:172
+msgid "Add upcoming bookings"
+msgstr "Lisää tulevat varaukset"
+
+#: views/settings/_gcalendar_settings.php:173
+msgid "Remove them from Google…"
+msgstr "Poista ne Googlesta…"
+
+#: views/settings/_gcalendar_settings.php:176
+msgid ""
+"This removes the events of today’s and future bookings from the calendar "
+"above. The bookings stay in your salon, and your own events are not touched."
+msgstr ""
+"Tämä poistaa tämän päivän ja tulevien varausten tapahtumat yllä olevasta "
+"kalenterista. Varaukset jäävät salonkiisi, eikä omiin tapahtumiisi kosketa."
+
+#: views/settings/_gcalendar_settings.php:178
+msgid "Remove the events"
+msgstr "Poista tapahtumat"
+
+#: views/settings/_integrations_settings.php:22
+msgid ""
+"Tell your team about new bookings on their phones. Was “Onesignal "
+"Notifications service”."
+msgstr ""
+"Kerro tiimillesi uusista varauksista heidän puhelimissaan. Oli “Onesignal "
+"Notifications service”."
+
+#: views/settings/_integrations_settings.php:30
+msgid "Notify the team of new bookings"
+msgstr "Ilmoita tiimille uusista varauksista"
+
+#: views/settings/_integrations_settings.php:31
+msgid ""
+"Goes to every team member who allowed notifications in the mobile web app."
+msgstr ""
+"Menee jokaiselle tiimin jäsenelle, joka on sallinut ilmoitukset "
+"mobiiliverkkosovelluksessa."
+
+#: views/settings/_integrations_settings.php:38
+msgid "OneSignal app"
+msgstr "OneSignal-sovellus"
+
+#: views/settings/_integrations_settings.php:39
+msgid ""
+"OneSignal is the service that delivers the notifications. Create an app for "
+"this site here, or paste the details of one you already have."
+msgstr ""
+"OneSignal on palvelu, joka toimittaa ilmoitukset. Luo tälle sivustolle "
+"sovellus täällä tai liitä olemassa olevan sovelluksen tiedot."
+
+#: views/settings/_integrations_settings.php:44
+msgid "In OneSignal: Settings, then “Keys & IDs”."
+msgstr "OneSignalissa: Settings ja sitten “Keys & IDs”."
+
+#: views/settings/_integrations_settings.php:48,
+#: views/settings/_integrations_settings.php:145
+msgid "API key"
+msgstr "API-avain"
+
+#: views/settings/_integrations_settings.php:49
+msgid "On the same page, “App API Key”. Was “REST API Key”."
+msgstr "Samalla sivulla, “App API Key”. Oli “REST API Key”."
+
+#: views/settings/_integrations_settings.php:54
+msgid "Create the app for me"
+msgstr "Luo sovellus puolestani"
+
+#: views/settings/_integrations_settings.php:55
+msgid "Create a new app…"
+msgstr "Luo uusi sovellus…"
+
+#: views/settings/_integrations_settings.php:58
+msgid ""
+"The new app replaces the App ID and the API key right away. Your team must "
+"allow notifications again on their phones."
+msgstr ""
+"Uusi sovellus korvaa App ID:n ja API-avaimen heti. Tiimisi on sallittava "
+"ilmoitukset uudelleen puhelimissaan."
+
+#: views/settings/_integrations_settings.php:60
+msgid "Replace the app"
+msgstr "Korvaa sovellus"
+
+#: views/settings/_integrations_settings.php:69
+msgid "What your team reads on the phone."
+msgstr "Mitä tiimisi lukee puhelimella."
+
+#: views/settings/_integrations_settings.php:74
+msgid "Notification"
+msgstr "Ilmoitus"
+
+#: views/settings/_integrations_settings.php:105
+msgid "Google suggests addresses while customers type theirs."
+msgstr "Google ehdottaa osoitteita, kun asiakkaat kirjoittavat omaansa."
+
+#: views/settings/_integrations_settings.php:114
+msgid "Google Places API key"
+msgstr "Google Places -API-avain"
+
+#: views/settings/_integrations_settings.php:115
+msgid "Leave it empty to switch suggestions off."
+msgstr "Jätä tyhjäksi poistaaksesi ehdotukset käytöstä."
+
+#. translators: %s: link to the Google Cloud console
+#: views/settings/_integrations_settings.php:122
+msgid ""
+"Create the key in the %s: enable “Maps JavaScript API” and “Places API”, "
+"then limit the key to your website. Google may charge for many searches."
+msgstr ""
+"Luo avain kohdassa %s: ota käyttöön “Maps JavaScript API” ja “Places API” ja "
+"rajaa avain sitten verkkosivustoosi. Google voi veloittaa suuresta "
+"hakumäärästä."
+
+#: views/settings/_integrations_settings.php:133
+msgid "Send new bookings to other apps, such as Google Sheets or Mailchimp."
+msgstr ""
+"Lähetä uudet varaukset muihin sovelluksiin, kuten Google Sheetsiin tai "
+"Mailchimpiin."
+
+#: views/settings/_integrations_settings.php:137
+msgid "Zapier asks for these two details when you connect your salon."
+msgstr "Zapier kysyy näitä kahta tietoa, kun yhdistät salonkisi."
+
+#: views/settings/_integrations_settings.php:141
+msgid "Site address"
+msgstr "Sivuston osoite"
+
+#: views/settings/_integrations_settings.php:142
+msgid "Was “Site Url”."
+msgstr "Oli “Sivuston URL-osoite”."
+
+#: views/settings/_integrations_settings.php:146
+msgid "Keep it private. If you change it, update it in Zapier too."
+msgstr "Pidä se yksityisenä. Jos muutat sitä, päivitä se myös Zapieriin."
+
+#: views/settings/_payments_options.php:14
+msgid "Let customers pay at the salon instead of online."
+msgstr "Anna asiakkaiden maksaa salongissa verkkomaksun sijaan."
+
+#: views/settings/_payments_options.php:16
+msgid "Offer “Pay later”"
+msgstr "Tarjoa “Maksa myöhemmin”"
+
+#: views/settings/_payments_options.php:17
+msgid "Customers can book now and pay once they are at your salon."
+msgstr "Asiakkaat voivat varata nyt ja maksaa ollessaan salongissasi."
+
+#: views/settings/_payments_options.php:22
+msgid "Ask for part of the price online, the rest at the salon."
+msgstr "Pyydä osa hinnasta verkossa, loput salongissa."
+
+#: views/settings/_payments_options.php:28
+msgid "Share of the booking total, or a fixed amount."
+msgstr "Osuus varauksen kokonaissummasta tai kiinteä summa."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:32
+msgid "Fixed amount (%s)"
+msgstr "Kiinteä summa (%s)"
+
+#: views/settings/_payments_options.php:33
+msgid "Used when the deposit is set to “fixed”."
+msgstr "Käytetään, kun ennakkomaksuksi on asetettu “kiinteä”."
+
+#: views/settings/_payments_options.php:40
+msgid "Use advanced rules"
+msgstr "Käytä edistyneitä sääntöjä"
+
+#: views/settings/_payments_options.php:41
+msgid ""
+"Change the deposit by booking total or by date. Set the rules in the "
+"“Advanced rules” section, shown right below when this is on."
+msgstr ""
+"Muuta ennakkomaksua varauksen kokonaissumman tai päivän mukaan. Aseta "
+"säännöt osiossa “Edistyneet säännöt”, joka näkyy heti alla, kun tämä on "
+"päällä."
+
+#: views/settings/_payments_options.php:50
+msgid "Let customers add a tip to their booking."
+msgstr "Anna asiakkaiden lisätä juomaraha varaukseensa."
+
+#: views/settings/_payments_options.php:52
+msgid "Ask for a tip"
+msgstr "Pyydä juomarahaa"
+
+#: views/settings/_payments_options.php:53
+msgid "Adds a tip field to the summary, before the customer confirms."
+msgstr "Lisää juomarahakentän yhteenvetoon ennen kuin asiakas vahvistaa."
+
+#: views/settings/_payments_options.php:58
+msgid "Add an extra cost to every booking with a price."
+msgstr "Lisää lisämaksu jokaiseen varaukseen, jolla on hinta."
+
+#: views/settings/_payments_options.php:63
+msgid "Fee amount"
+msgstr "Maksun suuruus"
+
+#: views/settings/_payments_options.php:64
+msgid "Only the number, no symbol. Leave it empty for no fee."
+msgstr "Vain luku, ei symbolia. Jätä tyhjäksi, jos maksua ei peritä."
+
+#: views/settings/_payments_options.php:71
+msgid "Fee type"
+msgstr "Maksun tyyppi"
+
+#: views/settings/_payments_options.php:72
+msgid "A share of the total, or the same amount each time."
+msgstr "Osuus kokonaissummasta tai sama summa joka kerta."
+
+#: views/settings/_payments_options.php:79
+msgid "Show or hide prices on the booking form."
+msgstr "Näytä tai piilota hinnat varauslomakkeella."
+
+#: views/settings/_payments_options.php:81
+msgid "Hide prices"
+msgstr "Piilota hinnat"
+
+#: views/settings/_payments_options.php:82
+msgid ""
+"Customers do not see any price. If you hide prices, turn off online payment "
+"as well."
+msgstr ""
+"Asiakkaat eivät näe mitään hintoja. Jos piilotat hinnat, poista myös "
+"verkkomaksu käytöstä."
+
+#: views/settings/_payments_options.php:86
+msgid "The email sent while a booking still has to be paid."
+msgstr "Sähköposti, joka lähetetään, kun varaus on vielä maksamatta."
+
+#: views/settings/_payments_options.php:88
+msgid "Do not send the first email"
+msgstr "Älä lähetä ensimmäistä sähköpostia"
+
+#: views/settings/_payments_options.php:89
+msgid "The customer gets no “pending payment” email right after booking."
+msgstr "Asiakas ei saa “maksu odottaa” -sähköpostia heti varauksen jälkeen."
+
+#: views/settings/_payments_options.php:94
+msgid "Refuse online bookings below a certain total."
+msgstr "Hylkää verkkovaraukset, joiden summa jää tietyn rajan alle."
+
+#. translators: %s: currency symbol
+#: views/settings/_payments_options.php:97
+msgid "Minimum amount (%s)"
+msgstr "Vähimmäissumma (%s)"
+
+#: views/settings/_payments_options.php:98
+msgid "Only the number, no symbol. Leave it empty for no minimum."
+msgstr "Vain luku, ei symbolia. Jätä tyhjäksi, jos vähimmäissummaa ei ole."
+
+#: views/settings/_payments_options.php:103
+msgid "Free the slot when a booking is not paid in time."
+msgstr "Vapauta aika, jos varausta ei makseta ajoissa."
+
+#: views/settings/_payments_options.php:105
+msgid "Cancel unpaid bookings automatically"
+msgstr "Peruuta maksamattomat varaukset automaattisesti"
+
+#: views/settings/_payments_options.php:106
+msgid "Also cancels bookings still waiting for your confirmation."
+msgstr "Peruuttaa myös varaukset, jotka odottavat vielä vahvistustasi."
+
+#: views/settings/_payments_options.php:120
+msgid "Cancel after"
+msgstr "Peruuta kun on kulunut"
+
+#: views/settings/_payments_options.php:121
+msgid ""
+"Pending bookings are cancelled after this time, counted from when they were "
+"made."
+msgstr ""
+"Odottavat varaukset peruutetaan tämän ajan kuluttua niiden tekemisestä."
+
+#: views/settings/_payments_options.php:127
+msgid "Show the tax on your bookings."
+msgstr "Näytä vero varauksissasi."
+
+#: views/settings/_payments_options.php:130
+msgid "Calculate the tax"
+msgstr "Laske vero"
+
+#: views/settings/_payments_options.php:131
+msgid "Used for every service."
+msgstr "Käytetään kaikille palveluille."
+
+#: views/settings/_payments_options.php:139
+msgid "Your prices"
+msgstr "Hintasi"
+
+#: views/settings/_payments_options.php:155
+msgid "Tax rate (%)"
+msgstr "Veroprosentti (%)"
+
+#. translators: 1: first day, 2: last day, for example "Mon–Sat"
+#. translators: 1: opening time, 2: closing time
+#: views/settings/_rule_editor.php:78, views/settings/_rule_editor.php:82,
+#: src/SLN/Admin/WeekPreview.php:551, src/SLN/Admin/WeekPreview.php:680,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:52,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:56
+msgid "%1$s–%2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:53
+msgid "Every day"
+msgstr "Joka päivä"
+
+#: views/settings/_rule_editor.php:80
+msgid "No open days"
+msgstr "Ei aukiolopäiviä"
+
+#. translators: 1: first shift, 2: second shift, for example "9:00–13:00 and 14:00–18:00"
+#. translators: 1: items separated by commas, 2: last item
+#: views/settings/_rule_editor.php:84, src/SLN/Admin/WeekPreview.php:563,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:58
+msgid "%1$s and %2$s"
+msgstr "%1$s ja %2$s"
+
+#: views/settings/_rule_editor.php:85, views/settings/_rule_editor_row.php:196
+msgid "All year"
+msgstr "Koko vuoden"
+
+#. translators: 1: start date, 2: end date
+#: views/settings/_rule_editor.php:87,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:61
+msgid "From %1$s to %2$s"
+msgstr "%1$s–%2$s"
+
+#: views/settings/_rule_editor.php:92,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:66
+msgid "Show every 5 minutes"
+msgstr "Näytä 5 minuutin välein"
+
+#: views/settings/_rule_editor.php:93, src/SLN/Admin/WeekPreview.php:504,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:67
+msgid "midnight"
+msgstr "keskiyö"
+
+#: views/settings/_rule_editor.php:94,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:68
+msgid "The second shift starts before the first one ends."
+msgstr "Toinen vuoro alkaa ennen kuin ensimmäinen päättyy."
+
+#: views/settings/_rule_editor.php:95,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:69
+msgid "This shift ends before it starts."
+msgstr "Tämä vuoro päättyy ennen kuin se alkaa."
+
+#: views/settings/_rule_editor.php:96,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:70
+msgid "The end date is before the start date."
+msgstr "Päättymispäivä on ennen alkamispäivää."
+
+#: views/settings/_rule_editor.php:97,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:71
+msgid "Choose both dates."
+msgstr "Valitse molemmat päivät."
+
+#. translators: %d: position of the rule in the list
+#: views/settings/_rule_editor.php:99
+msgid "Rule %d"
+msgstr "Sääntö %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/settings/_rule_editor.php:101
+msgid "Rule %1$d removed: %2$s"
+msgstr "Sääntö %1$d poistettu: %2$s"
+
+#: views/settings/_rule_editor.php:103, src/SLN/Admin/WeekPreview.php:640
+msgid "No rules yet: customers can book at any time."
+msgstr "Ei vielä sääntöjä: asiakkaat voivat varata milloin tahansa."
+
+#: views/settings/_rule_editor.php:104,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:78
+msgid "Only on these dates"
+msgstr "Vain näinä päivinä"
+
+#: views/settings/_rule_editor.php:105,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:79
+msgid "No dates chosen"
+msgstr "Päiviä ei valittu"
+
+#. translators: 1: list of dates, 2: number of other dates
+#: views/settings/_rule_editor.php:107,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:81
+msgid "%1$s and %2$d more"
+msgstr "%1$s ja %2$d muuta"
+
+#. translators: %s: date
+#: views/settings/_rule_editor.php:109,
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:83
+msgid "Remove %s"
+msgstr "Poista %s"
+
+#: views/settings/_rule_editor.php:110
+msgid "Any service"
+msgstr "Mikä tahansa palvelu"
+
+#: views/settings/_rule_editor.php:111
+msgid "Any resource"
+msgstr "Mikä tahansa resurssi"
+
+#: views/settings/_rule_editor.php:112
+msgid "No longer available"
+msgstr "Ei enää saatavilla"
+
+#: views/settings/_rule_editor.php:113
+msgid "Customers can book when any of your all-year rules is open."
+msgstr "Asiakkaat voivat varata, kun jokin koko vuoden säännöistäsi on auki."
+
+#: views/settings/_rule_editor.php:114
+msgid ""
+"Customers can’t book outside the dates of these rules. Add an all-year rule "
+"for your usual hours."
+msgstr ""
+"Asiakkaat eivät voi varata näiden sääntöjen päivien ulkopuolella. Lisää koko "
+"vuoden sääntö tavallisille aukioloajoillesi."
+
+#: views/settings/_rule_editor.php:129, views/settings/_rule_editor.php:122
+msgid "Each rule sets the days and times when customers can book."
+msgstr "Kukin sääntö asettaa päivät ja ajat, jolloin asiakkaat voivat varata."
+
+#: views/settings/_rule_editor_row.php:74,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:72
+msgid "Duplicate rule"
+msgstr "Monista sääntö"
+
+#: views/settings/_rule_editor_row.php:88,
+#: views/settings/_rule_editor_row.php:107,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:85
+msgid "Every week"
+msgstr "Joka viikko"
+
+#: views/settings/_rule_editor_row.php:93,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:90
+msgid "Previous month"
+msgstr "Edellinen kuukausi"
+
+#: views/settings/_rule_editor_row.php:95,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:92
+msgid "Next month"
+msgstr "Seuraava kuukausi"
+
+#: views/settings/_rule_editor_row.php:103,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:100
+msgid "Choose at least one date."
+msgstr "Valitse vähintään yksi päivä."
+
+#: views/settings/_rule_editor_row.php:123,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:108
+msgid "Mon to Fri"
+msgstr "Ma–pe"
+
+#: views/settings/_rule_editor_row.php:126
+msgid "This rule has no open days."
+msgstr "Tällä säännöllä ei ole aukiolopäiviä."
+
+#: views/settings/_rule_editor_row.php:130,
+#: views/settings/_rule_editor_row.php:131,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:114,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:115,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:117
+msgctxt "opening hours"
+msgid "Hours"
+msgstr "Ajat"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift starts"
+msgstr "Ensimmäinen vuoro alkaa"
+
+#: views/settings/_rule_editor_row.php:135,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:124
+msgid "First shift ends"
+msgstr "Ensimmäinen vuoro päättyy"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift starts"
+msgstr "Toinen vuoro alkaa"
+
+#: views/settings/_rule_editor_row.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:125
+msgid "Second shift ends"
+msgstr "Toinen vuoro päättyy"
+
+#: views/settings/_rule_editor_row.php:147,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:136
+msgid "Remove second shift"
+msgstr "Poista toinen vuoro"
+
+#: views/settings/_rule_editor_row.php:156,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:144
+msgid "Add a break"
+msgstr "Lisää tauko"
+
+#: views/settings/_rule_editor_row.php:157,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:145
+msgid "Add a second shift"
+msgstr "Lisää toinen vuoro"
+
+#: views/settings/_rule_editor_row.php:185
+msgid ""
+"Choose a service too: the resource only shortens the list of services, it "
+"does not limit this rule."
+msgstr ""
+"Valitse myös palvelu: resurssi vain lyhentää palvelulistaa, se ei rajaa tätä "
+"sääntöä."
+
+#: views/settings/_rule_editor_row.php:192,
+#: views/settings/_rule_editor_row.php:193,
+#: views/settings/_rule_editor_row.php:195,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:164,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:165,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:167
+msgid "Valid"
+msgstr "Voimassa"
+
+#: views/settings/_rule_editor_row.php:197,
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:169
+msgid "Between dates"
+msgstr "Päivien välillä"
+
+#: views/settings/_rule_editor_row.php:205
+msgid ""
+"During this period your all-year rules are paused: only rules with dates "
+"apply."
+msgstr ""
+"Tänä aikana koko vuoden sääntösi ovat tauolla: vain päivämäärälliset säännöt "
+"ovat voimassa."
+
+#: views/settings/_security_settings.php:18
+msgid ""
+"Google reCAPTCHA checks in the background if a booking comes from a person."
+msgstr "Google reCAPTCHA tarkistaa taustalla, tuleeko varaus ihmiseltä."
+
+#: views/settings/_security_settings.php:26
+msgid "Check bookings with reCAPTCHA"
+msgstr "Tarkista varaukset reCAPTCHAlla"
+
+#: views/settings/_security_settings.php:27
+msgid "Customers don’t have to solve puzzles."
+msgstr "Asiakkaiden ei tarvitse ratkaista tehtäviä."
+
+#: views/settings/_security_settings.php:33
+msgid ""
+"Suspicious bookings sent through the API are refused. On your booking form "
+"they are only noted in the log, and the booking goes through."
+msgstr ""
+"API:n kautta lähetetyt epäilyttävät varaukset hylätään. Varauslomakkeellasi "
+"ne vain kirjataan lokiin, ja varaus menee läpi."
+
+#: views/settings/_security_settings.php:36
+msgid "Your keys"
+msgstr "Avaimesi"
+
+#. translators: %s: link to the reCAPTCHA website
+#: views/settings/_security_settings.php:40
+msgid "%s and choose “Score based (v3)”. They are free."
+msgstr "%s ja valitse “Score based (v3)”. Ne ovat ilmaisia."
+
+#: views/settings/_security_settings.php:41
+msgid "Get your keys from Google"
+msgstr "Hae avaimesi Googlelta"
+
+#: views/settings/_security_settings.php:47
+msgid "Site key"
+msgstr "Sivuston avain"
+
+#: views/settings/_security_settings.php:58
+msgid "How strict it is"
+msgstr "Kuinka tiukka se on"
+
+#: views/settings/_security_settings.php:59
+msgid "Google gives each booking a score from 0 (a bot) to 1 (a person)."
+msgstr ""
+"Google antaa jokaiselle varaukselle pisteet 0:sta (botti) 1:een (ihminen)."
+
+#: views/settings/_security_settings.php:62
+msgid "Lowest accepted score"
+msgstr "Alin hyväksytty pistemäärä"
+
+#: views/settings/_security_settings.php:63
+msgid ""
+"0.5 suits most salons. A higher score is stricter. Was “Score Threshold”."
+msgstr ""
+"0.5 sopii useimmille salongeille. Korkeampi pistemäärä on tiukempi. Oli "
+"“Score Threshold”."
+
+#: views/settings/_security_settings.php:72
+msgid "Accept bookings that can’t be checked"
+msgstr "Hyväksy varaukset, joita ei voi tarkistaa"
+
+#: views/settings/_security_settings.php:73
+msgid ""
+"For example when Google doesn’t answer. Some bots skip the check on purpose, "
+"so it is safer to leave this off."
+msgstr ""
+"Esimerkiksi kun Google ei vastaa. Jotkin botit ohittavat tarkistuksen "
+"tarkoituksella, joten on turvallisempaa pitää tämä pois päältä."
+
+#: views/settings/_security_settings.php:86
+msgid "Stops someone from sending many bookings in a row. Was “Rate Limiting”."
+msgstr "Estää ketään lähettämästä monta varausta peräkkäin. Oli “Arvostelu”."
+
+#: views/settings/_security_settings.php:93
+msgid "Limit booking attempts"
+msgstr "Rajoita varausyrityksiä"
+
+#. translators: 1: number of attempts, 2: number of minutes
+#: views/settings/_security_settings.php:95
+msgid ""
+"After %1$d attempts from the same internet connection, the next one has to "
+"wait %2$d minutes. You and your team are never limited. Recommended."
+msgstr ""
+"%1$d yrityksen jälkeen samasta internetyhteydestä seuraavan on odotettava "
+"%2$d minuuttia. Sinua ja tiimiäsi ei koskaan rajoiteta. Suositeltu."
+
+#: views/settings/_sms_settings.php:21
+msgid "Test mode (messages go to your email)"
+msgstr "Testitila (viestit menevät sähköpostiisi)"
+
+#: views/settings/_sms_settings.php:23
+msgid "IP1SMS (old connection, SOAP)"
+msgstr "IP1SMS (vanha yhteys, SOAP)"
+
+#: views/settings/_sms_settings.php:24
+msgid "IP1SMS (old connection, HTTP)"
+msgstr "IP1SMS (vanha yhteys, HTTP)"
+
+#: views/settings/_sms_settings.php:44
+msgid "In the Twilio Console, under Account Info."
+msgstr "Twilio Consolessa, kohdassa Account Info."
+
+#: views/settings/_sms_settings.php:46
+msgid "Next to the Account SID."
+msgstr "Account SID:n vieressä."
+
+#: views/settings/_sms_settings.php:47
+msgid "Your Twilio phone number, with its country code."
+msgstr "Twilio-puhelinnumerosi maatunnuksen kanssa."
+
+#: views/settings/_sms_settings.php:51
+msgid "On the first page of the Plivo console."
+msgstr "Plivo-konsolin ensimmäisellä sivulla."
+
+#: views/settings/_sms_settings.php:53
+msgid "Next to the Auth ID."
+msgstr "Auth ID:n vieressä."
+
+#: views/settings/_sms_settings.php:54
+msgid "Your Plivo phone number, with its country code."
+msgstr "Plivo-puhelinnumerosi maatunnuksen kanssa."
+
+#: views/settings/_sms_settings.php:57
+msgid "Must be registered in the IP1SMS portal. Country code first, without +."
+msgstr ""
+"On rekisteröitävä IP1SMS-portaalissa. Maatunnus ensin, ilman +-merkkiä."
+
+#: views/settings/_sms_settings.php:62
+msgid "Password or token"
+msgstr "Salasana tai tunnus"
+
+#: views/settings/_sms_settings.php:64
+msgid "The number or name your provider gave you."
+msgstr "Palveluntarjoajasi antama numero tai nimi."
+
+#: views/settings/_sms_settings.php:89
+msgid "As soon as it is made"
+msgstr "Heti kun se tehdään"
+
+#: views/settings/_sms_settings.php:96
+msgid "Changed booking"
+msgstr "Muutettu varaus"
+
+#: views/settings/_sms_settings.php:97
+msgid "When its details change"
+msgstr "Kun sen tiedot muuttuvat"
+
+#: views/settings/_sms_settings.php:104
+msgid "Canceled booking"
+msgstr "Peruttu varaus"
+
+#: views/settings/_sms_settings.php:105
+msgid "When it is canceled"
+msgstr "Kun se perutaan"
+
+#: views/settings/_sms_settings.php:112
+msgid "Reminder"
+msgstr "Muistutus"
+
+#: views/settings/_sms_settings.php:161
+msgid "Text messages to your customers and your team."
+msgstr "Tekstiviestit asiakkaillesi ja tiimillesi."
+
+#: views/settings/_sms_settings.php:171
+msgid "SMS provider"
+msgstr "SMS-palveluntarjoaja"
+
+#: views/settings/_sms_settings.php:172
+msgid ""
+"The company that delivers your messages. You need an account with them, and "
+"they may charge for each message."
+msgstr ""
+"Yritys, joka toimittaa viestisi. Tarvitset heillä tilin, ja he voivat "
+"veloittaa jokaisesta viestistä."
+
+#: views/settings/_sms_settings.php:175
+msgid "Provider"
+msgstr "Palveluntarjoaja"
+
+#: views/settings/_sms_settings.php:180
+msgid ""
+"Nobody receives an SMS in test mode. Every message is sent to your salon "
+"email instead, so you can check the texts first."
+msgstr ""
+"Kukaan ei saa tekstiviestiä testitilassa. Jokainen viesti lähetetään sen "
+"sijaan salongin sähköpostiin, jotta voit tarkistaa tekstit ensin."
+
+#: views/settings/_sms_settings.php:181
+msgid "This IP1SMS connection is out of date."
+msgstr "Tämä IP1SMS-yhteys on vanhentunut."
+
+#: views/settings/_sms_settings.php:181
+msgid ""
+"Choose “IP1SMS” in the list and add your new API key. Your sender and "
+"country code are kept."
+msgstr ""
+"Valitse listasta “IP1SMS” ja lisää uusi API-avaimesi. Lähettäjäsi ja "
+"maatunnuksesi säilyvät."
+
+#. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
+#: views/settings/_sms_settings.php:185
+msgid ""
+"In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
+msgstr ""
+"Avaa %1$s, sitten %2$s ja %3$s, ja valitse %4$s. Liitä uusi avain tähän."
+
+#: views/settings/_sms_settings.php:186
+msgid "IP1SMS portal"
+msgstr "IP1SMS-portaali"
+
+#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300,
+#: src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+msgid "Show"
+msgstr "Näytä"
+
+#: views/settings/_sms_settings.php:217
+msgid "Created in the IP1SMS portal."
+msgstr "Luotu IP1SMS-portaalissa."
+
+#: views/settings/_sms_settings.php:222
+msgid "Sender"
+msgstr "Lähettäjä"
+
+#: views/settings/_sms_settings.php:229
+msgid "Added to phone numbers saved without one."
+msgstr "Lisätään puhelinnumeroihin, jotka on tallennettu ilman sitä."
+
+#: views/settings/_sms_settings.php:237
+msgid "Remove the first 0 from phone numbers"
+msgstr "Poista puhelinnumeroista ensimmäinen 0"
+
+#: views/settings/_sms_settings.php:238
+msgid "Send on WhatsApp instead of SMS"
+msgstr "Lähetä WhatsAppissa tekstiviestin sijaan"
+
+#: views/settings/_sms_settings.php:238
+msgid ""
+"All messages go through WhatsApp. Your sender must be approved for WhatsApp "
+"in Twilio first."
+msgstr ""
+"Kaikki viestit kulkevat WhatsAppin kautta. Lähettäjäsi on ensin hyväksyttävä "
+"WhatsAppia varten Twiliossa."
+
+#: views/settings/_sms_settings.php:245
+msgid "Send a test"
+msgstr "Lähetä testi"
+
+#: views/settings/_sms_settings.php:246
+msgid "Uses the details above, even before you save them."
+msgstr "Käyttää yllä olevia tietoja jo ennen kuin tallennat ne."
+
+#: views/settings/_sms_settings.php:250
+msgid "Phone number"
+msgstr "Puhelinnumero"
+
+#. translators: %s: name of the salon
+#: views/settings/_sms_settings.php:257
+msgid "Hello from %s"
+msgstr "Terveisiä salongista %s"
+
+#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+msgid "Send test"
+msgstr "Lähetä testi"
+
+#: views/settings/_sms_settings.php:266
+msgid "Who gets a message"
+msgstr "Kuka saa viestin"
+
+#: views/settings/_sms_settings.php:267
+msgid "Choose who is told about each event. Open a row to change its text."
+msgstr ""
+"Valitse, kenelle kustakin tapahtumasta kerrotaan. Avaa rivi muuttaaksesi sen "
+"tekstiä."
+
+#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+msgid "Customer and salon number"
+msgstr "Asiakas ja salongin numero"
+
+#. translators: %s: event, for example "Reminder"
+#: views/settings/_sms_settings.php:291
+msgid "%s: message the customer"
+msgstr "%s: viesti asiakkaalle"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:293
+msgid "%s: message the customer and the salon number"
+msgstr "%s: viesti asiakkaalle ja salongin numeroon"
+
+#: views/settings/_sms_settings.php:305
+msgid "Not sent to assistants"
+msgstr "Ei lähetetä henkilöille"
+
+#: views/settings/_sms_settings.php:303
+msgid "%s: message the assistant"
+msgstr "%s: viesti henkilölle"
+
+#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+msgid "Edit text"
+msgstr "Muokkaa tekstiä"
+
+#. translators: %s: event, for example "New booking"
+#: views/settings/_sms_settings.php:317
+msgid "Text: %s"
+msgstr "Teksti: %s"
+
+#: views/settings/_sms_settings.php:337
+msgid ""
+"Customers whose booking waits for your confirmation get a fixed text instead."
+msgstr ""
+"Asiakkaat, joiden varaus odottaa vahvistustasi, saavat sen sijaan "
+"vakiotekstin."
+
+#: views/settings/_sms_settings.php:347
+msgid "Salon number"
+msgstr "Salongin numero"
+
+#: views/settings/_sms_settings.php:348
+msgid ""
+"Gets a copy of new, changed and canceled bookings. Leave empty to message "
+"customers only."
+msgstr ""
+"Saa kopion uusista, muutetuista ja perutuista varauksista. Jätä tyhjäksi, "
+"jos viestit lähetetään vain asiakkaille."
+
+#: views/settings/_sms_settings.php:354
+msgid ""
+"If a customer has no phone number or asked for no messages, the salon number "
+"gets the reminder."
+msgstr ""
+"Jos asiakkaalla ei ole puhelinnumeroa tai hän on kieltänyt viestit, salongin "
+"numero saa muistutuksen."
+
+#: views/settings/_sms_settings.php:359
+msgid "Assistants are messaged on the mobile number saved on their own page."
+msgstr ""
+"Henkilöille lähetetään viestit heidän omalle sivulleen tallennettuun "
+"matkapuhelinnumeroon."
+
+#: views/settings/_sms_settings.php:361
+msgid "Replace accented letters"
+msgstr "Korvaa aksentilliset kirjaimet"
+
+#: views/settings/_sms_settings.php:361
+msgid "“è” becomes “e”. Accented letters can make a message cost more."
+msgstr ""
+"“è” muuttuu muotoon “e”. Aksentilliset kirjaimet voivat tehdä viestistä "
+"kalliimman."
+
+#: views/settings/_sms_settings.php:366
+msgid "Phone check for new customers"
+msgstr "Puhelinnumeron tarkistus uusille asiakkaille"
+
+#: views/settings/_sms_settings.php:368
+msgid "Ask new customers for a code"
+msgstr "Pyydä uusilta asiakkailta koodi"
+
+#: views/settings/_sms_settings.php:368
+msgid ""
+"The first time they register, customers type a code they receive by message. "
+"It keeps out fake bookings."
+msgstr ""
+"Ensimmäisellä rekisteröitymiskerralla asiakkaat kirjoittavat viestinä "
+"saamansa koodin. Se estää valevaraukset."
+
+#: views/settings/_sms_settings.php:370
+msgid ""
+"In test mode customers do not receive the code, so new customers cannot "
+"finish booking."
+msgstr ""
+"Testitilassa asiakkaat eivät saa koodia, joten uudet asiakkaat eivät voi "
+"viedä varausta loppuun."
+
+#: views/settings/_support.php:11
+msgid "Every feature, step by step."
+msgstr "Jokainen ominaisuus, vaihe vaiheelta."
+
+#: views/settings/_support.php:12
+msgid "See how it is done."
+msgstr "Katso, miten se tehdään."
+
+#: views/settings/_support.php:13
+msgid "Answers to common problems."
+msgstr "Vastauksia yleisiin ongelmiin."
+
+#: views/settings/_support.php:14
+msgid "Start here when something does not work."
+msgstr "Aloita tästä, kun jokin ei toimi."
+
+#: views/settings/_support.php:18
+msgid "Guides"
+msgstr "Oppaat"
+
+#: views/settings/_support.php:18
+msgid "They open in a new tab."
+msgstr "Ne avautuvat uudelle välilehdelle."
+
+#: views/settings/_support.php:33
+msgid "Get help or report a bug"
+msgstr "Hae apua tai ilmoita viasta"
+
+#: views/settings/_support.php:36
+msgid "PRO edition"
+msgstr "PRO-versio"
+
+#: views/settings/_support.php:37
+msgid "Write to"
+msgstr "Kirjoita osoitteeseen"
+
+#: views/settings/_support.php:40
+msgid "Free edition"
+msgstr "Ilmainen versio"
+
+#: views/settings/_support.php:41
+msgid "Post it on the"
+msgstr "Julkaise se"
+
+#: views/settings/_support.php:41
+msgid "wordpress.org forum"
+msgstr "wordpress.org-foorumilla"
+
+#: views/settings/_support.php:48
+msgid "Support options"
+msgstr "Tukiasetukset"
+
+#: views/settings/_support.php:48
+msgid "Turn these on only if our support team asks you to."
+msgstr "Ota nämä käyttöön vain, jos tukitiimimme pyytää sinua."
+
+#: views/settings/_support.php:52
+msgid "Show details on the booking form"
+msgstr "Näytä tiedot varauslomakkeella"
+
+#: views/settings/_support.php:53
+msgid ""
+"Explains why a date or time is not available. Only administrators see it."
+msgstr ""
+"Kertoo, miksi päivä tai aika ei ole saatavilla. Vain ylläpitäjät näkevät sen."
+
+#: views/settings/_support.php:57
+msgid "Keep a detailed log"
+msgstr "Pidä yksityiskohtaista lokia"
+
+#: views/settings/_support.php:58
+msgid "Saved in wp-content/plugins/salon-booking-system/log.txt."
+msgstr ""
+"Tallennetaan tiedostoon wp-content/plugins/salon-booking-system/log.txt."
+
+#: views/settings/_support.php:65
+msgid "Adds a WordPress user role for people who work at the salon."
+msgstr "Lisää WordPress-käyttäjäroolin salongissa työskenteleville."
+
+#: views/settings/_support.php:73, src/SLN/Admin/SettingsShell.php:84
+msgid "More"
+msgstr "Lisää"
+
+#: views/settings/_support.php:75
+msgid "Setup wizard"
+msgstr "Ohjattu käyttöönotto"
+
+#: views/settings/_support.php:75
+msgid "Go through the first steps again."
+msgstr "Käy ensimmäiset vaiheet läpi uudelleen."
+
+#: views/settings/_support.php:79
+msgid ""
+"Happy with Salon Booking System? A review on wordpress.org helps other "
+"salons find it."
+msgstr ""
+"Oletko tyytyväinen Salon Booking Systemiin? Arvostelu wordpress.orgissa "
+"auttaa muita salonkeja löytämään sen."
+
+#: views/settings/_tab_booking_attendance.php:10
+msgid "Keep note of who came and who didn’t."
+msgstr "Pidä kirjaa siitä, kuka tuli ja kuka ei."
+
+#: views/settings/_tab_booking_attendance.php:16
+msgid "Ask if the customer came"
+msgstr "Kysy, tuliko asiakas"
+
+#: views/settings/_tab_booking_attendance.php:17
+msgid ""
+"After an appointment you can mark it as attended or no-show. You also get a "
+"reminder in the calendar and the reports on lost income."
+msgstr ""
+"Käynnin jälkeen voit merkitä sen toteutuneeksi tai saapumatta jääneeksi. "
+"Saat myös muistutuksen kalenteriin ja raportit menetetyistä tuloista."
+
+#: views/settings/_tab_booking_auto_align_slots.php:17
+msgid "Offer start times that follow the length of the service."
+msgstr "Tarjoa alkamisaikoja, jotka seuraavat palvelun kestoa."
+
+#: views/settings/_tab_booking_auto_align_slots.php:19
+msgid "Align time slots"
+msgstr "Tasaa aikavälit"
+
+#: views/settings/_tab_booking_auto_align_slots.php:20
+msgid ""
+"A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. "
+"This leaves fewer gaps between bookings."
+msgstr ""
+"2 tunnin palvelua tarjotaan klo 09:00, 11:00 ja 13:00, ei 15 minuutin "
+"välein. Varausten väliin jää vähemmän aukkoja."
+
+#: views/settings/_tab_booking_auto_align_slots.php:25
+msgid "Start times if you open at 09:00"
+msgstr "Alkamisajat, jos avaat klo 09:00"
+
+#: views/settings/_tab_booking_auto_align_slots.php:33
+msgid "With more than one service, the total length is used."
+msgstr "Kun palveluja on useampi, käytetään kokonaiskestoa."
+
+#: views/settings/_tab_booking_availability.php:13
+msgid ""
+"A booking takes only its start time. Its length is not counted, so two "
+"bookings can overlap."
+msgstr ""
+"Varaus vie vain alkamisaikansa. Sen kestoa ei lasketa, joten kaksi varausta "
+"voi mennä päällekkäin."
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "Advanced"
+msgstr "Edistynyt"
+
+#: views/settings/_tab_booking_availability.php:14
+msgid "A booking takes its whole length, from start to end."
+msgstr "Varaus vie koko kestonsa alusta loppuun."
+
+#: views/settings/_tab_booking_availability.php:15
+msgid "High end"
+msgstr "Huipputaso"
+
+#: views/settings/_tab_booking_availability.php:15
+msgid ""
+"Looks at each service of a booking on its own, with its length, its order "
+"and its break."
+msgstr ""
+"Tarkastelee varauksen jokaista palvelua erikseen sen keston, järjestyksen ja "
+"tauon kanssa."
+
+#: views/settings/_tab_booking_availability.php:24
+msgid "How the plugin decides if a time is still free."
+msgstr "Miten lisäosa päättää, onko aika vielä vapaana."
+
+#: views/settings/_tab_booking_availability.php:28
+msgid "When is a time taken?"
+msgstr "Milloin aika on varattu?"
+
+#: views/settings/_tab_booking_availability.php:43
+msgid ""
+"Save to see the High end options: they appear in a new section below, "
+"“Nesting logic options”."
+msgstr ""
+"Tallenna nähdäksesi Huipputaso-asetukset: ne näkyvät uudessa osiossa alla, "
+"“Sisäkkäisten varausten asetukset”."
+
+#. translators: %d: number of services
+#: views/settings/_tab_booking_availability.php:47
+msgid ""
+"%d service has a break. If you save this mode, the break is deleted and you "
+"can’t get it back."
+msgid_plural ""
+"%d services have a break. If you save this mode, the breaks are deleted and "
+"you can’t get them back."
+msgstr[0] ""
+"%d palvelulla on tauko. Jos tallennat tämän tilan, tauko poistetaan etkä saa "
+"sitä takaisin."
+msgstr[1] ""
+"%d palvelulla on tauko. Jos tallennat tämän tilan, tauot poistetaan etkä saa "
+"niitä takaisin."
+
+#: views/settings/_tab_booking_cancellation.php:22
+msgid "Let customers cancel on their own, and choose until when."
+msgstr "Anna asiakkaiden peruuttaa itse ja valitse, mihin asti."
+
+#: views/settings/_tab_booking_cancellation.php:28
+msgid "Customers can cancel their bookings"
+msgstr "Asiakkaat voivat peruuttaa varauksensa"
+
+#: views/settings/_tab_booking_cancellation.php:29
+msgid ""
+"From their account page, after they log in. You and the customer get an "
+"email."
+msgstr "Tilisivultaan kirjauduttuaan. Sinä ja asiakas saatte sähköpostin."
+
+#: views/settings/_tab_booking_cancellation.php:40,
+#: views/settings/_tab_booking_rescheduling.php:42
+msgid "Until how long before the appointment"
+msgstr "Kuinka kauan ennen käyntiä"
+
+#: views/settings/_tab_booking_cancellation.php:41,
+#: views/settings/_tab_booking_rescheduling.php:43
+msgid "After that, customers have to contact you. Was “Time in advance”."
+msgstr "Sen jälkeen asiakkaiden on otettava sinuun yhteyttä. Oli “Etukäteen”."
+
+#: views/settings/_tab_booking_cancellation.php:49
+msgid "Move cancelled bookings to the trash"
+msgstr "Siirrä peruutetut varaukset roskakoriin"
+
+#: views/settings/_tab_booking_cancellation.php:50
+msgid ""
+"Also the ones you cancel. They leave the calendar; you can restore them from "
+"the trash."
+msgstr ""
+"Myös sinun peruuttamasi. Ne poistuvat kalenterista; voit palauttaa ne "
+"roskakorista."
+
+#: views/settings/_tab_booking_confirmation.php:10
+msgid "Decide if you want to approve each booking yourself."
+msgstr "Päätä, haluatko hyväksyä jokaisen varauksen itse."
+
+#: views/settings/_tab_booking_confirmation.php:16
+msgid "Confirm each booking yourself"
+msgstr "Vahvista jokainen varaus itse"
+
+#: views/settings/_tab_booking_confirmation.php:17
+msgid "New online bookings wait until you confirm them."
+msgstr "Uudet verkkovaraukset odottavat, kunnes vahvistat ne."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:12
+msgid "What customers choose first on the booking form."
+msgstr "Mitä asiakkaat valitsevat ensin varauslomakkeella."
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:18
+msgid "Choose the date and time last"
+msgstr "Valitse päivä ja aika viimeisenä"
+
+#: views/settings/_tab_booking_form_steps_alt_order.php:19
+msgid ""
+"On: services, assistant, date and time. Off: date and time, services, "
+"assistant."
+msgstr ""
+"Päällä: palvelut, henkilö, päivä ja aika. Pois: päivä ja aika, palvelut, "
+"henkilö."
+
+#: views/settings/_tab_booking_holiday_rules.php:29
+msgid "Days and hours when nobody can book."
+msgstr "Päivät ja tunnit, jolloin kukaan ei voi varata."
+
+#: views/settings/_tab_booking_holiday_rules.php:31
+msgid "Add your closing days, or only some hours of a day."
+msgstr "Lisää sulkemispäiväsi tai vain osa päivän tunneista."
+
+#: views/settings/_tab_booking_holiday_rules.php:64
+msgid "Add holiday"
+msgstr "Lisää lomapäivä"
+
+#: views/settings/_tab_booking_nested_bookings.php:15
+msgid ""
+"What happens during a break, and in bookings with more than one service."
+msgstr "Mitä tapahtuu tauon aikana ja varauksissa, joissa on useampi palvelu."
+
+#: views/settings/_tab_booking_nested_bookings.php:19
+msgid "Other customers"
+msgstr "Muut asiakkaat"
+
+#: views/settings/_tab_booking_nested_bookings.php:23
+msgid "Take other bookings during a break"
+msgstr "Ota vastaan muita varauksia tauon aikana"
+
+#: views/settings/_tab_booking_nested_bookings.php:24
+msgid ""
+"For every service that has a break. Example: a service from 16:00 to 18:00 "
+"has a break at 17:00. At 17:00 another customer can start."
+msgstr ""
+"Jokaiselle palvelulle, jossa on tauko. Esimerkki: palvelulla klo 16:00–18:00 "
+"on tauko klo 17:00. Klo 17:00 toinen asiakas voi aloittaa."
+
+#: views/settings/_tab_booking_nested_bookings.php:32
+msgid "Several services in one booking"
+msgstr "Useita palveluja yhdessä varauksessa"
+
+#: views/settings/_tab_booking_nested_bookings.php:36
+msgid "Wait for the break to end"
+msgstr "Odota tauon päättymistä"
+
+#: views/settings/_tab_booking_nested_bookings.php:37
+msgid ""
+"The next service starts only after the one before it and its break are over. "
+"If two services must start together, use parallel execution on the service "
+"page."
+msgstr ""
+"Seuraava palvelu alkaa vasta, kun edellinen ja sen tauko ovat ohi. Jos "
+"kahden palvelun on alettava yhtä aikaa, käytä palvelun sivulla rinnakkaista "
+"suoritusta."
+
+#: views/settings/_tab_booking_nested_bookings.php:41
+msgid "Keep all assistants busy for the whole booking"
+msgstr "Pidä kaikki henkilöt varattuina koko varauksen ajan"
+
+#: views/settings/_tab_booking_nested_bookings.php:42
+msgid ""
+"When off, each assistant is busy only during their own services. Example: a "
+"haircut with Mario from 16:00 to 17:30, then a toner with Emanuela until "
+"17:50. On: Emanuela is busy from 16:00. Off: Emanuela is free until 17:30."
+msgstr ""
+"Kun pois päältä, kukin henkilö on varattuna vain omien palvelujensa ajan. "
+"Esimerkki: hiustenleikkuu Marion kanssa klo 16:00–17:30, sitten sävytys "
+"Emanuelan kanssa klo 17:50 asti. Päällä: Emanuela on varattuna klo 16:00 "
+"alkaen. Pois: Emanuela on vapaana klo 17:30 asti."
+
+#: views/settings/_tab_booking_offset.php:20
+msgid "Free time after each booking, for example to clean up."
+msgstr "Vapaa aika jokaisen varauksen jälkeen, esimerkiksi siivoamiseen."
+
+#: views/settings/_tab_booking_offset.php:26
+msgid "Leave some time between bookings"
+msgstr "Jätä aikaa varausten väliin"
+
+#: views/settings/_tab_booking_offset.php:27
+msgid "Nobody can book during this time."
+msgstr "Kukaan ei voi varata tänä aikana."
+
+#: views/settings/_tab_booking_offset.php:36
+msgid "Counted from the end of each booking."
+msgstr "Lasketaan kunkin varauksen päättymisestä."
+
+#: views/settings/_tab_booking_one_click.php:14
+msgid "Offer returning customers a booking like their usual one."
+msgstr "Tarjoa palaaville asiakkaille heidän tavallisen kaltaistaan varausta."
+
+#. translators: %s: link to the Style settings
+#: views/settings/_tab_booking_one_click.php:21
+msgid ""
+"Customers don’t see this now, because the bookings forecast screen is off in "
+"%s."
+msgstr ""
+"Asiakkaat eivät näe tätä nyt, koska varausennusteen näkymä on pois päältä "
+"kohdassa %s."
+
+#: views/settings/_tab_booking_one_click.php:30
+msgid "Suggest a booking to returning customers"
+msgstr "Ehdota varausta palaaville asiakkaille"
+
+#: views/settings/_tab_booking_one_click.php:31
+msgid ""
+"The booking form opens with a suggested service and time, and customers "
+"confirm it in one click. They can also ask for a reminder email when it is "
+"time to book again."
+msgstr ""
+"Varauslomake avautuu ehdotetulla palvelulla ja ajalla, ja asiakkaat "
+"vahvistavat sen yhdellä napsautuksella. He voivat myös pyytää "
+"muistutussähköpostia, kun on aika varata uudelleen."
+
+#: views/settings/_tab_booking_one_click.php:39
+msgid "Past bookings needed"
+msgstr "Tarvittavat aiemmat varaukset"
+
+#: views/settings/_tab_booking_one_click.php:40
+msgid ""
+"How many completed bookings a customer needs before they see a suggestion. "
+"Was “Minimum past bookings required”."
+msgstr ""
+"Montako toteutunutta varausta asiakkaalla on oltava, ennen kuin hän näkee "
+"ehdotuksen. Oli “Minimum past bookings required”."
+
+#: views/settings/_tab_booking_rescheduling.php:21
+msgid "Let customers move a booking to another time, and choose until when."
+msgstr "Anna asiakkaiden siirtää varaus toiseen aikaan ja valitse, mihin asti."
+
+#: views/settings/_tab_booking_rescheduling.php:30
+msgid "Customers can move their bookings"
+msgstr "Asiakkaat voivat siirtää varauksiaan"
+
+#: views/settings/_tab_booking_rescheduling.php:31
+msgid ""
+"From their account page, for confirmed or paid bookings. You and the "
+"customer get an email."
+msgstr ""
+"Tilisivultaan, vahvistetuille tai maksetuille varauksille. Sinä ja asiakas "
+"saatte sähköpostin."
+
+#: views/settings/_tab_booking_resources.php:12
+msgid "Rooms, chairs or machines your services need."
+msgstr "Huoneet, tuolit tai laitteet, joita palvelusi tarvitsevat."
+
+#: views/settings/_tab_booking_resources.php:14
+msgid "Use resources"
+msgstr "Käytä resursseja"
+
+#: views/settings/_tab_booking_resources.php:15
+msgid "A time is offered only when the resource of the service is free."
+msgstr "Aikaa tarjotaan vain, kun palvelun resurssi on vapaana."
+
+#: views/settings/_tab_booking_status.php:13
+msgid "Stop online bookings for a while, for example during a holiday."
+msgstr "Keskeytä verkkovaraukset joksikin aikaa, esimerkiksi loman ajaksi."
+
+#: views/settings/_tab_booking_status.php:15
+msgid "Pause online bookings"
+msgstr "Keskeytä verkkovaraukset"
+
+#: views/settings/_tab_booking_status.php:16
+msgid "Customers see your message instead of the booking form."
+msgstr "Asiakkaat näkevät viestisi varauslomakkeen sijaan."
+
+#: views/settings/_tab_booking_status.php:24
+msgid "Message for your customers"
+msgstr "Viesti asiakkaillesi"
+
+#: views/settings/_tab_booking_status.php:27
+msgid "In place of the booking form"
+msgstr "Varauslomakkeen tilalla"
+
+#: views/settings/_tab_booking_timing.php:13
+msgid "How early and how late customers can book."
+msgstr "Kuinka aikaisin ja kuinka myöhään asiakkaat voivat varata."
+
+#: views/settings/_tab_booking_timing.php:19
+msgid "Shortest notice"
+msgstr "Lyhin varoitusaika"
+
+#: views/settings/_tab_booking_timing.php:20
+msgid ""
+"The closest time customers can book, counted from now. Was “Range starts”."
+msgstr ""
+"Lähin aika, jonka asiakkaat voivat varata, nykyhetkestä laskien. Oli “Range "
+"starts”."
+
+#: views/settings/_tab_booking_timing.php:23
+msgid "How far ahead"
+msgstr "Kuinka pitkälle eteenpäin"
+
+#: views/settings/_tab_booking_timing.php:24
+msgid ""
+"The furthest time customers can book, counted from now. Was “Range ends”."
+msgstr ""
+"Kaukaisin aika, jonka asiakkaat voivat varata, nykyhetkestä laskien. Oli "
+"“Range ends”."
+
+#: views/settings/_tab_booking_timing.php:29
+msgid ""
+"With these values customers can’t book any time. “How far ahead” must be "
+"longer than “Shortest notice”."
+msgstr ""
+"Näillä arvoilla asiakkaat eivät voi varata mitään aikaa. “Kuinka pitkälle "
+"eteenpäin” on oltava pidempi kuin “Lyhin varoitusaika”."
+
+#: views/settings/_week_preview.php:30
+msgid "The preview could not be updated. It may not show your latest changes."
+msgstr ""
+"Esikatselua ei voitu päivittää. Se ei ehkä näytä viimeisimpiä muutoksiasi."
+
+#: views/settings/_week_preview.php:41, views/settings/_week_preview.php:36
+msgid "Availability preview"
+msgstr "Saatavuuden esikatselu"
+
+#: views/settings/_week_preview.php:42, views/settings/_week_preview.php:37
+msgid "Week by week, with your unsaved changes."
+msgstr "Viikko kerrallaan, tallentamattomine muutoksineen."
+
+#: views/settings/_week_preview.php:57
+msgid ""
+"These are opening hours. Bookings, staff and the length of a service can "
+"leave fewer times."
+msgstr ""
+"Nämä ovat aukioloajat. Varaukset, henkilökunta ja palvelun kesto voivat "
+"jättää vähemmän aikoja."
+
+#: views/settings/_week_preview.php:55
+msgid "Bookings and the length of a service can leave fewer times."
+msgstr "Varaukset ja palvelun kesto voivat jättää vähemmän aikoja."
+
+#: views/settings/_week_preview.php:53
+msgid ""
+"Start times leave room for the length of the service. Bookings and staff can "
+"leave fewer times."
+msgstr ""
+"Alkamisajoissa on tilaa palvelun kestolle. Varaukset ja henkilökunta voivat "
+"jättää vähemmän aikoja."
+
+#: views/settings/_week_preview.php:60
+msgid "See the times for a service"
+msgstr "Katso palvelun ajat"
+
+#: views/settings/_week_preview_week.php:33
+msgid "Back to this week"
+msgstr "Takaisin tähän viikkoon"
+
+#: views/settings/_week_preview_week.php:31,
+#: src/SLN/Admin/BookingsOverview.php:163
+msgid "This week"
+msgstr "Tämä viikko"
+
+#: views/settings/_week_preview_week.php:95
+msgid "These hours are too short for this service."
+msgstr "Nämä tunnit ovat liian lyhyet tälle palvelulle."
+
+#: views/settings/_week_preview_week.php:96
+msgid "Open, but too short for a start time with your booking interval."
+msgstr "Auki, mutta liian lyhyt alkamisajalle varausvälilläsi."
+
+#: views/settings/_week_preview_week.php:72
+msgid ""
+"Bookings can start from %1$s to %2$s: %3$d start time, every %4$d minutes."
+msgid_plural ""
+"Bookings can start from %1$s to %2$s: %3$d start times, every %4$d minutes."
+msgstr[0] ""
+"Varaukset voivat alkaa %1$s–%2$s: %3$d alkamisaika, %4$d minuutin välein."
+msgstr[1] ""
+"Varaukset voivat alkaa %1$s–%2$s: %3$d alkamisaikaa, %4$d minuutin välein."
+
+#: src/SLN/Action/InitScripts.php:247
+msgid "Information text"
+msgstr "Infoteksti"
+
+#: src/SLN/Action/InitScripts.php:250
+msgid "Full width"
+msgstr "Täysi leveys"
+
+#: src/SLN/Action/InitScripts.php:251
+msgid "Half width"
+msgstr "Puolikas leveys"
+
+#: src/SLN/Action/InitScripts.php:252
+msgid "Quarter width"
+msgstr "Neljännesleveys"
+
+#: src/SLN/Action/InitScripts.php:254
+msgid "New field"
+msgstr "Uusi kenttä"
+
+#: src/SLN/Action/InitScripts.php:255
+msgid "Saved to profile"
+msgstr "Tallennetaan profiiliin"
+
+#: src/SLN/Action/InitScripts.php:256
+msgid "Not shown in bookings"
+msgstr "Ei näytetä varauksissa"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:258
+msgid "%s is required"
+msgstr "%s on pakollinen"
+
+#: src/SLN/Action/InitScripts.php:259
+msgid "Choice"
+msgstr "Vaihtoehto"
+
+#: src/SLN/Action/InitScripts.php:260
+msgid "Remove choice"
+msgstr "Poista vaihtoehto"
+
+#: src/SLN/Action/InitScripts.php:262
+msgid "SMS reminders and follow-ups stop while the phone is hidden."
+msgstr ""
+"SMS-muistutukset ja jälkiviestit pysähtyvät, kun puhelinnumero on piilotettu."
+
+#: src/SLN/Action/InitScripts.php:263
+msgid ""
+"Not shown at checkout, so this applies only to the booking page and the "
+"customer’s profile."
+msgstr ""
+"Ei näytetä kassalla, joten tämä koskee vain varaussivua ja asiakkaan "
+"profiilia."
+
+#: src/SLN/Action/InitScripts.php:264
+msgid ""
+"Guest checkout is always on, so customers don’t see custom fields that are "
+"saved to the profile."
+msgstr ""
+"Vierasvaraus on aina päällä, joten asiakkaat eivät näe profiiliin "
+"tallennettavia mukautettuja kenttiä."
+
+#: src/SLN/Action/InitScripts.php:265
+msgid "Your text"
+msgstr "Tekstisi"
+
+#: src/SLN/Action/InitScripts.php:267
+msgid "Choose a file"
+msgstr "Valitse tiedosto"
+
+#. translators: %s: names of the fields
+#: src/SLN/Action/InitScripts.php:269
+msgid "Not shown: %s"
+msgstr "Ei näytetä: %s"
+
+#. translators: 1: name of the field, 2: its position, 3: number of fields
+#: src/SLN/Action/InitScripts.php:271
+msgid "%1$s moved: %2$d of %3$d"
+msgstr "%1$s siirretty: %2$d / %3$d"
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:273
+msgid ""
+"“%s” removed. After you save, answers already collected are kept but no "
+"longer shown."
+msgstr ""
+"“%s” poistettu. Tallennuksen jälkeen jo kerätyt vastaukset säilytetään, "
+"mutta niitä ei enää näytetä."
+
+#. translators: %s: name of the field
+#: src/SLN/Action/InitScripts.php:275
+msgid "“%s” removed."
+msgstr "“%s” poistettu."
+
+#: src/SLN/Action/InitScripts.php:284
+msgid ""
+"Titles and button texts are hard to read. Choose a main color that stands "
+"out more from the background."
+msgstr ""
+"Otsikoita ja painikkeiden tekstejä on vaikea lukea. Valitse pääväri, joka "
+"erottuu paremmin taustasta."
+
+#: src/SLN/Action/InitScripts.php:285
+msgid "Texts are hard to read on this background."
+msgstr "Tekstejä on vaikea lukea tällä taustalla."
+
+#: src/SLN/Action/InitScripts.php:286
+msgid "The text on buttons is see-through too."
+msgstr "Painikkeiden teksti on myös läpikuultava."
+
+#: src/SLN/Action/InitScripts.php:287
+msgid "Simplified, with your unsaved changes."
+msgstr "Yksinkertaistettu, tallentamattomine muutoksineen."
+
+#: src/SLN/Action/InitScripts.php:288
+msgid "Simplified, with the standard colors."
+msgstr "Yksinkertaistettu, vakiovärein."
+
+#: src/SLN/Action/InitScripts.php:301, src/SLN/Action/InitScripts.php:358
+msgid "Hide"
+msgstr "Piilota"
+
+#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+msgid "Sending…"
+msgstr "Lähetetään…"
+
+#: src/SLN/Action/InitScripts.php:306
+msgid "Test mode: customers receive nothing"
+msgstr "Testitila: asiakkaat eivät saa mitään"
+
+#: src/SLN/Action/InitScripts.php:307
+msgid "Choose a provider to start sending real messages."
+msgstr "Valitse palveluntarjoaja aloittaaksesi oikeiden viestien lähettämisen."
+
+#: src/SLN/Action/InitScripts.php:308
+msgid "Your SMS connection is out of date"
+msgstr "SMS-yhteytesi on vanhentunut"
+
+#: src/SLN/Action/InitScripts.php:309
+msgid "Messages may not arrive until you change it."
+msgstr "Viestit eivät ehkä mene perille, ennen kuin muutat sen."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:311
+msgid "%s details are filled in"
+msgstr "%s-tiedot on täytetty"
+
+#. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
+#: src/SLN/Action/InitScripts.php:313
+msgid ""
+"%d of %total messages are on. Send a test to check that the details work."
+msgstr ""
+"%d / %total viestistä on päällä. Lähetä testi tarkistaaksesi, että tiedot "
+"toimivat."
+
+#: src/SLN/Action/InitScripts.php:314
+msgid "No message is switched on yet."
+msgstr "Yhtään viestiä ei ole vielä otettu käyttöön."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:316
+msgid "Finish setting up %s"
+msgstr "Viimeistele %s-palvelun käyttöönotto"
+
+#: src/SLN/Action/InitScripts.php:317
+msgid "Fill in the details below, then send a test."
+msgstr "Täytä alla olevat tiedot ja lähetä sitten testi."
+
+#. translators: %s: country code, used twice
+#: src/SLN/Action/InitScripts.php:319
+msgid ""
+"0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
+msgstr ""
+"0700 000000 lähetetään numeroon %s 0700 000000. Ota käyttöön lähettääksesi "
+"numeroon %s 700 000000."
+
+#. translators: %s: country code
+#: src/SLN/Action/InitScripts.php:321
+msgid "0700 000000 is sent to %s 700 000000."
+msgstr "0700 000000 lähetetään numeroon %s 700 000000."
+
+#: src/SLN/Action/InitScripts.php:322
+msgid "In test mode it arrives at your salon email."
+msgstr "Testitilassa se saapuu salongin sähköpostiin."
+
+#: src/SLN/Action/InitScripts.php:323
+msgid "It sends one real message, which your provider may charge for."
+msgstr ""
+"Se lähettää yhden oikean viestin, josta palveluntarjoajasi voi veloittaa."
+
+#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+msgid "Add a phone number and a message."
+msgstr "Lisää puhelinnumero ja viesti."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:326
+msgid "Fill in the %s details first."
+msgstr "Täytä ensin %s-tiedot."
+
+#: src/SLN/Action/InitScripts.php:327
+msgid "The test was not sent."
+msgstr "Testiä ei lähetetty."
+
+#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360,
+#: src/SLN/Action/InitScripts.php:443
+msgid "Something went wrong. Check your connection and try again."
+msgstr "Jokin meni vikaan. Tarkista yhteytesi ja yritä uudelleen."
+
+#: src/SLN/Action/InitScripts.php:329
+msgid "Test sent to your salon email."
+msgstr "Testi lähetetty salongin sähköpostiin."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:331
+msgid "%s accepted the message. Check that it arrived on the phone."
+msgstr "%s hyväksyi viestin. Tarkista, että se saapui puhelimeen."
+
+#. translators: 1: number of characters, 2: the limit
+#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410,
+#: src/SLN/Admin/SettingsSection.php:209
+msgid "%1$d of %2$d characters"
+msgstr "%1$d / %2$d merkkiä"
+
+#. translators: %d: number of characters
+#: src/SLN/Action/InitScripts.php:335
+msgid ""
+"Too long. Customers would see it cut, as in the preview. Characters to "
+"remove: %d or more."
+msgstr ""
+"Liian pitkä. Asiakkaat näkisivät sen katkaistuna, kuten esikatselussa. "
+"Poistettavia merkkejä: %d tai enemmän."
+
+#: src/SLN/Action/InitScripts.php:362
+msgid "Adding…"
+msgstr "Lisätään…"
+
+#: src/SLN/Action/InitScripts.php:363
+msgid "Upcoming bookings are in Google Calendar."
+msgstr "Tulevat varaukset ovat Google Calendarissa."
+
+#: src/SLN/Action/InitScripts.php:366
+msgid "Removing…"
+msgstr "Poistetaan…"
+
+#: src/SLN/Action/InitScripts.php:367
+msgid "The events were removed from Google Calendar."
+msgstr "Tapahtumat poistettiin Google Calendarista."
+
+#: src/SLN/Action/InitScripts.php:370
+msgid "Creating…"
+msgstr "Luodaan…"
+
+#: src/SLN/Action/InitScripts.php:371
+msgid "The app was created and its details are saved."
+msgstr "Sovellus luotiin ja sen tiedot tallennettiin."
+
+#: src/SLN/Action/InitScripts.php:372
+msgid ""
+"OneSignal didn’t create the app. Try again later, or create it on their "
+"website and paste the details here."
+msgstr ""
+"OneSignal ei luonut sovellusta. Yritä myöhemmin uudelleen tai luo se heidän "
+"sivustollaan ja liitä tiedot tähän."
+
+#: src/SLN/Action/InitScripts.php:375
+msgid "Notifications are off"
+msgstr "Ilmoitukset ovat pois päältä"
+
+#: src/SLN/Action/InitScripts.php:376
+msgid "Switch them on to tell your team about new bookings."
+msgstr "Ota ne käyttöön kertoaksesi tiimillesi uusista varauksista."
+
+#: src/SLN/Action/InitScripts.php:377
+msgid "Finish setting up OneSignal"
+msgstr "Viimeistele OneSignalin käyttöönotto"
+
+#: src/SLN/Action/InitScripts.php:378
+msgid "Notifications need an App ID and an API key."
+msgstr "Ilmoitukset tarvitsevat App ID:n ja API-avaimen."
+
+#: src/SLN/Action/InitScripts.php:379
+msgid "Notifications are on"
+msgstr "Ilmoitukset ovat päällä"
+
+#: src/SLN/Action/InitScripts.php:380
+msgid "Your team is told about every new confirmed or paid booking."
+msgstr ""
+"Tiimillesi kerrotaan jokaisesta uudesta vahvistetusta tai maksetusta "
+"varauksesta."
+
+#: src/SLN/Action/InitScripts.php:383
+msgid "Suggestions are off"
+msgstr "Ehdotukset ovat pois päältä"
+
+#: src/SLN/Action/InitScripts.php:384
+msgid "Add a Google key to switch them on."
+msgstr "Lisää Google-avain ottaaksesi ne käyttöön."
+
+#: src/SLN/Action/InitScripts.php:385
+msgid "Checking the key with Google…"
+msgstr "Tarkistetaan avainta Googlelta…"
+
+#: src/SLN/Action/InitScripts.php:386
+msgid "Wait for the answer before you save."
+msgstr "Odota vastausta ennen kuin tallennat."
+
+#: src/SLN/Action/InitScripts.php:387
+msgid "Google didn’t accept this key"
+msgstr "Google ei hyväksynyt tätä avainta"
+
+#: src/SLN/Action/InitScripts.php:388
+msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
+msgstr ""
+"Ehdotukset pysyvät pois päältä. Tarkista avain ja että molemmat API:t ovat "
+"käytössä."
+
+#: src/SLN/Action/InitScripts.php:389
+msgid "Suggestions are on"
+msgstr "Ehdotukset ovat päällä"
+
+#: src/SLN/Action/InitScripts.php:390
+msgid "Google accepted the key."
+msgstr "Google hyväksyi avaimen."
+
+#: src/SLN/Action/InitScripts.php:393
+msgid "Bot protection is off"
+msgstr "Bottisuojaus on pois päältä"
+
+#: src/SLN/Action/InitScripts.php:394
+msgid "Switch it on and add your two keys."
+msgstr "Ota se käyttöön ja lisää kaksi avaintasi."
+
+#: src/SLN/Action/InitScripts.php:395
+msgid "Add your keys to finish"
+msgstr "Lisää avaimesi viimeistelläksesi"
+
+#: src/SLN/Action/InitScripts.php:396
+msgid "Bookings are not checked until both keys are filled in."
+msgstr "Varauksia ei tarkisteta, ennen kuin molemmat avaimet on täytetty."
+
+#: src/SLN/Action/InitScripts.php:397
+msgid "Bot protection is on"
+msgstr "Bottisuojaus on päällä"
+
+#: src/SLN/Action/InitScripts.php:398
+msgid "Bookings are checked by Google reCAPTCHA."
+msgstr "Google reCAPTCHA tarkistaa varaukset."
+
+#: src/SLN/Action/InitScripts.php:412
+msgid "Reminders are sent by email"
+msgstr "Muistutukset lähetetään sähköpostitse"
+
+#: src/SLN/Action/InitScripts.php:413
+msgid "Email reminders are off"
+msgstr "Sähköpostimuistutukset ovat pois päältä"
+
+#: src/SLN/Action/InitScripts.php:414
+msgid "Switch them on to remind customers of their appointment."
+msgstr "Ota ne käyttöön muistuttaaksesi asiakkaita heidän ajastaan."
+
+#: src/SLN/Action/InitScripts.php:417
+msgid "Follow-ups are off"
+msgstr "Jälkiviestit ovat pois päältä"
+
+#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+msgid "Switch on email or SMS to start."
+msgstr "Ota sähköposti tai SMS käyttöön aloittaaksesi."
+
+#: src/SLN/Action/InitScripts.php:419
+msgid "Follow-ups are sent by email"
+msgstr "Jälkiviestit lähetetään sähköpostitse"
+
+#: src/SLN/Action/InitScripts.php:420
+msgid "Follow-ups are sent by SMS"
+msgstr "Jälkiviestit lähetetään tekstiviestinä"
+
+#: src/SLN/Action/InitScripts.php:421
+msgid "Follow-ups are sent by email and SMS"
+msgstr "Jälkiviestit lähetetään sähköpostitse ja tekstiviestinä"
+
+#: src/SLN/Action/InitScripts.php:424
+msgid "Review requests are off"
+msgstr "Arvostelupyynnöt ovat pois päältä"
+
+#: src/SLN/Action/InitScripts.php:426
+msgid "Review requests are sent by email"
+msgstr "Arvostelupyynnöt lähetetään sähköpostitse"
+
+#: src/SLN/Action/InitScripts.php:427
+msgid "Review requests are sent by SMS"
+msgstr "Arvostelupyynnöt lähetetään tekstiviestinä"
+
+#: src/SLN/Action/InitScripts.php:428
+msgid "Review requests are sent by email and SMS"
+msgstr "Arvostelupyynnöt lähetetään sähköpostitse ja tekstiviestinä"
+
+#: src/SLN/Action/InitScripts.php:430
+msgid "Customers are sent to your review page."
+msgstr "Asiakkaat ohjataan arvostelusivullesi."
+
+#: src/SLN/Action/InitScripts.php:431
+msgid "Reviews are collected on this site."
+msgstr "Arvostelut kerätään tällä sivustolla."
+
+#: src/SLN/Action/InitScripts.php:432
+msgid "Save your changes first: requests use the saved settings."
+msgstr "Tallenna ensin muutoksesi: pyynnöt käyttävät tallennettuja asetuksia."
+
+#: src/SLN/Action/InitScripts.php:433
+msgid "Switch on email or SMS above and save first."
+msgstr "Ota sähköposti tai SMS käyttöön yllä ja tallenna ensin."
+
+#: src/SLN/Action/InitScripts.php:434
+msgid "Counting…"
+msgstr "Lasketaan…"
+
+#: src/SLN/Action/InitScripts.php:436
+msgid "No bookings to ask right now."
+msgstr "Ei varauksia, joilta pyytää juuri nyt."
+
+#: src/SLN/Action/InitScripts.php:437
+msgid "1 booking can be asked."
+msgstr "1 varaukselta voidaan pyytää."
+
+#. translators: %d: number of bookings
+#: src/SLN/Action/InitScripts.php:439
+msgid "%d bookings can be asked."
+msgstr "%d varaukselta voidaan pyytää."
+
+#: src/SLN/Action/InitScripts.php:440
+msgid "Send 1 request"
+msgstr "Lähetä 1 pyyntö"
+
+#. translators: %d: number of requests
+#: src/SLN/Action/InitScripts.php:442
+msgid "Send %d requests"
+msgstr "Lähetä %d pyyntöä"
+
+#. translators: %d: number of selected rows
+#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+msgid "%d selected"
+msgstr "%d valittu"
+
+#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+msgid "Clear selection"
+msgstr "Tyhjennä valinta"
+
+#: src/SLN/Action/InitScripts.php:861
+msgid "More actions"
+msgstr "Lisää toimintoja"
+
+#: src/SLN/Action/InitScripts.php:864
+msgid "Decline this booking? It will be canceled."
+msgstr "Hylätäänkö tämä varaus? Se perutaan."
+
+#: src/SLN/Action/InitScripts.php:865
+msgid "Error updating booking status. Please try again."
+msgstr "Virhe varauksen tilan päivityksessä. Yritä uudelleen."
+
+#: src/SLN/Action/InitScripts.php:884
+msgid "Search by customer, phone, e-mail or booking number"
+msgstr "Hae asiakkaan, puhelinnumeron, sähköpostin tai varausnumeron mukaan"
+
+#: src/SLN/Action/InitScripts.php:886
+msgid "Search by name or coupon code"
+msgstr "Hae nimen tai kuponkikoodin mukaan"
+
+#: src/SLN/Action/InitScripts.php:913
+msgid "Search by name, category or ID"
+msgstr "Hae nimen, kategorian tai ID:n mukaan"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:915
+msgid "No services match “%s”."
+msgstr "Mikään palvelu ei vastaa hakua “%s”."
+
+#. translators: 1: services shown, 2: services on the page
+#: src/SLN/Action/InitScripts.php:917
+msgid "%1$d of %2$d services"
+msgstr "%1$d / %2$d palvelua"
+
+#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+msgid "Only this page is searched: press Enter to search all."
+msgstr "Vain tältä sivulta haetaan: paina Enter hakeaksesi kaikista."
+
+#: src/SLN/Action/InitScripts.php:927
+msgid "Search by name, service, e-mail or phone"
+msgstr "Hae nimen, palvelun, sähköpostin tai puhelinnumeron mukaan"
+
+#. translators: %s: what the merchant typed
+#: src/SLN/Action/InitScripts.php:929
+msgid "No assistants match “%s”."
+msgstr "Mikään henkilö ei vastaa hakua “%s”."
+
+#. translators: 1: assistants shown, 2: assistants on the page
+#: src/SLN/Action/InitScripts.php:931
+msgid "%1$d of %2$d assistants"
+msgstr "%1$d / %2$d henkilöä"
+
+#: src/SLN/Admin/AIPagePanel.php:144
+msgid "Not sure about a setting? Ask me, and I’ll do it for you."
+msgstr ""
+"Etkö ole varma jostain asetuksesta? Kysy minulta, niin teen sen puolestasi."
+
+#: src/SLN/Admin/AIPagePanel.php:145
+msgid "Not sure how to set up this service? Ask me, and I’ll do it for you."
+msgstr ""
+"Etkö tiedä, miten tämä palvelu määritetään? Kysy minulta, niin teen sen "
+"puolestasi."
+
+#: src/SLN/Admin/AIPagePanel.php:146
+msgid "Not sure how to set up this assistant? Ask me, and I’ll do it for you."
+msgstr ""
+"Etkö tiedä, miten tämä henkilö määritetään? Kysy minulta, niin teen sen "
+"puolestasi."
+
+#: src/SLN/Admin/AIPagePanel.php:154
+msgid "Ask about this page…"
+msgstr "Kysy tästä sivusta…"
+
+#: src/SLN/Admin/AIPagePanel.php:156
+msgid "Apply and save"
+msgstr "Ota käyttöön ja tallenna"
+
+#: src/SLN/Admin/AIPagePanel.php:157
+msgid "Change on this page"
+msgstr "Muuta tällä sivulla"
+
+#: src/SLN/Admin/AIPagePanel.php:158
+msgid "This page has other unsaved changes: they will be saved too."
+msgstr ""
+"Tällä sivulla on muita tallentamattomia muutoksia: myös ne tallennetaan."
+
+#: src/SLN/Admin/AIPagePanel.php:160
+msgid "Saving the page…"
+msgstr "Tallennetaan sivua…"
+
+#: src/SLN/Admin/AIPagePanel.php:161
+msgid "Undo change"
+msgstr "Kumoa muutos"
+
+#: src/SLN/Admin/AIPagePanel.php:162
+msgid "I could not find these fields on the page: %s. Nothing was saved."
+msgstr "En löytänyt näitä kenttiä sivulta: %s. Mitään ei tallennettu."
+
+#: src/SLN/Admin/AIPagePanel.php:163, src/SLN/AI/REST/Controller.php:911
+msgid "This change belongs to another page."
+msgstr "Tämä muutos kuuluu toiselle sivulle."
+
+#: src/SLN/Admin/AIPagePanel.php:176
+msgid "Explain the options of this service"
+msgstr "Selitä tämän palvelun asetukset"
+
+#: src/SLN/Admin/AIPagePanel.php:177
+msgid "Make this service 45 minutes long"
+msgstr "Tee tästä palvelusta 45 minuutin mittainen"
+
+#: src/SLN/Admin/AIPagePanel.php:178
+msgid "Hide this service from online booking"
+msgstr "Piilota tämä palvelu verkkovarauksesta"
+
+#: src/SLN/Admin/AIPagePanel.php:183
+msgid "Explain the options of this page"
+msgstr "Selitä tämän sivun asetukset"
+
+#: src/SLN/Admin/AIPagePanel.php:184
+msgid "Which services does this assistant do?"
+msgstr "Mitä palveluja tämä henkilö tekee?"
+
+#: src/SLN/Admin/AIPagePanel.php:185
+msgid "Hide this assistant from online booking"
+msgstr "Piilota tämä henkilö verkkovarauksesta"
+
+#: src/SLN/Admin/AIPagePanel.php:189
+msgid "Which settings here should I check first?"
+msgstr "Mitkä asetukset tässä minun pitäisi tarkistaa ensin?"
+
+#: src/SLN/Admin/AIPagePanel.php:190
+msgid "Let customers cancel up to 24 hours before"
+msgstr "Anna asiakkaiden peruuttaa 24 tuntia ennen asti"
+
+#: src/SLN/Admin/AIPagePanel.php:191
+msgid "Make the phone number required"
+msgstr "Tee puhelinnumerosta pakollinen"
+
+#: src/SLN/Admin/AIPagePanel.php:192
+msgid "How do I take a deposit online?"
+msgstr "Miten otan ennakkomaksun verkossa?"
+
+#: src/SLN/Admin/AIPagePanel.php:193
+msgid "Make the booking form match my brand colour"
+msgstr "Sovita varauslomake brändini väriin"
+
+#: src/SLN/Admin/AIPagePanel.php:196
+msgid "Explain this page in simple words"
+msgstr "Selitä tämä sivu yksinkertaisesti"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:119
+msgid "Confirm booking %d"
+msgstr "Vahvista varaus %d"
+
+#. translators: %d: booking ID
+#: src/SLN/Admin/BookingsOverview.php:123
+msgid "Decline booking %d"
+msgstr "Hylkää varaus %d"
+
+#: src/SLN/Admin/BookingsOverview.php:124
+msgid "Decline"
+msgstr "Hylkää"
+
+#: src/SLN/Admin/BookingsOverview.php:149
+msgid "Bookings at a glance"
+msgstr "Varaukset yhdellä silmäyksellä"
+
+#: src/SLN/Admin/BookingsOverview.php:156
+msgid "To confirm"
+msgstr "Vahvistettavana"
+
+#: src/SLN/Admin/BookingsOverview.php:159
+msgid "Review"
+msgstr "Tarkista"
+
+#: src/SLN/Admin/BookingsOverview.php:167
+msgid "No-shows (30 days)"
+msgstr "Saapumatta jääneet (30 päivää)"
+
+#: src/SLN/Admin/Customers.php:38
+msgid "This customer no longer exists."
+msgstr "Tätä asiakasta ei ole enää olemassa."
+
+#: src/SLN/Admin/Customers.php:222
+msgid ""
+"Delete the selected customers (%d)? Their bookings stay in your calendar, "
+"but are no longer linked to a customer. This can't be undone."
+msgstr ""
+"Poistetaanko valitut asiakkaat (%d)? Heidän varauksensa jäävät kalenteriisi, "
+"mutta niitä ei enää ole liitetty asiakkaaseen. Tätä ei voi kumota."
+
+#: src/SLN/Admin/EntityForm.php:43
+msgid "Only the salon’s managers can change this section."
+msgstr "Vain salongin esimiehet voivat muuttaa tätä osiota."
+
+#: src/SLN/Admin/EntityForm.php:107
+msgid "Bookable online"
+msgstr "Varattavissa verkossa"
+
+#: src/SLN/Admin/EntityForm.php:108
+msgid "Hidden from online booking"
+msgstr "Piilotettu verkkovarauksesta"
+
+#: src/SLN/Admin/EntityForm.php:109
+msgid "1 service"
+msgstr "1 palvelu"
+
+#. translators: %d: number of services
+#: src/SLN/Admin/EntityForm.php:111
+msgid "%d services"
+msgstr "%d palvelua"
+
+#: src/SLN/Admin/EntityForm.php:112, src/SLN/Admin/EntityForm.php:289
+msgid "Show selected only"
+msgstr "Näytä vain valitut"
+
+#: src/SLN/Admin/EntityForm.php:113
+msgid "Show all services"
+msgstr "Näytä kaikki palvelut"
+
+#: src/SLN/Admin/EntityForm.php:114
+msgid "1 holiday"
+msgstr "1 lomapäivä"
+
+#. translators: %d: number of holidays
+#: src/SLN/Admin/EntityForm.php:116
+msgid "%d holidays"
+msgstr "%d lomapäivää"
+
+#: src/SLN/Admin/EntityForm.php:118
+msgid "Not available in this shop"
+msgstr "Ei saatavilla tässä liikkeessä"
+
+#: src/SLN/Admin/EntityForm.php:119
+msgid "Whenever the salon is open"
+msgstr "Aina kun salonki on auki"
+
+#: src/SLN/Admin/EntityForm.php:120
+msgid "1 rule"
+msgstr "1 sääntö"
+
+#. translators: %d: number of rules
+#: src/SLN/Admin/EntityForm.php:122
+msgid "%d rules"
+msgstr "%d sääntöä"
+
+#: src/SLN/Admin/EntityForm.php:124
+msgid "Search categories"
+msgstr "Hae kategorioita"
+
+#: src/SLN/Admin/EntityForm.php:125
+msgid "No category found"
+msgstr "Kategoriaa ei löytynyt"
+
+#: src/SLN/Admin/EntityForm.php:138
+msgid "Main availability"
+msgstr "Pääsaatavuus"
+
+#: src/SLN/Admin/EntityForm.php:139, src/SLN/Admin/EntityForm.php:227
+msgid "Every service"
+msgstr "Kaikki palvelut"
+
+#: src/SLN/Admin/EntityForm.php:140
+msgid "None selected: this assistant can do every service."
+msgstr "Mitään ei valittu: tämä henkilö tekee kaikkia palveluja."
+
+#: src/SLN/Admin/EntityForm.php:141
+msgid "Several customers at once"
+msgstr "Useita asiakkaita kerralla"
+
+#: src/SLN/Admin/EntityForm.php:142
+msgid "Phone in booking e-mails"
+msgstr "Puhelinnumero varaussähköposteissa"
+
+#: src/SLN/Admin/EntityForm.php:143
+msgid "User account linked"
+msgstr "Käyttäjätili liitetty"
+
+#: src/SLN/Admin/EntityForm.php:144
+msgid "No user account"
+msgstr "Ei käyttäjätiliä"
+
+#: src/SLN/Admin/EntityForm.php:145
+msgid "Linked to a user account: this assistant can log in."
+msgstr "Liitetty käyttäjätiliin: tämä henkilö voi kirjautua."
+
+#: src/SLN/Admin/EntityForm.php:146
+msgid "No user account has this e-mail: this assistant can’t log in."
+msgstr ""
+"Millään käyttäjätilillä ei ole tätä sähköpostia: tämä henkilö ei voi "
+"kirjautua."
+
+#: src/SLN/Admin/EntityForm.php:147
+msgid "Choose the e-mail of a user account if this assistant should log in."
+msgstr ""
+"Valitse käyttäjätilin sähköposti, jos tämän henkilön pitää voida kirjautua."
+
+#: src/SLN/Admin/EntityForm.php:148
+msgid ""
+"The e-mail changed, so the limits under “Access” were switched off. Set them "
+"again if you need them."
+msgstr ""
+"Sähköposti muuttui, joten kohdan “Käyttöoikeudet” rajoitukset poistettiin "
+"käytöstä. Aseta ne uudelleen, jos tarvitset niitä."
+
+#: src/SLN/Admin/EntityForm.php:149
+msgid "Only their own bookings"
+msgstr "Vain omat varauksensa"
+
+#: src/SLN/Admin/EntityForm.php:150
+msgid "Only the calendar"
+msgstr "Vain kalenteri"
+
+#: src/SLN/Admin/EntityForm.php:159
+msgid "Whenever the shop is open"
+msgstr "Aina kun liike on auki"
+
+#: src/SLN/Admin/EntityForm.php:164
+msgid "No duration"
+msgstr "Ei kestoa"
+
+#: src/SLN/Admin/EntityForm.php:165
+msgctxt "price"
+msgid "Free"
+msgstr "Ilmainen"
+
+#: src/SLN/Admin/EntityForm.php:166
+msgid "Default"
+msgstr "Oletus"
+
+#: src/SLN/Admin/EntityForm.php:167
+msgid "1 booking at a time"
+msgstr "1 varaus kerrallaan"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/EntityForm.php:169
+msgid "Up to %d bookings at a time"
+msgstr "Enintään %d varausta kerrallaan"
+
+#: src/SLN/Admin/EntityForm.php:170
+msgid "No assistant needed"
+msgstr "Henkilöä ei tarvita"
+
+#: src/SLN/Admin/EntityForm.php:171
+msgid "Nobody can do it yet"
+msgstr "Kukaan ei voi vielä tehdä sitä"
+
+#: src/SLN/Admin/EntityForm.php:172
+msgid "1 assistant can do it"
+msgstr "1 henkilö voi tehdä sen"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:174
+msgid "%d assistants can do it"
+msgstr "%d henkilöä voi tehdä sen"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:176
+msgid "Needs %d at once"
+msgstr "Tarvitsee %d yhtä aikaa"
+
+#: src/SLN/Admin/EntityForm.php:177
+msgid "Different prices"
+msgstr "Eri hinnat"
+
+#. translators: %s: length of the longest session
+#: src/SLN/Admin/EntityForm.php:179
+msgid "Up to %s"
+msgstr "Enintään %s"
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:181
+msgid "Up to %d per booking"
+msgstr "Enintään %d varausta kohden"
+
+#: src/SLN/Admin/EntityForm.php:183
+msgid "Booked alone"
+msgstr "Varataan yksinään"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:185
+msgid "%s pause"
+msgstr "%s tauko"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:187
+msgid "%s free after"
+msgstr "%s vapaata jälkeen"
+
+#. translators: %s: length
+#: src/SLN/Admin/EntityForm.php:189
+msgid "Blocked %s before and after"
+msgstr "Estetty %s ennen ja jälkeen"
+
+#: src/SLN/Admin/EntityForm.php:190
+msgid "Runs with other services"
+msgstr "Toimii muiden palvelujen kanssa"
+
+#. translators: %d: position
+#: src/SLN/Admin/EntityForm.php:192
+msgid "Order %d"
+msgstr "Järjestys %d"
+
+#. translators: 1: number of times, 2: total length
+#: src/SLN/Admin/EntityForm.php:194
+msgid "%1$d × the duration: up to %2$s."
+msgstr "%1$d × kesto: enintään %2$s."
+
+#. translators: 1: time a booking ends, 2: earliest start of the next one
+#: src/SLN/Admin/EntityForm.php:196
+msgid ""
+"Example: after a booking that ends at %1$s, the next one can start at %2$s."
+msgstr ""
+"Esimerkki: klo %1$s päättyvän varauksen jälkeen seuraava voi alkaa klo %2$s."
+
+#: src/SLN/Admin/EntityForm.php:197
+msgid ""
+"With no duration it can only be an extra service, so “Extra service” is now "
+"on."
+msgstr ""
+"Ilman kestoa se voi olla vain lisäpalvelu, joten “Lisäpalvelu” on nyt päällä."
+
+#: src/SLN/Admin/EntityForm.php:198
+msgid ""
+"“Customers can book more than one” was switched off: only one of the two can "
+"be on."
+msgstr ""
+"“Asiakkaat voivat varata useamman” poistettiin käytöstä: vain toinen niistä "
+"voi olla päällä."
+
+#: src/SLN/Admin/EntityForm.php:199
+msgid ""
+"“Customers can book a longer session” was switched off: only one of the two "
+"can be on."
+msgstr ""
+"“Asiakkaat voivat varata pidemmän käynnin” poistettiin käytöstä: vain toinen "
+"niistä voi olla päällä."
+
+#. translators: %d: quantity
+#: src/SLN/Admin/EntityForm.php:201
+msgid "Up to %d, the number set in “Bookings at the same time”."
+msgstr "Enintään %d, kohdassa “Varauksia samaan aikaan” asetettu määrä."
+
+#: src/SLN/Admin/EntityForm.php:202
+msgid ""
+"Not available while the service needs more than one assistant: everyone has "
+"the main price."
+msgstr ""
+"Ei käytettävissä, kun palvelu tarvitsee useamman henkilön: kaikilla on "
+"päähinta."
+
+#: src/SLN/Admin/EntityForm.php:203
+msgid ""
+"No effect while “Block this service before and after each booking” is on."
+msgstr ""
+"Ei vaikutusta, kun “Estä tämä palvelu ennen kutakin varausta ja sen jälkeen” "
+"on päällä."
+
+#. translators: %s: coupon code
+#: src/SLN/Admin/EntityForm.php:212
+msgid "Coupon %s"
+msgstr "Kuponki %s"
+
+#: src/SLN/Admin/EntityForm.php:213, views/discount/metabox/discount_v2.php:55
+msgid "Automatic"
+msgstr "Automaattinen"
+
+#. translators: 1: first day, 2: last day
+#: src/SLN/Admin/EntityForm.php:215
+msgid "Valid %1$s – %2$s"
+msgstr "Voimassa %1$s – %2$s"
+
+#. translators: %s: day
+#: src/SLN/Admin/EntityForm.php:217
+msgid "Valid from %s"
+msgstr "Voimassa %s alkaen"
+
+#: src/SLN/Admin/EntityForm.php:220
+msgid "Always valid"
+msgstr "Aina voimassa"
+
+#: src/SLN/Admin/EntityForm.php:221
+msgid "No limit"
+msgstr "Ei rajaa"
+
+#: src/SLN/Admin/EntityForm.php:222
+msgid "1 use"
+msgstr "1 käyttökerta"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:224
+msgid "%d uses"
+msgstr "%d käyttökertaa"
+
+#. translators: %d: number of uses
+#: src/SLN/Admin/EntityForm.php:226
+msgid "%d per customer"
+msgstr "%d asiakasta kohden"
+
+#: src/SLN/Admin/EntityForm.php:228
+msgid "1 assistant"
+msgstr "1 henkilö"
+
+#. translators: %d: number of assistants
+#: src/SLN/Admin/EntityForm.php:230
+msgid "%d assistants"
+msgstr "%d henkilöä"
+
+#: src/SLN/Admin/EntityForm.php:231
+msgid "1 shop"
+msgstr "1 liike"
+
+#. translators: %d: number of shops
+#: src/SLN/Admin/EntityForm.php:233
+msgid "%d shops"
+msgstr "%d liikettä"
+
+#: src/SLN/Admin/EntityForm.php:234
+msgid "No exclusions"
+msgstr "Ei poissulkemisia"
+
+#: src/SLN/Admin/EntityForm.php:236
+msgid "In My Account"
+msgstr "Oma tili -sivulla"
+
+#: src/SLN/Admin/EntityForm.php:237
+msgid "Hidden from My Account"
+msgstr "Piilotettu Oma tili -sivulta"
+
+#: src/SLN/Admin/EntityForm.php:238
+msgid "In booking e-mails"
+msgstr "Varaussähköposteissa"
+
+#: src/SLN/Admin/EntityForm.php:239
+msgid "Not used yet"
+msgstr "Ei vielä käytetty"
+
+#: src/SLN/Admin/EntityForm.php:240
+msgid "Used once"
+msgstr "Käytetty kerran"
+
+#. translators: %d: number of times
+#: src/SLN/Admin/EntityForm.php:242
+msgid "Used %d times"
+msgstr "Käytetty %d kertaa"
+
+#. translators: 1: times used, 2: total uses allowed
+#: src/SLN/Admin/EntityForm.php:244
+msgid "used %1$d of %2$d"
+msgstr "käytetty %1$d / %2$d"
+
+#: src/SLN/Admin/EntityForm.php:265
+msgid "There are no services yet."
+msgstr "Palveluja ei ole vielä."
+
+#: src/SLN/Admin/EntityForm.php:280
+msgid "No category"
+msgstr "Ei kategoriaa"
+
+#: src/SLN/Admin/EntityForm.php:287, src/SLN/Admin/EntityForm.php:287
+msgid "Search services"
+msgstr "Hae palveluja"
+
+#: src/SLN/Admin/EntityForm.php:309
+msgid "No service found"
+msgstr "Palvelua ei löytynyt"
+
+#. translators: %d: number of hours
+#: src/SLN/Admin/SettingsSection.php:322, src/SLN/Admin/SettingsSection.php:348
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d tunti"
+msgstr[1] "%d tuntia"
+
+#. translators: %d: number of weeks
+#: src/SLN/Admin/SettingsSection.php:341
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d viikko"
+msgstr[1] "%d viikkoa"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/SettingsSection.php:345
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d päivä"
+msgstr[1] "%d päivää"
+
+#: src/SLN/Admin/SettingsShell.php:37
+msgid "Business"
+msgstr "Yritys"
+
+#: src/SLN/Admin/SettingsShell.php:41
+msgid "Messages"
+msgstr "Viestit"
+
+#: src/SLN/Admin/SettingsShell.php:45
+msgid "Checkout & payments"
+msgstr "Kassa ja maksut"
+
+#: src/SLN/Admin/SettingsShell.php:49
+msgid "Website"
+msgstr "Verkkosivusto"
+
+#: src/SLN/Admin/SettingsShell.php:53
+msgid "Connections"
+msgstr "Yhteydet"
+
+#: src/SLN/Admin/SettingsShell.php:57
+msgid "Help"
+msgstr "Ohje"
+
+#: src/SLN/Admin/SettingsShell.php:110
+msgid "Email & SMS"
+msgstr "Sähköposti ja SMS"
+
+#: src/SLN/Admin/SettingsShell.php:114
+msgid "Follow-ups & reviews"
+msgstr "Jälkiviestit ja arvostelut"
+
+#: src/SLN/Admin/SettingsShell.php:122
+msgid "Integrations"
+msgstr "Integraatiot"
+
+#: src/SLN/Admin/SettingsShell.php:126
+msgid "Security"
+msgstr "Turvallisuus"
+
+#: src/SLN/Admin/SettingsShell.php:245
+msgid "No settings match"
+msgstr "Ei vastaavia asetuksia"
+
+#: src/SLN/Admin/SettingsShell.php:248
+msgid "No start time fits this service on this day."
+msgstr "Mikään alkamisaika ei sovi tälle palvelulle tänä päivänä."
+
+#: src/SLN/Admin/SettingsShell.php:249
+msgid "The preview could not be loaded."
+msgstr "Esikatselua ei voitu ladata."
+
+#. translators: 1: earliest bookable date and time, 2: last bookable date
+#: src/SLN/Admin/SettingsShell.php:251
+msgid "Today customers can book from %1$s to %2$s."
+msgstr "Tänään asiakkaat voivat varata %1$s–%2$s."
+
+#. translators: 1: service name, 2: duration in minutes
+#: src/SLN/Admin/SlotPreview.php:98
+msgid "%1$s · %2$d min"
+msgstr "%1$s · %2$d min"
+
+#: src/SLN/Admin/SlotPreview.php:176
+msgid ""
+"This service has no start time in the booking window. Check the opening "
+"hours, holidays and the service length."
+msgstr ""
+"Tällä palvelulla ei ole alkamisaikaa varausikkunassa. Tarkista aukioloajat, "
+"lomapäivät ja palvelun kesto."
+
+#. translators: %d: number of further times
+#: src/SLN/Admin/SlotPreview.php:273
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "ja %d muu"
+msgstr[1] "ja %d muuta"
+
+#. translators: 1: list of times, 2: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:281
+msgid ""
+"%1$s is hidden: a %2$d-minute service would run into a break or closing time."
+msgid_plural ""
+"%1$s are hidden: a %2$d-minute service would run into a break or closing "
+"time."
+msgstr[0] ""
+"%1$s on piilotettu: %2$d minuutin palvelu osuisi tauolle tai sulkemisaikaan."
+msgstr[1] ""
+"%1$s on piilotettu: %2$d minuutin palvelu osuisi tauolle tai sulkemisaikaan."
+
+#. translators: %d: service length in minutes
+#: src/SLN/Admin/SlotPreview.php:294
+msgid ""
+"Start times follow the service length (%d min), because “Auto-align time "
+"slots” is on."
+msgstr ""
+"Alkamisajat seuraavat palvelun kestoa (%d min), koska “Tasaa aikavälit "
+"automaattisesti” on päällä."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:301
+msgid "%s is outside the booking window (minimum notice or how far ahead)."
+msgid_plural ""
+"%s are outside the booking window (minimum notice or how far ahead)."
+msgstr[0] ""
+"%s on varausikkunan ulkopuolella (lyhin varoitusaika tai kuinka pitkälle "
+"eteenpäin)."
+msgstr[1] ""
+"%s ovat varausikkunan ulkopuolella (lyhin varoitusaika tai kuinka pitkälle "
+"eteenpäin)."
+
+#. translators: %s: list of times
+#: src/SLN/Admin/SlotPreview.php:313
+msgid "%s is outside this service's own hours."
+msgid_plural "%s are outside this service's own hours."
+msgstr[0] "%s on tämän palvelun omien aikojen ulkopuolella."
+msgstr[1] "%s ovat tämän palvelun omien aikojen ulkopuolella."
+
+#. translators: 1: first day of the week, 2: last day of the week
+#: src/SLN/Admin/WeekPreview.php:189
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:208
+msgid "Closed by a holiday rule."
+msgstr "Suljettu lomasäännön vuoksi."
+
+#: src/SLN/Admin/WeekPreview.php:209
+msgid "A holiday rule closes part of this day."
+msgstr "Lomasääntö sulkee osan tästä päivästä."
+
+#: src/SLN/Admin/WeekPreview.php:212
+msgid "Closed by a holiday rule of the salon."
+msgstr "Suljettu salongin lomasäännön vuoksi."
+
+#: src/SLN/Admin/WeekPreview.php:213
+msgid "A holiday rule of the salon closes part of this day."
+msgstr "Salongin lomasääntö sulkee osan tästä päivästä."
+
+#: src/SLN/Admin/WeekPreview.php:216
+msgid "Closed by a holiday rule of the shop."
+msgstr "Suljettu liikkeen lomasäännön vuoksi."
+
+#: src/SLN/Admin/WeekPreview.php:217
+msgid "A holiday rule of the shop closes part of this day."
+msgstr "Liikkeen lomasääntö sulkee osan tästä päivästä."
+
+#: src/SLN/Admin/WeekPreview.php:220
+msgid "Closed by a holiday rule in the main settings of this assistant."
+msgstr "Suljettu tämän henkilön pääasetusten lomasäännön vuoksi."
+
+#: src/SLN/Admin/WeekPreview.php:221
+msgid ""
+"A holiday rule in the main settings of this assistant closes part of this "
+"day."
+msgstr "Tämän henkilön pääasetusten lomasääntö sulkee osan tästä päivästä."
+
+#: src/SLN/Admin/WeekPreview.php:228, src/SLN/Admin/WeekPreview.php:797
+msgid "Holiday"
+msgstr "Lomapäivä"
+
+#: src/SLN/Admin/WeekPreview.php:234
+msgid "Locked"
+msgstr "Lukittu"
+
+#: src/SLN/Admin/WeekPreview.php:236
+msgid "This day is locked in the calendar."
+msgstr "Tämä päivä on lukittu kalenterissa."
+
+#: src/SLN/Admin/WeekPreview.php:237
+msgid "Part of this day is locked in the calendar."
+msgstr "Osa tästä päivästä on lukittu kalenterissa."
+
+#: src/SLN/Admin/WeekPreview.php:314
+msgid "No rule opens this day."
+msgstr "Mikään sääntö ei avaa tätä päivää."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rule %s applies on this date and has no hours for this day."
+msgstr ""
+"Sääntö %s on voimassa tänä päivänä, eikä sillä ole aikoja tälle "
+"viikonpäivälle."
+
+#: src/SLN/Admin/WeekPreview.php:312
+msgid "Rules %s apply on this date and have no hours for this day."
+msgstr ""
+"Säännöt %s ovat voimassa tänä päivänä, eikä niillä ole aikoja tälle "
+"viikonpäivälle."
+
+#: src/SLN/Admin/WeekPreview.php:308
+msgid "The salon is closed on this day."
+msgstr "Salonki on suljettu tänä päivänä."
+
+#: src/SLN/Admin/WeekPreview.php:309
+msgid "The shop is closed on this day."
+msgstr "Liike on suljettu tänä päivänä."
+
+#: src/SLN/Admin/WeekPreview.php:402
+msgid "Main rules"
+msgstr "Pääsäännöt"
+
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408,
+#: src/SLN/Admin/WeekPreview.php:793
+msgid "Salon hours"
+msgstr "Salongin aukioloajat"
+
+#: src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+msgid "Shop hours"
+msgstr "Liikkeen aukioloajat"
+
+#: src/SLN/Admin/WeekPreview.php:411, src/SLN/Admin/WeekPreview.php:778
+msgid "Rule %s"
+msgstr "Sääntö %s"
+
+#: src/SLN/Admin/WeekPreview.php:411
+msgid "Rules %s"
+msgstr "Säännöt %s"
+
+#: src/SLN/Admin/WeekPreview.php:424
+msgid "The rule has hours for this day, but the salon is closed."
+msgstr "Säännöllä on aikoja tälle päivälle, mutta salonki on suljettu."
+
+#: src/SLN/Admin/WeekPreview.php:425
+msgid "The rule has hours for this day, but the shop is closed."
+msgstr "Säännöllä on aikoja tälle päivälle, mutta liike on suljettu."
+
+#. translators: 1: hours in the rule, 2: the salon's opening hours
+#: src/SLN/Admin/WeekPreview.php:432
+msgid "The rule says %1$s, but the salon is only open %2$s."
+msgstr "Säännön mukaan %1$s, mutta salonki on auki vain %2$s."
+
+#. translators: 1: hours in the rule, 2: the shop's opening hours
+#: src/SLN/Admin/WeekPreview.php:434
+msgid "The rule says %1$s, but the shop is only open %2$s."
+msgstr "Säännön mukaan %1$s, mutta liike on auki vain %2$s."
+
+#: src/SLN/Admin/WeekPreview.php:514
+msgid "Available all day"
+msgstr "Saatavilla koko päivän"
+
+#: src/SLN/Admin/WeekPreview.php:515
+msgid "Not available this week."
+msgstr "Ei saatavilla tällä viikolla."
+
+#: src/SLN/Admin/WeekPreview.php:516
+msgid "Available every day, at any time."
+msgstr "Saatavilla joka päivä, mihin aikaan tahansa."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:518
+msgid "Available %s, with different hours."
+msgstr "Saatavilla %s, eri aikoina."
+
+#. translators: %s: days and hours
+#: src/SLN/Admin/WeekPreview.php:520
+msgid "Available %s."
+msgstr "Saatavilla %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:522
+msgid "Not available on %s."
+msgstr "Ei saatavilla: %s."
+
+#: src/SLN/Admin/WeekPreview.php:525
+msgid "Closed"
+msgstr "Suljettu"
+
+#: src/SLN/Admin/WeekPreview.php:526
+msgid "Open all day"
+msgstr "Auki koko päivän"
+
+#: src/SLN/Admin/WeekPreview.php:527
+msgid "Closed all week."
+msgstr "Suljettu koko viikon."
+
+#: src/SLN/Admin/WeekPreview.php:528
+msgid "Open every day, at any time."
+msgstr "Auki joka päivä, mihin aikaan tahansa."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:530
+msgid "Open %s, with different hours."
+msgstr "Auki %s, eri aikoina."
+
+#. translators: %s: days and opening hours
+#: src/SLN/Admin/WeekPreview.php:532
+msgid "Open %s."
+msgstr "Auki %s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:534
+msgid "Closed on %s."
+msgstr "Suljettu: %s."
+
+#: src/SLN/Admin/WeekPreview.php:574
+msgid "Morning"
+msgstr "Aamu"
+
+#: src/SLN/Admin/WeekPreview.php:575
+msgid "Afternoon"
+msgstr "Iltapäivä"
+
+#: src/SLN/Admin/WeekPreview.php:576
+msgid "Evening"
+msgstr "Ilta"
+
+#. translators: 1: days, 2: opening hours, for example "Mon–Sat, 9:00–18:00"
+#: src/SLN/Admin/WeekPreview.php:647
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/SLN/Admin/WeekPreview.php:670
+msgid "every day"
+msgstr "joka päivä"
+
+#: src/SLN/Admin/WeekPreview.php:707
+msgid "There are no rules here, so these are the opening hours of the salon."
+msgstr "Tässä ei ole sääntöjä, joten nämä ovat salongin aukioloajat."
+
+#: src/SLN/Admin/WeekPreview.php:708
+msgid "There are no rules here, so these are the opening hours of the shop."
+msgstr "Tässä ei ole sääntöjä, joten nämä ovat liikkeen aukioloajat."
+
+#: src/SLN/Admin/WeekPreview.php:704
+msgid "This shop has no rules for this assistant, so the main rules apply."
+msgstr ""
+"Tällä liikkeellä ei ole sääntöjä tälle henkilölle, joten pääsäännöt ovat "
+"voimassa."
+
+#: src/SLN/Admin/WeekPreview.php:702
+msgid ""
+"This shop has no rules of its own, so it follows the opening hours of the "
+"salon."
+msgstr ""
+"Tällä liikkeellä ei ole omia sääntöjä, joten se noudattaa salongin "
+"aukioloaikoja."
+
+#. translators: %d: rule number
+#: src/SLN/Admin/WeekPreview.php:725
+msgid "Rule %d replaces your all-year rules this week."
+msgstr "Sääntö %d korvaa koko vuoden sääntösi tällä viikolla."
+
+#. translators: 1: rule number, 2: days
+#: src/SLN/Admin/WeekPreview.php:727
+msgid "Rule %1$d replaces your all-year rules on %2$s."
+msgstr "Sääntö %1$d korvaa koko vuoden sääntösi: %2$s."
+
+#. translators: %s: days
+#: src/SLN/Admin/WeekPreview.php:733
+msgid "No rule covers %s: all your rules have dates, so other days are closed."
+msgstr ""
+"Mikään sääntö ei kata ajankohtaa %s: kaikilla säännöilläsi on päivämäärät, "
+"joten muut päivät ovat suljettuja."
+
+#: src/SLN/Admin/WeekPreview.php:734
+msgid "this week"
+msgstr "tämä viikko"
+
+#. translators: 1: rule number, 2: service name
+#: src/SLN/Admin/WeekPreview.php:756
+msgid "Rule %1$d is for one service only: %2$s."
+msgstr "Sääntö %1$d koskee vain yhtä palvelua: %2$s."
+
+#. translators: 1: date, 2: "Rule 3" or "Holiday"
+#: src/SLN/Admin/WeekPreview.php:803
+msgid "Next change: %1$s (%2$s)"
+msgstr "Seuraava muutos: %1$s (%2$s)"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "On"
+msgstr "Päällä"
+
+#: src/SLN/AI/PageContext.php:606
+msgid "Off"
+msgstr "Pois"
+
+#: views/admin/settings/_nav.php:16, views/admin/settings/_nav.php:19
+msgid "Search settings"
+msgstr "Hae asetuksia"
+
+#: views/admin/settings/_nav.php:26
+msgid "Settings sections"
+msgstr "Asetusten osiot"
+
+#: views/admin/settings/_nav.php:52
+msgid "Need a hand?"
+msgstr "Tarvitsetko apua?"
+
+#: views/admin/settings/_nav.php:53
+msgid "Chat with support"
+msgstr "Keskustele tuen kanssa"
+
+#: views/admin/settings/_preview.php:17
+msgid "Hide preview"
+msgstr "Piilota esikatselu"
+
+#: views/admin/settings/_rail_booking.php:13,
+#: views/admin/settings/_rail_booking.php:16
+msgid "Slot preview"
+msgstr "Aikojen esikatselu"
+
+#: views/admin/settings/_rail_booking.php:30
+msgid "Previous open day"
+msgstr "Edellinen aukiolopäivä"
+
+#: views/admin/settings/_rail_booking.php:32
+msgid "Next open day"
+msgstr "Seuraava aukiolopäivä"
+
+#: views/admin/settings/_rail_booking.php:18
+msgid "Add a service to preview its start times."
+msgstr "Lisää palvelu esikatsellaksesi sen alkamisaikoja."
+
+#: views/admin/settings/_rail_booking.php:40,
+#: views/admin/settings/_rail_general.php:46
+msgid "Updates as you edit. Changes go live when you save."
+msgstr "Päivittyy muokatessasi. Muutokset tulevat voimaan, kun tallennat."
+
+#: views/admin/settings/_rail_booking.php:43
+msgid "Bookings and staff hours come on top"
+msgstr "Varaukset ja henkilökunnan työajat tulevat lisäksi"
+
+#: views/admin/settings/_rail_booking.php:45
+msgid ""
+"Times already booked, full capacity and assistants' own hours can hide more "
+"slots on the booking form."
+msgstr ""
+"Jo varatut ajat, täysi kapasiteetti ja henkilöiden omat työajat voivat "
+"piilottaa varauslomakkeelta lisää aikoja."
+
+#: views/admin/settings/_rail_booking.php:47
+msgid "Check staff hours"
+msgstr "Tarkista henkilökunnan työajat"
+
+#: views/admin/settings/_rail_general.php:22
+msgid "What customers see"
+msgstr "Mitä asiakkaat näkevät"
+
+#: views/admin/settings/_rail_general.php:36
+msgid "Choose an assistant"
+msgstr "Valitse henkilö"
+
+#: views/admin/settings/_save_bar.php:9
+msgid "Unsaved changes"
+msgstr "Tallentamattomia muutoksia"
+
+#: views/discount/metabox/discount_v2.php:50
+msgid "Kind of discount"
+msgstr "Alennuksen tyyppi"
+
+#: views/discount/metabox/discount_v2.php:60
+msgid "Customers get it by typing a code."
+msgstr "Asiakkaat saavat sen kirjoittamalla koodin."
+
+#: views/discount/metabox/discount_v2.php:61
+msgid ""
+"Given without a code when the booking meets the rules under “When it "
+"applies”."
+msgstr ""
+"Annetaan ilman koodia, kun varaus täyttää kohdan “Milloin se on voimassa” "
+"säännöt."
+
+#: views/discount/metabox/discount_v2.php:78
+msgid "Customers type it at checkout."
+msgstr "Asiakkaat kirjoittavat sen kassalla."
+
+#: views/discount/metabox/discount_v2.php:84
+msgid "Unit"
+msgstr "Yksikkö"
+
+#: views/discount/metabox/discount_v2.php:98
+msgid "Taken off the booking total."
+msgstr "Vähennetään varauksen kokonaissummasta."
+
+#. translators: 1, 2: names the options had in older versions
+#: views/discount/metabox/discount_v2.php:100,
+#: views/discount/metabox/discount_v2.php:208
+msgid "Was “%1$s” and “%2$s”."
+msgstr "Oli “%1$s” ja “%2$s”."
+
+#: views/discount/metabox/discount_v2.php:105
+msgid "When it applies"
+msgstr "Milloin se on voimassa"
+
+#: views/discount/metabox/discount_v2.php:116
+msgid "Both days included."
+msgstr "Molemmat päivät mukaan lukien."
+
+#: views/discount/metabox/discount_v2.php:119
+msgid "Applies automatically when"
+msgstr "Voimassa automaattisesti, kun"
+
+#: views/discount/metabox/discount_v2.php:120
+msgid "Every rule must be true."
+msgstr "Jokaisen säännön on täytyttävä."
+
+#: views/discount/metabox/discount_v2.php:134
+msgid "Bookings by the customer"
+msgstr "Asiakkaan varaukset"
+
+#: views/discount/metabox/discount_v2.php:135
+msgid "Total spent by the customer"
+msgstr "Asiakkaan käyttämä kokonaissumma"
+
+#: views/discount/metabox/discount_v2.php:137
+msgid "Date period"
+msgstr "Ajanjakso"
+
+#: views/discount/metabox/discount_v2.php:156
+msgid "At least this many bookings"
+msgstr "Vähintään näin monta varausta"
+
+#. translators: %s: currency symbol
+#: views/discount/metabox/discount_v2.php:162
+msgid "At least this much spent (%s)"
+msgstr "Vähintään näin paljon käytetty (%s)"
+
+#: views/discount/metabox/discount_v2.php:167
+msgid "At least this many points"
+msgstr "Vähintään näin monta pistettä"
+
+#: views/discount/metabox/discount_v2.php:195
+msgid "Limits"
+msgstr "Rajoitukset"
+
+#: views/discount/metabox/discount_v2.php:198
+msgid "Total uses"
+msgstr "Käyttökerrat yhteensä"
+
+#: views/discount/metabox/discount_v2.php:202
+msgid "Uses per customer"
+msgstr "Käyttökerrat asiakasta kohden"
+
+#: views/discount/metabox/discount_v2.php:206
+msgid "Empty means no limit."
+msgstr "Tyhjä tarkoittaa, ettei rajaa ole."
+
+#: views/discount/metabox/discount_v2.php:212
+msgid "Select none to use it on every service, also the ones you add later."
+msgstr ""
+"Älä valitse mitään käyttääksesi sitä kaikissa palveluissa, myös myöhemmin "
+"lisättävissä."
+
+#: views/discount/metabox/discount_v2.php:229
+msgid "None selected: it applies to every service."
+msgstr "Mitään ei valittu: se koskee kaikkia palveluja."
+
+#: views/discount/metabox/discount_v2.php:241
+msgid "Select none to use it with every assistant."
+msgstr "Älä valitse mitään käyttääksesi sitä kaikkien henkilöiden kanssa."
+
+#: views/discount/metabox/discount_v2.php:248
+msgid "Shops"
+msgstr "Liikkeet"
+
+#: views/discount/metabox/discount_v2.php:255
+msgid "Select none to use it in every shop."
+msgstr "Älä valitse mitään käyttääksesi sitä kaikissa liikkeissä."
+
+#: views/discount/metabox/discount_v2.php:261
+msgid "Exclusions"
+msgstr "Poissulkemiset"
+
+#: views/discount/metabox/discount_v2.php:263
+msgid "The discount is not given for bookings on these days or hours."
+msgstr "Alennusta ei anneta varauksille näinä päivinä tai aikoina."
+
+#: views/discount/metabox/discount_v2.php:270
+msgid "Visibility and e-mails"
+msgstr "Näkyvyys ja sähköpostit"
+
+#: views/discount/metabox/discount_v2.php:276
+msgid "Show in Booking My Account"
+msgstr "Näytä Oma tili -sivulla"
+
+#: views/discount/metabox/discount_v2.php:277
+msgid "Customers see this offer on their account page."
+msgstr "Asiakkaat näkevät tämän tarjouksen tilisivullaan."
+
+#: views/discount/metabox/discount_v2.php:283
+msgid "Add to booking e-mails as a special offer"
+msgstr "Lisää varaussähköposteihin erikoistarjouksena"
+
+#: views/discount/metabox/discount_v2.php:284
+msgid "Shown in the booking e-mails customers receive."
+msgstr "Näytetään asiakkaiden saamissa varaussähköposteissa."
+
+#: views/discount/metabox/discount_v2.php:285
+msgid "Notify this discout by email"
+msgstr "Ilmoita tästä alennuksesta sähköpostitse"
+
+#: views/discount/metabox/discount_v2.php:292
+msgid "Usage history"
+msgstr "Käyttöhistoria"
+
+#: views/discount/metabox/discount_v2.php:304
+msgid "Bookings that used this discount."
+msgstr "Varaukset, joissa tätä alennusta käytettiin."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr "Ei päiviä"
+
+#. translators: %d: position of the rule in the list
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:73
+msgid "Exclusion %d"
+msgstr "Poissulkeminen %d"
+
+#. translators: 1: position of the rule in the list, 2: summary of the rule
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:75
+msgid "Exclusion %1$d removed: %2$s"
+msgstr "Poissulkeminen %1$d poistettu: %2$s"
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:77
+msgid "No exclusions: the discount can be used on any day, at any time."
+msgstr ""
+"Ei poissulkemisia: alennusta voi käyttää minä päivänä tahansa, mihin aikaan "
+"tahansa."
+
+#: views/discount/metabox/_discount_exclusion_rules_v2.php:116
+msgid "Add exclusion"
+msgstr "Lisää poissulkeminen"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:107
+msgid "Weekend"
+msgstr "Viikonloppu"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:110
+msgid "No days chosen: this rule excludes nothing."
+msgstr "Päiviä ei valittu: tämä sääntö ei sulje pois mitään."
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:119
+msgid "Only some hours"
+msgstr "Vain osa tunneista"
+
+#: views/discount/metabox/_discount_exclusion_rule_row_v2.php:177
+msgid "Outside these dates the rule excludes nothing."
+msgstr "Näiden päivien ulkopuolella sääntö ei sulje pois mitään."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:15
+msgid ""
+"Online rescheduling is not available. Please contact us to move your booking."
+msgstr ""
+"Siirto verkossa ei ole käytettävissä. Ota meihin yhteyttä siirtääksesi "
+"varauksesi."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:20
+msgid "This booking can’t be moved. Please contact us."
+msgstr "Tätä varausta ei voi siirtää. Ota meihin yhteyttä."
+
+#: src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:28
+msgid "It is too late to move this booking online. Please contact us."
+msgstr ""
+"On liian myöhäistä siirtää tätä varausta verkossa. Ota meihin yhteyttä."
+
+#: src/SLN/Action/Ajax/SendBulkFeedback.php:22
+msgid "Turn on email or SMS for review requests and save, then try again."
+msgstr ""
+"Ota arvostelupyyntöjen sähköposti tai SMS käyttöön ja tallenna, sitten yritä "
+"uudelleen."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:12
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Istuntosi on vanhentunut. Lataa sivu uudelleen ja yritä uudelleen."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:29
+msgid "Choose a provider first."
+msgstr "Valitse ensin palveluntarjoaja."
+
+#: src/SLN/Action/Ajax/SendTestSms.php:36
+msgid ""
+"Twilio did not recognize your details. Copy the Account SID and the Auth "
+"Token again."
+msgstr ""
+"Twilio ei tunnistanut tietojasi. Kopioi Account SID ja Auth Token uudelleen."
+
+#. translators: %d: customer ID
+#: src/SLN/Admin/Customers/List.php:42
+msgid "Customer %d"
+msgstr "Asiakas %d"
+
+#: src/SLN/Admin/Customers/ListV2.php:31
+msgid "Last visit"
+msgstr "Viimeisin käynti"
+
+#: src/SLN/Admin/Customers/ListV2.php:69
+msgid "Not seen for a while"
+msgstr "Ei käynyt vähään aikaan"
+
+#: src/SLN/Admin/Customers/ListV2.php:70
+msgid "With no-shows"
+msgstr "Saapumatta jääneitä"
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:85
+msgid "Added in the last %d days, with no older bookings."
+msgstr "Lisätty viimeisen %d päivän aikana, ei vanhempia varauksia."
+
+#. translators: %d: number of days
+#: src/SLN/Admin/Customers/ListV2.php:88
+msgid "Last visit more than %d days ago and nothing booked."
+msgstr "Viimeisin käynti yli %d päivää sitten eikä mitään varattuna."
+
+#: src/SLN/Admin/Customers/ListV2.php:90
+msgid "Missed at least one booking without canceling it."
+msgstr "Jättänyt ainakin yhden varauksen väliin peruuttamatta sitä."
+
+#: src/SLN/Admin/Customers/ListV2.php:120
+msgid "Last visit, newest first"
+msgstr "Viimeisin käynti, uusin ensin"
+
+#: src/SLN/Admin/Customers/ListV2.php:121
+msgid "Last visit, oldest first"
+msgstr "Viimeisin käynti, vanhin ensin"
+
+#: src/SLN/Admin/Customers/ListV2.php:123
+msgid "Name, A to Z"
+msgstr "Nimi, A–Ö"
+
+#: src/SLN/Admin/Customers/ListV2.php:124
+msgid "Name, Z to A"
+msgstr "Nimi, Ö–A"
+
+#: src/SLN/Admin/Customers/ListV2.php:125
+msgid "Most spent"
+msgstr "Eniten käyttänyt"
+
+#: src/SLN/Admin/Customers/ListV2.php:126
+msgid "Most bookings"
+msgstr "Eniten varauksia"
+
+#: src/SLN/Admin/Customers/ListV2.php:160
+msgid "Search by name, email or phone"
+msgstr "Hae nimen, sähköpostin tai puhelinnumeron mukaan"
+
+#: src/SLN/Admin/Customers/ListV2.php:158
+msgid "Search by name or email"
+msgstr "Hae nimen tai sähköpostin mukaan"
+
+#: src/SLN/Admin/Customers/ListV2.php:156
+msgid "Search by name or phone"
+msgstr "Hae nimen tai puhelinnumeron mukaan"
+
+#: src/SLN/Admin/Customers/ListV2.php:154
+msgid "Search by name"
+msgstr "Hae nimen mukaan"
+
+#: src/SLN/Admin/Customers/ListV2.php:170
+msgid "Search"
+msgstr "Hae"
+
+#: src/SLN/Admin/Customers/ListV2.php:173
+msgid "Sort by"
+msgstr "Lajittele"
+
+#: src/SLN/Admin/Customers/ListV2.php:198
+msgid ""
+"No customers yet. They are added by themselves with their first booking, or "
+"you can add one now."
+msgstr ""
+"Ei vielä asiakkaita. Heidät lisätään automaattisesti ensimmäisen varauksen "
+"yhteydessä, tai voit lisätä asiakkaan nyt."
+
+#: src/SLN/Admin/Customers/ListV2.php:196
+msgid "No customers here right now."
+msgstr "Täällä ei ole asiakkaita juuri nyt."
+
+#: src/SLN/Admin/Customers/ListV2.php:192
+msgid "No customers match “%s”. Check the spelling or try part of the name."
+msgstr ""
+"Mikään asiakas ei vastaa hakua “%s”. Tarkista kirjoitusasu tai kokeile osaa "
+"nimestä."
+
+#: src/SLN/Admin/Customers/ListV2.php:223
+msgid "No visits yet"
+msgstr "Ei vielä käyntejä"
+
+#. translators: %s: number of bookings
+#: src/SLN/Admin/Customers/ListV2.php:227
+msgid "%s booking"
+msgid_plural "%s bookings"
+msgstr[0] "%s varaus"
+msgstr[1] "%s varausta"
+
+#. translators: %s: number of missed bookings
+#: src/SLN/Admin/Customers/ListV2.php:241
+msgid "%s no-show"
+msgid_plural "%s no-shows"
+msgstr[0] "%s saapumatta jäänyt"
+msgstr[1] "%s saapumatta jäänyttä"
+
+#: src/SLN/Admin/Customers/Profile.php:111
+msgctxt "customer since, PHP date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: src/SLN/Admin/Customers/Profile.php:135
+msgid "less than 1"
+msgstr "alle 1"
+
+#: src/SLN/Admin/Customers/Profile.php:210
+msgid "Didn’t show up"
+msgstr "Ei saapunut"
+
+#. translators: %s: date and time
+#: src/SLN/Admin/Customers/Profile.php:216
+msgid "Didn’t show up. Marked on %s."
+msgstr "Ei saapunut. Merkitty %s."
+
+#: src/SLN/Admin/Customers/Profile.php:213
+msgid "Didn’t show up. Marked on %1$s by %2$s."
+msgstr "Ei saapunut. Merkitty %1$s, merkitsijä %2$s."
+
+#: src/SLN/Admin/Customers/Profile.php:231
+msgid "Open"
+msgstr "Avaa"
+
+#: src/SLN/Admin/Customers/Profile.php:236
+msgid "Move to trash"
+msgstr "Siirrä roskakoriin"
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:304
+msgid ""
+"Hi [NAME],\r\n"
+"It's been a while since your last visit, would you like to book a new "
+"appointment with us?\r\n"
+"\r\n"
+"We look forward to seeing you again."
+msgstr ""
+"Hei [NAME],\r\n"
+"edellisestä käynnistäsi on jo aikaa. Haluaisitko varata uuden ajan meiltä?"
+"\r\n"
+"\r\n"
+"Odotamme innolla, että näemme sinut taas."
+
+#: src/SLN/Admin/SettingTabs/GeneralTab.php:309
+msgid ""
+"Hi [NAME],\r\n"
+"would you like to leave a review on your last appointment at [SALON NAME]?"
+"\r\n"
+"Your feedback will help us improve our services and give you a better "
+"experience in the future."
+msgstr ""
+"Hei [NAME],\r\n"
+"haluaisitko jättää arvostelun viimeisimmästä käynnistäsi salongissa [SALON "
+"NAME]?\r\n"
+"Palautteesi auttaa meitä parantamaan palvelujamme ja tarjoamaan sinulle "
+"entistä paremman kokemuksen."
+
+#: src/SLN/AI/REST/Controller.php:663
+msgid "This change is saved by the page itself: use “Apply and save”."
+msgstr "Sivu tallentaa tämän muutoksen itse: käytä “Ota käyttöön ja tallenna”."
+
+#: src/SLN/AI/REST/Controller.php:757, src/SLN/AI/REST/Controller.php:933,
+#: src/SLN/AI/Tools/PageFields.php:126
+msgid "Open the page where the change was made and use “Undo change” there."
+msgstr "Avaa sivu, jolla muutos tehtiin, ja käytä siellä “Kumoa muutos”."
+
+#: src/SLN/AI/REST/Controller.php:900
+msgid "This conversation expired. Send a new message."
+msgstr "Tämä keskustelu on vanhentunut. Lähetä uusi viesti."
+
+#: src/SLN/AI/REST/Controller.php:995
+msgid ""
+"The previous values could not be saved. Check the highlighted fields and "
+"save again."
+msgstr ""
+"Aiempia arvoja ei voitu tallentaa. Tarkista korostetut kentät ja tallenna "
+"uudelleen."
+
+#: src/SLN/AI/REST/Controller.php:992
+msgid "Change undone and saved."
+msgstr "Muutos kumottu ja tallennettu."
+
+#. translators: %s: list of field labels
+#: src/SLN/AI/REST/Controller.php:1022
+msgid ""
+"The page did not save: %s. Check the message at the top of the page, fix the "
+"field and save again."
+msgstr ""
+"Sivu ei tallentunut: %s. Tarkista sivun yläreunan viesti, korjaa kenttä ja "
+"tallenna uudelleen."
+
+#: src/SLN/AI/REST/Controller.php:1023
+msgid "the change"
+msgstr "muutos"
+
+#: src/SLN/AI/REST/Controller.php:1009
+msgid "Saved."
+msgstr "Tallennettu."
+
+#: src/SLN/AI/Tools/PageFields.php:47, src/SLN/AI/Tools/PageFields.php:52
+msgid "This tool does not change anything."
+msgstr "Tämä työkalu ei muuta mitään."
+
+#: src/SLN/AI/Tools/PageFields.php:117
+msgid ""
+"This change is saved by the page itself: use “Apply and save” on the page "
+"where it was proposed."
+msgstr ""
+"Sivu tallentaa tämän muutoksen itse: käytä “Ota käyttöön ja tallenna” sillä "
+"sivulla, jolla se ehdotettiin."
 
 #~ msgid "Upcoming reservations"
 #~ msgstr "Maksamattomat varaukset"

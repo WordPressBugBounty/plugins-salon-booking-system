@@ -132,6 +132,35 @@ abstract class SLN_AI_Tools_Abstract
 			$s->set($k, $v);
 		}
 		$s->save();
+		$this->mirrorToCurrentShop($values);
+		do_action('sln.settings.save.after');
+	}
+
+	/**
+	 * Same as the settings form (SLN_Admin_SettingTabs_AbstractTab::saveSettings()):
+	 * with Multi-Shops, the current shop's own copy of these keys is updated too,
+	 * otherwise it keeps winning over the new value.
+	 *
+	 * @param array $values
+	 */
+	protected function mirrorToCurrentShop(array $values)
+	{
+		if (! class_exists('\SalonMultishop\Addon')) {
+			return;
+		}
+		try {
+			$addon = \SalonMultishop\Addon::getInstance();
+			$shop  = $addon && method_exists($addon, 'getCurrentShop') ? $addon->getCurrentShop() : null;
+			if ($shop && method_exists($shop, 'setMeta')) {
+				foreach ($values as $k => $v) {
+					if (! is_null($v)) {
+						$shop->setMeta($k, $v);
+					}
+				}
+			}
+		} catch (\Exception $e) {
+			SLN_Plugin::addLog('AI settings: shop-specific save failed: ' . $e->getMessage());
+		}
 	}
 
 	/**

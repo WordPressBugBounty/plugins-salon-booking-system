@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Пӯшидан"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Навбатӣ"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Захира кардан"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Чӣ нав аст"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking намуди нав дорад"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Ҳамон имкониятҳо, вале осонтар ёфт мешаванд. Ин аст он чи тағйир ёфт:"
+
+msgid "Clearer pages"
+msgstr "Саҳифаҳои равшантар"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Хизматҳо, ёрдамчиён, муштариён ва танзимот ба бахшҳое тақсим шудаанд, ки онҳоро кушодан ва пӯшидан мумкин аст, ҳар яке бо хулосаи кӯтоҳ."
+
+msgid "Search on every list"
+msgstr "Ҷустуҷӯ дар ҳар рӯйхат"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Натиҷаҳо ҳангоми навиштан нав мешаванд. Филтрҳои фармоишҳо дарҳол пас аз интихоб татбиқ мешаванд."
+
+msgid "Save without scrolling"
+msgstr "Захира бе варақзанӣ"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Вақте ки чизеро тағйир медиҳед, тугмаи «Захира кардан» дар поёни экран мемонад."
+
+msgid "Old names are still shown"
+msgstr "Номҳои кӯҳна ҳоло ҳам нишон дода мешаванд"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Майдоне, ки номаш иваз шудааст, номи кӯҳнаашро нишон медиҳад, масалан %s"
+
+msgid "Was “Hide prices”."
+msgstr "Пештар: «Пинҳон кардани нархҳо»."
+
+msgid "Can’t find a setting?"
+msgstr "Танзимотро ёфта наметавонед?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Аз ёрдамчии AI дар гӯшаи ҳар саҳифаи танзимот пурсед. Он нишон медиҳад, ки танзим дар куҷост, ё онро ба ҷои шумо тағйир медиҳад."
+
+msgid "Take a 1-minute tour"
+msgstr "Шиносоии 1-дақиқаӣ"
+
+msgid "Got it"
+msgstr "Фаҳмидам"
+
+msgid "Prefer the old layout for now?"
+msgstr "Ҳоло намуди кӯҳнаро бартарӣ медиҳед?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Дар Танзимот → Услуб баргардонед"
+
+msgid "New"
+msgstr "Нав"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Қадами %1$d аз %2$d"
+
+msgid "Skip tour"
+msgstr "Гузаштан аз шиносоӣ"
+
+msgid "Done"
+msgstr "Тайёр"
+
+msgid "Close the tour"
+msgstr "Пӯшидани шиносоӣ"
+
+msgid "Pages are now in sections"
+msgstr "Саҳифаҳо акнун ба бахшҳо тақсим шудаанд"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Барои кушодан ё пӯшидани бахш ба сарлавҳаи он клик кунед. Дар саҳифаҳои хизматҳо, ёрдамчиён ва муштариён бахши пӯшида хулосаи кӯтоҳи мундариҷаашро нишон медиҳад."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Ҳамин ки чизеро тағйир диҳед, ин сатр дар поёни экран пайдо мешавад. То он даме ки тағйиротро захира ё бекор накунед, он дар ҳамон ҷо мемонад."
+
+msgid "You have unsaved changes"
+msgstr "Шумо тағйироти захиранашуда доред"
+
+msgid "Discard"
+msgstr "Бекор кардан"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Аз ёрдамчии AI дар ҳамин ҷо пурсед. Он нишон медиҳад, ки танзим дар куҷост, ё онро ба ҷои шумо тағйир медиҳад."

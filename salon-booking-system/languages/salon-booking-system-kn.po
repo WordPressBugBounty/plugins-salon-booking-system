@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "ಮುಚ್ಚಿ"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "ಮುಂದೆ"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "ಉಳಿಸಿ"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "ಹೊಸತೇನು"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking ಹೊಸ ರೂಪ ಪಡೆದಿದೆ"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "ಅದೇ ವೈಶಿಷ್ಟ್ಯಗಳು, ಹುಡುಕಲು ಇನ್ನಷ್ಟು ಸುಲಭ. ಬದಲಾದದ್ದು ಇಲ್ಲಿದೆ:"
+
+msgid "Clearer pages"
+msgstr "ಸ್ಪಷ್ಟವಾದ ಪುಟಗಳು"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "ಸೇವೆಗಳು, ಸಹಾಯಕರು, ಗ್ರಾಹಕರು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನೀವು ತೆರೆಯಬಹುದಾದ ಮತ್ತು ಮುಚ್ಚಬಹುದಾದ ವಿಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಒಂದು ಚಿಕ್ಕ ಸಾರಾಂಶವಿದೆ."
+
+msgid "Search on every list"
+msgstr "ಪ್ರತಿ ಪಟ್ಟಿಯಲ್ಲೂ ಹುಡುಕಾಟ"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "ನೀವು ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಂತೆ ಫಲಿತಾಂಶಗಳು ನವೀಕರಣಗೊಳ್ಳುತ್ತವೆ. ಬುಕಿಂಗ್ ಫಿಲ್ಟರ್‌ಗಳು ಆಯ್ಕೆ ಮಾಡಿದ ತಕ್ಷಣ ಅನ್ವಯವಾಗುತ್ತವೆ."
+
+msgid "Save without scrolling"
+msgstr "ಸ್ಕ್ರಾಲ್ ಮಾಡದೆ ಉಳಿಸಿ"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "ನೀವು ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಿದಾಗ, ಉಳಿಸಿ ಬಟನ್ ಪರದೆಯ ಕೆಳಭಾಗದಲ್ಲೇ ಇರುತ್ತದೆ."
+
+msgid "Old names are still shown"
+msgstr "ಹಳೆಯ ಹೆಸರುಗಳು ಇನ್ನೂ ಕಾಣಿಸುತ್ತವೆ"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "ಮರುಹೆಸರಿಸಿದ ಕ್ಷೇತ್ರವು ತನ್ನ ಹಳೆಯ ಲೇಬಲ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ, ಉದಾಹರಣೆಗೆ %s"
+
+msgid "Was “Hide prices”."
+msgstr "ಹಿಂದೆ “ಬೆಲೆಗಳನ್ನು ಮರೆಮಾಡಿ” ಆಗಿತ್ತು."
+
+msgid "Can’t find a setting?"
+msgstr "ಸೆಟ್ಟಿಂಗ್ ಸಿಗುತ್ತಿಲ್ಲವೇ?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "ಯಾವುದೇ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪುಟದ ಮೂಲೆಯಲ್ಲಿರುವ AI ಸಹಾಯಕರನ್ನು ಕೇಳಿ. ಸೆಟ್ಟಿಂಗ್ ಎಲ್ಲಿದೆ ಎಂದು ಅದು ತೋರಿಸುತ್ತದೆ, ಅಥವಾ ನಿಮಗಾಗಿ ಅದನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ."
+
+msgid "Take a 1-minute tour"
+msgstr "1 ನಿಮಿಷದ ಪ್ರವಾಸ ಕೈಗೊಳ್ಳಿ"
+
+msgid "Got it"
+msgstr "ಅರ್ಥವಾಯಿತು"
+
+msgid "Prefer the old layout for now?"
+msgstr "ಸದ್ಯಕ್ಕೆ ಹಳೆಯ ವಿನ್ಯಾಸವೇ ಇಷ್ಟವೇ?"
+
+msgid "Switch back in Settings → Style"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಶೈಲಿಯಲ್ಲಿ ಹಿಂದಕ್ಕೆ ಬದಲಾಯಿಸಿ"
+
+msgid "New"
+msgstr "ಹೊಸದು"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ಹಂತ %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "ಪ್ರವಾಸ ಬಿಟ್ಟುಬಿಡಿ"
+
+msgid "Done"
+msgstr "ಮುಗಿದಿದೆ"
+
+msgid "Close the tour"
+msgstr "ಪ್ರವಾಸ ಮುಚ್ಚಿ"
+
+msgid "Pages are now in sections"
+msgstr "ಪುಟಗಳು ಈಗ ವಿಭಾಗಗಳಲ್ಲಿವೆ"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "ವಿಭಾಗವನ್ನು ತೆರೆಯಲು ಅಥವಾ ಮುಚ್ಚಲು ಅದರ ಶೀರ್ಷಿಕೆಯ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ. ಸೇವೆಗಳು, ಸಹಾಯಕರು ಮತ್ತು ಗ್ರಾಹಕರ ಪುಟಗಳಲ್ಲಿ, ಮುಚ್ಚಿದ ವಿಭಾಗವು ಅದರೊಳಗಿನ ವಿಷಯದ ಚಿಕ್ಕ ಸಾರಾಂಶವನ್ನು ತೋರಿಸುತ್ತದೆ."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "ನೀವು ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಿದ ತಕ್ಷಣ, ಈ ಪಟ್ಟಿ ಪರದೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ. ನೀವು ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸುವವರೆಗೆ ಅಥವಾ ತ್ಯಜಿಸುವವರೆಗೆ ಅದು ಅಲ್ಲೇ ಇರುತ್ತದೆ."
+
+msgid "You have unsaved changes"
+msgstr "ಉಳಿಸದ ಬದಲಾವಣೆಗಳಿವೆ"
+
+msgid "Discard"
+msgstr "ತ್ಯಜಿಸಿ"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ಇಲ್ಲಿ AI ಸಹಾಯಕರನ್ನು ಕೇಳಿ. ಸೆಟ್ಟಿಂಗ್ ಎಲ್ಲಿದೆ ಎಂದು ಅದು ತೋರಿಸುತ್ತದೆ, ಅಥವಾ ನಿಮಗಾಗಿ ಅದನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ."

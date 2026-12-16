@@ -15,4 +15,4 @@ $replaces = array(
     '{code}' => $code
 );
 $message = str_replace(array_keys($replaces), array_values($replaces), __("Hi, \nthis is your verification code on {salon}: \n{code} \nThank you very much. \n{salon} \n{address} \n{phone} \n{email}", 'salon-booking-system'));
-echo $plugin->getSettings()->get('sms_ascii_mode') ? remove_accents($message) : $message;
+echo SLN_Service_Sms::prepareText($message, false);

@@ -7,6 +7,10 @@ class SLN_Action_Install
     public static function execute($force = false)
     {
         $has_settings = (bool)get_option(SLN_Settings::KEY) ? count(get_option(SLN_Settings::KEY)) > 2 : false;
+        if (!$has_settings) {
+            // A new site never knew the classic admin: no "new look" card.
+            SLN_Admin_V2Welcome::markNewInstall();
+        }
         if (!$has_settings || $force) {
 
             $data = require SLN_PLUGIN_DIR . '/_install_data.php';

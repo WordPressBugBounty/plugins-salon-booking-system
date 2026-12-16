@@ -10,12 +10,12 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
             $plugin->format()->time($booking->getTime()),
 	    $booking->getDisplayName(),
 	    $plugin->getSettings()->get('gen_name') ? $plugin->getSettings()->get('gen_name') : get_bloginfo('name'),
-	    '<br/>',
-	    '<br/>',
-	    '<br/>',
-	    '<br/>'
+	    "\n",
+	    "\n",
+	    "\n",
+	    "\n"
 	),
 	$updated_message
     );
 ?>
-<p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;color:#505050;font-size:20px"><?php echo esc_html($updated_message) ?></p>
+<p style="Margin:0;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;font-family:'open sans', 'helvetica neue', helvetica, arial, sans-serif;line-height:30px;color:#505050;font-size:20px"><?php echo nl2br(esc_html($updated_message)) ?></p>

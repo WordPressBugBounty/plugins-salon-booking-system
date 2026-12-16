@@ -5,7 +5,18 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /**
  * @var $plugin SLN_Plugin
  * @var $availabilities array
+ * @var $rule_editor bool opts a screen in to the admin UI v2 rule editor
  */
+if (!empty($rule_editor) && SLN_Action_InitScripts::isAdminUiV2()) {
+	echo $plugin->loadView('settings/_rule_editor', array(
+		'availabilities' => $availabilities,
+		'base' => $base,
+		'show_specific_dates' => !empty($show_specific_dates),
+		'empty_note' => isset($empty_note) ? $empty_note : '',
+		'embedded' => !empty($embedded),
+	));
+	return;
+}
 
 $label = __('On-line booking available days', 'salon-booking-system');
 $block = __(

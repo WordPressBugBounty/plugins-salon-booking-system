@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Xir"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Xiga"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Kaydi"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Waxa cusub"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking waxay leedahay muuqaal cusub"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Isla astaamihii, laakiin si fudud ayaa loo helaa. Waa kuwan waxa isbeddelay:"
+
+msgid "Clearer pages"
+msgstr "Bogag ka cad"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Adeegyada, kaaliyayaasha, macaamiisha iyo dejimaha waxaa loo qaybiyay qaybo aad furto oo xirto, mid walbana wuxuu leeyahay soo koobid gaaban."
+
+msgid "Search on every list"
+msgstr "Ka raadi liis kasta"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Natiijooyinku way cusboonaadaan markaad qorayso. Shaandhooyinka ballamaha isla markiiba way dhaqan galaan markaad doorato."
+
+msgid "Save without scrolling"
+msgstr "Kaydi adigoon hoos u dhaqaaqin"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Markaad wax beddesho, badhanka Kaydi wuxuu ku sii jiraa xagga hoose ee shaashadda."
+
+msgid "Old names are still shown"
+msgstr "Magacyadii hore weli waa la muujiyaa"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Goob magaceeda la beddelay waxay muujisaa calaamaddeedii hore, sida %s"
+
+msgid "Was “Hide prices”."
+msgstr "Waxay ahayd “Qari qiimaha”."
+
+msgid "Can’t find a setting?"
+msgstr "Ma heli kartid dejin?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Weydii kaaliyaha AI ee ku yaal geeska bog kasta oo dejimaha ah. Wuxuu ku tusayaa meesha dejintu ku taal, ama wuu kuu beddelayaa."
+
+msgid "Take a 1-minute tour"
+msgstr "Samee socdaal 1 daqiiqo ah"
+
+msgid "Got it"
+msgstr "Waan fahmay"
+
+msgid "Prefer the old layout for now?"
+msgstr "Ma door bidaysaa naqshaddii hore hadda?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Dib ugu beddel Dejimaha → Qaabka"
+
+msgid "New"
+msgstr "Cusub"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Tallaabada %1$d ee %2$d"
+
+msgid "Skip tour"
+msgstr "Ka bood socdaalka"
+
+msgid "Done"
+msgstr "La dhammeeyay"
+
+msgid "Close the tour"
+msgstr "Xir socdaalka"
+
+msgid "Pages are now in sections"
+msgstr "Bogagga hadda waxay ku jiraan qaybo"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Guji cinwaan si aad u furto ama u xirto qaybta. Adeegyada, kaaliyayaasha iyo macaamiisha, qayb xiran waxay muujisaa soo koobid gaaban oo ah waxa ku jira."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Isla markaad wax beddesho, barkan wuxuu ka soo muuqanayaa xagga hoose ee shaashadda. Halkaas ayuu joogayaa ilaa aad kaydiso ama tuurto isbeddellada."
+
+msgid "You have unsaved changes"
+msgstr "Waxaad haysataa isbeddello aan la kaydin"
+
+msgid "Discard"
+msgstr "Tuur"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Halkan ku weydii kaaliyaha AI. Wuxuu ku tusayaa meesha dejintu ku taal, ama wuu kuu beddelayaa."

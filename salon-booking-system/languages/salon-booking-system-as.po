@@ -3120,7 +3120,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "বন্ধ কৰক"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6573,7 +6573,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr "পিছলৈ"
+msgstr "পৰৱৰ্তী"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6649,7 +6649,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "সংৰক্ষণ কৰক"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12176,3 +12176,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "নতুন কি আছে"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking-ৰ নতুন ৰূপ"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "একেই সুবিধাসমূহ, বিচাৰি পোৱা সহজ। কি সলনি হ'ল চাওক:"
+
+msgid "Clearer pages"
+msgstr "অধিক স্পষ্ট পৃষ্ঠা"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "সেৱা, সহায়ক, গ্ৰাহক আৰু ব্যৱস্থাপনা এনে শাখাত ভগোৱা হৈছে যিবোৰ আপুনি খুলিব আৰু বন্ধ কৰিব পাৰে, প্ৰতিটোতে এটা চমু সাৰাংশ আছে।"
+
+msgid "Search on every list"
+msgstr "প্ৰতিটো তালিকাত সন্ধান"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "আপুনি টাইপ কৰাৰ লগে লগে ফলাফল আপডেট হয়। বুকিং ফিল্টাৰ বাছনি কৰাৰ লগে লগে প্ৰযোজ্য হয়।"
+
+msgid "Save without scrolling"
+msgstr "স্ক্ৰ'ল নকৰাকৈ সংৰক্ষণ কৰক"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "আপুনি কিবা সলনি কৰিলে, সংৰক্ষণ কৰক বুটামটো স্ক্ৰীণৰ তলত থাকে।"
+
+msgid "Old names are still shown"
+msgstr "পুৰণি নামবোৰ এতিয়াও দেখুওৱা হয়"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "নাম সলনি কৰা ফিল্ডে ইয়াৰ পুৰণি লেবেল দেখুৱায়, যেনে %s"
+
+msgid "Was “Hide prices”."
+msgstr "আগতে “মূল্য লুকুৱাওক”।"
+
+msgid "Can’t find a setting?"
+msgstr "ছেটিং বিচাৰি পোৱা নাই নেকি?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "যিকোনো ব্যৱস্থাপনা পৃষ্ঠাৰ চুকত থকা AI সহায়কক সোধক। ই আপোনাক ছেটিংটো ক'ত আছে দেখুৱাই দিয়ে, বা আপোনাৰ বাবে সলনি কৰি দিয়ে।"
+
+msgid "Take a 1-minute tour"
+msgstr "1 মিনিটৰ পৰিচিতি চাওক"
+
+msgid "Got it"
+msgstr "বুজি পালোঁ"
+
+msgid "Prefer the old layout for now?"
+msgstr "এতিয়াৰ বাবে পুৰণি লেআউট ভাল পায় নেকি?"
+
+msgid "Switch back in Settings → Style"
+msgstr "ব্যৱস্থাপনা → শৈলী-ত উভতি যাওক"
+
+msgid "New"
+msgstr "নতুন"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "পদক্ষেপ %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "পৰিচিতি এৰি যাওক"
+
+msgid "Done"
+msgstr "হ'ল"
+
+msgid "Close the tour"
+msgstr "পৰিচিতি বন্ধ কৰক"
+
+msgid "Pages are now in sections"
+msgstr "পৃষ্ঠাবোৰ এতিয়া শাখাত ভগোৱা হৈছে"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "শাখা খুলিবলৈ বা বন্ধ কৰিবলৈ এটা শিৰোনামত ক্লিক কৰক। সেৱা, সহায়ক আৰু গ্ৰাহকৰ পৃষ্ঠাত, বন্ধ শাখাই ইয়াৰ ভিতৰৰ বিষয়ৰ চমু সাৰাংশ দেখুৱায়।"
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "আপুনি কিবা সলনি কৰাৰ লগে লগে এই বাৰডাল স্ক্ৰীণৰ তলত দেখা যায়। আপুনি সংৰক্ষণ বা বাতিল নকৰালৈকে ই তাতেই থাকে।"
+
+msgid "You have unsaved changes"
+msgstr "আপোনাৰ অসংৰক্ষিত সলনিসমূহ আছে"
+
+msgid "Discard"
+msgstr "বাতিল কৰক"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "ইয়াত AI সহায়কক সোধক। ই আপোনাক ছেটিংটো ক'ত আছে দেখুৱাই দিয়ে, বা আপোনাৰ বাবে সলনি কৰি দিয়ে।"

@@ -203,6 +203,10 @@
 			var name = slugify(this.$el.find(LABEL_INPUT_SELECTOR).val());
 			var keys = getAllKeys();
 			var x = 0;
+			if(!name.replace(/_/g, '')){
+				// No Latin letter or number in the name: the field still needs a key of its own.
+				name = 'field_' + Date.now().toString(36);
+			}
 			while(keys.indexOf(name) !== -1){
 				name = name +'_'+ x++;
 			}

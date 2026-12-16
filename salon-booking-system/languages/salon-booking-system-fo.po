@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Lat aftur"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Næsta"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Goym"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Hvat er nýtt"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking hevur fingið nýtt útlit"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Somu funktiónir, lættari at finna. Her er tað, sum er broytt:"
+
+msgid "Clearer pages"
+msgstr "Greiðari síður"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Tænastur, assistentar, kundar og stillingar eru býttar sundur í partar, sum tú kanst lata upp og aftur, hvør við einum stuttum samandrátti."
+
+msgid "Search on every list"
+msgstr "Leita í øllum listum"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Úrslitini verða dagførd, meðan tú skrivar. Bílegingarfiltur verða nýtt, so skjótt sum tú velur tey."
+
+msgid "Save without scrolling"
+msgstr "Goym uttan at skrulla"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Tá ið tú broytir okkurt, verður knøtturin Goym verandi niðast á skíggjanum."
+
+msgid "Old names are still shown"
+msgstr "Gomul nøvn verða enn víst"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Ein umnevndur teigur vísir sítt gamla heiti, t.d. %s"
+
+msgid "Was “Hide prices”."
+msgstr "Æt áður „Fjal prísir“."
+
+msgid "Can’t find a setting?"
+msgstr "Finnur tú ikki eina stilling?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Spyr AI-hjálparan í horninum á eini og hvørji stillingarsíðu. Hann vísir tær, hvar stillingin er, ella broytir hana fyri teg."
+
+msgid "Take a 1-minute tour"
+msgstr "Tak eina rundferð á 1 minutt"
+
+msgid "Got it"
+msgstr "Skilt"
+
+msgid "Prefer the old layout for now?"
+msgstr "Vilt tú heldur hava gamla sniðið í løtuni?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Skift aftur í Stillingar → Snið"
+
+msgid "New"
+msgstr "Nýtt"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Stig %1$d av %2$d"
+
+msgid "Skip tour"
+msgstr "Leyp rundferðina um"
+
+msgid "Done"
+msgstr "Liðugt"
+
+msgid "Close the tour"
+msgstr "Lat rundferðina aftur"
+
+msgid "Pages are now in sections"
+msgstr "Síðurnar eru nú býttar í partar"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Trýst á eitt heiti fyri at lata partin upp ella aftur. Á tænastum, assistentum og kundum vísir ein afturlatin partur ein stuttan samandrátt av innihaldinum."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "So skjótt sum tú broytir okkurt, kemur hesin bjálkin til sjóndar niðast á skíggjanum. Hann verður verandi, til tú goymir ella vrakar broytingarnar."
+
+msgid "You have unsaved changes"
+msgstr "Tú hevur broytingar, sum ikki eru goymdar"
+
+msgid "Discard"
+msgstr "Vraka"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "Spyr AI-hjálparan her. Hann vísir tær, hvar stillingin er, ella broytir hana fyri teg."

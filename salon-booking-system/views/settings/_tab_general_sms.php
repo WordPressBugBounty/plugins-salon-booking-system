@@ -7,6 +7,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * @var $plugin SLN_Plugin
  * @var $helper SLN_Admin_Settings
  */
+if (SLN_Action_InitScripts::isAdminUiV2()) {
+    include $plugin->getViewFile('settings/_sms_settings');
+    return;
+}
 ?>
 <div id="sln-sms_services" class="sln-box sln-box--main sln-box--haspanel">
     <h2 class="sln-box-title sln-box__paneltitle"><?php esc_html_e('SMS services', 'salon-booking-system') ?></h2>

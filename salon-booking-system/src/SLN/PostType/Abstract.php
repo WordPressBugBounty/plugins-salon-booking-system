@@ -251,4 +251,29 @@ abstract class SLN_PostType_Abstract
     }
 
 
+
+    /**
+     * Services and assistants lists show every row (drag sorting needs them
+     * all: the repository criteria set nopaging), but WordPress still counted
+     * pages from the "per page" screen option: "1 of 10" over one full page.
+     * When the list query is unpaged, the page size is the number of rows.
+     * Screen Options (rendered after admin_head) keep the merchant's value.
+     *
+     * @param int $perPage
+     * @return int
+     */
+    public function onePageWhenUnpaged($perPage)
+    {
+        global $wp_query;
+        if (
+            did_action('admin_head')
+            || !($wp_query instanceof WP_Query)
+            || !$wp_query->get('nopaging')
+            || $wp_query->get('post_type') !== $this->getPostType()
+        ) {
+            return $perPage;
+        }
+
+        return max((int) $perPage, (int) $wp_query->found_posts, 1);
+    }
 }

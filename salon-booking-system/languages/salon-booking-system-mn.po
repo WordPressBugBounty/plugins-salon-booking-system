@@ -3116,7 +3116,7 @@ msgstr ""
 #: views/admin/calendar.php:1042 views/admin/extensions.php:511
 #: views/metabox/booking.php:1303 views/shortcode/_salon_date_pickers.php:31
 msgid "Close"
-msgstr ""
+msgstr "Хаах"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
@@ -6569,7 +6569,7 @@ msgstr ""
 #: views/admin/calendar.php:828
 #: views/shortcode/salon_booking_calendar/calendar_content.php:62
 msgid "Next"
-msgstr ""
+msgstr "Дараах"
 
 #: views/admin/calendar.php:835
 msgid "Day"
@@ -6645,7 +6645,7 @@ msgstr ""
 #: views/admin/calendar.php:1016 views/admin/_customer.php:445
 #: views/metabox/booking.php:1284
 msgid "Save"
-msgstr ""
+msgstr "Хадгалах"
 
 #: views/admin/calendar.php:1018 views/metabox/booking.php:1287
 msgid "Clone this booking"
@@ -12172,3 +12172,92 @@ msgid ""
 "version. <a href=\"%s\" target=\"blank\">Please upgrade Salon Booking to a "
 "PRO version</a>."
 msgstr ""
+
+msgid "What’s new"
+msgstr "Шинэ зүйлс"
+
+msgid "Salon Booking has a new look"
+msgstr "Salon Booking шинэ төрхтэй боллоо"
+
+msgid "Same features, easier to find. Here’s what changed:"
+msgstr "Ижил боломжууд, олоход илүү хялбар. Юу өөрчлөгдсөнийг үзнэ үү:"
+
+msgid "Clearer pages"
+msgstr "Илүү ойлгомжтой хуудсууд"
+
+msgid "Services, assistants, customers and settings are split into sections you open and close, each with a short summary."
+msgstr "Үйлчилгээ, туслахууд, үйлчлүүлэгчид болон тохиргоо нь нээж, хааж болох хэсгүүдэд хуваагдсан бөгөөд тус бүр товч хураангуйтай."
+
+msgid "Search on every list"
+msgstr "Жагсаалт бүрт хайлт"
+
+msgid "Results update as you type. Booking filters apply as soon as you pick them."
+msgstr "Бичих явцад үр дүн шинэчлэгдэнэ. Захиалгын шүүлтүүрүүд сонгомогц хэрэгжинэ."
+
+msgid "Save without scrolling"
+msgstr "Гүйлгэхгүйгээр хадгалах"
+
+msgid "When you change something, the Save button stays at the bottom of the screen."
+msgstr "Ямар нэг зүйл өөрчлөхөд «Хадгалах» товч дэлгэцийн доод хэсэгт байрласаар байна."
+
+msgid "Old names are still shown"
+msgstr "Хуучин нэрс харагдсаар байна"
+
+#, php-format
+msgid "A renamed field shows its old label, like %s"
+msgstr "Нэр нь өөрчлөгдсөн талбар хуучин нэрээ харуулна, жишээ нь %s"
+
+msgid "Was “Hide prices”."
+msgstr "Өмнө нь «Үнийг нуух»."
+
+msgid "Can’t find a setting?"
+msgstr "Тохиргоо олдохгүй байна уу?"
+
+msgid "Ask the AI assistant in the corner of any settings page. It shows you where the setting is, or changes it for you."
+msgstr "Аль ч тохиргооны хуудасны буланд байгаа AI туслахаас асуугаарай. Тэр тохиргоо хаана байгааг харуулах эсвэл таны өмнөөс өөрчилнө."
+
+msgid "Take a 1-minute tour"
+msgstr "1 минутын танилцуулга үзэх"
+
+msgid "Got it"
+msgstr "Ойлголоо"
+
+msgid "Prefer the old layout for now?"
+msgstr "Одоохондоо хуучин харагдацыг илүүд үзэж байна уу?"
+
+msgid "Switch back in Settings → Style"
+msgstr "Тохиргоо → Загвар хэсгээс буцааж сольж болно"
+
+msgid "New"
+msgstr "Шинэ"
+
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Алхам %1$d / %2$d"
+
+msgid "Skip tour"
+msgstr "Танилцуулгыг алгасах"
+
+msgid "Done"
+msgstr "Дууссан"
+
+msgid "Close the tour"
+msgstr "Танилцуулгыг хаах"
+
+msgid "Pages are now in sections"
+msgstr "Хуудсууд одоо хэсгүүдэд хуваагдсан"
+
+msgid "Click a title to open or close it. On services, assistants and customers, a closed section shows a short summary of what’s inside."
+msgstr "Хэсгийг нээх эсвэл хаахын тулд гарчиг дээр нь дарна уу. Үйлчилгээ, туслах, үйлчлүүлэгчийн хуудсууд дээр хаалттай хэсэг доторх зүйлийнхээ товч хураангуйг харуулна."
+
+msgid "As soon as you change something, this bar appears at the bottom of the screen. It stays there until you save or discard."
+msgstr "Ямар нэг зүйл өөрчилмөгц энэ мөр дэлгэцийн доод хэсэгт гарч ирнэ. Таныг хадгалах эсвэл цуцлах хүртэл тэнд байна."
+
+msgid "You have unsaved changes"
+msgstr "Танд хадгалаагүй өөрчлөлт байна"
+
+msgid "Discard"
+msgstr "Цуцлах"
+
+msgid "Ask the AI assistant here. It shows you where the setting is, or changes it for you."
+msgstr "AI туслахаас эндээс асуугаарай. Тэр тохиргоо хаана байгааг харуулах эсвэл таны өмнөөс өөрчилнө."

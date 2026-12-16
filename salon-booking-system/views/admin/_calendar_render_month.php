@@ -16,7 +16,8 @@ $day = 0;
 
 <div class="cal-row-fluid cal-row-head">
 	<?php
-	$weekDay = $settings->get('week_start');
+	$weekStart = (int) $settings->get('week_start'); // stored empty, the loop below would never end
+	$weekDay = $weekStart;
 	do {
 	?>
 		<div class="cal-cell1">
@@ -24,7 +25,7 @@ $day = 0;
 		</div>
 	<?php
 		$weekDay = ++$weekDay % 7;
-	} while ($weekDay != $settings->get('week_start'));
+	} while ($weekDay != $weekStart);
 	?>
 </div>
 

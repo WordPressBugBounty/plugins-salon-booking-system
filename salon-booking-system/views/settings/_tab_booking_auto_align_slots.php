@@ -11,6 +11,31 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * instead of 09:00, 09:15, 09:30, 09:45... which can cause scheduling conflicts.
  */
 ?>
+<?php
+$auto_align_v2 = SLN_Action_InitScripts::isAdminUiV2();
+if ($auto_align_v2) :
+    SLN_Admin_SettingsSection::open('sln-auto_align_slots', __('Auto-align time slots', 'salon-booking-system'), __('Offer start times that follow the length of the service.', 'salon-booking-system'));
+    SLN_Admin_SettingsSection::toggle('auto_align_slots', $helper->getOpt('auto_align_slots'), array(
+        'label' => __('Align time slots', 'salon-booking-system'),
+        'help'  => __('A 2-hour service is offered at 09:00, 11:00 and 13:00, not every 15 minutes. This leaves fewer gaps between bookings.', 'salon-booking-system'),
+        'was'   => __('Enable auto-align time slots', 'salon-booking-system'),
+    ));
+    ?>
+<div class="sbs-examples sln-auto-align-info">
+    <p class="sbs-examples__title"><?php esc_html_e('Start times if you open at 09:00', 'salon-booking-system'); ?></p>
+    <dl class="sbs-examples__list">
+        <dt><?php esc_html_e('30 min', 'salon-booking-system'); ?></dt><dd>09:00, 09:30, 10:00, 10:30&hellip;</dd>
+        <dt><?php esc_html_e('45 min', 'salon-booking-system'); ?></dt><dd>09:00, 09:45, 10:30, 11:15&hellip;</dd>
+        <dt><?php esc_html_e('60 min', 'salon-booking-system'); ?></dt><dd>09:00, 10:00, 11:00, 12:00&hellip;</dd>
+        <dt><?php esc_html_e('75 min', 'salon-booking-system'); ?></dt><dd>09:00, 10:15, 11:30, 12:45&hellip;</dd>
+        <dt><?php esc_html_e('2 hours', 'salon-booking-system'); ?></dt><dd>09:00, 11:00, 13:00, 15:00&hellip;</dd>
+    </dl>
+    <p class="sbs-set__help"><?php esc_html_e('With more than one service, the total length is used.', 'salon-booking-system'); ?></p>
+</div>
+    <?php
+    SLN_Admin_SettingsSection::close();
+else :
+?>
 <div id="sln-auto_align_slots" class="sln-box sln-box--main">
     <h2 class="sln-box-title">
         <?php esc_html_e('Auto-align time slots', 'salon-booking-system'); ?>
@@ -59,3 +84,4 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
         </div>
     </div>
 </div>
+<?php endif; ?>

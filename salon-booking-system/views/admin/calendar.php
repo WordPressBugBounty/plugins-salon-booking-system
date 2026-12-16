@@ -15,7 +15,7 @@ foreach ($assistants as $att) {
 }
 $holidays_assistants_rules = apply_filters('sln.get-day-holidays-assistants-rules', $holidays_assistants_rules, $assistants);
 $day_calendar_holydays_ajax_data = apply_filters('sln.get-day-calendar-holidays-ajax-data', array());
-$day_calendar_columns = $plugin->getSettings()->get('parallels_hour') * 2 + 1;
+$day_calendar_columns = (int) $plugin->getSettings()->get('parallels_hour') * 2 + 1;
 $replace_booking_modal_with_popup = $plugin->getSettings()->get('replace_booking_modal_with_popup');
 
 $holidays = $plugin->getSettings()->get('holidays');
@@ -1110,7 +1110,7 @@ echo expirePopup();
                     <form action="<?php echo admin_url('admin.php?page=' . SLN_Admin_Tools::PAGE) ?>" method="post">
                         <?php
                         $f = $plugin->getSettings()->get('date_format');
-                        $weekStart = $plugin->getSettings()->get('week_start');
+                        $weekStart = (int) $plugin->getSettings()->get('week_start');
                         $jsFormat = SLN_Enum_DateFormat::getJsFormat($f);
 
                         // Set default dates: "to" = today, "from" = one month ago
