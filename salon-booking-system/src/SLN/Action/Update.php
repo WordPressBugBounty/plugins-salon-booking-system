@@ -78,12 +78,42 @@ class SLN_Action_Update
         });
     }
 
+    const OPTIONS_CLEANUP_OPTION = 'sln_options_cleanup_done';
+    const OPTIONS_CLEANUP_VERSION = 1;
+
+    /**
+     * One-time cleanup of large options left by older versions:
+     * - the Zapier new-booking queue grew forever (duplicates, deleted
+     *   bookings, sites without Zapier) and could be autoloaded;
+     * - the EDD products catalogue was saved with autoload on, plus a legacy
+     *   unsuffixed copy and copies for old licence keys. It is fetched again
+     *   the next time it is needed.
+     */
+    private function maybeCleanupLargeOptions()
+    {
+        if ((int) get_option(self::OPTIONS_CLEANUP_OPTION) >= self::OPTIONS_CLEANUP_VERSION) {
+            return;
+        }
+        update_option(self::OPTIONS_CLEANUP_OPTION, self::OPTIONS_CLEANUP_VERSION, false);
+
+        try {
+            \SLB_Zapier\Store::cleanup_legacy_queue();
+            if (defined('SLN_ITEM_SLUG') && class_exists('SLN_Update_Manager')) {
+                SLN_Update_Manager::flushEddProductsCatalogCache(SLN_ITEM_SLUG);
+            }
+        } catch (Exception $e) {
+            SLN_Plugin::addLog('[Options cleanup] failed: ' . $e->getMessage());
+        }
+    }
+
     public function __construct(SLN_Plugin $plugin)
     {
         $this->plugin = $plugin;
         if (defined('DOING_AJAX') && DOING_AJAX) {
             return;
         }
+
+        $this->maybeCleanupLargeOptions();
 
         if (!empty($_GET['do_update_sln'])) {
             $this->update();

@@ -9,12 +9,12 @@
             <?php endif; ?>
             <?php if (empty($disableCountdown)): ?>
             <div class="col-xs-12-- sln-input--action sln-form-actions-- sln-payment-actions--">
-                <p><?php echo sprintf(
+                <p<?php echo (isset($redirectDelay) && 0 === $redirectDelay) ? ' class="hide"' : ''; ?>><?php echo sprintf(
                         // translators: %s will be replaced by the number of seconds
                         esc_html__('You\'ll be redirected in %s seconds', 'salon-booking-system'),
                         '<span class="sln-go-to-thankyou-number"></span>'
                     ) ?></p>
-                <a id="sln-go-to-thankyou" href="<?php echo esc_html($goToThankyou); ?>" class="sln-btn sln-btn--emphasis sln-btn--medium sln-btn--fullwidth hide"></a>
+                <a id="sln-go-to-thankyou" data-delay="<?php echo isset($redirectDelay) ? (int) $redirectDelay : 15; ?>" href="<?php echo esc_html($goToThankyou); ?>" class="sln-btn sln-btn--emphasis sln-btn--medium sln-btn--fullwidth hide"></a>
             </div>
             <?php endif; ?>
             <?php

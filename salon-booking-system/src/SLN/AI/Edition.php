@@ -46,9 +46,7 @@ class SLN_AI_Edition
 	 */
 	public static function pricingUrl()
 	{
-		$url = defined('SLN_PRICING_URL')
-			? SLN_PRICING_URL
-			: 'https://www.salonbookingsystem.com/plugin-pricing-2/';
+		$url = SLN_Func::storeUrl('ai_assistant');
 
 		return (string) apply_filters('sln_ai_pricing_url', $url);
 	}

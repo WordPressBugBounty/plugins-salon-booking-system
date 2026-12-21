@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking System Pro 10.31.20\n"
 "Report-Msgid-Bugs-To: https://www.salonbookingsystem.com/\n"
 "POT-Creation-Date: 2026-12-07 10:38+0000\n"
-"PO-Revision-Date: 2026-12-07 15:09+0100\n"
+"PO-Revision-Date: 2026-12-16 14:51+0000\n"
 "Last-Translator: Magne Løvold <post@trondheimspa.no>\n"
 "Language-Team: Norsk bokmål / Trondheim Spa\n"
 "Language: nb_NO\n"
@@ -24241,3 +24241,121 @@ msgstr ""
 
 #~ msgid "Salon Booking Wordpress Plugin - Pro Version"
 #~ msgstr "Plugin for salongbooking Wordpress - Pro-versjon"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d regel til"
+msgstr[1] "+%d regler til"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d dato, %2$s – %3$s"
+msgstr[1] "%1$d datoer, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Ingen datoer"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "fra %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "til %s"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Allerede %d nettbestilling: 40 %% rabatt på Business Plan i 72 timer"
+msgstr[1] "Allerede %d nettbestillinger: 40 %% rabatt på Business Plan i 72 timer"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Betalinger og forskudd på nett med Stripe og PayPal"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Mobilappen for ansatte, for å styre kalenderen fra telefonen"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Alle tillegg inkludert: SMS- og WhatsApp-påminnelser, Google Calendar, Communicator, Dynamic Pricing og mer"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Flere lokasjoner, white label og AI-oppsettsassistenten, på 2 nettsteder"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Prioritert støtte fra mennesker"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s har mottatt %2$d nettbestilling"
+msgstr[1] "%1$s har mottatt %2$d nettbestillinger"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Kundene dine bestiller allerede selv. Nå er det rette øyeblikket for å få enda mer ut av bestillingssystemet ditt."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Bare for deg, bare de neste 72 timene: 40 % rabatt på Business Plan."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "første år"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Få Business med 40 % rabatt"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Rabatten legges til automatisk. Tilbudet gjelder til %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Rabatten gjelder det første året; fra det andre året fornyes Business Plan til vanlig pris, og du kan si opp når som helst. Bestillinger, tjenester og innstillinger forblir som de er: PRO-versjonen installeres over gratisversjonen."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Du får denne engangsmeldingen fordi Salon Booking System er installert på %s, og dette er e-postadressen til nettstedets administrator. Vi sender den ikke igjen."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Åpne Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Kundene dine bestiller på nett: 40 % rabatt på Business Plan"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Nettbetaling, app for ansatte og alle tillegg for 101,40 € i stedet for 169 € første år. Slutter om %d time."
+msgstr[1] "Nettbetaling, app for ansatte og alle tillegg for 101,40 € i stedet for 169 € første år. Slutter om %d timer."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Få 40 % rabatt"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Nei takk"

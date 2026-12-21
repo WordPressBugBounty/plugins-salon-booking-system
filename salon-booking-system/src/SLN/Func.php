@@ -9,6 +9,29 @@ class SLN_Func
 
     private static $cachedTimesFormatted;
 
+    /**
+     * Link to the store with campaign tags, so store analytics can tell which
+     * screen of the plugin sent the visit. Without $url it links the pricing page.
+     *
+     * @param string      $medium   where the link sits, e.g. calendar_carousel
+     * @param string      $campaign why the link exists: upgrade, license_renewal, addons
+     * @param string|null $url      store page; pricing page when null
+     * @return string raw URL: escape it on output
+     */
+    public static function storeUrl($medium, $campaign = 'upgrade', $url = null)
+    {
+        if (null === $url || '' === $url) {
+            $url = defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/';
+        }
+
+        return add_query_arg(array(
+            'utm_source'   => 'plugin',
+            'utm_medium'   => sanitize_key($medium),
+            'utm_campaign' => sanitize_key($campaign),
+            'utm_content'  => defined('SLN_VERSION_PAY') ? 'pro' : 'free',
+        ), $url);
+    }
+
     public static function getDays()
     {
         $now = new SLN_DateTime('next Sunday');
@@ -695,7 +718,14 @@ class SLN_Func
         } else {
             $sites = get_sites();
             foreach ($sites as $site) {
-                update_blog_option($site->id, $key, $value);
+                if ($autoload === null) {
+                    update_blog_option($site->id, $key, $value);
+                } else {
+                    // update_blog_option() has no autoload argument.
+                    switch_to_blog($site->id);
+                    update_option($key, $value, $autoload);
+                    restore_current_blog();
+                }
             }
         }
     }

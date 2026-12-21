@@ -60,12 +60,16 @@ class SLN_Shortcode_Salon_ThankyouStep extends SLN_Shortcode_Salon_Step
             $origin = $bb->get( 'forecast_origin' )
                 ? SLN_Enum_BookingOrigin::ORIGIN_FORECAST
                 : SLN_Enum_BookingOrigin::ORIGIN_DIRECT;
-            add_post_meta( $booking->getId(), '_' . SLN_Plugin::POST_TYPE_BOOKING . '_origin_source', $origin, true );
+            $added  = add_post_meta( $booking->getId(), '_' . SLN_Plugin::POST_TYPE_BOOKING . '_origin_source', $origin, true );
+            if ( $added && $origin === SLN_Enum_BookingOrigin::ORIGIN_DIRECT ) {
+                SLN_Admin_FifthBookingOffer::onFrontendBooking();
+            }
         }
 
         $ret['booking'] = $booking;
         $ret['goToThankyou'] = $this->getThankyou();
-        $ret['disableCountdown'] = (bool) $this->getPlugin()->getSettings()->get('disable_summary_skip_countdown');
+        $ret['redirectDelay'] = $this->getPlugin()->getSettings()->getThankyouRedirectDelay();
+        $ret['disableCountdown'] = $ret['redirectDelay'] === null;
         return $ret;
     }
 

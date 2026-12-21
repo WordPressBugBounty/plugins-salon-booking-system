@@ -48,7 +48,7 @@
 			smsOff.hidden = !sms;
 		}
 		var input = one("[data-text]", box);
-		one("[data-long]", box).hidden = !(sms && (input.value || input.getAttribute("data-standard")).length > ONE_SMS);
+		one("[data-long]", box).hidden = !(sms && (input.value || input.getAttribute("data-empty") || input.getAttribute("data-standard")).length > ONE_SMS);
 	}
 
 	function editor(box) {
@@ -87,7 +87,8 @@
 	/* Follow-ups and review requests                                   */
 	/* ---------------------------------------------------------------- */
 
-	if (!followup || !reviews) {
+	// A Multi-Shops shop has the follow-up, and only a switch for review requests.
+	if (!followup) {
 		return;
 	}
 
@@ -107,7 +108,9 @@
 		});
 	}
 
-	[[followup, showFollowup], [reviews, showReviews]].forEach(function (pair) {
+	[[followup, showFollowup], [reviews, showReviews]].filter(function (pair) {
+		return pair[0];
+	}).forEach(function (pair) {
 		editor(pair[0]);
 		pair[0].addEventListener("input", pair[1]);
 		pair[0].addEventListener("change", pair[1]);
@@ -115,6 +118,10 @@
 	});
 	// The menu is a select2: its changes only reach jQuery listeners.
 	window.jQuery(interval).on("change", showFollowup);
+
+	if (!reviews) {
+		return;
+	}
 
 	/* ---------------------------------------------------------------- */
 	/* Ask recent customers now                                         */

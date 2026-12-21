@@ -162,7 +162,9 @@ class SLN_Helper_Tracker
 
         $payload = array(
             'days_active'              => $days_active,
-            'deactivation_reason'      => 'skipped',
+            // No survey answer: the survey was not shown (bulk deactivation, WP-CLI, hosting
+            // tools...). A survey closed with "Skip & Deactivate" sends reason "skipped".
+            'deactivation_reason'      => 'no_survey',
             'deactivation_feedback'    => '',
             'deactivation_rating'      => 0,
             'setup_progress'           => 0,

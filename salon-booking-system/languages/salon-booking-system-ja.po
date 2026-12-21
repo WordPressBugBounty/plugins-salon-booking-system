@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking Wordpress Plugin - Free Version\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2016-12-08 11:07+0000\n"
+"PO-Revision-Date: 2026-12-16 14:52+0000\n"
 "Last-Translator: Honami KOBAYASHI, 2020\n"
 "Language-Team: Japanese (https://www.transifex.com/wp-translations/teams/"
 "8416/ja/)\n"
@@ -5772,7 +5772,7 @@ msgstr "週"
 #: src/SLN/TimeFunc.php:442
 #: views/discount/metabox/_discount_exclusion_rule_row.php:113
 msgid "All day"
-msgstr "全ての日"
+msgstr "終日"
 
 #: src/SLN/TimeFunc.php:443
 #: views/admin/_tools_break_availability_diagnostics.php:149
@@ -17557,3 +17557,116 @@ msgstr ""
 
 #~ msgid "has booked at"
 #~ msgstr "予約された"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d 件のルール"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d 件の日付、%2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "日付なし"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "%s から"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "%s まで"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "オンライン予約がすでに %d 件：72時間限定で Business Plan が40%%オフ"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Stripe と PayPal でのオンライン決済とデポジット"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "スマホから予定を管理できるスタッフ用モバイルアプリ"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "すべてのアドオン込み：SMS・WhatsApp リマインダー、Google Calendar、Communicator、Dynamic Pricing など"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "複数店舗、ホワイトラベル、AI セットアップアシスタント（2サイトで利用可）"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "優先的な有人サポート"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s はオンライン予約を %2$d 件受け付けました"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "お客様はすでにご自身で予約しています。予約システムをさらに活用する絶好のタイミングです。"
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "あなただけ、今から72時間限定：Business Plan が40%オフ。"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "初年度"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Business を40%オフで購入"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "割引は自動で適用されます。オファーの有効期限：%s。"
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "割引は初年度に適用されます。2年目からは Business Plan が通常価格で更新され、いつでも解約できます。予約、サービス、設定はそのまま残ります。PRO 版は無料版の上にインストールされます。"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "このメールは一度だけ送信されます。%s に Salon Booking System がインストールされており、このアドレスがサイト管理者のメールアドレスであるためです。再送はしません。"
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Salon Booking System を開く"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "お客様がオンラインで予約中：Business Plan が40%オフ"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "オンライン決済、スタッフアプリ、すべてのアドオンが初年度 169 € のところ 101.40 €。残り %d 時間で終了します。"
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "40%オフを受け取る"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "結構です"

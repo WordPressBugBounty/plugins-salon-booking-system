@@ -163,7 +163,11 @@ class SLN_PostType_Attendant extends SLN_PostType_Abstract {
 			echo esc_html($obj->getPhone());
 			break;
 		case 'sln_days_off':
-			echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
+			if (SLN_Action_InitScripts::isAdminUiV2()) {
+			    $this->renderAvailabilityCellV2($obj->getAvailabilityItems());
+			} else {
+			    echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
+			}
 			break;
 		case 'sln_services':
 			if ($obj->hasAllServices()) {

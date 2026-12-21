@@ -1,6 +1,8 @@
 <?php
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 class SLN_Settings {
+	const THANKYOU_REDIRECT_DELAYS = array(0, 3, 5, 10, 15);
+
 	const KEY = 'salon_settings';
 	private $settings;
 	private $availabilityItems;
@@ -105,6 +107,25 @@ class SLN_Settings {
 
 	public function getBookingmyaccountPageId() {
 		return SLN_Func::get_translated_page_id($this->get('bookingmyaccount'), get_locale());
+	}
+
+	/**
+	 * Seconds before the confirmation step sends the customer to the "Thank you"
+	 * page, or null when they stay on the confirmation step.
+	 * disable_summary_skip_countdown (classic form, AI tool) means "stay"; the v2
+	 * form keeps it in step with thankyou_redirect_delay (see CheckoutTab).
+	 *
+	 * @return int|null
+	 */
+	public function getThankyouRedirectDelay() {
+		if ($this->get('disable_summary_skip_countdown')) {
+			return null;
+		}
+		$delay = $this->get('thankyou_redirect_delay');
+		if ($delay === null || $delay === '' || $delay === 'never' || !in_array((int) $delay, self::THANKYOU_REDIRECT_DELAYS, true)) {
+			return 15;
+		}
+		return (int) $delay;
 	}
 
 	public function getPayPageId() {

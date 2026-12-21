@@ -367,6 +367,33 @@ class SLB_Discount_Wrapper_Discount extends SLN_Wrapper_Abstract
         return $ret;
     }
 
+    /**
+     * Quantity of a booking line (quantity / variable duration counter), at least 1.
+     *
+     * @param SLN_Wrapper_Booking_Service $bookingService
+     * @return int
+     */
+    public static function getBookingServiceQuantity($bookingService) {
+        return max(1, (int) $bookingService->getCountServices());
+    }
+
+    /**
+     * Unit price after a discount. applyDiscountToBookingServices() returns the
+     * discount for the WHOLE line (unit × quantity), while booking lines store the
+     * unit price and the total multiplies it by the quantity again: take off one
+     * unit's share only, or a fixed €10 on 2 units would come off twice.
+     *
+     * @param float                            $unitPrice
+     * @param float                            $lineDiscount
+     * @param SLN_Wrapper_Booking_Service|null $bookingService
+     * @return float
+     */
+    public static function getDiscountedUnitPrice($unitPrice, $lineDiscount, $bookingService = null) {
+        $qty = $bookingService ? self::getBookingServiceQuantity($bookingService) : 1;
+
+        return max(0.0, (float) $unitPrice - ((float) $lineDiscount / $qty));
+    }
+
     public static function wrapperToID($wrapper){
         if(!is_object($wrapper)){
             return $wrapper;
@@ -425,7 +452,9 @@ class SLB_Discount_Wrapper_Discount extends SLN_Wrapper_Abstract
             }
             
             $serviceId = $bookingService->getService()->getId();
-            $servicePrice = SLN_Func::filter($bookingService->getPrice(), 'float');
+            // Line amount (unit price × quantity): a service booked for 2 people
+            // must weigh, and be discounted, as two units.
+            $servicePrice = SLN_Func::filter($bookingService->getPrice(), 'float') * self::getBookingServiceQuantity($bookingService);
             
             // Check if service is eligible for discount
             $isEligible = true;
@@ -444,7 +473,7 @@ class SLB_Discount_Wrapper_Discount extends SLN_Wrapper_Abstract
         // Now calculate discount for each service
         foreach ($bookingServices->getItems() as $bookingService) {
             $serviceId = $bookingService->getService()->getId();
-            $servicePrice = SLN_Func::filter($bookingService->getPrice(), 'float');
+            $servicePrice = SLN_Func::filter($bookingService->getPrice(), 'float') * self::getBookingServiceQuantity($bookingService);
             
             if (isset($eligibleServices[$serviceId])) {
                 // Service is eligible for discount

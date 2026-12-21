@@ -963,8 +963,34 @@
 		}
 	}
 
+	// A link to a section that lives on another part of the tab (old links
+	// such as "?page=salon-settings#sln-salon_booking_system_required_pages"
+	// land on General, where that section is hidden): open its part.
+	function followPartHash() {
+		var anchor = window.location.hash.replace("#", "");
+		var box = anchor ? document.getElementById(anchor) : null;
+		if (!box || !box.classList.contains("sln-box") || visible(box) || !(data.parts || {})[data.currentTab]) {
+			return false;
+		}
+		var part = partOf({ tab: data.currentTab, anchor: anchor });
+		if (part === (data.currentPart || "")) {
+			return false;
+		}
+		window.location.replace(
+			data.baseUrl +
+			"&tab=" + encodeURIComponent(data.currentTab) +
+			(part ? "&part=" + encodeURIComponent(part) : "") +
+			"#" + anchor
+		);
+		return true;
+	}
+	window.addEventListener("hashchange", followPartHash);
+
 	initSearch();
 	ready(function () {
+		if (followPartHash()) {
+			return;
+		}
 		initControls();
 		initRail();
 		initSlotPreview();

@@ -18,12 +18,17 @@ class SLN_Action_Ajax_SendTestSms extends SLN_Action_Ajax_Abstract
 		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- keys and tokens must reach the provider unchanged; sendTest() keeps only the known keys.
 		$details = isset($_POST['details']) && is_array($_POST['details']) ? wp_unslash($_POST['details']) : array();
 		// phpcs:enable
+		// A Multi-Shops shop that uses the provider of the general settings: test with the saved ones.
+		$saved = (bool) filter_input(INPUT_POST, 'saved', FILTER_VALIDATE_BOOLEAN);
+		if ($saved) {
+			$details = array();
+		}
 
 		if ($number === '' || $message === '') {
 			return $this->error(__('Add a phone number and a message.', 'salon-booking-system'));
 		}
 
-		$provider = isset($details['sms_provider']) && is_string($details['sms_provider']) ? $details['sms_provider'] : '';
+		$provider = $saved ? (string) $this->plugin->getSettings()->get('sms_provider') : (isset($details['sms_provider']) && is_string($details['sms_provider']) ? $details['sms_provider'] : '');
 		$labels = SLN_Enum_SmsProvider::toArray();
 		if (!isset($labels[$provider])) {
 			return $this->error(__('Choose a provider first.', 'salon-booking-system'));

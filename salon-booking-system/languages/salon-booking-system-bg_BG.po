@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking Wordpress Plugin - Free Version\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2024-06-10 18:08+0000\n"
+"PO-Revision-Date: 2026-12-16 14:52+0000\n"
 "Last-Translator: b-beauty <b-beauty@tuta.io>, 2019\n"
 "Language-Team: Bulgarian\n"
 "Language: bg_BG\n"
@@ -5796,7 +5796,7 @@ msgstr "Седмица"
 #: src/SLN/TimeFunc.php:442
 #: views/discount/metabox/_discount_exclusion_rule_row.php:113
 msgid "All day"
-msgstr "Всички дни"
+msgstr "Цял ден"
 
 #: src/SLN/TimeFunc.php:443
 #: views/admin/_tools_break_availability_diagnostics.php:149
@@ -17990,3 +17990,121 @@ msgstr ""
 #~ msgstr ""
 #~ "Вие имате <strong>%s</strong> , за да завършите плащането си преди "
 #~ "анулирането на тази резервация"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d още правило"
+msgstr[1] "+%d още правила"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d дата, %2$s – %3$s"
+msgstr[1] "%1$d дати, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Няма дати"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "от %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "до %s"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Вече %d онлайн резервация: 40%% отстъпка за Business Plan за 72 часа"
+msgstr[1] "Вече %d онлайн резервации: 40%% отстъпка за Business Plan за 72 часа"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Онлайн плащания и депозити със Stripe и PayPal"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Мобилното приложение за персонала, за да управлявате графика от телефона"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Всички добавки са включени: напомняния по SMS и WhatsApp, Google Calendar, Communicator, Dynamic Pricing и още"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Много обекти, white label и AI асистент за настройка, на 2 сайта"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Приоритетна поддръжка от хора"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s получи %2$d онлайн резервация"
+msgstr[1] "%1$s получи %2$d онлайн резервации"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Вашите клиенти вече резервират сами. Сега е моментът да вземете още повече от системата си за резервации."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Само за вас и само през следващите 72 часа: 40% отстъпка за Business Plan."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "първата година"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Вземете Business с 40% отстъпка"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Отстъпката се прилага автоматично. Офертата е валидна до %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Отстъпката важи за първата година; от втората година Business Plan се подновява на редовна цена и можете да откажете по всяко време. Резервациите, услугите и настройките остават същите: версията PRO се инсталира върху безплатната."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Получавате това еднократно съобщение, защото Salon Booking System е инсталиран на %s и това е имейлът на администратора на сайта. Няма да го изпращаме отново."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Отворете Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Вашите клиенти резервират онлайн: 40% отстъпка за Business Plan"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Онлайн плащания, приложение за персонала и всички добавки за 101,40 € вместо 169 € първата година. Изтича след %d час."
+msgstr[1] "Онлайн плащания, приложение за персонала и всички добавки за 101,40 € вместо 169 € първата година. Изтича след %d часа."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Вземете 40% отстъпка"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Не, благодаря"

@@ -7,9 +7,15 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  *
  * Field names and stored values are the ones of the classic design (tab_general.php).
  *
+ * A page with its own copy of these settings (a Multi-Shops shop) sets $sln_scope
+ * first: see SLN_Admin_SettingsSection::scope().
+ *
  * @var $plugin SLN_Plugin
  */
-$sln_s = $plugin->getSettings();
+$sln_scope = SLN_Admin_SettingsSection::scope(isset($sln_scope) ? $sln_scope : null, $plugin);
+$sln_s = $sln_scope['settings'];
+$sln_has = $sln_scope['has'];
+$sln_general = $sln_scope['general'];
 $sln_day = new SLN_DateTime('tomorrow 10:30');
 $sln_example = array(
 	'[NAME]' => 'Emma Wilson',
@@ -39,25 +45,32 @@ $sln_tag_buttons = function ($tags, $into) {
 	<?php
 };
 
-$sln_editor = function ($subject_key, $key, $standard_subject, $standard) use ($sln_s, $sln_tags, $sln_lines, $sln_tag_buttons) {
+$sln_editor = function ($subject_key, $key, $standard_subject, $standard) use ($sln_s, $sln_tags, $sln_lines, $sln_tag_buttons, $sln_general) {
 	$subject_id = "salon_settings_$subject_key";
 	$id = "salon_settings_$key";
 	$standard = $sln_lines($standard);
+	// With a general text to fall back on, an empty field means that text.
+	$subject_empty = $text_empty = null;
+	if ($sln_general !== null) {
+		$subject_empty = isset($sln_general[$subject_key]) && trim($sln_general[$subject_key]) !== '' ? SLN_Service_Sms::plainText($sln_general[$subject_key]) : $standard_subject;
+		$text_empty = isset($sln_general[$key]) && trim($sln_general[$key]) !== '' ? $sln_lines($sln_general[$key]) : $standard;
+		$standard_subject = $standard = '';
+	}
 	?>
 	<div class="sbs-sms__editor" data-editor>
 		<div>
 			<label for="<?php echo esc_attr($subject_id); ?>"><?php esc_html_e('Email subject', 'salon-booking-system'); ?></label>
-			<input type="text" name="salon_settings[<?php echo esc_attr($subject_key); ?>]" id="<?php echo esc_attr($subject_id); ?>" class="sln-input sln-input--text" value="<?php echo esc_attr(SLN_Service_Sms::plainText($sln_s->get($subject_key))); ?>" placeholder="<?php echo esc_attr($standard_subject); ?>" data-standard="<?php echo esc_attr($standard_subject); ?>" data-subject>
+			<input type="text" name="salon_settings[<?php echo esc_attr($subject_key); ?>]" id="<?php echo esc_attr($subject_id); ?>" class="sln-input sln-input--text" value="<?php echo esc_attr(SLN_Service_Sms::plainText($sln_s->get($subject_key))); ?>" placeholder="<?php echo esc_attr($subject_empty === null ? $standard_subject : $subject_empty); ?>" data-standard="<?php echo esc_attr($standard_subject); ?>"<?php if ($subject_empty !== null): ?> data-empty="<?php echo esc_attr($subject_empty); ?>"<?php endif; ?> data-subject>
 			<div class="sbs-sms__tools">
 				<span class="sbs-set__help"><?php esc_html_e('Add a detail:', 'salon-booking-system'); ?></span>
-				<button type="button" class="sbs-sms__link" data-reset="subject"><?php esc_html_e('Use the standard subject', 'salon-booking-system'); ?></button>
+				<button type="button" class="sbs-sms__link" data-reset="subject"><?php $subject_empty === null ? esc_html_e('Use the standard subject', 'salon-booking-system') : esc_html_e('Use the general subject', 'salon-booking-system'); ?></button>
 			</div>
 			<?php $sln_tag_buttons(array_diff_key($sln_tags, array('[NAME]' => 1)), 'subject'); ?>
 			<label class="sbs-sms__next" for="<?php echo esc_attr($id); ?>"><?php esc_html_e('Email text', 'salon-booking-system'); ?></label>
-			<textarea name="salon_settings[<?php echo esc_attr($key); ?>]" id="<?php echo esc_attr($id); ?>" class="sln-input sln-input--textarea" rows="10" placeholder="<?php echo esc_attr(str_replace("\n", ' ', $standard)); ?>" data-standard="<?php echo esc_attr($standard); ?>" data-text><?php echo esc_textarea($sln_lines($sln_s->get($key))); ?></textarea>
+			<textarea name="salon_settings[<?php echo esc_attr($key); ?>]" id="<?php echo esc_attr($id); ?>" class="sln-input sln-input--textarea" rows="10" placeholder="<?php echo esc_attr(str_replace("\n", ' ', $text_empty === null ? $standard : $text_empty)); ?>" data-standard="<?php echo esc_attr($standard); ?>"<?php if ($text_empty !== null): ?> data-empty="<?php echo esc_attr($text_empty); ?>"<?php endif; ?> data-text><?php echo esc_textarea($sln_lines($sln_s->get($key))); ?></textarea>
 			<div class="sbs-sms__tools">
 				<span class="sbs-set__help"><?php esc_html_e('Add a detail:', 'salon-booking-system'); ?></span>
-				<button type="button" class="sbs-sms__link" data-reset="text"><?php esc_html_e('Use the standard text', 'salon-booking-system'); ?></button>
+				<button type="button" class="sbs-sms__link" data-reset="text"><?php $text_empty === null ? esc_html_e('Use the standard text', 'salon-booking-system') : esc_html_e('Use the general text', 'salon-booking-system'); ?></button>
 			</div>
 			<?php $sln_tag_buttons($sln_tags, 'text'); ?>
 		</div>
@@ -96,6 +109,7 @@ SLN_Admin_SettingsSection::open(
 		);
 		?>
 	</section>
+	<?php if ($sln_has('disable_new_user_welcome_email')): ?>
 	<section class="sbs-sms__part" aria-labelledby="sbs-newmail-account">
 		<h3 class="sbs-sub__title" id="sbs-newmail-account"><?php esc_html_e('New accounts', 'salon-booking-system'); ?></h3>
 		<div class="sbs-sms__sets">
@@ -111,6 +125,7 @@ SLN_Admin_SettingsSection::open(
 			?>
 		</div>
 	</section>
+	<?php endif; ?>
 </div>
 <?php
 SLN_Admin_SettingsSection::close();
@@ -124,6 +139,9 @@ $sln_interval = $sln_s->get('email_remind_interval');
 if ($sln_interval && !isset($sln_before[$sln_interval])) {
 	// A value set by the AI assistant or an add-on: keep it selected.
 	$sln_before = array($sln_interval => esc_html($sln_interval)) + $sln_before;
+}
+if ($sln_general !== null) {
+	$sln_before = SLN_Admin_SettingsSection::withGeneral($sln_before, isset($sln_general['email_remind_interval']) ? $sln_general['email_remind_interval'] : '');
 }
 
 SLN_Admin_SettingsSection::open(

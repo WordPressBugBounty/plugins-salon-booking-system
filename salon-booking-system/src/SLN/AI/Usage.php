@@ -166,8 +166,6 @@ class SLN_AI_Usage
 			'site_url'    => home_url(),
 			'site_token'  => self::siteToken(),
 			'license_key' => $license,
-			'api_key'     => defined('SLN_API_KEY') ? SLN_API_KEY : '',
-			'api_token'   => defined('SLN_API_TOKEN') ? SLN_API_TOKEN : '',
 			'plugin'      => defined('SLN_ITEM_SLUG') ? SLN_ITEM_SLUG : 'salon-booking-wordpress-plugin',
 			'version'     => defined('SLN_VERSION') ? SLN_VERSION : '',
 			// Hint only: the proxy resolves the real edition from the license key.

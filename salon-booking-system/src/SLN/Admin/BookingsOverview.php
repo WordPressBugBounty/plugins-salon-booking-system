@@ -100,7 +100,7 @@ class SLN_Admin_BookingsOverview
 		if (!defined('SLN_VERSION_PAY')) {
 			return sprintf(
 				'<div class="sbs-quick"><a class="sbs-quick__btn sbs-quick__btn--confirm is-locked" href="%1$s" target="_blank" rel="noopener" title="%2$s">%3$s <span class="sbs-quick__pro">PRO</span></a></div>',
-				esc_url(defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/'),
+				esc_url(SLN_Func::storeUrl('bookings_quick_confirm')),
 				esc_attr__('Switch to PRO to unlock the "Quick approval"', 'salon-booking-system'),
 				esc_html__('Confirm', 'salon-booking-system')
 			);

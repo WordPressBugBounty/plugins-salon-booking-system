@@ -6,7 +6,7 @@ global $sln_license;
 
 if ( isset( $sln_license ) ) {
     $products = $sln_license->getEddProducts();
-} elseif ( defined( 'SLN_ITEM_SLUG' ) && defined( 'SLN_API_KEY' ) && defined( 'SLN_API_TOKEN' ) && defined( 'SLN_STORE_URL' ) ) {
+} elseif ( defined( 'SLN_ITEM_SLUG' ) && defined( 'SLN_STORE_URL' ) ) {
     // License system not initialised (e.g. combined CC+PAY build) — query the store directly.
     $stored_license = get_option( SLN_ITEM_SLUG . '_license_key', '' );
     $cache_suffix   = class_exists( 'SLN_Update_Manager' )
@@ -15,7 +15,7 @@ if ( isset( $sln_license ) ) {
     $transient_key  = SLN_ITEM_SLUG . '_products_cache_' . $cache_suffix;
     $products       = get_transient( $transient_key );
     if ( false === $products ) {
-        $api_params = [ 'key' => SLN_API_KEY, 'token' => SLN_API_TOKEN, 'number' => -1 ];
+        $api_params = [ 'number' => -1 ]; // public catalogue: no store API key
         // Include the stored license key so EDD can tailor plan-specific access flags
         if ( is_string( $stored_license ) && trim( $stored_license ) !== '' ) {
             $api_params['license'] = trim( $stored_license );
@@ -394,7 +394,7 @@ foreach ( $products as $product ) {
     }
 
     // Determine button state and availability label, edition-aware.
-    $btn_href = $info->permalink; // default CTA link — overridden below when needed
+    $btn_href = SLN_Func::storeUrl( 'extensions_card', 'addons', $info->permalink ); // default CTA link — overridden below when needed
 
     if ( $is_installed ) {
         // Already on disk: show install-state controls regardless of edition.
@@ -430,7 +430,7 @@ foreach ( $products as $product ) {
         $btn_state         = 'purchase';
         $btn_label         = __( 'Upgrade to Pro', 'salon-booking-system' );
         $btn_action        = '';
-        $btn_href          = defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : ( defined( 'SLN_STORE_URL' ) ? SLN_STORE_URL . '/pricing/' : $info->permalink );
+        $btn_href          = SLN_Func::storeUrl('extensions_card');
         $availability      = 'not-included';
         $availability_text = __( 'Requires Pro plan', 'salon-booking-system' );
 
@@ -538,7 +538,7 @@ $loader_svg = '<svg class="ext-loader-icon" xmlns="http://www.w3.org/2000/svg" v
                             <div class="ext-banner__plan-period"><?php esc_html_e( '/year', 'salon-booking-system' ); ?></div>
                         </div>
                     </div>
-                    <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : SLN_STORE_URL . '/pricing/' ); ?>" target="_blank" class="ext-banner__plan-btn">
+                    <a href="<?php echo esc_url( SLN_Func::storeUrl('extensions_banner') ); ?>" target="_blank" class="ext-banner__plan-btn">
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8l3.5 3.5L13 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         <?php esc_html_e( 'Select Basic', 'salon-booking-system' ); ?>
                     </a>
@@ -554,7 +554,7 @@ $loader_svg = '<svg class="ext-loader-icon" xmlns="http://www.w3.org/2000/svg" v
                             <div class="ext-banner__plan-period"><?php esc_html_e( '/year', 'salon-booking-system' ); ?></div>
                         </div>
                     </div>
-                    <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : SLN_STORE_URL . '/pricing/' ); ?>" target="_blank" class="ext-banner__plan-btn">
+                    <a href="<?php echo esc_url( SLN_Func::storeUrl('extensions_banner') ); ?>" target="_blank" class="ext-banner__plan-btn">
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8l3.5 3.5L13 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         <?php esc_html_e( 'Select Business Plan', 'salon-booking-system' ); ?>
                     </a>
@@ -643,7 +643,7 @@ $loader_svg = '<svg class="ext-loader-icon" xmlns="http://www.w3.org/2000/svg" v
                                 <span class="loader" style="display:none;"><?php echo $loader_svg; ?></span>
                             </a>
                         <?php endif; ?>
-                        <a href="<?php echo esc_url( $card['permalink'] ); ?>" target="_blank" rel="noopener" class="ext-card__more-details">
+                        <a href="<?php echo esc_url( SLN_Func::storeUrl( 'extensions_details', 'addons', $card['permalink'] ) ); ?>" target="_blank" rel="noopener" class="ext-card__more-details">
                             <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                             <?php esc_html_e( 'More details', 'salon-booking-system' ); ?>
                         </a>

@@ -22,9 +22,7 @@ class PwaLicensePromo {
                 $data     = get_option( SLN_ITEM_SLUG . '_license_data' );
                 $price_id = self::read_price_id( $data );
                 if ( 1 === $price_id ) {
-                    $default_href = defined( 'SLN_STORE_URL' )
-                        ? SLN_PRICING_URL
-                        : 'https://www.salonbookingsystem.com/plugin-pricing-2/';
+                    $default_href = SLN_Func::storeUrl('pwa_business_upgrade');
                     $promo = array(
                         'kind' => 'basic_business',
                         'href' => (string) apply_filters( 'sln_pwa_business_plan_upgrade_url', $default_href ),
@@ -42,7 +40,7 @@ class PwaLicensePromo {
                     'kind' => 'free_pro',
                     'href' => (string) apply_filters(
                         'sln_pwa_pro_pricing_url',
-                        defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/'
+                        SLN_Func::storeUrl('pwa_free_promo')
                     ),
                 );
             }

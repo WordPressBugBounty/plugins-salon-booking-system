@@ -585,14 +585,23 @@ function sln_init($) {
         }
     }
     if ($("#sln-go-to-thankyou").length) {
-        let countdown = 15;
+        // Seconds from Settings > Checkout (data-delay); 0 = straight away, after a
+        // short pause so the salonBookingComplete dataLayer event can be sent.
+        let delay = parseInt($("#sln-go-to-thankyou").data("delay"), 10);
+        let countdown = isNaN(delay) ? 15 : Math.max(0, delay);
+        let wait = countdown > 0 ? countdown * 1000 : 300;
         $(".sln-go-to-thankyou-number").text(countdown);
-        setInterval(function () {
-            $(".sln-go-to-thankyou-number").text(--countdown);
-        }, 1000);
+        if (countdown > 0) {
+            let tick = setInterval(function () {
+                $(".sln-go-to-thankyou-number").text(Math.max(0, --countdown));
+                if (countdown <= 0) {
+                    clearInterval(tick);
+                }
+            }, 1000);
+        }
         setTimeout(function () {
             window.location.replace($("#sln-go-to-thankyou").attr("href"));
-        }, countdown * 1000);
+        }, wait);
     }
 
     $('#sln-salon-booking [data-salon-toggle="direct"]').on("click", async function (e) {

@@ -276,4 +276,147 @@ abstract class SLN_PostType_Abstract
 
         return max((int) $perPage, (int) $wp_query->found_posts, 1);
     }
+
+    /**
+     * New admin design: the Availability column of the services and
+     * assistants lists. The classic design printed every rule in full, and a
+     * rule with many specific dates filled the row with one date per line.
+     * Each rule becomes one short line (days or a date count, hours, period);
+     * two rules are shown, the rest as "+N more", all of them in the tooltip.
+     *
+     * @param SLN_Helper_AvailabilityItems $items
+     */
+    protected function renderAvailabilityCellV2($items)
+    {
+        $rules = array();
+        foreach ($items->toArray() as $item) {
+            if ($item instanceof SLN_Helper_AvailabilityItem && !($item instanceof SLN_Helper_AvailabilityItemNull)) {
+                $rules[] = $item;
+            }
+        }
+        if (!$rules) {
+            echo '<span class="sbs-avail-cell sbs-avail-cell--none">' . esc_html__('Salon hours', 'salon-booking-system') . '</span>';
+            return;
+        }
+        $lines = array_map(array($this, 'availabilityRuleSummary'), $rules);
+        $shown = 2;
+        echo '<span class="sbs-avail-cell" title="' . esc_attr(implode("\n", $lines)) . '">';
+        echo implode('<br>', array_map('esc_html', array_slice($lines, 0, $shown)));
+        $more = count($lines) - $shown;
+        if ($more > 0) {
+            /* translators: %d: number of availability rules not shown in the list */
+            echo '<br><span class="sbs-avail-cell__more">' . esc_html(sprintf(_n('+%d more rule', '+%d more rules', $more, 'salon-booking-system'), $more)) . '</span>';
+        }
+        echo '</span>';
+    }
+
+    /**
+     * One short line for an availability rule: "Mon–Fri · 09:00–13:00, 14:00–18:00 · 01/01/2027 – 31/03/2027".
+     *
+     * @param SLN_Helper_AvailabilityItem $item
+     * @return string
+     */
+    public function availabilityRuleSummary($item)
+    {
+        $format = SLN_Plugin::getInstance()->format();
+        $data   = (array) $item->getData();
+        $parts  = array();
+
+        if ($item->isSelectSpecificDates()) {
+            $dates = array_values(array_filter(array_map('trim', explode(',', isset($data['specific_dates']) ? (string) $data['specific_dates'] : ''))));
+            sort($dates);
+            $count = count($dates);
+            if ($count === 1) {
+                $parts[] = $format->date($dates[0]);
+            } elseif ($count > 1) {
+                /* translators: 1: number of dates, 2: first date, 3: last date */
+                $parts[] = sprintf(_n('%1$d date, %2$s – %3$s', '%1$d dates, %2$s – %3$s', $count, 'salon-booking-system'), $count, $format->date($dates[0]), $format->date($dates[$count - 1]));
+            } else {
+                $parts[] = __('No dates', 'salon-booking-system');
+            }
+        } else {
+            $days = isset($data['days']) && is_array($data['days']) ? array_map('intval', array_keys($data['days'])) : array();
+            $parts[] = $this->shortDaysLabel($days);
+        }
+
+        $times = array();
+        foreach ($item->getTimes() as $t) {
+            if ($t->isAlways() || $t->isNever()) {
+                continue;
+            }
+            // 00:00–24:00 (the fallback of a rule without hours) is the whole day.
+            $fromStr = $t->getFrom()->toString();
+            $toStr   = $t->getTo()->toString();
+            if ($fromStr === '00:00' && ($toStr === '00:00' || $toStr === '24:00')) {
+                continue;
+            }
+            $times[] = $format->time($t->getFrom()) . '–' . $format->time($t->getTo());
+        }
+        $parts[] = $times ? implode(', ', $times) : __('All day', 'salon-booking-system');
+
+        if (!$item->isAlwaysOn()) {
+            $from = !empty($data['from_date']) ? $format->date($data['from_date']) : '';
+            $to   = !empty($data['to_date']) ? $format->date($data['to_date']) : '';
+            if ($from && $to) {
+                $parts[] = $from . ' – ' . $to;
+            } elseif ($from) {
+                /* translators: %s: start date of an availability rule */
+                $parts[] = sprintf(__('from %s', 'salon-booking-system'), $from);
+            } elseif ($to) {
+                /* translators: %s: end date of an availability rule */
+                $parts[] = sprintf(__('until %s', 'salon-booking-system'), $to);
+            }
+        }
+
+        return implode(' · ', $parts);
+    }
+
+    /**
+     * "Every day", "Mon–Fri", "Mon, Wed, Fri" from rule day keys (1 = Sunday … 7 = Saturday),
+     * in the order of the site's first day of the week.
+     *
+     * @param int[] $days
+     * @return string
+     */
+    private function shortDaysLabel(array $days)
+    {
+        $days = array_values(array_unique(array_filter($days, function ($d) { return $d >= 1 && $d <= 7; })));
+        if (!$days) {
+            return __('No days', 'salon-booking-system');
+        }
+        if (count($days) === 7) {
+            return __('Every day', 'salon-booking-system');
+        }
+        $start = (int) get_option('start_of_week', 1); // 0 = Sunday
+        $order = array();
+        for ($i = 0; $i < 7; $i++) {
+            $order[] = (($start + $i) % 7) + 1;
+        }
+        $sunday = new SLN_DateTime('next Sunday');
+        $short  = array();
+        for ($k = 1; $k <= 7; $k++) {
+            $short[$k] = SLN_TimeFunc::translateDate('D', $sunday->getTimestamp());
+            $sunday->modify('+1 day');
+        }
+        // group consecutive days (in week order) into ranges
+        $runs = array();
+        $run  = array();
+        foreach ($order as $d) {
+            if (in_array($d, $days, true)) {
+                $run[] = $d;
+            } elseif ($run) {
+                $runs[] = $run;
+                $run    = array();
+            }
+        }
+        if ($run) {
+            $runs[] = $run;
+        }
+        $labels = array();
+        foreach ($runs as $r) {
+            $labels[] = count($r) >= 3 ? $short[$r[0]] . '–' . $short[end($r)] : implode(', ', array_map(function ($d) use ($short) { return $short[$d]; }, $r));
+        }
+
+        return implode(', ', $labels);
+    }
 }

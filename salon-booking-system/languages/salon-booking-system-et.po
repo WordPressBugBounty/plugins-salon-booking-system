@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: salon-booking-system\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2024-06-10 18:17+0000\n"
+"PO-Revision-Date: 2026-12-16 14:51+0000\n"
 "Last-Translator: Dimitri Grassi <contact@wordpresschef.it>, 2022\n"
 "Language-Team: Estonian\n"
 "Language: et\n"
@@ -17867,3 +17867,121 @@ msgstr ""
 #~ msgstr ""
 #~ "Teil on <strong>%s</strong>, et lõpetada oma makse enne broneeringu "
 #~ "tühistamist"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d reegel veel"
+msgstr[1] "+%d reeglit veel"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d kuupäev, %2$s – %3$s"
+msgstr[1] "%1$d kuupäeva, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Kuupäevi pole"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "alates %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "kuni %s"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Juba %d veebibroneering: 40 %% allahindlust Business Planile 72 tunniks"
+msgstr[1] "Juba %d veebibroneeringut: 40 %% allahindlust Business Planile 72 tunniks"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Maksed ja ettemaksed veebis Stripe’i ja PayPaliga"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Töötajate mobiilirakendus kalendri haldamiseks telefonist"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Kõik lisad kaasas: SMS- ja WhatsAppi meeldetuletused, Google Calendar, Communicator, Dynamic Pricing ja palju muud"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Mitu asukohta, white label ja tehisintellektiga seadistusabiline, 2 saidil"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Eelistatud isiklik tugi"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s on saanud %2$d veebibroneeringu"
+msgstr[1] "%1$s on saanud %2$d veebibroneeringut"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Sinu kliendid broneerivad juba ise. Nüüd on õige hetk oma broneerimissüsteemist veelgi rohkem võtta."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Ainult sulle ja ainult järgmise 72 tunni jooksul: 40% allahindlust Business Planile."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "esimene aasta"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Võta Business 40% soodsamalt"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Allahindlus rakendub automaatselt. Pakkumine kehtib kuni %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Allahindlus kehtib esimesel aastal; teisest aastast pikeneb Business Plan tavahinnaga ja saad igal ajal tühistada. Broneeringud, teenused ja seaded jäävad samaks: PRO-versioon paigaldatakse tasuta versiooni peale."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Saad selle ühekordse sõnumi, sest Salon Booking System on paigaldatud saidile %s ja see on saidi administraatori e-posti aadress. Me ei saada seda uuesti."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Ava Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Sinu kliendid broneerivad veebis: 40% allahindlust Business Planile"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Veebimaksed, töötajate rakendus ja kõik lisad hinnaga 101,40 € 169 € asemel esimesel aastal. Lõpeb %d tunni pärast."
+msgstr[1] "Veebimaksed, töötajate rakendus ja kõik lisad hinnaga 101,40 € 169 € asemel esimesel aastal. Lõpeb %d tunni pärast."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Saa 40% allahindlust"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Ei, aitäh"

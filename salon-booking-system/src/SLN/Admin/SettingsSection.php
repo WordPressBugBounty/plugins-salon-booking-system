@@ -381,4 +381,45 @@ class SLN_Admin_SettingsSection
 		SLN_Admin_EntityForm::help($args['help'], '', $id . '_help');
 		echo '</div>';
 	}
+
+	/**
+	 * Where a section reads its values. The general settings, unless the page that
+	 * includes the section sets $sln_scope first, for example a Multi-Shops shop:
+	 * - settings SLN_Settings with the values to show;
+	 * - general  the general settings, when an empty value means "the general one";
+	 * - keys     the only settings that page saves: rows of other settings are left out.
+	 *
+	 * @param array|null $scope
+	 * @param SLN_Plugin $plugin
+	 * @return array the same keys, plus "has": callable that tells if a setting is shown
+	 */
+	public static function scope($scope, $plugin)
+	{
+		$scope = (is_array($scope) ? $scope : array()) + array('settings' => null, 'general' => null, 'keys' => null);
+		if (!$scope['settings'] instanceof SLN_Settings) {
+			$scope['settings'] = $plugin->getSettings();
+		}
+		$keys = is_array($scope['keys']) ? $scope['keys'] : null;
+		$scope['has'] = function ($key) use ($keys) {
+			return $keys === null || in_array($key, $keys, true);
+		};
+		return $scope;
+	}
+
+	/**
+	 * Choices of a menu where an empty value means "the general one" (see scope()).
+	 *
+	 * @param array  $options value => label, already escaped
+	 * @param string $general value of the general settings
+	 * @return array
+	 */
+	public static function withGeneral(array $options, $general)
+	{
+		$label = isset($options[$general]) && $general !== ''
+			/* translators: %s: value of the general settings, for example "24 hours before" */
+			? sprintf(esc_html__('Same as the general settings (%s)', 'salon-booking-system'), $options[$general])
+			: esc_html__('Same as the general settings', 'salon-booking-system');
+		unset($options['']);
+		return array('' => $label) + $options;
+	}
 }

@@ -1,10 +1,29 @@
 Salon Booking System – full changelog
 
+20.12.2026 - 10.32.1
+
+* Security fix: the plugin no longer contains a store access key. Licence, subscription and add-on checks now use only your own licence key
+* Security fix: rolling back to an earlier PRO version downloads through a short-lived signed link from the store
+* Security fix: the daily booking statistics of the mobile API (booking counts and revenue) are now available only to logged-in staff, no longer to anyone
+* New: when a licence payment does not go through, the licence notice and the Calendar popup say so, with a Complete payment button that opens the payment page. Once paid, the licence turns back on by itself (PRO)
+* New: licence renewal reminder. A notice on the plugin pages when the licence has expired, or ends within 30 days with automatic renewal off, with a "Remind me in 7 days" link. The Calendar popup is now translated (PRO)
+* New: Settings > Checkout > "Send customers to the Thank you page": immediately, after 3, 5, 10 or 15 seconds, or never
+* New: after the 5th booking made from the booking form, Free sites get a one-time 72-hour offer for the Business plan, by e-mail and as a notice that can be dismissed
+* Improved: the Availability column of the Services and Assistants lists shows one short line per rule, with every rule in the tooltip
+* Improved: links to salonbookingsystem.com from inside the plugin carry campaign tags (no personal data)
+* Improved: the Zapier booking queue and the store product catalogue no longer grow without limit and are no longer loaded on every page
+* Fixed: with "Disable countdown on booking completion" on, customers were no longer sent to the Thank you page
+* Fixed: services booked for 2 or more people showed the unit price in the summary, fixed discounts were taken off once per person, and a coupon at checkout could count the quantity twice
+* Fixed: a link to a settings section opened every section of the page instead of the linked one
+* Fixed: the [salon_booking_calendar] shortcode showed only one month ahead, whatever the days setting
+* Fixed: the licence banner on the Calendar page was not aligned with the cards below it
+* Fixed: pressing Esc or clicking outside the deactivation survey deactivated the plugin. It now only closes the survey
+
 15.12.2026 - 10.32.0
 
 * New: a redesigned admin. Settings, services, assistants, customers and discounts are grouped into sections you can open and close, each with a short summary line. Renamed fields show their old name, and the Save button stays at the bottom of the screen. For this release you can still switch back in Settings > Style > "Use the classic admin design"
 * New: General settings open as shorter pages from the settings menu: Email & SMS, Follow-ups & reviews, Pages, Integrations and Security
-* New: the AI assistant is on every settings page and on the service and assistant pages. It answers from the fields on the page, shows a before/after card for each change, saves through the page's own Save button, and the change can be undone. Salon staff can no longer change settings through the AI assistant
+* New: the AI assistant is on every settings page and on the service and assistant pages. It answers from the fields on the page, shows a before/after card for each change, saves through the page's own Save button, and the change can be undone. The AI assistant follows each user’s permissions: it only changes what that user can change in the admin, and Salon > AI Setup > Access can turn it off for Salon staff or hide customer data from them
 * New: the Bookings list shows today's figures (today, to confirm, this week's revenue, no-shows), status badges, customer and assistant avatars, and Confirm / Decline buttons for pending bookings
 * New: search as you type on the Bookings, Services, Assistants and Discounts lists. Booking filters apply as soon as you pick them, and searching for digits finds the booking number or part of the customer's phone
 * New: the Customers list shows last visit, next booking and total spent, with filters and sorting. Each customer has a page with figures, all their bookings (no-shows included), notes and contact details

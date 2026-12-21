@@ -1277,75 +1277,75 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin .sbs-segmented__option:focus-v
   box-shadow: var(--sbs-focus-ring);
 }
 
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__form {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__form {
   --sbs-gutter: 15px;
   container-type: inline-size;
   container-name: sbs-form;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main.sln-box--haspanel--open > .sln-box-title {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main.sln-box--haspanel--open > .sln-box-title {
   margin-bottom: var(--sbs-space-5);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main :is(.form-group, .sln-input--simple, .sln-select) > label,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-fake-label {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main :is(.form-group, .sln-input--simple, .sln-select) > label,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-fake-label {
   padding-right: 0;
   margin-right: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .form-group {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .form-group {
   margin-bottom: var(--sbs-space-5);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .form-group:has(> .sln-checkbox > .sln-gst-label, > .sln-switch > .sln-gst-label),
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-box__actions .form-group {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .form-group:has(> .sln-checkbox > .sln-gst-label, > .sln-switch > .sln-gst-label),
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-box__actions .form-group {
   margin-bottom: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-box__actions {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-box__actions {
   margin-top: var(--sbs-space-3);
   margin-bottom: 0;
   padding-top: var(--sbs-space-2);
   padding-bottom: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-box-maininfo {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-box-maininfo {
   padding-bottom: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-box-info {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-box-info {
   max-width: 80ch;
   padding: 6px 0 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .sln-box-maininfo:not([class*=col-]) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .sln-box-maininfo:not([class*=col-]) {
   display: block;
   clear: both;
   padding: 0 var(--sbs-gutter);
   margin-bottom: var(--sbs-space-5);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(> .sln-checkbox > .sln-gst-label, > .sln-switch > .sln-gst-label) > .sln-box-maininfo {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(> .sln-checkbox > .sln-gst-label, > .sln-switch > .sln-gst-label) > .sln-box-maininfo {
   margin: -14px 0 14px;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(> .sbs-segmented) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(> .sbs-segmented) {
   width: auto;
   max-width: 100%;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row:has(> [class*=col-] > .sbs-segmented) > .sln-box-maininfo,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(.sln-gst-label) + .sln-box-maininfo {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row:has(> [class*=col-] > .sbs-segmented) > .sln-box-maininfo,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(.sln-gst-label) + .sln-box-maininfo {
   clear: both;
   width: 100%;
   margin-bottom: var(--sbs-space-5);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row:has(> [class*=col-] > .sbs-segmented) > .sln-box-maininfo.align-top,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(.sln-gst-label) + .sln-box-maininfo.align-top,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .sln-box__actions .sln-box-maininfo.align-top {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row:has(> [class*=col-] > .sbs-segmented) > .sln-box-maininfo.align-top,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(.sln-gst-label) + .sln-box-maininfo.align-top,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .sln-box__actions .sln-box-maininfo.align-top {
   display: block;
 }
 @container sbs-form (min-width: 560px) and (max-width: 859px) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .col-sm-4,
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .col-md-4,
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row:has(> .col-sm-4) > .col-sm-8 {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .col-sm-4,
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .col-md-4,
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row:has(> .col-sm-4) > .col-sm-8 {
     width: 50%;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .col-sm-4:nth-child(3):last-child {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .col-sm-4:nth-child(3):last-child {
     width: 100%;
   }
 }
 @container sbs-form (max-width: 859px) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-].sln-box-maininfo {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-].sln-box-maininfo {
     display: block;
     clear: both;
     width: 100%;
@@ -1353,18 +1353,18 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main
   }
 }
 @container sbs-form (max-width: 559px) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > .col-xs-12 {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > .col-xs-12 {
     width: 100%;
   }
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(> .sln-checkbox > .sln-gst-label),
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-]:has(> .sln-switch > .sln-gst-label),
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-].sln-checkbox:has(> .sln-gst-label) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(> .sln-checkbox > .sln-gst-label),
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-]:has(> .sln-switch > .sln-gst-label),
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-].sln-checkbox:has(> .sln-gst-label) {
   clear: both;
   width: 100%;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label),
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label),
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   column-gap: var(--sbs-space-6);
@@ -1373,12 +1373,12 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:ha
   padding: 14px 0;
   border-top: 1px solid var(--sbs-line-soft);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox > .sln-gst-label,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch > .sln-gst-label {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox > .sln-gst-label,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch > .sln-gst-label {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input[type=checkbox] + label,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input[type=checkbox] + label {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input[type=checkbox] + label,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input[type=checkbox] + label {
   position: relative;
   display: grid;
   grid-column: 1/-1;
@@ -1398,16 +1398,16 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:ha
   color: var(--sbs-text);
   cursor: pointer;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input + label span,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input + label span {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input + label span,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input + label span {
   grid-column: 1;
   grid-row: 1;
   padding: 0;
   font: inherit;
   color: inherit;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input + label::before,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input + label::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input + label::before,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input + label::before {
   content: "";
   grid-column: 2;
   grid-row: 1;
@@ -1424,8 +1424,8 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:ha
   transform: none;
   transition: background-color 0.15s;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input + label::after,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input + label::after {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input + label::after,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input + label::after {
   content: "";
   position: absolute;
   top: 3px;
@@ -1442,42 +1442,42 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:ha
   font-size: 0;
   opacity: 1;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:checked + label::before,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input:checked + label::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:checked + label::before,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input:checked + label::before {
   background: var(--sbs-accent);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:checked + label::after,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input:checked + label::after {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:checked + label::after,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input:checked + label::after {
   left: 3px;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input + label:hover::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input + label:hover::before {
   background-color: var(--sbs-muted);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:checked + label:hover::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:checked + label:hover::before {
   background-color: var(--sbs-accent-hover);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:focus-visible + label::before,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > input:focus-visible + label::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:focus-visible + label::before,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > input:focus-visible + label::before {
   box-shadow: var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:disabled + label {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:disabled + label {
   color: var(--sbs-muted);
   cursor: not-allowed;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > input:disabled + label::before {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > input:disabled + label::before {
   background: var(--sbs-line-soft);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > .sln-box-maininfo,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > .help-block,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > .sln-box-maininfo,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) > .help-block {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > .sln-box-maininfo,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > .help-block,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > .sln-box-maininfo,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) > .help-block {
   grid-column: 1;
   grid-row: 2;
   margin: 2px 0 0;
   padding: 0;
   border: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) > p:not(.help-block) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) > p:not(.help-block) {
   grid-column: 1;
   grid-row: 2;
   max-width: 80ch;
@@ -1487,31 +1487,31 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:
   line-height: var(--sbs-leading-help);
   color: var(--sbs-secondary);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-box--main .row > [class*=col-].sln-checkbox:has(> .sln-gst-label) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-box--main .row > [class*=col-].sln-checkbox:has(> .sln-gst-label) {
   width: calc(100% - 2 * var(--sbs-gutter));
   margin: 0 var(--sbs-gutter);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-checkbox:has(> .sln-gst-label) .sln-box-info,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-switch:has(> .sln-gst-label) .sln-box-info {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-checkbox:has(> .sln-gst-label) .sln-box-info,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-switch:has(> .sln-gst-label) .sln-box-info {
   margin: 0;
   padding: 2px 0 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-profeature:has(.sln-checkbox > .sln-gst-label) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-profeature:has(.sln-checkbox > .sln-gst-label) {
   position: relative;
   clear: both;
   width: 100%;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-enhanced,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-enhanced + .select2-container {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-enhanced,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-enhanced + .select2-container {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-select:has(> .sbs-segmented) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-select:has(> .sbs-segmented) {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 6px;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper {
   display: inline-flex;
   align-items: stretch;
   height: var(--sbs-control-md);
@@ -1520,22 +1520,22 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper {
   background: var(--sbs-white);
   overflow: hidden;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .row:has(> .col-xs-4 > .sbs-stepper) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .row:has(> .col-xs-4 > .sbs-stepper) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .row > .col-xs-4:has(> .sbs-stepper) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .row > .col-xs-4:has(> .sbs-stepper) {
   width: auto;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .row > .col-xs-4:has(> .sbs-stepper) + .col-xs-8 {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .row > .col-xs-4:has(> .sbs-stepper) + .col-xs-8 {
   flex: 1 1 80px;
   width: auto;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sln-auto-align-info p {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sln-auto-align-info p {
   white-space: normal;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__btn {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper__btn {
   width: 40px;
   border: 0;
   background: var(--sbs-tint);
@@ -1543,18 +1543,18 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__
   color: var(--sbs-text);
   cursor: pointer;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__btn:hover:not(:disabled) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper__btn:hover:not(:disabled) {
   background: var(--sbs-accent-soft);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__btn:disabled {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper__btn:disabled {
   color: var(--sbs-muted);
   cursor: default;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__btn:focus-visible {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper__btn:focus-visible {
   outline: 0;
   box-shadow: inset var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__value {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-stepper__value {
   min-width: 52px;
   padding: 0 8px;
   font-size: var(--sbs-text-body);
@@ -1563,7 +1563,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-stepper__
   text-align: center;
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chips {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1576,11 +1576,11 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips {
   background: var(--sbs-white);
   cursor: text;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips:focus-within {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chips:focus-within {
   border-color: var(--sbs-accent);
   box-shadow: var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chip {
   display: inline-flex;
   align-items: center;
   gap: 2px;
@@ -1592,16 +1592,16 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip {
   line-height: 26px;
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip.is-invalid {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chip.is-invalid {
   background: var(--sbs-error-bg);
   color: var(--sbs-error-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip__text {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chip__text {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip__remove {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chip__remove {
   width: 22px;
   height: 22px;
   padding: 0;
@@ -1613,12 +1613,12 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip__rem
   color: var(--sbs-secondary);
   cursor: pointer;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chip__remove:hover {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chip__remove:hover {
   background: rgba(14, 34, 62, 0.08);
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips__input,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips__input:focus {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chips__input,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-chips__input:focus {
   flex: 1 1 140px;
   min-width: 0;
   height: 28px;
@@ -1631,16 +1631,16 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-chips__in
   font-size: var(--sbs-text-body);
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.has-rail {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.has-rail {
   --sbs-preview-button: 136px;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview {
   position: sticky;
   top: 32px;
   z-index: 25;
   height: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle {
   position: absolute;
   top: 12px;
   left: 0;
@@ -1659,27 +1659,27 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__
   color: var(--sbs-accent);
   cursor: pointer;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle:hover {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle:hover {
   border-color: var(--sbs-accent);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle:focus-visible {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle:focus-visible {
   outline: 0;
   box-shadow: var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle svg {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle svg {
   flex: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle[aria-expanded=false] .sbs-preview__hide,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle[aria-expanded=true] .sbs-preview__show {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle[aria-expanded=false] .sbs-preview__hide,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle[aria-expanded=true] .sbs-preview__show {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.has-rail .sln-inpage_navbar_wrapper {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.has-rail .sln-inpage_navbar_wrapper {
   padding-left: calc(var(--sbs-preview-button) + 12px);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.has-rail .sln-inpage_navbar__scroller--right {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.has-rail .sln-inpage_navbar__scroller--right {
   left: calc(var(--sbs-preview-button) + 12px);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__panel {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__panel {
   position: absolute;
   top: 60px;
   left: 0;
@@ -1692,49 +1692,49 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__
   background: var(--sbs-bg);
   box-shadow: var(--sbs-shadow-float);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__panel::-webkit-scrollbar {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__panel::-webkit-scrollbar {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__panel[hidden] {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__panel[hidden] {
   display: none;
 }
 @media (min-width: 1280px) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.is-preview-open > .sbs-settings__form {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.is-preview-open > .sbs-settings__form {
     margin-left: 304px;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.is-preview-open .sln-inpage_navbar_wrapper {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.is-preview-open .sln-inpage_navbar_wrapper {
     padding-left: 0;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.is-preview-open .sln-inpage_navbar__scroller--right {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.is-preview-open .sln-inpage_navbar__scroller--right {
     left: 0;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__panel {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__panel {
     box-shadow: none;
   }
 }
 @media (max-width: 782px) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-settings__main.has-rail {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-settings__main.has-rail {
     --sbs-preview-button: 44px;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview {
     top: 46px;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle {
     padding: 0;
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle span {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle span {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
     clip-path: inset(50%);
   }
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-preview__toggle[aria-expanded=true] {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-preview__toggle[aria-expanded=true] {
     border-color: var(--sbs-accent);
     background: var(--sbs-accent-soft);
   }
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__panel {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__panel {
   display: flex;
   flex-direction: column;
   gap: var(--sbs-space-4);
@@ -1743,7 +1743,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__pan
   background: var(--sbs-text);
   color: var(--sbs-white);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__eyebrow {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__eyebrow {
   margin: 0;
   font-size: var(--sbs-text-eyebrow);
   line-height: var(--sbs-leading-eyebrow);
@@ -1752,7 +1752,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__eye
   text-transform: uppercase;
   color: #A9BEDB;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__card {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__card {
   display: flex;
   flex-direction: column;
   gap: var(--sbs-space-3);
@@ -1761,12 +1761,12 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__car
   background: var(--sbs-tint);
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__salon {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__salon {
   display: flex;
   align-items: center;
   gap: var(--sbs-space-3);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__logo {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__logo {
   display: flex;
   flex: none;
   align-items: center;
@@ -1779,40 +1779,40 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__log
   font: 700 16px/1 var(--sbs-font-heading);
   color: var(--sbs-accent);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__logo img {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__logo img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   background: var(--sbs-white);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__salon-text {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__salon-text {
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__name {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__name {
   font-family: var(--sbs-font-heading);
   font-size: var(--sbs-text-body);
   font-weight: 600;
   overflow-wrap: anywhere;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__address {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__address {
   font-size: var(--sbs-text-small);
   line-height: var(--sbs-leading-small);
   color: var(--sbs-secondary);
   overflow-wrap: anywhere;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__step[hidden],
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__options li[hidden] {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__step[hidden],
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__options li[hidden] {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__step-title {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__step-title {
   margin: 0 0 6px;
   font-size: var(--sbs-text-small);
   font-weight: 600;
   color: var(--sbs-secondary);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__options {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__options {
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -1820,7 +1820,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__opt
   padding: 0;
   list-style: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__options li {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__options li {
   margin: 0;
   padding: 6px 10px;
   border: 1px solid var(--sbs-line-soft);
@@ -1828,30 +1828,30 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__opt
   background: var(--sbs-white);
   font-size: var(--sbs-text-help);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__options li:first-child:not([hidden]) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__options li:first-child:not([hidden]) {
   border-color: var(--sbs-accent);
   box-shadow: inset 0 0 0 1px var(--sbs-accent);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__when {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__when {
   margin: 0;
   padding-top: var(--sbs-space-3);
   border-top: 1px solid var(--sbs-line-soft);
   font-size: var(--sbs-text-help);
   font-weight: 600;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-rail__note {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-rail__note {
   margin: 0;
   font-size: var(--sbs-text-small);
   line-height: var(--sbs-leading-small);
   color: #C9D6E8;
 }
 
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots {
   display: flex;
   flex-direction: column;
   gap: var(--sbs-space-4);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__field {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__field {
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -1860,7 +1860,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__fi
   line-height: var(--sbs-leading-small);
   color: #C9D6E8;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__service {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__service {
   width: 100%;
   max-width: none;
   height: var(--sbs-control-sm);
@@ -1872,23 +1872,23 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__se
   font: 400 var(--sbs-text-help)/1 var(--sbs-font-body);
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__service:focus {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__service:focus {
   outline: 0;
   box-shadow: var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__card {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__card {
   gap: var(--sbs-space-3);
   transition: opacity 0.15s ease;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__card[aria-busy=true] {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__card[aria-busy=true] {
   opacity: 0.6;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__day {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__day {
   display: flex;
   align-items: center;
   gap: var(--sbs-space-2);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__label {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__label {
   flex: 1;
   margin: 0;
   font-size: var(--sbs-text-help);
@@ -1896,7 +1896,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__la
   font-weight: 600;
   text-align: center;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__nav {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__nav {
   display: inline-grid;
   place-items: center;
   flex: none;
@@ -1910,19 +1910,19 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__na
   color: var(--sbs-text);
   cursor: pointer;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__nav:hover:not(:disabled) {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__nav:hover:not(:disabled) {
   border-color: var(--sbs-accent);
   color: var(--sbs-accent);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__nav:focus-visible {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__nav:focus-visible {
   outline: 0;
   box-shadow: var(--sbs-focus-ring);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__nav:disabled {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__nav:disabled {
   opacity: 0.35;
   cursor: default;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__grid {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
@@ -1932,7 +1932,7 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__gr
   overflow-y: auto;
   list-style: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__grid li {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__grid li {
   margin: 0;
   border-radius: 8px;
   background: var(--sbs-white);
@@ -1942,20 +1942,20 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__gr
   text-align: center;
   white-space: nowrap;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__grid:empty {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__grid:empty {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__empty,
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__notes li {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__empty,
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__notes li {
   margin: 0;
   font-size: var(--sbs-text-small);
   line-height: var(--sbs-leading-small);
   color: var(--sbs-secondary);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__empty[hidden] {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__empty[hidden] {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__notes {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__notes {
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -1963,39 +1963,39 @@ body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__no
   padding: 0;
   list-style: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__notes:empty {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__notes:empty {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__window {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__window {
   margin: 0;
   font-size: var(--sbs-text-small);
   line-height: var(--sbs-leading-small);
   color: var(--sbs-white);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__window:empty {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__window:empty {
   display: none;
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__aside {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__aside {
   padding: var(--sbs-space-4) var(--sbs-space-5);
   border-radius: var(--sbs-radius-card);
   background: var(--sbs-white);
   box-shadow: var(--sbs-shadow-raised);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__aside-title {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__aside-title {
   margin: 0 0 4px;
   font-size: var(--sbs-text-help);
   line-height: var(--sbs-leading-help);
   font-weight: 600;
   color: var(--sbs-text);
 }
-body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__aside-text {
+body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__aside-text {
   margin: 0;
   font-size: var(--sbs-text-small);
   line-height: var(--sbs-leading-small);
   color: var(--sbs-secondary);
 }
 @media (prefers-reduced-motion: reduce) {
-  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin.sbs-settings-v2 .sbs-slots__card {
+  body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin:is(.sbs-settings-v2, :has(.sbs-settings-embedded)) .sbs-slots__card {
     transition: none;
   }
 }
@@ -5672,6 +5672,24 @@ body.sbs-ui-v2.salon_page_salon-customers #wpbody-content#wpbody-content .wp-lis
   body.sbs-ui-v2.salon_page_salon-customers #wpbody-content#wpbody-content .sbs-bulk-bar__link {
     height: 44px;
   }
+}
+
+body.sbs-ui-v2.post-type-sln_service.edit-php #wpbody-content#wpbody-content .wp-list-table .column-sln_days_off,
+body.sbs-ui-v2.post-type-sln_attendant.edit-php #wpbody-content#wpbody-content .wp-list-table .column-sln_days_off {
+  width: 22%;
+}
+body.sbs-ui-v2.post-type-sln_service.edit-php #wpbody-content#wpbody-content .sbs-avail-cell,
+body.sbs-ui-v2.post-type-sln_attendant.edit-php #wpbody-content#wpbody-content .sbs-avail-cell {
+  display: inline-block;
+  max-width: 100%;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+body.sbs-ui-v2.post-type-sln_service.edit-php #wpbody-content#wpbody-content .sbs-avail-cell--none,
+body.sbs-ui-v2.post-type-sln_service.edit-php #wpbody-content#wpbody-content .sbs-avail-cell__more,
+body.sbs-ui-v2.post-type-sln_attendant.edit-php #wpbody-content#wpbody-content .sbs-avail-cell--none,
+body.sbs-ui-v2.post-type-sln_attendant.edit-php #wpbody-content#wpbody-content .sbs-avail-cell__more {
+  color: var(--sbs-muted);
 }
 
 body.sbs-ui-v2 #sln-salon--admin#sln-salon--admin [hidden] {

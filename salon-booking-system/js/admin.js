@@ -300,17 +300,16 @@ jQuery(function ($) {
 			}
 		);
 		setTimeout(function () {
-			if (window.location.hash) {
-				$(
-					"#" +
-						window.location.hash.replace("#", "") +
-						" .sln-box__paneltitle"
-				).trigger("click");
+			// Only a link to a section: open that section, not every section
+			// inside the element (a tab of the Multi-Shops shop page).
+			var $target = window.location.hash
+				? $(document.getElementById(window.location.hash.replace("#", "")))
+				: $();
+			if ($target.length && $target.hasClass("sln-box--haspanel")) {
+				$target.children(".sln-box__paneltitle").trigger("click");
 				$([document.documentElement, document.body]).animate(
 					{
-						scrollTop: $(
-							"#" + window.location.hash.replace("#", "")
-						).offset().top,
+						scrollTop: $target.offset().top,
 					},
 					2000
 				);

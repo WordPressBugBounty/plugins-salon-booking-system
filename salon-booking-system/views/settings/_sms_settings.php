@@ -9,13 +9,19 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * providers; the ones a provider does not use are hidden but still sent, so
  * nothing is lost when another provider is selected.
  *
+ * A page with its own copy of these settings (a Multi-Shops shop) sets $sln_scope
+ * first: see SLN_Admin_SettingsSection::scope().
+ *
  * @var $plugin SLN_Plugin
  * @var $helper SLN_Admin_SettingTabs_AbstractTab
  */
-$sln_s = $plugin->getSettings();
+$sln_scope = SLN_Admin_SettingsSection::scope(isset($sln_scope) ? $sln_scope : null, $plugin);
+$sln_s = $sln_scope['settings'];
+$sln_has = $sln_scope['has'];
+$sln_general = $sln_scope['general'];
 $sln_old = array('ip1smswebservice', 'ip1smshttp');
 $sln_all = SLN_Enum_SmsProvider::toArray();
-$sln_current = isset($sln_all[$sln_s->get('sms_provider')]) ? $sln_s->get('sms_provider') : 'fake';
+$sln_current = isset($sln_all[$sln_s->get('sms_provider')]) ? $sln_s->get('sms_provider') : ($sln_general !== null ? '' : 'fake');
 
 $sln_labels = array(
 	'fake' => __('Test mode (messages go to your email)', 'salon-booking-system'),
@@ -78,6 +84,26 @@ foreach ($sln_all as $sln_key => $sln_label) {
 		$sln_custom[$sln_key] = $sln_html;
 	}
 }
+// A page that saves only some settings offers only the providers it can set up.
+foreach ($sln_options as $sln_key => $sln_label) {
+	$sln_fields = $sln_key === 'ip1smsv2' ? array('ip1sms_api_key') : SLN_Enum_SmsProvider::getService($sln_key, $plugin)->getFields();
+	if ($sln_key !== $sln_current && (isset($sln_custom[$sln_key]) || $sln_key === 'ip1smsv2') && count(array_filter($sln_fields, $sln_has)) < count($sln_fields)) {
+		unset($sln_options[$sln_key]);
+	}
+}
+foreach (array_keys($sln_custom) as $sln_key) {
+	if (!isset($sln_options[$sln_key])) {
+		unset($sln_custom[$sln_key]);
+	}
+}
+$sln_general_provider = '';
+if ($sln_general !== null) {
+	$sln_general_provider = isset($sln_general['sms_provider'], $sln_all[$sln_general['sms_provider']]) ? $sln_general['sms_provider'] : 'fake';
+	$sln_options = array(
+		/* translators: %s: value of the general settings, for example "24 hours before" */
+		'' => esc_html(sprintf(__('Same as the general settings (%s)', 'salon-booking-system'), $sln_general_provider === 'fake' ? __('Test mode', 'salon-booking-system') : $sln_labels[$sln_general_provider])),
+	) + $sln_options;
+}
 
 $sln_events = array(
 	array(
@@ -114,6 +140,10 @@ $sln_events = array(
 	),
 );
 
+$sln_events = array_values(array_filter($sln_events, function ($sln_event) use ($sln_has) {
+	return $sln_has($sln_event['key']);
+}));
+
 $sln_tags = array(
 	'[NAME]' => __('Customer name', 'salon-booking-system'),
 	'[SALON NAME]' => __('Salon name', 'salon-booking-system'),
@@ -148,7 +178,10 @@ $sln_switch = function ($key, $label, $hidden_label = false) use ($sln_s) {
 	</div>
 	<?php
 };
-$sln_set = function ($key, $label, $help, $was = '', $attr = '') use ($sln_switch) {
+$sln_set = function ($key, $label, $help, $was = '', $attr = '') use ($sln_switch, $sln_has) {
+	if (!$sln_has($key)) {
+		return;
+	}
 	echo '<div class="sbs-set"' . ($attr ? ' ' . esc_attr($attr) : '') . '>';
 	$sln_switch($key, $label);
 	SLN_Admin_EntityForm::help($help, $was, SLN_Form::makeID("salon_settings[$key]") . '_help');
@@ -161,7 +194,7 @@ SLN_Admin_SettingsSection::open(
 	__('Text messages to your customers and your team.', 'salon-booking-system')
 );
 ?>
-<div class="sbs-sms" data-sms data-texts="<?php echo esc_attr(wp_json_encode($sln_texts)); ?>" data-example="<?php echo esc_attr(wp_json_encode($sln_example)); ?>">
+<div class="sbs-sms" data-sms<?php echo $sln_general !== null ? ' data-general="' . esc_attr($sln_general_provider) . '" data-general-name="' . esc_attr($sln_general_provider === 'fake' ? '' : $sln_labels[$sln_general_provider]) . '"' : ''; ?> data-texts="<?php echo esc_attr(wp_json_encode($sln_texts)); ?>" data-example="<?php echo esc_attr(wp_json_encode($sln_example)); ?>">
 	<div class="sbs-sms__status" data-status role="status">
 		<span class="sbs-sms__status-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path data-icon="ok" d="M5 12l5 5 9-10"/><path data-icon="wait" d="M12 7v6M12 16.5v.01"/></svg></span>
 		<p><strong data-status-title></strong><span data-status-text></span></p>
@@ -177,6 +210,9 @@ SLN_Admin_SettingsSection::open(
 			'attrs' => array('data-sms-provider' => '1'),
 		));
 		?>
+		<?php if ($sln_general !== null): ?>
+		<p class="sbs-sms__note" data-only="" hidden><?php esc_html_e('This shop sends its messages with the provider and account of the general settings.', 'salon-booking-system'); ?></p>
+		<?php endif; ?>
 		<p class="sbs-sms__note" data-only="fake" hidden><?php esc_html_e('Nobody receives an SMS in test mode. Every message is sent to your salon email instead, so you can check the texts first.', 'salon-booking-system'); ?></p>
 		<p class="sbs-sms__note is-bad" data-only="<?php echo esc_attr(implode(' ', $sln_old)); ?>" hidden><strong><?php esc_html_e('This IP1SMS connection is out of date.', 'salon-booking-system'); ?></strong> <?php esc_html_e('Choose “IP1SMS” in the list and add your new API key. Your sender and country code are kept.', 'salon-booking-system'); ?></p>
 		<p class="sbs-sms__note" data-only="ip1smsv2" hidden><?php
@@ -205,7 +241,7 @@ SLN_Admin_SettingsSection::open(
 					'class' => 'sbs-sms__field',
 					'attrs' => array('data-account' => '1', 'autocomplete' => 'off', 'spellcheck' => 'false', 'aria-describedby' => 'salon_settings_sms_account_help'),
 				));
-				foreach (array('sms_password' => __('Auth Token', 'salon-booking-system'), 'ip1sms_api_key' => __('API key', 'salon-booking-system')) as $sln_key => $sln_label):
+				foreach (array_filter(array('sms_password' => __('Auth Token', 'salon-booking-system'), 'ip1sms_api_key' => __('API key', 'salon-booking-system')), $sln_has, ARRAY_FILTER_USE_KEY) as $sln_key => $sln_label):
 					$sln_id = 'salon_settings_' . $sln_key;
 				?>
 				<div class="sbs-field sln-input--simple sbs-sms__field" data-secret="<?php echo esc_attr($sln_key); ?>">
@@ -264,7 +300,11 @@ SLN_Admin_SettingsSection::open(
 
 	<section class="sbs-sms__part" aria-labelledby="sbs-sms-who">
 		<h3 class="sbs-sub__title" id="sbs-sms-who"><?php esc_html_e('Who gets a message', 'salon-booking-system'); ?></h3>
-		<p class="sbs-sub__help"><?php esc_html_e('Choose who is told about each event. Open a row to change its text.', 'salon-booking-system'); ?></p>
+		<?php $sln_texts_here = (bool) array_filter(wp_list_pluck($sln_events, 'message'), $sln_has); ?>
+		<p class="sbs-sub__help"><?php $sln_texts_here
+			? esc_html_e('Choose who is told about each event. Open a row to change its text.', 'salon-booking-system')
+			: esc_html_e('Choose who is told about each event. The texts are the ones of the general settings.', 'salon-booking-system');
+		?></p>
 		<div class="sbs-sms__head" aria-hidden="true">
 			<span></span>
 			<span><?php esc_html_e('Customer and salon number', 'salon-booking-system'); ?></span>
@@ -296,7 +336,7 @@ SLN_Admin_SettingsSection::open(
 					?>
 				</div>
 				<div class="sbs-sms__cell" data-on>
-					<?php if ($sln_event['assistant']): ?>
+					<?php if ($sln_event['assistant'] && $sln_has($sln_event['assistant'])): ?>
 					<span class="sbs-sms__who" aria-hidden="true"><?php esc_html_e('Assistant', 'salon-booking-system'); ?></span>
 					<?php
 						/* translators: %s: event, for example "New booking" */
@@ -306,9 +346,12 @@ SLN_Admin_SettingsSection::open(
 					<?php endif; ?>
 				</div>
 				<div>
+					<?php if ($sln_has($sln_event['message'])): ?>
 					<button type="button" class="sbs-sms__link" aria-expanded="false" aria-controls="<?php echo esc_attr($sln_id); ?>_editor" data-edit><span data-edit-label><?php esc_html_e('Edit text', 'salon-booking-system'); ?></span><span class="screen-reader-text">: <?php echo esc_html($sln_event['name']); ?></span></button>
+					<?php endif; ?>
 				</div>
 			</div>
+			<?php if ($sln_has($sln_event['message'])): ?>
 			<?php // Hidden while closed, but still sent with the form. ?>
 			<div class="sbs-sms__editor" id="<?php echo esc_attr($sln_id); ?>_editor" data-editor hidden>
 				<div>
@@ -338,22 +381,30 @@ SLN_Admin_SettingsSection::open(
 					<?php endif; ?>
 				</div>
 			</div>
+			<?php endif; ?>
 		</div>
 		<?php endforeach; ?>
 
 		<div class="sbs-sms__grid">
 			<?php
-			SLN_Admin_SettingsSection::text('sms_new_number', $sln_s->get('sms_new_number'), array(
-				'label' => __('Salon number', 'salon-booking-system'),
-				'help' => __('Gets a copy of new, changed and canceled bookings. Leave empty to message customers only.', 'salon-booking-system'),
-				'class' => 'sbs-sms__field',
-				'attrs' => array('aria-describedby' => 'salon_settings_sms_new_number_help'),
-			));
-			SLN_Admin_SettingsSection::select('sms_remind_interval', array_map('esc_html', $sln_before), $sln_s->get('sms_remind_interval'), array(
-				'label' => __('Send the reminder', 'salon-booking-system'),
-				'help' => __('If a customer has no phone number or asked for no messages, the salon number gets the reminder.', 'salon-booking-system'),
-				'class' => 'sbs-sms__field',
-			));
+			if ($sln_has('sms_new_number')) {
+				SLN_Admin_SettingsSection::text('sms_new_number', $sln_s->get('sms_new_number'), array(
+					'label' => __('Salon number', 'salon-booking-system'),
+					'help' => $sln_general !== null
+						? __('Gets a copy of new, changed and canceled bookings. Leave empty to use the number of the general settings.', 'salon-booking-system')
+						: __('Gets a copy of new, changed and canceled bookings. Leave empty to message customers only.', 'salon-booking-system'),
+					'class' => 'sbs-sms__field',
+					'attrs' => array('aria-describedby' => 'salon_settings_sms_new_number_help'),
+				));
+			}
+			if ($sln_has('sms_remind_interval')) {
+				$sln_before = array_map('esc_html', $sln_before);
+				SLN_Admin_SettingsSection::select('sms_remind_interval', $sln_general !== null ? SLN_Admin_SettingsSection::withGeneral($sln_before, isset($sln_general['sms_remind_interval']) ? $sln_general['sms_remind_interval'] : '') : $sln_before, $sln_s->get('sms_remind_interval'), array(
+					'label' => __('Send the reminder', 'salon-booking-system'),
+					'help' => __('If a customer has no phone number or asked for no messages, the salon number gets the reminder.', 'salon-booking-system'),
+					'class' => 'sbs-sms__field',
+				));
+			}
 			?>
 		</div>
 		<p class="sbs-set__help sbs-sms__tip"><?php esc_html_e('Assistants are messaged on the mobile number saved on their own page.', 'salon-booking-system'); ?></p>

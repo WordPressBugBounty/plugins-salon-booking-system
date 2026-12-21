@@ -480,7 +480,7 @@ if (SLN_Action_InitScripts::isAdminUiV2()) {
                                 <?php $this->row_input_checkbox('disable_summary_skip_countdown', __('Disable', 'salon-booking-system')); ?>
                                 <div class="sln-box-maininfo">
                                     <p class="sln-box-info">
-                                        <?php esc_html_e('After the summing up step, skip the countdown to go to the "Thank You" page.', 'salon-booking-system') ?>
+                                        <?php esc_html_e('Customers stay on the booking confirmation and are not sent to the "Thank You" page.', 'salon-booking-system') ?>
                                     </p>
                                 </div>
                             </div>
@@ -498,7 +498,7 @@ if (SLN_Action_InitScripts::isAdminUiV2()) {
                     <div class="sln-checkbox <?php //echo !defined("SLN_VERSION_PAY") ? 'sln-customer-fidelity-score-disabled sln-profeature__tooltip-wrapper' : '' 
                                                 ?>">
                         <span class="sln-profeature__tooltip">
-                            <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/' ); ?>" target="_blank">
+                            <a href="<?php echo esc_url( SLN_Func::storeUrl('settings_checkout') ); ?>" target="_blank">
                                 <?php //echo __('Switch to PRO to unlock this feature', 'salon-booking-system') 
                                 ?>
                             </a>

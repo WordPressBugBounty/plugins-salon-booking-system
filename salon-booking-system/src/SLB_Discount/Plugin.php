@@ -259,7 +259,7 @@ class SLB_Discount_Plugin {
 
 				if( is_array( $atId ) ){
 					$items[$sId] = array_merge($atId,array(
-						'price'     => max(0.0, (float) $price - $discountValues[$atId['service']])
+						'price'     => SLB_Discount_Wrapper_Discount::getDiscountedUnitPrice($price, $discountValues[$atId['service']], $bookingServices->findByService($serviceId) ?: null)
 					));
 				} else{
 					$items[$sId] = array( 'service' => $sId,
@@ -400,7 +400,7 @@ class SLB_Discount_Plugin {
 
 				if( is_array( $atId ) ){
 					$items[$sId] = array_merge($atId,array(
-						'price' => max(0.0, (float) $price - $discountValues[$sId])
+						'price' => SLB_Discount_Wrapper_Discount::getDiscountedUnitPrice($price, $discountValues[$sId], $bookingServices->findByService($sId) ?: null)
 					));
 				} else{
 					$items[$sId] = array( 'service' => $sId,
@@ -481,8 +481,9 @@ class SLB_Discount_Plugin {
 			// Undiscounted price incl. assistant and dynamic price, not the base price:
 			// resetting to $service->getPrice() made a coupon on a £32 dynamic-price
 			// service discount and charge £30 instead.
-			$price = $booking->getServiceListPrice($service, $bookingService->getAttendant()) * $bookingService->getCountServices();
-			$amount += $price;
+			// Lines store the UNIT price: evalTotal() multiplies by the quantity.
+			$price = $booking->getServiceListPrice($service, $bookingService->getAttendant());
+			$amount += $price * SLB_Discount_Wrapper_Discount::getBookingServiceQuantity($bookingService);
 			$bookingService->setPrice($price);
 		}
 		$booking->setMeta('amount', $amount);
@@ -560,7 +561,7 @@ class SLB_Discount_Plugin {
 			// Calculate new service price
 			foreach($bookingServices->getItems() as $bookingService){
 				$serviceID = $bookingService->getService()->getId();
-				$price = max(0.0, $bookingService->getPrice() - (isset($data['discount_amount'][$serviceID]) ? $data['discount_amount'][$serviceID] : 0));
+				$price = SLB_Discount_Wrapper_Discount::getDiscountedUnitPrice($bookingService->getPrice(), isset($data['discount_amount'][$serviceID]) ? $data['discount_amount'][$serviceID] : 0, $bookingService);
 				$bookingService->setPrice($price);
 			}
 		}
@@ -667,7 +668,7 @@ class SLB_Discount_Plugin {
 					$items[$i] = array_merge(is_array($item) && isset($item['service']) ? $item : array(), array(
 						'service'   => $sId,
 						'attendant' => $atId,
-						'price'     => max(0.0, (float) $price - $discountValues[$sId]),
+						'price'     => SLB_Discount_Wrapper_Discount::getDiscountedUnitPrice($price, $discountValues[$sId], $bookingServices->findByService($sId)),
 					));
 				}
 

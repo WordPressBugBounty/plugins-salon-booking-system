@@ -151,7 +151,7 @@ $isPro = defined('SLN_VERSION_PAY') && SLN_VERSION_PAY;
                                             <span class="amount_value"><?php echo $isPro ? $bsEvent->due : '- -'; ?></span>
                                         </li>
                                         <?php if (!$isPro): ?>
-                                            <a href="https://www.salonbookingsystem.com/plugin-pricing-2/"
+                                            <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_locked_tool') ); ?>"
                                                 class="booking_tool_item_promolink"
                                                 target="_blank"><?php esc_html_e('unlock this feature for', 'salon-booking-system'); ?>
                                                 <strong>
@@ -166,7 +166,7 @@ $isPro = defined('SLN_VERSION_PAY') && SLN_VERSION_PAY;
                                             <a href="#"><i class="sln-btn--icon sln-icon-trash"
                                                     style="--font-weight: 800;"></i></a>
                                             <?php if (!$isPro): ?>
-                                                <a href="https://www.salonbookingsystem.com/plugin-pricing-2/"
+                                                <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_locked_tool') ); ?>"
                                                     class="booking_tool_item_promolink"
                                                     target="_blank"><?php esc_html_e('unlock this feature for', 'salon-booking-system'); ?>
                                                     <strong>
@@ -179,7 +179,7 @@ $isPro = defined('SLN_VERSION_PAY') && SLN_VERSION_PAY;
                                                     class="sln-btn--icon sln-icon--copy"
                                                     style="--font-weight: 800;"></i></a>
                                             <?php if (!$isPro): ?>
-                                                <a href="https://www.salonbookingsystem.com/plugin-pricing-2/"
+                                                <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_locked_tool') ); ?>"
                                                     class="booking_tool_item_promolink"
                                                     target="_blank"><?php esc_html_e('unlock this feature for', 'salon-booking-system'); ?>
                                                     <strong>
@@ -189,7 +189,7 @@ $isPro = defined('SLN_VERSION_PAY') && SLN_VERSION_PAY;
                                         <div class="booking_tools_item <?php echo $isPro ? '' : 'disabled'; ?>">
                                             <a href="#"><i class="sln-btn--icon sln-icon--user-check"></i></a>
                                             <?php if (!$isPro): ?>
-                                                <a href="https://www.salonbookingsystem.com/plugin-pricing-2/"
+                                                <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_locked_tool') ); ?>"
                                                     class="booking_tool_item_promolink"
                                                     target="_blank"><?php esc_html_e('unlock this feature for', 'salon-booking-system'); ?>
                                                     <strong>
@@ -197,7 +197,7 @@ $isPro = defined('SLN_VERSION_PAY') && SLN_VERSION_PAY;
                                             <?php endif; ?>
                                         </div>
                                         <?php if (!$isPro): ?>
-                                            <a href="https://www.salonbookingsystem.com/plugin-pricing-2/"
+                                            <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_locked_tool') ); ?>"
                                                 class="more_details_promolink" target="_blank"><span><?php esc_html_e('unlock this feature', 'salon-booking-system'); ?> </span>
                                                 <strong><?php esc_html_e('buy pro', 'salon-booking-system'); ?></strong></a>
                                         <?php endif; ?>

@@ -608,7 +608,7 @@ class SLN_PostType_Booking extends SLN_PostType_Abstract
                         $title = !defined("SLN_VERSION_PAY") ? __('Switch to PRO to unlock the "Quick approval"', 'salon-booking-system') : '';
                         echo '<div class="sln-booking-confirmation '. ( !defined("SLN_VERSION_PAY") ? 'sln-booking-confirmation-disabled' : '') .'">';
                             echo '<div class="sln-booking-confirmation-alert-loading"></div>';
-                            echo '<div class="sln-booking-confirmation-tooltip"><a href="' . esc_url( defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/' ) . '" target="_blank">'. esc_html($title) .'</a></div>';
+                            echo '<div class="sln-booking-confirmation-tooltip"><a href="' . esc_url( SLN_Func::storeUrl('booking_confirm_tooltip') ) . '" target="_blank">'. esc_html($title) .'</a></div>';
                             echo '<div class="sln-booking-confirmation-success" data-status="' . SLN_Enum_BookingStatus::CONFIRMED . '" data-booking-id="' . $obj->getId() . '" title="' . ( esc_attr($title) ? '' : esc_html__('Accept', 'salon-booking-system') ) . '" data-class="success"></div>';
                             echo '<div class="sln-booking-confirmation-error" data-status="' . SLN_Enum_BookingStatus::CANCELED . '" data-booking-id="' . $obj->getId() . '" title="' . ( esc_attr($title) ? '' : esc_html__('Refuse', 'salon-booking-system') ) . '" data-class="danger"></div>';
                         echo '</div>';

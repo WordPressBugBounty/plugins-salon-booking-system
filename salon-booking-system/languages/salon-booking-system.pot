@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-15 13:14+0000\n"
+"POT-Creation-Date: 2026-12-16 14:51+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -66,11 +66,11 @@ msgstr ""
 msgid "Sorry, your user role is not allowed."
 msgstr ""
 
-#: src/SLB_Discount/Plugin.php:754, src/SLB_Discount/PostType/Discount.php:371, src/SLB_Discount/PostType/Discount.php:375
+#: src/SLB_Discount/Plugin.php:755, src/SLB_Discount/PostType/Discount.php:371, src/SLB_Discount/PostType/Discount.php:375
 msgid "Discounts"
 msgstr ""
 
-#: src/SLB_Discount/Plugin.php:770
+#: src/SLB_Discount/Plugin.php:771
 msgid "Discounted price"
 msgstr ""
 
@@ -178,7 +178,7 @@ msgstr ""
 msgid "1 week"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:50, views/admin/extensions.php:589, src/SLN/PostType/Attendant.php:170, src/SLN/Admin/Customers/ListV2.php:67
+#: src/SLB_PWA/LabelProvider.php:50, views/admin/extensions.php:589, src/SLN/PostType/Attendant.php:174, src/SLN/Admin/Customers/ListV2.php:67
 msgid "All"
 msgstr ""
 
@@ -1063,7 +1063,7 @@ msgstr ""
 msgid "Customer Data"
 msgstr ""
 
-#: src/SLN/Privacy.php:59, src/SLB_Discount/PostType/Discount.php:373, src/SLN/Admin/Calendar.php:11, src/SLN/PostType/Attendant.php:252, src/SLN/PostType/Booking.php:746, src/SLN/PostType/Resource.php:209, src/SLN/PostType/Service.php:258
+#: src/SLN/Privacy.php:59, src/SLB_Discount/PostType/Discount.php:373, src/SLN/Admin/Calendar.php:11, src/SLN/PostType/Attendant.php:256, src/SLN/PostType/Booking.php:746, src/SLN/PostType/Resource.php:209, src/SLN/PostType/Service.php:262
 msgid "Salon"
 msgstr ""
 
@@ -1107,7 +1107,7 @@ msgstr ""
 msgid "Week %s"
 msgstr ""
 
-#: src/SLN/TimeFunc.php:446, views/discount/metabox/_discount_exclusion_rules_v2.php:102, views/discount/metabox/_discount_exclusion_rule_row.php:115, views/discount/metabox/_discount_exclusion_rule_row_v2.php:118
+#: src/SLN/TimeFunc.php:446, src/SLN/PostType/Abstract.php:355, views/discount/metabox/_discount_exclusion_rules_v2.php:102, views/discount/metabox/_discount_exclusion_rule_row.php:115, views/discount/metabox/_discount_exclusion_rule_row_v2.php:118
 msgid "All day"
 msgstr ""
 
@@ -1805,11 +1805,11 @@ msgstr ""
 msgid "Availability"
 msgstr ""
 
-#: views/admin/onboarding.php:20, views/admin/onboarding.php:163, views/shortcode/_salon_date_pickers.php:39, views/shortcode/_salon_summary_400.php:115, views/shortcode/_salon_summary_600.php:115, views/shortcode/_salon_summary_900.php:114, src/SLN/AI/AvailabilityCascade.php:505, src/SLN/PostType/Attendant.php:250, src/SLN/PostType/Attendant.php:254, views/discount/metabox/discount_v2.php:234, views/shortcode/salon_my_account/_salon_my_account_details_table.php:13, src/SLN/WeeklySchedule/Elementor/Widget.php:85
+#: views/admin/onboarding.php:20, views/admin/onboarding.php:163, views/shortcode/_salon_date_pickers.php:39, views/shortcode/_salon_summary_400.php:116, views/shortcode/_salon_summary_600.php:116, views/shortcode/_salon_summary_900.php:115, src/SLN/AI/AvailabilityCascade.php:505, src/SLN/PostType/Attendant.php:254, src/SLN/PostType/Attendant.php:258, views/discount/metabox/discount_v2.php:234, views/shortcode/salon_my_account/_salon_my_account_details_table.php:13, src/SLN/WeeklySchedule/Elementor/Widget.php:85
 msgid "Assistants"
 msgstr ""
 
-#: views/admin/onboarding.php:21, views/admin/onboarding.php:185, views/admin/_calendar_tooltip_data_attributes.php:437, views/admin/_tools_import_matching.php:30, views/metabox/attendant_v2.php:67, views/shortcode/container.php:25, views/shortcode/_salon_date_pickers.php:40, src/SLN/AI/AvailabilityCascade.php:511, src/SLN/Data/FeatureIndex.php:91, src/SLN/PostType/Service.php:256, src/SLN/PostType/Service.php:260, views/discount/metabox/discount_v2.php:211, views/shortcode/salon_my_account/_salon_my_account_details_table.php:11, src/SLN/Admin/Reports/RevenuesByAssistantsReport.php:36, src/SLN/AI/Tools/ExplainSetting.php:115, src/SLN/WeeklySchedule/Elementor/Widget.php:77
+#: views/admin/onboarding.php:21, views/admin/onboarding.php:185, views/admin/_calendar_tooltip_data_attributes.php:437, views/admin/_tools_import_matching.php:30, views/metabox/attendant_v2.php:67, views/shortcode/container.php:25, views/shortcode/_salon_date_pickers.php:40, src/SLN/AI/AvailabilityCascade.php:511, src/SLN/Data/FeatureIndex.php:91, src/SLN/PostType/Service.php:260, src/SLN/PostType/Service.php:264, views/discount/metabox/discount_v2.php:211, views/shortcode/salon_my_account/_salon_my_account_details_table.php:11, src/SLN/Admin/Reports/RevenuesByAssistantsReport.php:36, src/SLN/AI/Tools/ExplainSetting.php:115, src/SLN/WeeklySchedule/Elementor/Widget.php:77
 msgid "Services"
 msgstr ""
 
@@ -2245,7 +2245,7 @@ msgstr ""
 msgid "Performance by Revenue"
 msgstr ""
 
-#: views/admin/reports-dashboard.php:465, views/metabox/booking.php:167, views/metabox/booking.php:165, views/metabox/booking.php:780, views/metabox/_booking_services.php:105, views/metabox/_booking_services.php:252, views/settings/_rule_editor_row.php:176, views/settings/_rule_editor_row.php:177, src/SLN/PostType/Service.php:257, views/admin/settings/_rail_booking.php:21
+#: views/admin/reports-dashboard.php:465, views/metabox/booking.php:167, views/metabox/booking.php:165, views/metabox/booking.php:780, views/metabox/_booking_services.php:105, views/metabox/_booking_services.php:252, views/settings/_rule_editor_row.php:176, views/settings/_rule_editor_row.php:177, src/SLN/PostType/Service.php:261, views/admin/settings/_rail_booking.php:21
 msgid "Service"
 msgstr ""
 
@@ -2269,7 +2269,7 @@ msgstr ""
 msgid "Performance by Hours"
 msgstr ""
 
-#: views/admin/reports-dashboard.php:502, views/metabox/service.php:438, views/settings/_sms_settings.php:271, views/settings/_sms_settings.php:300, src/SLN/Admin/Tools.php:244, src/SLN/PostType/Attendant.php:251
+#: views/admin/reports-dashboard.php:502, views/metabox/service.php:438, views/settings/_sms_settings.php:271, views/settings/_sms_settings.php:300, src/SLN/Admin/Tools.php:244, src/SLN/PostType/Attendant.php:255
 msgid "Assistant"
 msgstr ""
 
@@ -2558,7 +2558,7 @@ msgstr ""
 msgid "Click to diagnose why this slot is unavailable"
 msgstr ""
 
-#: views/admin/_calendar_render_day.php:138, views/admin/_calendar_tooltip_data_attributes.php:413, views/shortcode/_salon_summary_400.php:164, views/shortcode/_salon_summary_600.php:162, views/shortcode/_salon_summary_900.php:161, src/SLN/Third/GoogleScope.php:1199
+#: views/admin/_calendar_render_day.php:138, views/admin/_calendar_tooltip_data_attributes.php:413, views/shortcode/_salon_summary_400.php:165, views/shortcode/_salon_summary_600.php:163, views/shortcode/_salon_summary_900.php:162, src/SLN/Third/GoogleScope.php:1199
 msgid "Total amount"
 msgstr ""
 
@@ -2644,7 +2644,7 @@ msgstr ""
 msgid "Tax"
 msgstr ""
 
-#: views/admin/_calendar_tooltip_data_attributes.php:424, views/shortcode/_salon_summary_400.php:138, views/shortcode/_salon_summary_600.php:138, views/shortcode/_salon_summary_900.php:137
+#: views/admin/_calendar_tooltip_data_attributes.php:424, views/shortcode/_salon_summary_400.php:139, views/shortcode/_salon_summary_600.php:139, views/shortcode/_salon_summary_900.php:138
 msgid "Transaction fee"
 msgstr ""
 
@@ -7429,7 +7429,7 @@ msgstr ""
 msgid "%1$s–%2$s"
 msgstr ""
 
-#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124, views/discount/metabox/_discount_exclusion_rules_v2.php:53
+#: views/settings/_rule_editor.php:79, views/settings/_rule_editor_row.php:124, src/SLN/PostType/Abstract.php:388, views/discount/metabox/_discount_exclusion_rules_v2.php:53
 msgid "Every day"
 msgstr ""
 
@@ -9329,47 +9329,47 @@ msgstr ""
 msgid "Date and time booked"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:82, views/shortcode/_salon_summary_600.php:82, views/shortcode/_salon_summary_900.php:81
+#: views/shortcode/_salon_summary_400.php:83, views/shortcode/_salon_summary_600.php:83, views/shortcode/_salon_summary_900.php:82
 msgid "Services & assistants"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:166, views/shortcode/_salon_summary_600.php:164, views/shortcode/_salon_summary_900.php:163
+#: views/shortcode/_salon_summary_400.php:167, views/shortcode/_salon_summary_600.php:165, views/shortcode/_salon_summary_900.php:164
 msgid "Package credit used"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:179, views/shortcode/_salon_summary_400.php:214, views/shortcode/_salon_summary_600.php:178, views/shortcode/_salon_summary_600.php:213, views/shortcode/_salon_summary_900.php:176, views/shortcode/_salon_summary_900.php:211
+#: views/shortcode/_salon_summary_400.php:180, views/shortcode/_salon_summary_400.php:215, views/shortcode/_salon_summary_600.php:179, views/shortcode/_salon_summary_600.php:214, views/shortcode/_salon_summary_900.php:177, views/shortcode/_salon_summary_900.php:212
 msgid "Leave a message"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:185, views/shortcode/_salon_summary_600.php:184, views/shortcode/_salon_summary_900.php:182, views/discount/shortcode/_salon_summary_after_total_amount.php:14
+#: views/shortcode/_salon_summary_400.php:186, views/shortcode/_salon_summary_600.php:185, views/shortcode/_salon_summary_900.php:183, views/discount/shortcode/_salon_summary_after_total_amount.php:14
 msgid "Enter discount code"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:192, views/shortcode/_salon_summary_600.php:191, views/shortcode/_salon_summary_900.php:189, views/shortcode/_salon_summary_add_tips.php:16
+#: views/shortcode/_salon_summary_400.php:193, views/shortcode/_salon_summary_600.php:192, views/shortcode/_salon_summary_900.php:190, views/shortcode/_salon_summary_add_tips.php:16
 msgid "Leave a tip"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:203, views/shortcode/_salon_summary_600.php:202, views/shortcode/_salon_summary_900.php:200
+#: views/shortcode/_salon_summary_400.php:204, views/shortcode/_salon_summary_600.php:203, views/shortcode/_salon_summary_900.php:201
 msgid "Leave a message."
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:238, views/shortcode/_salon_summary_600.php:237, views/shortcode/_salon_summary_900.php:235
+#: views/shortcode/_salon_summary_400.php:239, views/shortcode/_salon_summary_600.php:238, views/shortcode/_salon_summary_900.php:236
 msgid "Complete your reservation"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:239, views/shortcode/_salon_summary_600.php:238, views/shortcode/_salon_summary_900.php:236
+#: views/shortcode/_salon_summary_400.php:240, views/shortcode/_salon_summary_600.php:239, views/shortcode/_salon_summary_900.php:237
 msgid "Click on Next button"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:235, views/shortcode/_salon_summary_600.php:234, views/shortcode/_salon_summary_900.php:232
+#: views/shortcode/_salon_summary_400.php:236, views/shortcode/_salon_summary_600.php:235, views/shortcode/_salon_summary_900.php:233
 msgid "Complete the payment to confirm your reservation"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:236, views/shortcode/_salon_summary_600.php:235, views/shortcode/_salon_summary_900.php:233
+#: views/shortcode/_salon_summary_400.php:237, views/shortcode/_salon_summary_600.php:236, views/shortcode/_salon_summary_900.php:234
 msgid "Choose your favourite payment method"
 msgstr ""
 
-#: views/shortcode/_salon_summary_400.php:243, views/shortcode/_salon_summary_600.php:242, views/shortcode/_salon_summary_900.php:240
+#: views/shortcode/_salon_summary_400.php:244, views/shortcode/_salon_summary_600.php:243, views/shortcode/_salon_summary_900.php:241
 msgid "Terms & Conditions"
 msgstr ""
 
@@ -10592,55 +10592,55 @@ msgstr ""
 msgid "Discounts Archive"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:500
+#: src/SLB_Discount/Wrapper/Discount.php:529
 msgid "Booking session is invalid. Please start a new booking."
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:511, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:78
+#: src/SLB_Discount/Wrapper/Discount.php:540, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:78
 msgid "Please select at least one service before applying a discount code."
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:535
+#: src/SLB_Discount/Wrapper/Discount.php:564
 msgid "This coupon is not valid for selected shop"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:638
+#: src/SLB_Discount/Wrapper/Discount.php:667
 msgid "This discount is not available on this date."
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:626
+#: src/SLB_Discount/Wrapper/Discount.php:655
 msgid "This discount is not available on this day."
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:733
+#: src/SLB_Discount/Wrapper/Discount.php:762
 msgid "This coupon is not valid for selected assistant"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:768
+#: src/SLB_Discount/Wrapper/Discount.php:797
 msgid "This coupon was applied maximum number of times"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:765, src/SLB_Discount/Wrapper/Discount.php:856
+#: src/SLB_Discount/Wrapper/Discount.php:794, src/SLB_Discount/Wrapper/Discount.php:885
 msgid "Coupon expired"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:782
+#: src/SLB_Discount/Wrapper/Discount.php:811
 msgid "You applied this coupon maximum number of times"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:810, src/SLB_Discount/Wrapper/Discount.php:829
+#: src/SLB_Discount/Wrapper/Discount.php:839, src/SLB_Discount/Wrapper/Discount.php:858
 msgid "This coupon is not valid for selected services"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:898
+#: src/SLB_Discount/Wrapper/Discount.php:927
 msgid "Make more customer score to be able to use this coupon"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:891, src/SLB_Discount/Wrapper/Discount.php:879
+#: src/SLB_Discount/Wrapper/Discount.php:920, src/SLB_Discount/Wrapper/Discount.php:908
 msgid "Make more bookings to be able to use this coupon"
 msgstr ""
 
-#: src/SLB_Discount/Wrapper/Discount.php:865
+#: src/SLB_Discount/Wrapper/Discount.php:894
 msgid "This coupon is not valid on %s"
 msgstr ""
 
@@ -12812,7 +12812,7 @@ msgstr ""
 msgid "Main rules"
 msgstr ""
 
-#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793
+#: src/SLN/Admin/WeekPreview.php:405, src/SLN/Admin/WeekPreview.php:408, src/SLN/Admin/WeekPreview.php:793, src/SLN/PostType/Abstract.php:298
 msgid "Salon hours"
 msgstr ""
 
@@ -14124,6 +14124,36 @@ msgstr ""
 msgid "Current user is not allowed to copy posts."
 msgstr ""
 
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr ""
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr ""
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr ""
+
+#: src/SLN/PostType/Abstract.php:385, views/discount/metabox/_discount_exclusion_rules_v2.php:54
+msgid "No days"
+msgstr ""
+
 #: src/SLN/PostType/Attendant.php:133, src/SLN/PostType/Service.php:146, src/SLN/TaxonomyType/ServiceCategory.php:200
 msgid "Reorder"
 msgstr ""
@@ -14144,81 +14174,81 @@ msgstr ""
 msgid "Drag to reorder"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:191
+#: src/SLN/PostType/Attendant.php:195
 msgid "Enter the assistant name"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:203, src/SLN/PostType/Attendant.php:207
+#: src/SLN/PostType/Attendant.php:207, src/SLN/PostType/Attendant.php:211
 msgid "Assistant updated."
 msgstr ""
 
 #. translators: %s will be replaced by the revision title
-#: src/SLN/PostType/Attendant.php:210
+#: src/SLN/PostType/Attendant.php:214
 msgid "Assistant restored to revision from %s"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:214
+#: src/SLN/PostType/Attendant.php:218
 msgid "Assistant published."
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:216
+#: src/SLN/PostType/Attendant.php:220
 msgid "Assistant saved."
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:218
+#: src/SLN/PostType/Attendant.php:222
 msgid "Assistant submitted."
 msgstr ""
 
 #. translators: %s will be replaced by the date
-#: src/SLN/PostType/Attendant.php:222
+#: src/SLN/PostType/Attendant.php:226
 msgid "Assistant scheduled for: <strong>%1$s</strong>. "
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:226, src/SLN/PostType/Booking.php:712, src/SLN/PostType/Resource.php:184, src/SLN/PostType/Service.php:230
+#: src/SLN/PostType/Attendant.php:230, src/SLN/PostType/Booking.php:712, src/SLN/PostType/Resource.php:184, src/SLN/PostType/Service.php:234
 msgid "M j, Y @ G:i"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:229
+#: src/SLN/PostType/Attendant.php:233
 msgid "Assistant draft updated."
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:253
+#: src/SLN/PostType/Attendant.php:257
 msgid "Salon Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:255
+#: src/SLN/PostType/Attendant.php:259
 msgid "Add Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:256
+#: src/SLN/PostType/Attendant.php:260
 msgid "Add New Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:257
+#: src/SLN/PostType/Attendant.php:261
 msgid "Edit Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:258
+#: src/SLN/PostType/Attendant.php:262
 msgid "New Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:259
+#: src/SLN/PostType/Attendant.php:263
 msgid "View Assistant"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:260
+#: src/SLN/PostType/Attendant.php:264
 msgid "Search Assistants"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:261
+#: src/SLN/PostType/Attendant.php:265
 msgid "No assistants found"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:262
+#: src/SLN/PostType/Attendant.php:266
 msgid "No assistants found in trash"
 msgstr ""
 
-#: src/SLN/PostType/Attendant.php:263
+#: src/SLN/PostType/Attendant.php:267
 msgid "Assistants Archive"
 msgstr ""
 
@@ -14462,77 +14492,77 @@ msgstr ""
 msgid "Resources Archive"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:194
+#: src/SLN/PostType/Service.php:198
 msgid "Enter service name"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:207, src/SLN/PostType/Service.php:211
+#: src/SLN/PostType/Service.php:211, src/SLN/PostType/Service.php:215
 msgid "Service updated."
 msgstr ""
 
 #. translators: %s will be replaced by the revision title
-#: src/SLN/PostType/Service.php:214
+#: src/SLN/PostType/Service.php:218
 msgid "Service restored to revision from %s"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:218
+#: src/SLN/PostType/Service.php:222
 msgid "Service published."
 msgstr ""
 
-#: src/SLN/PostType/Service.php:220
+#: src/SLN/PostType/Service.php:224
 msgid "Service saved."
 msgstr ""
 
-#: src/SLN/PostType/Service.php:222
+#: src/SLN/PostType/Service.php:226
 msgid "Service submitted."
 msgstr ""
 
 #. translators: %s will be replaced by the date
-#: src/SLN/PostType/Service.php:226
+#: src/SLN/PostType/Service.php:230
 msgid "Service scheduled for: <strong>%1$s</strong>. "
 msgstr ""
 
-#: src/SLN/PostType/Service.php:233
+#: src/SLN/PostType/Service.php:237
 msgid "Service draft updated."
 msgstr ""
 
-#: src/SLN/PostType/Service.php:259
+#: src/SLN/PostType/Service.php:263
 msgid "Salon Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:261
+#: src/SLN/PostType/Service.php:265
 msgid "Add Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:262
+#: src/SLN/PostType/Service.php:266
 msgid "Add New Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:263
+#: src/SLN/PostType/Service.php:267
 msgid "Edit Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:264
+#: src/SLN/PostType/Service.php:268
 msgid "New Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:265
+#: src/SLN/PostType/Service.php:269
 msgid "View Service"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:266
+#: src/SLN/PostType/Service.php:270
 msgid "Search Services"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:267
+#: src/SLN/PostType/Service.php:271
 msgid "No services found"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:268
+#: src/SLN/PostType/Service.php:272
 msgid "No services found in trash"
 msgstr ""
 
-#: src/SLN/PostType/Service.php:269
+#: src/SLN/PostType/Service.php:273
 msgid "Services Archive"
 msgstr ""
 
@@ -15605,10 +15635,6 @@ msgstr ""
 
 #: views/discount/metabox/_discount_exclusion_rules.php:50
 msgid "Add exclusion rule"
-msgstr ""
-
-#: views/discount/metabox/_discount_exclusion_rules_v2.php:54
-msgid "No days"
 msgstr ""
 
 #. translators: %d: position of the rule in the list
@@ -19576,4 +19602,164 @@ msgstr ""
 
 #: src/SLN/Wrapper/Booking/Builder.php:1018
 msgid "Unable to create booking: Required customer information is missing (%s). Please ensure all required fields are filled."
+msgstr ""
+
+#. translators: %s: expiry date
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+msgid "Your Salon Booking System licence expired on %s"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php
+msgid "Your Salon Booking System licence has expired"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Plugin updates, security fixes and support are paused. Your bookings and settings are safe: renew to turn updates back on."
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Automatic renewal is off. Renew now to keep plugin updates, security fixes and support without interruption."
+msgstr ""
+
+#: views/admin/_license_renewal_strip.php views/admin/calendar.php
+msgid "Renew my licence"
+msgstr ""
+
+#: views/admin/_license_renewal_strip.php views/admin/calendar.php
+msgid "Remind me in 7 days"
+msgstr ""
+
+#: views/admin/calendar.php
+msgid "Your licence has expired"
+msgstr ""
+
+#. translators: 1: number of days, 2: expiry date
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+msgid "Your licence ends in %1$d day (%2$s)"
+msgid_plural "Your licence ends in %1$d days (%2$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days
+#: views/admin/calendar.php
+#, php-format
+msgid "Your licence ends in %d day"
+msgid_plural "Your licence ends in %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr ""
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr ""
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr ""
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr ""
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr ""
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr ""
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Your licence has expired because the last payment did not go through"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+#. translators: %s: expiry date
+msgid "Your last payment did not go through: your licence ends on %s"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php
+msgid "Your last payment did not go through"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Update your card and complete the payment: your licence turns back on by itself, with plugin updates, security fixes and support. Your bookings and settings are safe."
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Complete payment"
 msgstr ""

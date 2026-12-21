@@ -7,7 +7,8 @@ class SLN_Shortcode_SalonCalendar {
         const VISIBILITY_PUBLIC  = 'public';
         const DEFAULT_SHOW_DAYS  = 7;
         const NAV_PAGES          = 4; // how many pages of dates to pre-render
-        const MAX_SHOW_DAYS      = 31;
+        const MAX_SHOW_DAYS      = 366; // days per page, as set by the site owner
+        const MAX_TOTAL_DAYS     = 732; // all pages together: keeps the bookings query bounded
 
 	private $plugin;
 	private $attrs;
@@ -149,7 +150,7 @@ class SLN_Shortcode_SalonCalendar {
             $showDays = min(self::MAX_SHOW_DAYS, max(1, (int)$this->attrs['days']));
         }
 
-        $totalDays = $showDays * self::NAV_PAGES;
+        $totalDays = min($showDays * self::NAV_PAGES, self::MAX_TOTAL_DAYS);
 
         $datetime = SLN_TimeFunc::currentDateTime();
         for ($i = 1; $i <= $totalDays; $i++) {

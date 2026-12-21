@@ -27,6 +27,7 @@ class Webhook {
 	try {
 
 	    $auth_response = $this->handle_auth();
+	    Store::mark_polled();
 
 	    $method = empty( $_GET['method'] ) ? '' : $_GET['method'];
 
@@ -93,6 +94,11 @@ class Webhook {
 	$output_ids = array();
 
 	foreach ($bookings_ids as $i => $id) {
+	    // Deleted or old bookings never match: drop them, or they stay forever.
+	    if (!Store::is_sendable($id)) {
+		$output_ids[] = $id;
+		continue;
+	    }
 	    try {
 		$booking = $this->plugin->createBooking($id);
 		if (in_array($booking->getStatus(), $statuses)) {

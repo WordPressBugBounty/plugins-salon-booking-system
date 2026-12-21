@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: salon-booking-system\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-11-02 16:10+0000\n"
-"PO-Revision-Date: 2026-11-03 12:00+0000\n"
+"PO-Revision-Date: 2026-12-16 14:52+0000\n"
 "Last-Translator: van Ginneken Peter <peter@vanginneken.be>, 2022\n"
 "Language-Team: Dutch\n"
 "Language: nl_NL\n"
@@ -1156,7 +1156,7 @@ msgstr "Week"
 #: src/SLN/TimeFunc.php:446,
 #: views/discount/metabox/_discount_exclusion_rule_row.php:115
 msgid "All day"
-msgstr "Alle dagen"
+msgstr "Hele dag"
 
 #: src/SLN/TimeFunc.php:447,
 #: views/admin/_tools_break_availability_diagnostics.php:151
@@ -22327,3 +22327,189 @@ msgstr ""
 #~ msgstr ""
 #~ "U heeft <strong>%s</strong> om uw betaling te voltooien voordat uw "
 #~ "reservering wordt geannuleerd"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d andere regel"
+msgstr[1] "+%d andere regels"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d datum, %2$s – %3$s"
+msgstr[1] "%1$d datums, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Geen datums"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "vanaf %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "tot %s"
+
+#. translators: %s: expiry date
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+msgid "Your Salon Booking System licence expired on %s"
+msgstr "Je Salon Booking System-licentie is verlopen op %s"
+
+#: src/SLN/Admin/LicenseRenewal.php
+msgid "Your Salon Booking System licence has expired"
+msgstr "Je Salon Booking System-licentie is verlopen"
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Plugin updates, security fixes and support are paused. Your bookings and settings are safe: renew to turn updates back on."
+msgstr "Plugin-updates, beveiligingsoplossingen en ondersteuning zijn gepauzeerd. Je boekingen en instellingen zijn veilig: verleng om de updates weer aan te zetten."
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Automatic renewal is off. Renew now to keep plugin updates, security fixes and support without interruption."
+msgstr "Automatisch verlengen staat uit. Verleng nu om plugin-updates, beveiligingsoplossingen en ondersteuning zonder onderbreking te houden."
+
+#: views/admin/_license_renewal_strip.php views/admin/calendar.php
+msgid "Renew my licence"
+msgstr "Mijn licentie verlengen"
+
+#: views/admin/_license_renewal_strip.php views/admin/calendar.php
+msgid "Remind me in 7 days"
+msgstr "Herinner me over 7 dagen"
+
+#: views/admin/calendar.php
+msgid "Your licence has expired"
+msgstr "Je licentie is verlopen"
+
+#. translators: 1: number of days, 2: expiry date
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+msgid "Your licence ends in %1$d day (%2$s)"
+msgid_plural "Your licence ends in %1$d days (%2$s)"
+msgstr[0] "Je licentie verloopt over %1$d dag (%2$s)"
+msgstr[1] "Je licentie verloopt over %1$d dagen (%2$s)"
+
+#. translators: %d: number of days
+#: views/admin/calendar.php
+#, php-format
+msgid "Your licence ends in %d day"
+msgid_plural "Your licence ends in %d days"
+msgstr[0] "Je licentie verloopt over %d dag"
+msgstr[1] "Je licentie verloopt over %d dagen"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Al %d online boeking: 40%% korting op het Business Plan, 72 uur lang"
+msgstr[1] "Al %d online boekingen: 40%% korting op het Business Plan, 72 uur lang"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Online betalingen en aanbetalingen met Stripe en PayPal"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "De mobiele app voor medewerkers, om de agenda vanaf de telefoon te beheren"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Alle add-ons inbegrepen: sms- en WhatsApp-herinneringen, Google Calendar, Communicator, Dynamic Pricing en meer"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Meerdere vestigingen, white label en de AI-installatieassistent, op 2 sites"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Persoonlijke support met voorrang"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s heeft %2$d online boeking ontvangen"
+msgstr[1] "%1$s heeft %2$d online boekingen ontvangen"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Je klanten boeken al zelf. Dit is het juiste moment om nog meer uit je boekingssysteem te halen."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Alleen voor jou en alleen de komende 72 uur: 40% korting op het Business Plan."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "het eerste jaar"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Business met 40% korting"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "De korting wordt automatisch toegepast. Aanbod geldig tot %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "De korting geldt voor het eerste jaar; vanaf het tweede jaar wordt het Business Plan verlengd tegen de normale prijs, en je kunt altijd opzeggen. Je boekingen, diensten en instellingen blijven zoals ze zijn: de PRO-versie wordt over de gratis versie geïnstalleerd."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Je ontvangt dit eenmalige bericht omdat Salon Booking System is geïnstalleerd op %s en dit het e-mailadres van de sitebeheerder is. We sturen het niet nog een keer."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Salon Booking System openen"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Je klanten boeken online: 40% korting op het Business Plan"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Online betalingen, medewerkers-app en alle add-ons voor € 101,40 in plaats van € 169 het eerste jaar. Eindigt over %d uur."
+msgstr[1] "Online betalingen, medewerkers-app en alle add-ons voor € 101,40 in plaats van € 169 het eerste jaar. Eindigt over %d uur."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Krijg 40% korting"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Nee, bedankt"
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Your licence has expired because the last payment did not go through"
+msgstr "Je licentie is verlopen omdat de laatste betaling niet is gelukt"
+
+#: src/SLN/Admin/LicenseRenewal.php
+#, php-format
+#. translators: %s: expiry date
+msgid "Your last payment did not go through: your licence ends on %s"
+msgstr "Je laatste betaling is niet gelukt: je licentie loopt af op %s"
+
+#: src/SLN/Admin/LicenseRenewal.php
+msgid "Your last payment did not go through"
+msgstr "Je laatste betaling is niet gelukt"
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Update your card and complete the payment: your licence turns back on by itself, with plugin updates, security fixes and support. Your bookings and settings are safe."
+msgstr "Werk je kaart bij en rond de betaling af: je licentie gaat vanzelf weer aan, met plugin-updates, beveiligingsoplossingen en ondersteuning. Je boekingen en instellingen zijn veilig."
+
+#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
+msgid "Complete payment"
+msgstr "Betaling afronden"

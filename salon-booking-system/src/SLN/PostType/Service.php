@@ -178,7 +178,11 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
                 echo ($obj->isSecondary() ? esc_html__('YES', 'salon-booking-system') : '');
                 break;
             case 'sln_days_off' :
-                echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
+                if (SLN_Action_InitScripts::isAdminUiV2()) {
+                    $this->renderAvailabilityCellV2($obj->getAvailabilityItems());
+                } else {
+                    echo implode('<br/>', array_map('esc_html', array_map('strval', $obj->getAvailabilityItems()->toArray())));
+                }
                 break;
             case 'taxonomy-sln_service_category' :
                 $this->categoryColumn($post_id);

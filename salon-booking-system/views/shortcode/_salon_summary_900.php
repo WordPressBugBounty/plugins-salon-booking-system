@@ -44,7 +44,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
                                 ?>
                                         <?php if($showPrices){?>
                                             <div class="sln-summary__list__price">
-                                                <?php $servicePrice = $bookingService->getPrice() ?>
+                                                <?php // Line total (unit price × quantity), same figure the services step shows. ?>
+                                                <?php $servicePrice = $bb->getBookingServiceLineAmount($bookingService) ?>
                                                 <?php echo wp_kses_post($plugin->format()->moneyFormatted($servicePrice)) ?>
                                             </div>
                                         <?php } ?>

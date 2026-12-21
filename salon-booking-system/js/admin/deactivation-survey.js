@@ -67,13 +67,28 @@
         });
 
         /**
-         * Skip survey - proceed with deactivation
+         * Skip survey - record the skip, then deactivate
          */
         $(document).on('click', '#sln-survey-skip', function(e) {
             e.preventDefault();
-            
-            // Proceed with deactivation without survey data
-            proceedWithDeactivation();
+
+            // Tell the store this owner saw the survey and chose to skip it (deactivations
+            // that never show the survey are reported as "no_survey"). Never block on it.
+            $.ajax({
+                url: slnDeactivationSurvey.ajax_url,
+                type: 'POST',
+                timeout: 3000,
+                data: {
+                    action: 'sln_deactivation_survey',
+                    nonce: slnDeactivationSurvey.nonce,
+                    reason: 'skipped',
+                    feedback: '',
+                    rating: 0
+                },
+                complete: function() {
+                    proceedWithDeactivation();
+                }
+            });
         });
 
         /**
@@ -147,21 +162,20 @@
         }
 
         /**
-         * Close modal on overlay click
+         * Click outside the modal: close it and keep the plugin active
          */
         $(document).on('click', '#sln-deactivation-survey-overlay', function(e) {
             if (e.target === this) {
-                // User clicked outside modal - treat as skip
-                proceedWithDeactivation();
+                hideSurveyModal();
             }
         });
 
         /**
-         * ESC key to close
+         * ESC: close the modal and keep the plugin active
          */
         $(document).on('keydown', function(e) {
             if (e.key === 'Escape' && modalShown) {
-                proceedWithDeactivation();
+                hideSurveyModal();
             }
         });
     });

@@ -8,6 +8,8 @@ use WP_REST_Server;
 use SLN_DateTime;
 use Salon\Util\Date;
 use SLN_Enum_BookingStatus;
+use WP_Error;
+use SLB_API_Mobile\Helper\UserRoleHelper;
 
 class AvailabilityStats_Controller extends REST_Controller
 {
@@ -54,9 +56,24 @@ class AvailabilityStats_Controller extends REST_Controller
             array(
                 'methods'  => WP_REST_Server::READABLE,
                 'callback' => array($this, 'get_stats'),
-		'permission_callback' => '__return_true',
+                'permission_callback' => array($this, 'get_stats_permissions_check'),
             ),
         ) );
+    }
+
+    /**
+     * The stats include booking counts, revenue and settings diagnostics:
+     * staff only. The token itself is checked in Plugin::handle_rest_user().
+     */
+    public function get_stats_permissions_check( $request )
+    {
+        $user = wp_get_current_user();
+
+        if ( ! $user || ! $user->exists() || ! ( new UserRoleHelper() )->is_allowed_user( $user ) ) {
+            return new WP_Error( 'salon_rest_cannot_view', esc_html__( 'Sorry, you cannot view these statistics.', 'salon-booking-system' ), array( 'status' => rest_authorization_required_code() ) );
+        }
+
+        return true;
     }
 
     public function get_stats( $request )
@@ -66,8 +83,8 @@ class AvailabilityStats_Controller extends REST_Controller
             $debugMode = $request->get_param('debug') === '1';
 
             // staff_mode bypasses the advance-booking minimum window check so staff
-            // can view today's schedule. Requires an authenticated user.
-            $staff_mode = $request->get_param('staff_mode') === '1' && get_current_user_id() > 0;
+            // can view today's schedule. The route is staff-only (see the permission check).
+            $staff_mode = $request->get_param('staff_mode') === '1';
 
             do_action('sln_api_availability_stats_get_availability_stats_before', $request);
 

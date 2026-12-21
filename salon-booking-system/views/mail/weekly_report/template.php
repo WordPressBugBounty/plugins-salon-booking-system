@@ -591,13 +591,13 @@ $_badge = static function ($rank) {
             <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-top:20px;">
               <tr><td align="center">
                 <!--[if mso]>
-                <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.salonbookingsystem.com/plugin-pricing-2/" style="height:48px;v-text-anchor:middle;width:230px;" arcsize="10%" stroke="f" fillcolor="#3D5F9B">
+                <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="<?php echo esc_url( SLN_Func::storeUrl('weekly_report_email') ); ?>" style="height:48px;v-text-anchor:middle;width:230px;" arcsize="10%" stroke="f" fillcolor="#3D5F9B">
                   <w:anchorlock/>
                   <center style="color:#FFFFFF;font-family:Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:1px;"><?php esc_html_e('SEE PRO PLANS', 'salon-booking-system') ?> &rarr;</center>
                 </v:roundrect>
                 <![endif]-->
                 <!--[if !mso]><!-->
-                <a href="https://www.salonbookingsystem.com/plugin-pricing-2/" style="background-color:#3D5F9B; color:#FFFFFF; font-family:'Montserrat',Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; padding:13px 32px; border-radius:6px; display:inline-block; mso-hide:all;"><?php esc_html_e('See Pro Plans', 'salon-booking-system') ?> &rarr;</a>
+                <a href="<?php echo esc_url( SLN_Func::storeUrl('weekly_report_email') ); ?>" style="background-color:#3D5F9B; color:#FFFFFF; font-family:'Montserrat',Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; padding:13px 32px; border-radius:6px; display:inline-block; mso-hide:all;"><?php esc_html_e('See Pro Plans', 'salon-booking-system') ?> &rarr;</a>
                 <!--<![endif]-->
                 <p style="font-family:'Montserrat',Arial,sans-serif; font-size:11px; font-weight:400; color:#778189; margin:10px 0 0 0; font-style:italic;"><?php esc_html_e('Starting from €89/year — less than €8/month', 'salon-booking-system') ?></p>
               </td></tr>

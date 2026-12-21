@@ -290,7 +290,7 @@ class FeaturedAddonPromos {
             return is_array( $products ) ? $products : array();
         }
 
-        if ( defined( 'SLN_ITEM_SLUG' ) && defined( 'SLN_API_KEY' ) && defined( 'SLN_API_TOKEN' ) && defined( 'SLN_STORE_URL' ) ) {
+        if ( defined( 'SLN_ITEM_SLUG' ) && defined( 'SLN_STORE_URL' ) ) {
             $stored_license = get_option( SLN_ITEM_SLUG . '_license_key', '' );
             $cache_suffix   = class_exists( '\SLN_Update_Manager' )
                 ? \SLN_Update_Manager::edd_products_catalog_cache_suffix( $stored_license )
@@ -298,9 +298,8 @@ class FeaturedAddonPromos {
             $transient_key  = SLN_ITEM_SLUG . '_products_cache_' . $cache_suffix;
             $products       = get_transient( $transient_key );
             if ( false === $products ) {
+                // Public catalogue: no store API key.
                 $api_params = array(
-                    'key'    => SLN_API_KEY,
-                    'token'  => SLN_API_TOKEN,
                     'number' => -1,
                 );
                 if ( is_string( $stored_license ) && trim( $stored_license ) !== '' ) {

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking Wordpress Plugin - Free Version\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2016-12-08 11:07+0000\n"
+"PO-Revision-Date: 2026-12-16 14:51+0000\n"
 "Last-Translator: Lucian Mihailescu <lucian@intercer.net>, 2019\n"
 "Language-Team: Romanian (Romania) (https://www.transifex.com/wp-translations/"
 "teams/8416/ro_RO/)\n"
@@ -5782,7 +5782,7 @@ msgstr "săptămână"
 #: src/SLN/TimeFunc.php:442
 #: views/discount/metabox/_discount_exclusion_rule_row.php:113
 msgid "All day"
-msgstr ""
+msgstr "Toată ziua"
 
 #: src/SLN/TimeFunc.php:443
 #: views/admin/_tools_break_availability_diagnostics.php:149
@@ -17534,3 +17534,126 @@ msgstr ""
 #~ msgstr ""
 #~ "Aveți posibilitatea să trimiteți o recenzie sau să reprogramați o "
 #~ "întâlnire"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d altă regulă"
+msgstr[1] "+%d alte reguli"
+msgstr[2] "+%d de alte reguli"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d dată, %2$s – %3$s"
+msgstr[1] "%1$d date, %2$s – %3$s"
+msgstr[2] "%1$d de date, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Nicio dată"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "de la %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "până la %s"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Deja %d programare online: 40%% reducere la Business Plan timp de 72 de ore"
+msgstr[1] "Deja %d programări online: 40%% reducere la Business Plan timp de 72 de ore"
+msgstr[2] "Deja %d de programări online: 40%% reducere la Business Plan timp de 72 de ore"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Plăți și avansuri online cu Stripe și PayPal"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Aplicația mobilă pentru personal, pentru a gestiona agenda de pe telefon"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Toate add-on-urile incluse: mementouri prin SMS și WhatsApp, Google Calendar, Communicator, Dynamic Pricing și altele"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Mai multe locații, white label și asistentul de configurare AI, pe 2 site-uri"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Asistență umană prioritară"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s a primit %2$d programare online"
+msgstr[1] "%1$s a primit %2$d programări online"
+msgstr[2] "%1$s a primit %2$d de programări online"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Clienții tăi își fac deja singuri programările. Este momentul potrivit să obții și mai mult de la sistemul tău de programări."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Pentru tine, doar în următoarele 72 de ore: 40% reducere la Business Plan."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "primul an"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Ia Business cu 40% reducere"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Reducerea se aplică automat. Oferta este valabilă până la %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Reducerea se aplică pentru primul an; din al doilea an Business Plan se reînnoiește la prețul normal și poți anula oricând. Programările, serviciile și setările rămân neschimbate: versiunea PRO se instalează peste cea gratuită."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Primești acest mesaj o singură dată deoarece Salon Booking System este instalat pe %s, iar aceasta este adresa de e-mail a administratorului site-ului. Nu îl vom mai trimite."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Deschide Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Clienții tăi se programează online: 40% reducere la Business Plan"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Plăți online, aplicație pentru personal și toate add-on-urile la 101,40 € în loc de 169 € în primul an. Se încheie în %d oră."
+msgstr[1] "Plăți online, aplicație pentru personal și toate add-on-urile la 101,40 € în loc de 169 € în primul an. Se încheie în %d ore."
+msgstr[2] "Plăți online, aplicație pentru personal și toate add-on-urile la 101,40 € în loc de 169 € în primul an. Se încheie în %d de ore."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Obține 40% reducere"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Nu, mulțumesc"

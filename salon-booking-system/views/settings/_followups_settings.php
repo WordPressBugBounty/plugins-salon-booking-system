@@ -7,16 +7,27 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  *
  * Field names and stored values are the ones of the classic design (tab_general.php).
  *
+ * A page with its own copy of these settings (a Multi-Shops shop) sets $sln_scope
+ * first: see SLN_Admin_SettingsSection::scope().
+ *
  * @var $plugin SLN_Plugin
  */
-$sln_s = $plugin->getSettings();
+$sln_scope = SLN_Admin_SettingsSection::scope(isset($sln_scope) ? $sln_scope : null, $plugin);
+$sln_s = $sln_scope['settings'];
+$sln_has = $sln_scope['has'];
+$sln_general = $sln_scope['general'];
 $sln_salon = SLN_Service_Sms::plainText($sln_s->getSalonName());
 $sln_example = array('[NAME]' => 'Emma Wilson', '[SALON NAME]' => $sln_salon);
 $sln_tags = array(
 	'[NAME]' => __('Customer name', 'salon-booking-system'),
 	'[SALON NAME]' => __('Salon name', 'salon-booking-system'),
 );
-$sln_sms_page = admin_url('admin.php?page=salon-settings&tab=general&part=messages#sln-sms_services');
+$sln_sms_page = $sln_general !== null ? '#sln-sms_services' : admin_url('admin.php?page=salon-settings&tab=general&part=messages#sln-sms_services');
+// The provider that really sends: an empty one of a shop means the general one.
+$sln_provider = $sln_s->get('sms_provider');
+if (!$sln_provider && $sln_general !== null && !empty($sln_general['sms_provider'])) {
+	$sln_provider = $sln_general['sms_provider'];
+}
 
 $sln_after = array();
 foreach (array('days' => array(1, 2, 3, 4, 5), 'weeks' => array(1, 2, 3), 'months' => array(1, 2, 3, 10, 23, 24)) as $sln_unit => $sln_numbers) {
@@ -40,32 +51,41 @@ if ($sln_interval && !isset($sln_after[$sln_interval])) {
 	// A value set by the AI assistant or an add-on: keep it selected.
 	$sln_after = array($sln_interval => esc_html($sln_interval)) + $sln_after;
 }
+if ($sln_general !== null) {
+	$sln_after = SLN_Admin_SettingsSection::withGeneral($sln_after, isset($sln_general['follow_up_interval']) ? $sln_general['follow_up_interval'] : '');
+}
 
-$sln_channels = function ($prefix, $email_help, $sms_help) use ($sln_s, $sln_sms_page) {
+$sln_channels = function ($prefix, $email_help, $sms_help) use ($sln_s, $sln_sms_page, $sln_provider) {
 	echo '<div class="sbs-sms__sets">';
 	// Sent while a switch is off, as in the classic design.
 	printf('<input type="hidden" name="salon_settings[%1$s_email]" value="0"><input type="hidden" name="salon_settings[%1$s_sms]" value="0">', esc_attr($prefix));
 	SLN_Admin_EntityForm::toggle(array('name' => "salon_settings[{$prefix}_email]", 'on' => $sln_s->get($prefix . '_email'), 'label' => __('Send by email', 'salon-booking-system'), 'help' => $email_help, 'attrs' => array('data-channel' => 'email')));
 	SLN_Admin_EntityForm::toggle(array('name' => "salon_settings[{$prefix}_sms]", 'on' => $sln_s->get($prefix . '_sms'), 'label' => __('Send by SMS', 'salon-booking-system'), 'help' => $sms_help, 'attrs' => array('data-channel' => 'sms')));
 	echo '</div>';
-	if (!$sln_s->get('sms_provider') || $sln_s->get('sms_provider') === 'fake') {
+	if (!$sln_provider || $sln_provider === 'fake') {
 		?>
 		<p class="sbs-sms__note is-warning" role="status" data-sms-off hidden><?php esc_html_e('SMS is in test mode: customers do not receive these messages.', 'salon-booking-system'); ?> <a href="<?php echo esc_url($sln_sms_page); ?>"><?php esc_html_e('Set up SMS', 'salon-booking-system'); ?></a></p>
 		<?php
 	}
 };
 
-$sln_editor = function ($key, $title, $standard, $link_help) use ($sln_s, $sln_tags) {
+$sln_editor = function ($key, $title, $standard, $link_help) use ($sln_s, $sln_tags, $sln_general) {
 	$id = "salon_settings_$key";
 	$standard = str_replace("\r\n", "\n", $standard);
+	// With a general text to fall back on, an empty field means that text.
+	$empty = null;
+	if ($sln_general !== null) {
+		$empty = isset($sln_general[$key]) && trim($sln_general[$key]) !== '' ? str_replace("\r\n", "\n", SLN_Service_Sms::plainText($sln_general[$key])) : $standard;
+		$standard = '';
+	}
 	?>
 	<div class="sbs-sms__editor" data-editor>
 		<div>
 			<label for="<?php echo esc_attr($id); ?>"><?php echo esc_html($title); ?></label>
-			<textarea name="salon_settings[<?php echo esc_attr($key); ?>]" id="<?php echo esc_attr($id); ?>" class="sln-input sln-input--textarea" rows="7" maxlength="500" placeholder="<?php echo esc_attr(str_replace("\n", ' ', $standard)); ?>" data-standard="<?php echo esc_attr($standard); ?>" aria-describedby="<?php echo esc_attr($id); ?>_count" data-text><?php echo esc_textarea(SLN_Service_Sms::plainText($sln_s->get($key))); ?></textarea>
+			<textarea name="salon_settings[<?php echo esc_attr($key); ?>]" id="<?php echo esc_attr($id); ?>" class="sln-input sln-input--textarea" rows="7" maxlength="500" placeholder="<?php echo esc_attr(str_replace("\n", ' ', $empty === null ? $standard : $empty)); ?>" data-standard="<?php echo esc_attr($standard); ?>"<?php echo $empty === null ? '' : ' data-empty="' . esc_attr($empty) . '"'; ?> aria-describedby="<?php echo esc_attr($id); ?>_count" data-text><?php echo esc_textarea(SLN_Service_Sms::plainText($sln_s->get($key))); ?></textarea>
 			<div class="sbs-sms__tools">
 				<span class="sbs-set__help"><?php esc_html_e('Add a detail:', 'salon-booking-system'); ?></span>
-				<button type="button" class="sbs-sms__link" data-reset><?php esc_html_e('Use the standard text', 'salon-booking-system'); ?></button>
+				<button type="button" class="sbs-sms__link" data-reset><?php $empty === null ? esc_html_e('Use the standard text', 'salon-booking-system') : esc_html_e('Use the general text', 'salon-booking-system'); ?></button>
 			</div>
 			<div class="sbs-sms__tags">
 				<?php foreach ($sln_tags as $sln_tag => $sln_label): ?>
@@ -124,6 +144,29 @@ SLN_Admin_SettingsSection::open(
 </div>
 <?php
 SLN_Admin_SettingsSection::close();
+
+if (!$sln_has('feedback_email')) {
+	// A page that keeps only the on/off switch: the rest is the one of the general settings.
+	if ($sln_has('feedback_reminder')) {
+		SLN_Admin_SettingsSection::open(
+			'sln-automatic_feedback_reminder',
+			__('Review requests', 'salon-booking-system'),
+			__('Ask customers for a review the day after their visit.', 'salon-booking-system')
+		);
+		echo '<div class="sbs-sms"><section class="sbs-sms__part is-first"><div class="sbs-sms__sets">';
+		echo '<input type="hidden" name="salon_settings[feedback_reminder]" value="0">';
+		SLN_Admin_EntityForm::toggle(array(
+			'name' => 'salon_settings[feedback_reminder]',
+			'on' => $sln_s->get('feedback_reminder'),
+			'label' => __('Ask for reviews', 'salon-booking-system'),
+			'help' => __('With the channels, review page link and text of the general settings.', 'salon-booking-system'),
+			'was' => __('Automatic feedback reminder', 'salon-booking-system'),
+		));
+		echo '</div></section></div>';
+		SLN_Admin_SettingsSection::close();
+	}
+	return;
+}
 
 SLN_Admin_SettingsSection::open(
 	'sln-automatic_feedback_reminder',

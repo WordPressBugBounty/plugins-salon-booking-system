@@ -176,10 +176,11 @@ class SLN_Admin_Settings {
 			SLN_Action_InitScripts::ASSETS_VERSION,
 			'all'
 		);
+		SLN_Action_InitScripts::enqueueCountryCode();
 		wp_enqueue_script(
 			'salon-customSettings',
 			SLN_PLUGIN_URL . '/js/admin/customSettings.js',
-			array('jquery'),
+			array('jquery', 'salon-country-code'),
 			SLN_Action_InitScripts::ASSETS_VERSION,
 			true
 		);

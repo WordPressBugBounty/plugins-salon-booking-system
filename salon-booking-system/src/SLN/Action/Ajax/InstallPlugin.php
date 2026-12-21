@@ -61,7 +61,7 @@ class SLN_Action_Ajax_InstallPlugin extends SLN_Action_Ajax_Abstract {
         $hasArchive = false;
 
         foreach ($files as $file) {
-            $zipUrl = esc_url_raw($file->file);
+            $zipUrl = isset($file->file) ? (string) $file->file : ""; // zip file name only (no URL) from the store catalogue
 
             if (strpos($zipUrl, '.zip') === false)
                 continue;
@@ -100,7 +100,7 @@ class SLN_Action_Ajax_InstallPlugin extends SLN_Action_Ajax_Abstract {
         $installed = false;
 
         foreach ($files as $file) {
-            $zipUrl = esc_url_raw($file->file);
+            $zipUrl = isset($file->file) ? (string) $file->file : ""; // zip file name only (no URL) from the store catalogue
 
             if (strpos($zipUrl, '.zip') === false)
                 continue;
@@ -117,9 +117,8 @@ class SLN_Action_Ajax_InstallPlugin extends SLN_Action_Ajax_Abstract {
                     return ['success' => false, 'message' => 'License is not valid. Please activate or check your license.'];
             }
 
-            // The file URL from the catalog points into the store's protected EDD folder (403 for
-            // add-ons): download through the licence-checked link instead. Core zips stay direct.
-            if ($productID && method_exists($sln_license, 'getPackageUrl') && !preg_match('/salon-booking-plugin-pro-(pay|se)-/', $zipUrl)) {
+            // Every zip (add-ons and the PRO core alike) comes from the licence-checked package link.
+            if ($productID && method_exists($sln_license, 'getPackageUrl')) {
                 $package = $sln_license->getPackageUrl($productID);
                 if (is_wp_error($package))
                     return ['success' => false, 'message' => esc_html($package->get_error_message())];

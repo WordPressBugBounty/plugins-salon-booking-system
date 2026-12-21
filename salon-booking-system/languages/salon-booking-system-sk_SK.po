@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking Wordpress Plugin - Free Version\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2016-12-08 11:07+0000\n"
+"PO-Revision-Date: 2026-12-16 14:52+0000\n"
 "Last-Translator: Miroslav Stankoviansky <ms@stanke-group.eu>, 2019\n"
 "Language-Team: Slovak (Slovakia) (https://www.transifex.com/wp-translations/"
 "teams/8416/sk_SK/)\n"
@@ -5802,7 +5802,7 @@ msgstr "Týždeň"
 #: src/SLN/TimeFunc.php:442
 #: views/discount/metabox/_discount_exclusion_rule_row.php:113
 msgid "All day"
-msgstr "Všetky dni"
+msgstr "Celý deň"
 
 #: src/SLN/TimeFunc.php:443
 #: views/admin/_tools_break_availability_diagnostics.php:149
@@ -17925,3 +17925,131 @@ msgstr ""
 
 #~ msgid "Wordpress Chef / Plugins"
 #~ msgstr "Wordpress Chef / Plugins"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d ďalšie pravidlo"
+msgstr[1] "+%d ďalšie pravidlá"
+msgstr[2] "+%d ďalšieho pravidla"
+msgstr[3] "+%d ďalších pravidiel"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d dátum, %2$s – %3$s"
+msgstr[1] "%1$d dátumy, %2$s – %3$s"
+msgstr[2] "%1$d dátumu, %2$s – %3$s"
+msgstr[3] "%1$d dátumov, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Žiadne dátumy"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "od %s"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "do %s"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Už %d online rezervácia: zľava 40 %% na Business Plan na 72 hodín"
+msgstr[1] "Už %d online rezervácie: zľava 40 %% na Business Plan na 72 hodín"
+msgstr[2] "Už %d online rezervácií: zľava 40 %% na Business Plan na 72 hodín"
+msgstr[3] "Už %d online rezervácií: zľava 40 %% na Business Plan na 72 hodín"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Platby a zálohy online cez Stripe a PayPal"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Mobilná aplikácia pre personál na správu kalendára z telefónu"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Všetky doplnky v cene: pripomienky cez SMS a WhatsApp, Google Calendar, Communicator, Dynamic Pricing a ďalšie"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Viac prevádzok, white label a AI asistent nastavenia, na 2 weboch"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Prednostná ľudská podpora"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s získal(a) %2$d online rezerváciu"
+msgstr[1] "%1$s získal(a) %2$d online rezervácie"
+msgstr[2] "%1$s získal(a) %2$d online rezervácií"
+msgstr[3] "%1$s získal(a) %2$d online rezervácií"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Vaši zákazníci už rezervujú sami. Je ten správny moment vyťažiť z rezervačného systému ešte viac."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Len pre vás a len nasledujúcich 72 hodín: zľava 40 % na Business Plan."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "prvý rok"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Získať Business so zľavou 40 %"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Zľava sa uplatní automaticky. Ponuka platí do %s."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Zľava platí na prvý rok; od druhého roka sa Business Plan obnovuje za bežnú cenu a zrušiť ho môžete kedykoľvek. Rezervácie, služby a nastavenia zostanú bez zmeny: verzia PRO sa nainštaluje na bezplatnú verziu."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Túto jednorazovú správu dostávate, pretože Salon Booking System je nainštalovaný na %s a toto je e-mail správcu webu. Znova ju neposielame."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Otvoriť Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Vaši zákazníci rezervujú online: zľava 40 % na Business Plan"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Online platby, aplikácia pre personál a všetky doplnky za 101,40 € namiesto 169 € v prvom roku. Končí o %d hodinu."
+msgstr[1] "Online platby, aplikácia pre personál a všetky doplnky za 101,40 € namiesto 169 € v prvom roku. Končí o %d hodiny."
+msgstr[2] "Online platby, aplikácia pre personál a všetky doplnky za 101,40 € namiesto 169 € v prvom roku. Končí o %d hodín."
+msgstr[3] "Online platby, aplikácia pre personál a všetky doplnky za 101,40 € namiesto 169 € v prvom roku. Končí o %d hodín."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Získať zľavu 40 %"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Nie, ďakujem"

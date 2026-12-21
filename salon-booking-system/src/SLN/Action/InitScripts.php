@@ -289,10 +289,18 @@ class SLN_Action_InitScripts
 		));
 	}
 
+	/** Country code menu with flags of the SMS settings (js/admin/country-code.js). */
+	public static function enqueueCountryCode()
+	{
+		self::enqueueIntlTelInput();
+		wp_enqueue_script('salon-country-code', SLN_PLUGIN_URL . '/js/admin/country-code.js', array('jquery', 'salon-intl-tel-input'), self::ASSETS_VERSION, true);
+	}
+
 	/** SMS services in admin UI v2 (views/settings/_sms_settings.php). */
 	public static function enqueueSmsSettings()
 	{
-		wp_enqueue_script('salon-sms-settings', SLN_PLUGIN_URL . '/js/admin/sms-settings.js', array('jquery', 'salon-customSettings'), self::ASSETS_VERSION, true);
+		self::enqueueCountryCode();
+		wp_enqueue_script('salon-sms-settings', SLN_PLUGIN_URL . '/js/admin/sms-settings.js', array('jquery', 'salon-customSettings', 'salon-country-code'), self::ASSETS_VERSION, true);
 		wp_localize_script('salon-sms-settings', 'slnSmsSettings', array(
 			'url' => admin_url('admin-ajax.php'),
 			'nonce' => wp_create_nonce('ajax_post_validation'),
@@ -315,6 +323,8 @@ class SLN_Action_InitScripts
 			/* translators: %s: name of the SMS provider */
 			'missingTitle' => __('Finish setting up %s', 'salon-booking-system'),
 			'missingText' => __('Fill in the details below, then send a test.', 'salon-booking-system'),
+			/* translators: %s: name of the SMS provider */
+			'generalTitle' => __('Sent with %s, as in the general settings', 'salon-booking-system'),
 			/* translators: %s: country code, used twice */
 			'zeroOff' => __('0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000.', 'salon-booking-system'),
 			/* translators: %s: country code */
@@ -866,7 +876,8 @@ class SLN_Action_InitScripts
 			),
 			'ajaxUrl' => admin_url('admin-ajax.php'),
 			'nonce' => wp_create_nonce('ajax_post_validation'),
-			'instantSearch' => self::instantSearchConfig((string) $screen->post_type),
+			// Add-on lists (Multi-Shops shops) can filter while typing too: same keys as instantSearchConfig().
+			'instantSearch' => apply_filters('sln.admin.list_instant_search', self::instantSearchConfig((string) $screen->post_type), (string) $screen->post_type),
 			'liveSearch' => self::liveSearchConfig((string) $screen->post_type),
 		));
 	}

@@ -80,16 +80,22 @@ function expirePopup() {
     // Show when: (subscription cancelled and expiring soon) OR subscription/license expired,
     // the 7-day reminder has elapsed, and the current user is not a worker.
     if ((($is_cancelled && $is_expiring) || $is_expired) && $seven_days_passed && !$is_worker) {
-        $link = defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/'; ?>
+        $link = SLN_Admin_LicenseRenewal::renewUrl('license_popup');
+        $popup_expired = $is_expired || $expire_days <= 0;
+        // Failed payment: own texts and a button that opens the payment page.
+        $popup_payment_failed = $popup_expired && SLN_Admin_LicenseRenewal::paymentFailure();
+        if ($popup_payment_failed) {
+            $link = SLN_Admin_LicenseRenewal::payUrl('license_popup');
+        } ?>
 
         <div id="sln-wrap-popup" class="wrap-popup">
             <section class="card" role="alertdialog" aria-labelledby="dlg-title" aria-describedby="dlg-desc">
-            <img src="<?php echo SLN_PLUGIN_URL . '/img/expired.png'; ?>" alt="Expired calendar icon" class="icon" />
-            <h1 id="dlg-title" class="title">Your subscription is expired</h1>
-            <p id="dlg-desc" class="subtitle">Don’t lose your access to our product updates and email customers support.</p>
+            <img src="<?php echo esc_url(SLN_PLUGIN_URL . '/img/expired.png'); ?>" alt="" class="icon" />
+            <h1 id="dlg-title" class="title"><?php /* translators: %d: number of days */ echo $popup_payment_failed ? esc_html__('Your licence has expired because the last payment did not go through', 'salon-booking-system') : ($popup_expired ? esc_html__('Your licence has expired', 'salon-booking-system') : esc_html(sprintf(_n('Your licence ends in %d day', 'Your licence ends in %d days', max(1, (int) $expire_days), 'salon-booking-system'), max(1, (int) $expire_days)))); ?></h1>
+            <p id="dlg-desc" class="subtitle"><?php echo $popup_payment_failed ? esc_html__('Update your card and complete the payment: your licence turns back on by itself, with plugin updates, security fixes and support. Your bookings and settings are safe.', 'salon-booking-system') : ($popup_expired ? esc_html__('Plugin updates, security fixes and support are paused. Your bookings and settings are safe: renew to turn updates back on.', 'salon-booking-system') : esc_html__('Automatic renewal is off. Renew now to keep plugin updates, security fixes and support without interruption.', 'salon-booking-system')); ?></p>
             <div class="actions" role="group" aria-label="Actions">
-                <a class="btn btn-primary" href="<?php echo esc_url($link) ?>" target="_blank" rel="noopener">Renew now</a>
-                <a class="link" href="<?php echo esc_url(add_query_arg($param, 1)); ?>">Remind me in seven days</a>
+                <a class="btn btn-primary" href="<?php echo esc_url($link) ?>" target="_blank" rel="noopener"><?php echo $popup_payment_failed ? esc_html__('Complete payment', 'salon-booking-system') : esc_html__('Renew my licence', 'salon-booking-system'); ?></a>
+                <a class="link" href="<?php echo esc_url(add_query_arg($param, 1)); ?>"><?php esc_html_e('Remind me in 7 days', 'salon-booking-system'); ?></a>
             </div>
             </section>
         </div>
@@ -312,7 +318,7 @@ echo expirePopup();
                                         <li><?php esc_html_e( 'Real-time booking notifications', 'salon-booking-system' ); ?></li>
                                     </ul>
                                     <p class="sln-calendar-carousel__proof"><?php esc_html_e( 'Manage your salon from your phone', 'salon-booking-system' ); ?></p>
-                                    <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : SLN_STORE_URL . '/homepage/plugin-pricing/' ); ?>" target="_blank" class="sln-calendar-carousel__cta">
+                                    <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_carousel') ); ?>" target="_blank" class="sln-calendar-carousel__cta">
                                         <?php esc_html_e( 'See All PRO Features', 'salon-booking-system' ); ?>
                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -472,7 +478,7 @@ echo expirePopup();
                                         ) ?></p>
                                     <p><?php _e('<strong>Renew it before the expiration and get a discounted price.</strong>', 'salon-booking-system') ?></p>
                                 </div>
-                                <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/' ); ?>" target="_blank" class="sln-notice--plugin_update__action"><?php esc_html_e('Renew your license', 'salon-booking-system') ?></a>
+                                <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_expiring_notice', 'license_renewal') ); ?>" target="_blank" class="sln-notice--plugin_update__action"><?php esc_html_e('Renew your license', 'salon-booking-system') ?></a>
                             </div>
                         </div>
                     </div>
@@ -569,7 +575,7 @@ echo expirePopup();
                                     <?php endif; ?>
                                     <p><?php _e('<strong>Renew it now and get a discounted price.</strong>', 'salon-booking-system') ?></p>
                                 </div>
-                                <a href="<?php echo esc_url( defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/' ); ?>" target="_blank" class="sln-notice--plugin_update__action"><?php esc_html_e('Renew your license', 'salon-booking-system') ?></a>
+                                <a href="<?php echo esc_url( SLN_Func::storeUrl('calendar_subscription_notice', 'license_renewal') ); ?>" target="_blank" class="sln-notice--plugin_update__action"><?php esc_html_e('Renew your license', 'salon-booking-system') ?></a>
                             </div>
                         </div>
                     </div>
@@ -802,7 +808,7 @@ echo expirePopup();
             $free_pwa_promo_url       = apply_filters('sln_free_mobile_pwa_promo_url', home_url('salon-booking-pwa'));
             $free_pwa_pro_pricing_url = apply_filters(
                 'sln_free_mobile_pwa_pro_pricing_url',
-                defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/'
+                SLN_Func::storeUrl('calendar_pwa_promo')
             );
             ?>
             <script>

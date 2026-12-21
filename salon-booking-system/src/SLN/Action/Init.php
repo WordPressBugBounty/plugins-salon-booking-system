@@ -157,6 +157,12 @@ class SLN_Action_Init
         // "3 steps to your first booking" on the Calendar (sites with no booking yet)
         new SLN_Admin_FirstBookingChecklist($p);
 
+        // Licence renewal strip on the plugin pages (PRO / SE, expired or ending without auto-renewal)
+        new SLN_Admin_LicenseRenewal($p);
+
+        // Free only: 40% Business offer for 72 hours after the 5th front-end booking
+        new SLN_Admin_FifthBookingOffer($p);
+
         // One-time welcome card for the new admin design (sites that updated)
         new SLN_Admin_V2Welcome($p);
         
@@ -666,6 +672,7 @@ class SLN_Action_Init
         SLN_Admin_SettingsShell::registerAjax();
         add_action('wp_ajax_sln_first_booking_checklist', array(new SLN_Admin_FirstBookingChecklist($this->plugin), 'handleAjax'));
         SLN_Admin_V2Welcome::registerAjax();
+        SLN_Admin_FifthBookingOffer::registerHooks();
 
         // IP1SMS migration notice: dismiss handler and expiry cron callback must be
         // registered here (runs on every request) because initAdmin() is skipped
@@ -1042,8 +1049,6 @@ class SLN_Action_Init
                 'version'  => SLN_VERSION,
                 'author'   => SLN_AUTHOR,
                 'store'    => SLN_STORE_URL,
-                'api_key'  => SLN_API_KEY,
-                'api_token'=> SLN_API_TOKEN,
             )
         );
     }

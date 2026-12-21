@@ -103,9 +103,17 @@ SLN_Admin_SettingsSection::toggle('enable_customer_fidelity_score', $this->getOp
 ));
 SLN_Admin_SettingsSection::close();
 
-SLN_Admin_SettingsSection::open('sln-disable_summary_skip_countdown', __('Disable countdown on booking completion', 'salon-booking-system'), __('The 15 seconds before the customer is sent to the “Thank you” page.', 'salon-booking-system'), $pro_section);
-SLN_Admin_SettingsSection::toggle('disable_summary_skip_countdown', $this->getOpt('disable_summary_skip_countdown'), array(
-	'label' => __('Turn off the countdown', 'salon-booking-system'),
-	'help'  => __('Customers stay on the confirmation step and are not sent to the “Thank you” page.', 'salon-booking-system'),
+$sln_redirect_delay = $this->settings->getThankyouRedirectDelay();
+SLN_Admin_SettingsSection::open('sln-disable_summary_skip_countdown', __('Redirect to the “Thank you” page', 'salon-booking-system'), __('What happens after the booking confirmation.', 'salon-booking-system'), $pro_section);
+SLN_Admin_SettingsSection::select('thankyou_redirect_delay', array(
+	'0'     => __('Immediately', 'salon-booking-system'),
+	'3'     => sprintf(__('After %d seconds', 'salon-booking-system'), 3),
+	'5'     => sprintf(__('After %d seconds', 'salon-booking-system'), 5),
+	'10'    => sprintf(__('After %d seconds', 'salon-booking-system'), 10),
+	'15'    => sprintf(__('After %d seconds', 'salon-booking-system'), 15),
+	'never' => __('Never: stay on the confirmation', 'salon-booking-system'),
+), $sln_redirect_delay === null ? 'never' : (string) $sln_redirect_delay, array(
+	'label' => __('Send customers to the “Thank you” page', 'salon-booking-system'),
+	'help'  => __('The confirmation step shows the booking number and a countdown before the redirect.', 'salon-booking-system'),
 ));
 SLN_Admin_SettingsSection::close();

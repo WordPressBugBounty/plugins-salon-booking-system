@@ -14,6 +14,9 @@
 	}
 	var LIMIT = 160;
 	var texts = JSON.parse(root.getAttribute("data-texts"));
+	// A page with its own copy of these settings (a Multi-Shops shop): an empty
+	// provider means the one of the general settings.
+	var general = root.getAttribute("data-general");
 	var example = JSON.parse(root.getAttribute("data-example"));
 
 	function one(selector, from) {
@@ -56,9 +59,25 @@
 	function usesAccount(key) {
 		return key !== "fake" && key !== "ip1smsv2";
 	}
+	function inherits() {
+		return general !== null && provider.value === "";
+	}
+	// The provider that really sends the messages.
+	function current() {
+		return inherits() ? general : provider.value;
+	}
 	function providerName() {
+		if (inherits()) {
+			return root.getAttribute("data-general-name") || "";
+		}
 		var name = provider.options[provider.selectedIndex].text;
 		return provider.value === "fake" ? "" : name;
+	}
+	function hide(selector, hidden) {
+		var place = one(selector);
+		if (place) {
+			place.hidden = hidden;
+		}
 	}
 
 	// Each provider has its own account: changing provider empties the fields,
@@ -104,22 +123,22 @@
 				return other.name === input.name;
 			});
 		});
-		shared.hidden = now === "fake" || !!custom;
+		shared.hidden = now === "fake" || !!custom || inherits();
 
 		account.closest(".sbs-field").hidden = !usesAccount(now);
-		one('[data-secret="sms_password"]').hidden = !usesAccount(now);
-		one('[data-secret="ip1sms_api_key"]').hidden = now !== "ip1smsv2";
-		one("[data-whatsapp]").hidden = now !== "twilio";
+		hide('[data-secret="sms_password"]', !usesAccount(now));
+		hide('[data-secret="ip1sms_api_key"]', now !== "ip1smsv2");
+		hide("[data-whatsapp]", now !== "twilio");
 		if (usesAccount(now)) {
 			label(account, words.account, words.accountHelp);
 			label(secret, words.secret, words.secretHelp);
 		}
 		label(sender, null, words.fromHelp);
 
-		if (!custom && now !== "fake" && typeof window.sln_initCountryCodeSelector === "function" && !prefix.intlTelInput) {
+		if (!custom && now !== "fake" && !inherits() && typeof window.sln_initCountryCodeSelector === "function" && !prefix.intlTelInput) {
 			window.sln_initCountryCodeSelector(window.jQuery, window.jQuery(shared));
 		}
-		one("[data-test-help]").textContent = now === "fake" ? t.testMail : t.testReal;
+		one("[data-test-help]").textContent = current() === "fake" ? t.testMail : t.testReal;
 	}
 
 	function label(input, name, help) {
@@ -134,7 +153,7 @@
 	}
 
 	function complete() {
-		if (provider.value === "fake" || customBlock()) {
+		if (provider.value === "fake" || customBlock() || inherits()) {
 			return true;
 		}
 		var needed = provider.value === "ip1smsv2" ? [apiKey, sender] : [account, secret, sender];
@@ -144,7 +163,7 @@
 	}
 
 	function showStatus() {
-		var now = provider.value;
+		var now = current();
 		var old = now === "ip1smswebservice" || now === "ip1smshttp";
 		var fake = now === "fake";
 		var boxes = all("[data-on] input[type=checkbox]");
@@ -152,7 +171,7 @@
 			return box.checked;
 		}).length;
 		var full = complete();
-		var title = fake ? t.fakeTitle : old ? t.oldTitle : fill(full ? t.readyTitle : t.missingTitle, providerName());
+		var title = fake ? t.fakeTitle : old ? t.oldTitle : inherits() ? fill(t.generalTitle, providerName()) : fill(full ? t.readyTitle : t.missingTitle, providerName());
 		var text = fake ? t.fakeText : old ? t.oldText : !full ? t.missingText : on ? fill(t.readyText, on).replace("%total", boxes.length) : t.noneText;
 		var box = one("[data-status]");
 		box.classList.toggle("is-ready", !fake && !old && full);
@@ -163,7 +182,8 @@
 				place.textContent = pair[1];
 			}
 		});
-		one("[data-check-warning]").hidden = !(fake && field("sms_enabled").checked);
+		var check = field("sms_enabled");
+		hide("[data-check-warning]", !(fake && check && check.checked));
 
 		var code = prefix.value.trim();
 		var help = document.getElementById("salon_settings_sms_trunk_prefix_help");
@@ -226,7 +246,7 @@
 			showResult(false, fill(t.needDetails, providerName()));
 			return;
 		}
-		var fake = provider.value === "fake";
+		var fake = current() === "fake";
 		var name = providerName();
 		var data = new FormData();
 		data.append("action", "salon");
@@ -234,7 +254,11 @@
 		data.append("security", t.nonce);
 		data.append("number", number.value);
 		data.append("message", message.value);
-		inputs(one('[aria-labelledby="sbs-sms-provider"]')).forEach(function (input) {
+		// Without a provider of its own, the test uses the saved general settings.
+		if (inherits()) {
+			data.append("saved", "1");
+		}
+		(inherits() ? [] : inputs(one('[aria-labelledby="sbs-sms-provider"]'))).forEach(function (input) {
 			var key = /^salon_settings\[([^\]]+)\]$/.exec(input.name);
 			if (key && !input.disabled && (input.type !== "checkbox" || input.checked)) {
 				// A checkbox comes after its hidden "0" and replaces it.
@@ -293,10 +317,15 @@
 			});
 	}
 
+	var asciiMode = field("sms_ascii_mode");
+
 	function showText(event) {
 		var input = one("[data-text]", event);
+		if (!input) {
+			return;
+		}
 		var text = input.value.trim() ? input.value : input.getAttribute("data-standard");
-		var ascii = field("sms_ascii_mode").checked;
+		var ascii = !!asciiMode && asciiMode.checked;
 		Object.keys(example).forEach(function (tag) {
 			text = text.split(tag).join(example[tag]);
 		});
@@ -325,6 +354,10 @@
 		var input = one("[data-text]", event);
 		var edit = one("[data-edit]", event);
 		var editor = one("[data-editor]", event);
+		if (!edit) {
+			// Its text is the one of the general settings.
+			return;
+		}
 
 		edit.addEventListener("click", function () {
 			editor.hidden = !editor.hidden;
@@ -360,9 +393,11 @@
 	prefix.addEventListener("countrychange", function () {
 		window.setTimeout(showStatus, 0);
 	});
-	field("sms_ascii_mode").addEventListener("change", function () {
-		events.forEach(showText);
-	});
+	if (asciiMode) {
+		asciiMode.addEventListener("change", function () {
+			events.forEach(showText);
+		});
+	}
 
 	showProvider();
 	showStatus();

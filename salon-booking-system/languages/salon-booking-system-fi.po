@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: Salon Booking Wordpress Plugin - Free Version\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bitbucket\n"
 "POT-Creation-Date: 2026-05-31T15:21:10+00:00\n"
-"PO-Revision-Date: 2024-06-10 18:20+0000\n"
+"PO-Revision-Date: 2026-12-16 14:52+0000\n"
 "Last-Translator: Janina Koskela, 2019\n"
 "Language-Team: Finnish\n"
 "Language: fi\n"
@@ -5797,7 +5797,7 @@ msgstr "Viikko"
 #: src/SLN/TimeFunc.php:442
 #: views/discount/metabox/_discount_exclusion_rule_row.php:113
 msgid "All day"
-msgstr "Kaikki päivät"
+msgstr "Koko päivä"
 
 #: src/SLN/TimeFunc.php:443
 #: views/admin/_tools_break_availability_diagnostics.php:149
@@ -17933,3 +17933,121 @@ msgstr ""
 #~ msgstr ""
 #~ "Sinulla on <strong>%s</strong> aikaa suorittaa maksu loppuun ennen tämän "
 #~ "varauksen peruuttamista"
+
+#. translators: %d: number of availability rules not shown in the list
+#: src/SLN/PostType/Abstract.php:308
+msgid "+%d more rule"
+msgid_plural "+%d more rules"
+msgstr[0] "+%d sääntö lisää"
+msgstr[1] "+%d sääntöä lisää"
+
+#: src/SLN/PostType/Abstract.php:333
+msgid "%1$d date, %2$s – %3$s"
+msgid_plural "%1$d dates, %2$s – %3$s"
+msgstr[0] "%1$d päivämäärä, %2$s – %3$s"
+msgstr[1] "%1$d päivämäärää, %2$s – %3$s"
+
+#: src/SLN/PostType/Abstract.php:335
+msgid "No dates"
+msgstr "Ei päivämääriä"
+
+#: src/SLN/PostType/Abstract.php:364
+msgid "from %s"
+msgstr "%s alkaen"
+
+#. translators: %s: end date of an availability rule
+#: src/SLN/PostType/Abstract.php:367
+msgid "until %s"
+msgstr "%s asti"
+
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+#, php-format
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] "Jo %d verkkovaraus: 40 %% alennus Business Planista 72 tunnin ajan"
+msgstr[1] "Jo %d verkkovarausta: 40 %% alennus Business Planista 72 tunnin ajan"
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr "Maksut ja ennakkomaksut verkossa Stripen ja PayPalin kautta"
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr "Henkilökunnan mobiilisovellus kalenterin hallintaan puhelimella"
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr "Kaikki lisäosat mukana: tekstiviesti- ja WhatsApp-muistutukset, Google Calendar, Communicator, Dynamic Pricing ja paljon muuta"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr "Useat toimipisteet, white label ja tekoälyavustaja käyttöönottoon, 2 sivustolla"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr "Ensisijainen henkilökohtainen tuki"
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+#, php-format
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] "%1$s on saanut %2$d verkkovarauksen"
+msgstr[1] "%1$s on saanut %2$d verkkovarausta"
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr "Asiakkaasi varaavat jo itse. Nyt on oikea hetki saada varausjärjestelmästäsi vielä enemmän irti."
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr "Vain sinulle ja vain seuraavat 72 tuntia: 40 % alennus Business Planista."
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr "ensimmäinen vuosi"
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr "Hanki Business 40 % alennuksella"
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+#, php-format
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr "Alennus lisätään automaattisesti. Tarjous voimassa %s asti."
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr "Alennus koskee ensimmäistä vuotta; toisesta vuodesta alkaen Business Plan uusiutuu normaalihintaan, ja voit peruuttaa milloin tahansa. Varaukset, palvelut ja asetukset pysyvät ennallaan: PRO-versio asennetaan ilmaisen version päälle."
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+#, php-format
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr "Saat tämän kertaluonteisen viestin, koska Salon Booking System on asennettu sivustolle %s ja tämä on sivuston ylläpitäjän sähköpostiosoite. Emme lähetä sitä uudelleen."
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
+msgstr "Avaa Salon Booking System"
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr "Asiakkaasi varaavat verkossa: 40 % alennus Business Planista"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+#, php-format
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] "Verkkomaksut, henkilökunnan sovellus ja kaikki lisäosat hintaan 101,40 € 169 €:n sijaan ensimmäisenä vuonna. Päättyy %d tunnin kuluttua."
+msgstr[1] "Verkkomaksut, henkilökunnan sovellus ja kaikki lisäosat hintaan 101,40 € 169 €:n sijaan ensimmäisenä vuonna. Päättyy %d tunnin kuluttua."
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr "Hanki 40 % alennus"
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
+msgstr "Ei kiitos"
