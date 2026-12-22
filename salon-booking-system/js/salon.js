@@ -163,17 +163,15 @@ function sln_init($) {
             }
         }
     }
-    let discount_request_arg = window.location.search
-        .replace("?", "")
-        .split("&")
-        .find((val) => val.startsWith("discount_id"));
-    if (discount_request_arg !== undefined) {
+    let discount_request_params = new URLSearchParams(window.location.search);
+    if (discount_request_params.get("discount_id")) {
         jQuery.ajax({
             url: salon.ajax_url,
             data: {
                 action: "salon_discount",
                 method: "ApplyDiscountIdOnStart",
-                discount_id: discount_request_arg.split("=")[1],
+                discount_id: discount_request_params.get("discount_id"),
+                discount_code: discount_request_params.get("discount_code") || "",
                 security: salon.ajax_nonce,
             },
             method: "POST",
@@ -581,6 +579,34 @@ function sln_init($) {
                     //console.log('dragover');
                 });
                 // dropInputParents.forEach END
+            });
+        }
+    }
+    // Confirmation step rendered by a full page load (customer back from an
+    // external payment such as Mollie, PayPal or Stripe): sln_loadStep() did not
+    // run, so nothing scrolled the page. Bring the confirmation into view before
+    // the countdown starts, as the AJAX path does for Pay later.
+    if (
+        $(".sln-thankyou__content").length &&
+        $("#sln-salon-booking").length &&
+        window.__slnStepFromAjax !== true
+    ) {
+        var sln_scrollToConfirmation = function () {
+            $("html, body").animate(
+                { scrollTop: $("#sln-salon-booking").offset().top },
+                400
+            );
+        };
+        sln_scrollToConfirmation();
+        // Images or fonts loading later can move the form: scroll again once
+        // the page has finished loading, but only if it is out of view again.
+        if (document.readyState !== "complete") {
+            $(window).one("load", function () {
+                var top = $("#sln-salon-booking").offset().top;
+                var viewTop = $(window).scrollTop();
+                if (top < viewTop || top > viewTop + $(window).height() / 2) {
+                    sln_scrollToConfirmation();
+                }
             });
         }
     }
@@ -1252,23 +1278,27 @@ function sln_init($) {
 
             counter.html(+counter.text().trim() - 1);
 
-            if (+counter.text().trim() < 1) {
-                $(this).addClass(
-                    "sln-service-variable-duration--counter--button--disabled"
-                );
-                let input = $(this)
-                    .closest(".sln-steps-info.sln-service-info")
-                    .find(".sln-steps-check .sln-checkbox input");
-                input.parent().removeClass("is-checked");
-                input.removeAttr("checked").trigger("change");
-            }
-
-            checkServices();
-
             $(this)
                 .closest(".sln-service-variable-duration--counter")
                 .find(".sln-service-count-input")
                 .val(+counter.text().trim());
+
+            // Back to 0: unselect the service itself. The old lookup
+            // (.sln-steps-info .sln-steps-check) matched no element in the
+            // current service list, so the hidden checkbox stayed checked and
+            // the "removed" service came back on the summary step.
+            if (+counter.text().trim() < 1) {
+                $(this).addClass(
+                    "sln-service-variable-duration--counter--button--disabled"
+                );
+                checkbox.parent().removeClass("is-checked");
+                checkbox
+                    .prop("checked", false)
+                    .removeAttr("checked")
+                    .trigger("change");
+            }
+
+            checkServices();
 
             if (
                 +counter.text().trim() <

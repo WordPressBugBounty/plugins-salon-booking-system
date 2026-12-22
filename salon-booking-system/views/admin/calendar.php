@@ -448,23 +448,8 @@ echo expirePopup();
                 $expire_days
             );
             ?>
-            <?php if ($sln_license && !$sln_license->get('license_data') && !in_array(SLN_Plugin::USER_ROLE_WORKER,  wp_get_current_user()->roles)): ?>
-                <?php
-                $page_slug = $sln_license->get('slug') . '-license';
-                $license_url = admin_url('/plugins.php?page=' . $page_slug);
-                ?>
-                <div class="row">
-                    <div class="col-xs-12 sln-notice__wrapper">
-                        <div class="sln-notice sln-notice--bold sln-notice--subscription-expired">
-                            <div class="sln-notice--bold__text">
-                                <h2><?php _e('<strong>Attention:</strong> Please activate your license first', 'salon-booking-system') ?></h2>
-                            </div>
-                            <a href="<?php echo $license_url ?>" target="_blank" class="sln-notice--plugin_update__action"><?php esc_html_e('Activate your license', 'salon-booking-system') ?></a>
-                        </div>
-                    </div>
-                </div>
-            <?php endif; ?>
-            <?php if ($subscription_status && !in_array(SLN_Plugin::USER_ROLE_WORKER,  wp_get_current_user()->roles)): ?>
+            <?php // No licence: the licence notice at the top of every admin page (SLN_Update_Page) asks for it. ?>
+            <?php if ($subscription_status && !SLN_Func::isProLocked() && !in_array(SLN_Plugin::USER_ROLE_WORKER,  wp_get_current_user()->roles)): ?>
                 <?php if ($subscription_status['status'] === 'cancelled'): ?>
                     <div class="row">
                         <div class="col-xs-12 sln-notice__wrapper">

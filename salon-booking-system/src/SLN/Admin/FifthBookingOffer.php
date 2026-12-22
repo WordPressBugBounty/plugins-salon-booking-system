@@ -34,7 +34,7 @@ class SLN_Admin_FifthBookingOffer
 
     public static function isEligible()
     {
-        $free = !defined('SLN_VERSION_PAY') && !defined('SLN_VERSION_CODECANYON');
+        $free = !defined('SLN_PRO_BUILD') && !defined('SLN_VERSION_CODECANYON');
 
         /** Return false to turn the 5th-booking offer off (true is meant for tests only). */
         return (bool) apply_filters('sln_fifth_booking_offer_enabled', $free);

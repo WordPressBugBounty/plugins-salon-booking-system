@@ -70,7 +70,7 @@ if ($plugin->getSettings()->get('confirmation') && $booking->getStatus() == SLN_
                 <?php
                 SLN_Form::fieldSelect(
                     $helper->getFieldName($postType, 'status'),
-                    SLN_Enum_BookingStatus::toBackendWrapper(),
+                    SLN_Enum_BookingStatus::toBackendWrapper($booking->getStatus()),
                     empty($_GET['post']) && SLN_Plugin::getInstance()->getSettings()->getDefaultBookingStatus() ?
                         SLN_Plugin::getInstance()->getSettings()->getDefaultBookingStatus() :
                         $booking->getStatus(),

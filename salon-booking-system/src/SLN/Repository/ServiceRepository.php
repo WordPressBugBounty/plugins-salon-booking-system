@@ -7,6 +7,11 @@ class SLN_Repository_ServiceRepository extends SLN_Repository_AbstractWrapperRep
 
     private $services;
 
+    protected function resetCache()
+    {
+        $this->services = null;
+    }
+
     public function getWrapperClass()
     {
         return SLN_Wrapper_Service::_CLASS;

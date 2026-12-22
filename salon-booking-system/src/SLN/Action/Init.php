@@ -41,7 +41,7 @@ class SLN_Action_Init
     private function init()
     {
         $p = $this->plugin;
-        if(!defined("SLN_VERSION_CODECANYON") && defined("SLN_VERSION_PAY") && SLN_VERSION_PAY ) { $this->initLicense(); }
+        if (!defined("SLN_VERSION_CODECANYON") && defined("SLN_PRO_BUILD")) { $this->initLicense(); } // also while PRO is locked: the licence page must stay
         
         // CRITICAL DEBUG: Log ALL booking status transitions to catch status reversion
         // Only logs when plugin debug mode is enabled (respects sln_debug_enabled option)

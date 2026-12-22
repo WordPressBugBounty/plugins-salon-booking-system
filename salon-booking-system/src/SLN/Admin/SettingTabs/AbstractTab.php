@@ -95,10 +95,42 @@ abstract class SLN_Admin_SettingTabs_AbstractTab {
 
 		$posted = wp_unslash($_POST['salon_settings']);
 		$submitted = array();
+		// PRO zip with its licence not active: PRO settings must survive a save, so they are all
+		// back once the licence is active again. Their fields are hidden, disabled or shown as
+		// off while PRO is locked, so what is posted for them is not the admin's choice.
+		// Only these fields: a missing Free field can be a list the admin emptied (holidays).
+		$locked = SLN_Func::isProLocked();
 		foreach ($this->fields as $k) {
+			if ($locked && $this->isProField($k)) {
+				$submitted[$k] = $this->settings->getStored($k);
+				continue;
+			}
 			$submitted[$k] = isset($posted[$k]) ? $posted[$k] : null;
 		}
 		$this->submitted = $submitted;
+	}
+
+	/**
+	 * Settings field that only PRO shows or uses: kept as stored while PRO is locked.
+	 */
+	protected function isProField($k) {
+		static $pro = array(
+			'display_slots_customer_timezone',
+			'onesignal_app_id',
+			'onesignal_rest_api_key',
+			'onesignal_new',
+			'onesignal_notification_message',
+			'google_calendar_lock_slots',
+			'nested_bookings_enabled',
+		);
+		// Payments tab: everything but the prices display options is PRO (gateway add-ons
+		// add their own fields through sln.settings.payments.fields).
+		static $freePayments = array('hide_prices', 'pay_currency', 'pay_currency_pos', 'pay_decimal_separator', 'pay_thousand_separator');
+		if ('payments' === $this->slug) {
+			return !in_array($k, $freePayments, true);
+		}
+
+		return in_array($k, $pro, true);
 	}
 
 	private function saveSettings() {

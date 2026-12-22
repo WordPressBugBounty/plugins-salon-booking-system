@@ -18114,3 +18114,107 @@ msgstr "Získat slevu 40 %"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "Ne, děkuji"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Chcete-li povolit více, zvyšte „%s“ v nastavení služby."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Aktivujte svou licenci a použijte tuto funkci PRO."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "Funkce PRO jsou vypnuty, dokud nebude vaše licence aktivní."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Vaše nastavení a rezervace zůstávají zachovány. Znovu budou fungovat, jakmile bude licence aktivní."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Aktivovat licenci"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Zavřít dialog"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "aktivujte svou licenci a použijte tuto funkci PRO"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Vaše rezervace, zákazníci a nastavení zůstávají zachovány: vše se znovu zapne, jakmile bude licence aktivní."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Online platby a zálohy, mobilní aplikace pro personál, doplňky, pokročilá pravidla dostupnosti a další funkce PRO jsou vypnuty."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Aktivujte licenci a zapněte funkce PRO"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Ještě nemáte licenci? Zobrazit plány"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Prodlužte licenci, abyste je znovu zapnuli, spolu s aktualizacemi pluginu, bezpečnostními opravami a podporou."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Prodloužit licenci"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Už jste prodloužili? Zkontrolovat licenci znovu"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "Vaše licence není na tomto webu aktivní"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Aktivujte licenci na tomto webu. Pokud jsou všechny její weby využity, nejprve ji deaktivujte na webu, který již nepoužíváte."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Aktivovat na tomto webu"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "Vaše licence byla zakázána"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Kontaktujte prosím naši podporu, abychom ji znovu zapnuli."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Zobrazit podrobnosti licence"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "Váš licenční klíč není platný"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Zkontrolujte klíč ve svém účtu na salonbookingsystem.com a zadejte jej znovu."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Zadejte svůj licenční klíč"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"Licenční server není dostupný. Zkuste to prosím znovu za několik minut."

@@ -22,6 +22,37 @@ class SLN_Wrapper_Booking_Builder
         $this->data   = $initialState['data'];
         $this->lastId = $initialState['last_id'];
         $this->clientId = $this->persistence->ensureClientId();
+        $this->dropUnbookableServices();
+    }
+
+    /**
+     * A service can be bookable only while it is published. The stored builder
+     * (session or transient) can outlive that: the service was trashed, set to
+     * draft, or the ID belongs to another post (stale session). Drop those IDs so
+     * they never reach the summary or the saved booking.
+     */
+    private function dropUnbookableServices()
+    {
+        if (empty($this->data['services']) || ! is_array($this->data['services'])) {
+            return;
+        }
+        foreach (array_keys($this->data['services']) as $serviceId) {
+            if ( ! self::isBookableServiceId($serviceId)) {
+                unset($this->data['services'][$serviceId]);
+                if (isset($this->data['service_count'][$serviceId])) {
+                    unset($this->data['service_count'][$serviceId]);
+                }
+            }
+        }
+    }
+
+    private static function isBookableServiceId($serviceId)
+    {
+        $serviceId = (int) $serviceId;
+
+        return $serviceId > 0
+            && get_post_type($serviceId) === SLN_Plugin::POST_TYPE_SERVICE
+            && get_post_status($serviceId) === 'publish';
     }
 
     public function save()
@@ -289,6 +320,9 @@ class SLN_Wrapper_Booking_Builder
 
     public function addService(SLN_Wrapper_ServiceInterface $service)
     {
+        if ( ! self::isBookableServiceId($service->getId())) {
+            return;
+        }
         if ((!isset($this->data['services'])) || (!in_array($service->getId(), array_keys($this->data['services'])))) {
             $this->data['services'][$service->getId()] = 0;
             uksort($this->data['services'], array('SLN_Repository_ServiceRepository', 'serviceCmp'));

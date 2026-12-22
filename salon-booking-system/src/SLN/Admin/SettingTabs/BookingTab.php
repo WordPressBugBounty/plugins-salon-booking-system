@@ -57,7 +57,9 @@ class SLN_Admin_SettingTabs_BookingTab extends SLN_Admin_SettingTabs_AbstractTab
 			$this->submitted['multi_attendant_hold'] = 0;
 		}
 
-		if (!defined('SLN_VERSION_PAY') || $availability_mode !== 'highend') {
+		if (SLN_Func::isProLocked()) {
+			// licence not active: keep the PRO value (see AbstractTab::getSubmittedFields)
+		} elseif (!defined('SLN_VERSION_PAY') || $availability_mode !== 'highend') {
 			$this->submitted['nested_bookings_enabled'] = 0;
 		} elseif (!isset($this->submitted['nested_bookings_enabled'])) {
 			$this->submitted['nested_bookings_enabled'] = 0;

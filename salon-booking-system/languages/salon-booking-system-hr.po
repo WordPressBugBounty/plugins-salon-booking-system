@@ -18063,3 +18063,107 @@ msgstr "Uzmite 40 % popusta"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "Ne, hvala"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Da biste dopustili više, povećajte „%s” u postavkama usluge."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Aktivirajte licencu za korištenje ove PRO značajke."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "PRO značajke isključene su dok licenca nije aktivna."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Vaše postavke i rezervacije su sačuvane. Ponovno će raditi čim licenca postane aktivna."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Aktivirajte licencu"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Zatvori dijalog"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "aktivirajte licencu za korištenje ove PRO značajke"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Vaše rezervacije, klijenti i postavke su sačuvani: sve se ponovno uključuje čim licenca postane aktivna."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Online plaćanja i polozi, mobilna aplikacija za osoblje, dodaci, napredna pravila dostupnosti i ostale PRO značajke su isključeni."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Aktivirajte licencu za uključivanje PRO značajki"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Još nemate licencu? Pogledajte planove"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Obnovite je da ih ponovno uključite, zajedno s ažuriranjima dodatka, sigurnosnim ispravcima i podrškom."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Obnovite licencu"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Već ste obnovili? Ponovno provjerite licencu"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "Vaša licenca nije aktivna na ovoj web-stranici"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Aktivirajte licencu na ovoj web-stranici. Ako su sve njezine web-stranice u upotrebi, prvo je deaktivirajte na stranici koju više ne koristite."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Aktiviraj na ovoj stranici"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "Vaša licenca je onemogućena"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Obratite se našoj podršci da je ponovno uključi."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Prikaži detalje licence"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "Vaš licenčni ključ nije valjan"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Provjerite ključ u svom računu na salonbookingsystem.com i unesite ga ponovno."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Unesite svoj licenčni ključ"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"Poslužitelj licenci nije dostupan. Pokušajte ponovno za nekoliko minuta."

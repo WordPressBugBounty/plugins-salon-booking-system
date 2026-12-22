@@ -1,7 +1,22 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-if (!defined("SLN_VERSION_PAY")) {
+if (SLN_Func::isProLocked()) {
+    // PRO zip, licence not active: the customer already owns PRO, so ask for the licence.
+    $additional_classes = isset($additional_classes) && $additional_classes ? $additional_classes : '';
+    echo '<div class="sln-profeature__cta ' . esc_attr($additional_classes) . '">';
+    echo '<a href="#nogo" class="sln-profeature__open-button" data-tiptext="' . esc_attr__('Activate your licence to use this PRO feature.', 'salon-booking-system') . '"><span class="sr-only">' . esc_html__('Activate your licence to use this PRO feature.', 'salon-booking-system') . '</span></a>';
+    echo '<dialog class="sln-profeature__dialog">';
+    echo '<h3 class="sln-profeature__tooltip__title">' . esc_html__('PRO features are off until your licence is active.', 'salon-booking-system') . '</h3>';
+    echo '<h4 class="sln-profeature__tooltip__bullet">' . esc_html__('Your settings and bookings are kept. They work again as soon as the licence is active.', 'salon-booking-system') . '</h4>';
+    echo '<div class="sln-profeature__tooltip__cta">';
+    echo '<a href="' . esc_url(SLN_Func::licensePageUrl()) . '">' . esc_html__('Activate your licence', 'salon-booking-system') . '</a>';
+    echo '</div>';
+    echo '<a href="#nogo" class="sln-profeature__close-button"><span class="sr-only">' . esc_html__('Close dialog', 'salon-booking-system') . '</span></a>';
+    echo '<div class="sln-profeature__dialog-fakedrop"></div>';
+    echo '</dialog>';
+    echo '</div>';
+} elseif (!defined("SLN_VERSION_PAY")) {
     if (!isset($cta_url) || !$cta_url) {
         $cta_url = defined( 'SLN_PRICING_URL' ) ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/';
     }

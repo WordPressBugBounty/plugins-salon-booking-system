@@ -57,10 +57,19 @@ class SLN_Enum_BookingStatus extends SLN_Enum_AbstractEnum
         return self::getLabels();
     }
 
-    public static function toBackendWrapper(){
+    /**
+     * @param string|null $keep status to keep in the list: the booking's own. A booking made
+     *                          with PRO (e.g. Paid) opened while the licence is not active
+     *                          would otherwise be saved with the first status in the list.
+     */
+    public static function toBackendWrapper($keep = null){
         $ret = self::getLabels();
         if(! defined('SLN_VERSION_PAY')){
-            unset($ret[self::PENDING_PAYMENT], $ret[self::PAY_LATER], $ret[self::PAID]);
+            foreach (array(self::PENDING_PAYMENT, self::PAY_LATER, self::PAID) as $status) {
+                if ($status !== $keep) {
+                    unset($ret[$status]);
+                }
+            }
         }
         return $ret;
     }

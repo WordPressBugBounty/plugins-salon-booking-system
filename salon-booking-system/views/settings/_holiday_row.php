@@ -217,6 +217,11 @@ if (!isset($row)) {
 	$row = array();
 }
 $interval = SLN_Plugin::getInstance()->getSettings()->get('interval') ?: SLN_Constants::DEFAULT_INTERVAL;
+// Saved times are shown as they are; only a new row starts on the interval.
+// Rounding a saved time to the current interval rewrote every holiday not on
+// that step at the next save, e.g. after the salon changed its interval or with
+// Multi-Shops, which uses the shop's interval on the assistant page (23:45
+// became 00:00, so the holiday ended a day early).
 try {
 	$dateFrom = new SLN_DateTime(isset($row['from_date']) ? $row['from_date'] : null);
 	$dateTo = new SLN_DateTime(isset($row['to_date']) ? $row['to_date'] : null);
@@ -242,7 +247,7 @@ try {
             <div class="sln_timepicker"><?php SLN_Form::fieldJSTime(
 	$prefix . "[from_time]",
 	$timeFrom,
-	compact('interval')
+	array('interval' => $interval, 'modify_value' => !isset($row['from_time']))
 )?></div>
         </div>
         <div class="col-xs-12 col-sm-1"></div>
@@ -255,7 +260,7 @@ try {
             <div class="sln_timepicker"><?php SLN_Form::fieldJSTime(
 	$prefix . "[to_time]",
 	$timeTo,
-	compact('interval')
+	array('interval' => $interval, 'modify_value' => !isset($row['to_time']))
 )?></div>
         </div>
         <div class="clearfix"></div>

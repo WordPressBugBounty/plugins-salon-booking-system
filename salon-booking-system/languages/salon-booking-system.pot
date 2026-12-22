@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-16 14:51+0000\n"
+"POT-Creation-Date: 2026-12-22 05:10+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -30,11 +30,11 @@ msgstr ""
 msgid "Salon Booking System"
 msgstr ""
 
-#: salon.php:144, views/metabox/service.php:339, views/settings/tab_checkout.php:391, views/settings/tab_checkout.php:429, views/settings/tab_gcalendar.php:97
+#: salon.php:162, views/metabox/service.php:339, views/settings/tab_checkout.php:391, views/settings/tab_checkout.php:429, views/settings/tab_gcalendar.php:97
 msgid "-"
 msgstr ""
 
-#: salon.php:163
+#: salon.php:181
 msgid "Attention: this is a major release, please make sure to clear your browser cache after the plugin update."
 msgstr ""
 
@@ -58,11 +58,11 @@ msgstr ""
 msgid "Booking is cancelled"
 msgstr ""
 
-#: src/SLB_API/Plugin.php:154, src/SLB_API_Mobile/Plugin.php:166
+#: src/SLB_API/Plugin.php:154, src/SLB_API_Mobile/Plugin.php:150
 msgid "Sorry, you access token incorrect."
 msgstr ""
 
-#: src/SLB_API/Plugin.php:190, src/SLB_API_Mobile/Plugin.php:181, src/SLB_PWA/Plugin.php:100, src/SLB_API_Mobile/Controller/Auth_Controller.php:73
+#: src/SLB_API/Plugin.php:190, src/SLB_API_Mobile/Plugin.php:165, src/SLB_PWA/Plugin.php:100, src/SLB_API_Mobile/Controller/Auth_Controller.php:73
 msgid "Sorry, your user role is not allowed."
 msgstr ""
 
@@ -74,19 +74,19 @@ msgstr ""
 msgid "Discounted price"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:24, src/SLN/Enum/BookingStatus.php:112
+#: src/SLB_PWA/LabelProvider.php:24, src/SLN/Enum/BookingStatus.php:121
 msgid "Pending payment"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:25, views/admin/calendar.php:1005, views/admin/_booking_status_summary.php:31, src/SLN/Enum/BookingStatus.php:113
+#: src/SLB_PWA/LabelProvider.php:25, views/admin/calendar.php:996, views/admin/_booking_status_summary.php:31, src/SLN/Enum/BookingStatus.php:122
 msgid "Pending"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:26, src/SLN/Enum/BookingStatus.php:114
+#: src/SLB_PWA/LabelProvider.php:26, src/SLN/Enum/BookingStatus.php:123
 msgid "Paid"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:27, views/settings/tab_payments_pro.php:12, views/settings/tab_payments_pro.php:185, views/settings/_payments_options.php:14, views/shortcode/_form_actions.php:130, src/SLN/Enum/BookingStatus.php:115
+#: src/SLB_PWA/LabelProvider.php:27, views/settings/tab_payments_pro.php:12, views/settings/tab_payments_pro.php:185, views/settings/_payments_options.php:14, views/shortcode/_form_actions.php:130, src/SLN/Enum/BookingStatus.php:124
 msgid "Pay later"
 msgstr ""
 
@@ -94,11 +94,11 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:29, src/SLN/Enum/BookingStatus.php:116
+#: src/SLB_PWA/LabelProvider.php:29, src/SLN/Enum/BookingStatus.php:125
 msgid "Canceled"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:30, src/SLN/Enum/BookingStatus.php:111
+#: src/SLB_PWA/LabelProvider.php:30, src/SLN/Enum/BookingStatus.php:120
 msgid "Confirmed"
 msgstr ""
 
@@ -126,11 +126,11 @@ msgstr ""
 msgid "Hide for 30 days"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:37, views/admin/calendar.php:889, views/admin/_customer_v2.php:239, views/shortcode/salon_booking_calendar/calendar_content.php:57
+#: src/SLB_PWA/LabelProvider.php:37, views/admin/calendar.php:880, views/admin/_customer_v2.php:239, views/shortcode/salon_booking_calendar/calendar_content.php:57
 msgid "Previous"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:38, views/admin/calendar.php:892, views/admin/_customer_v2.php:246, src/SLN/Admin/V2Welcome.php:227, views/shortcode/salon_booking_calendar/calendar_content.php:64
+#: src/SLB_PWA/LabelProvider.php:38, views/admin/calendar.php:883, views/admin/_customer_v2.php:246, src/SLN/Admin/V2Welcome.php:227, views/shortcode/salon_booking_calendar/calendar_content.php:64
 msgid "Next"
 msgstr ""
 
@@ -232,7 +232,7 @@ msgstr ""
 msgid "Change duration"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:65, src/SLB_PWA/LabelProvider.php:71, src/SLB_PWA/LabelProvider.php:217, views/admin/calendar.php:222, views/admin/tools.php:259, views/admin/_calendar_tooltip_data_attributes.php:443, views/metabox/_clone_popover.php:53, views/settings/_gcalendar_settings.php:179, views/settings/_integrations_settings.php:61, src/SLN/Admin/AISetup.php:73, views/shortcode/salon_my_account/salon_my_account_details.php:162, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:158, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:236
+#: src/SLB_PWA/LabelProvider.php:65, src/SLB_PWA/LabelProvider.php:71, src/SLB_PWA/LabelProvider.php:217, views/admin/calendar.php:228, views/admin/tools.php:259, views/admin/_calendar_tooltip_data_attributes.php:443, views/metabox/_clone_popover.php:53, views/settings/_gcalendar_settings.php:179, views/settings/_integrations_settings.php:61, src/SLN/Admin/AISetup.php:73, views/shortcode/salon_my_account/salon_my_account_details.php:162, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:158, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:236
 msgid "Cancel"
 msgstr ""
 
@@ -537,15 +537,15 @@ msgstr ""
 msgid "is busy from %s to %s. Please select another time or assistant."
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:150, views/admin/calendar.php:932
+#: src/SLB_PWA/LabelProvider.php:150, views/admin/calendar.php:923
 msgid "Assistants view"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:151, views/admin/calendar.php:221, src/SLN/Admin/Customers/List.php:257
+#: src/SLB_PWA/LabelProvider.php:151, views/admin/calendar.php:227, src/SLN/Admin/Customers/List.php:257
 msgid "Edit"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:152, src/SLN/Form.php:298, views/admin/calendar.php:1087, views/metabox/booking.php:1431
+#: src/SLB_PWA/LabelProvider.php:152, src/SLN/Form.php:298, views/admin/calendar.php:1078, views/metabox/booking.php:1431
 msgid "Delete"
 msgstr ""
 
@@ -581,7 +581,7 @@ msgstr ""
 msgid "View PRO plans"
 msgstr ""
 
-#: src/SLB_PWA/LabelProvider.php:161, views/admin/calendar.php:827
+#: src/SLB_PWA/LabelProvider.php:161, views/admin/calendar.php:818
 msgid "Not now"
 msgstr ""
 
@@ -869,7 +869,7 @@ msgstr ""
 msgid "Drag and drop files here"
 msgstr ""
 
-#: src/SLN/Form.php:289, views/admin/calendar.php:1187
+#: src/SLN/Form.php:289, views/admin/calendar.php:1178
 msgid "or"
 msgstr ""
 
@@ -897,65 +897,65 @@ msgid_plural "mns"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Func.php:162, src/SLN/Func.php:183, views/metabox/service.php:271, views/metabox/service_v2.php:304
+#: src/SLN/Func.php:206, src/SLN/Func.php:227, views/metabox/service.php:271, views/metabox/service_v2.php:304
 msgid "hour"
 msgstr ""
 
-#: src/SLN/Func.php:163, src/SLN/Func.php:164, src/SLN/Func.php:165, src/SLN/Func.php:166, src/SLN/Func.php:167, src/SLN/Func.php:168, src/SLN/Func.php:169, src/SLN/Func.php:170, src/SLN/Func.php:184, src/SLN/Func.php:185, src/SLN/Func.php:186, src/SLN/Func.php:187, src/SLN/Func.php:188, views/metabox/service.php:272, views/metabox/service.php:273, views/metabox/service.php:274, views/metabox/service.php:275, views/metabox/service.php:276, views/metabox/service.php:277, views/metabox/service.php:278, views/metabox/service.php:279, views/metabox/service.php:314, views/metabox/service.php:315, views/metabox/service.php:316, views/metabox/service.php:317, views/metabox/service.php:318, views/metabox/service.php:319, views/metabox/service.php:320, views/metabox/service_v2.php:299, views/settings/_tab_booking_rescheduling.php:71, views/settings/_tab_booking_rescheduling.php:72
+#: src/SLN/Func.php:207, src/SLN/Func.php:208, src/SLN/Func.php:209, src/SLN/Func.php:210, src/SLN/Func.php:211, src/SLN/Func.php:212, src/SLN/Func.php:213, src/SLN/Func.php:214, src/SLN/Func.php:228, src/SLN/Func.php:229, src/SLN/Func.php:230, src/SLN/Func.php:231, src/SLN/Func.php:232, views/metabox/service.php:272, views/metabox/service.php:273, views/metabox/service.php:274, views/metabox/service.php:275, views/metabox/service.php:276, views/metabox/service.php:277, views/metabox/service.php:278, views/metabox/service.php:279, views/metabox/service.php:314, views/metabox/service.php:315, views/metabox/service.php:316, views/metabox/service.php:317, views/metabox/service.php:318, views/metabox/service.php:319, views/metabox/service.php:320, views/metabox/service_v2.php:299, views/settings/_tab_booking_rescheduling.php:71, views/settings/_tab_booking_rescheduling.php:72
 msgid "hours"
 msgstr ""
 
-#: src/SLN/Func.php:177
+#: src/SLN/Func.php:221
 msgid "5 minutes"
 msgstr ""
 
-#: src/SLN/Func.php:178, views/settings/_tab_booking_cancellation.php:13, views/settings/_tab_booking_cancellation.php:87
+#: src/SLN/Func.php:222, views/settings/_tab_booking_cancellation.php:13, views/settings/_tab_booking_cancellation.php:87
 msgid "10 minutes"
 msgstr ""
 
-#: src/SLN/Func.php:179
+#: src/SLN/Func.php:223
 msgid "quarter of an hour"
 msgstr ""
 
-#: src/SLN/Func.php:180, views/settings/_tab_booking_cancellation.php:15, views/settings/_tab_booking_cancellation.php:89
+#: src/SLN/Func.php:224, views/settings/_tab_booking_cancellation.php:15, views/settings/_tab_booking_cancellation.php:89
 msgid "20 minutes"
 msgstr ""
 
-#: src/SLN/Func.php:181
+#: src/SLN/Func.php:225
 msgid "half hour"
 msgstr ""
 
-#: src/SLN/Func.php:182, views/settings/_tab_booking_cancellation.php:17, views/settings/_tab_booking_cancellation.php:91
+#: src/SLN/Func.php:226, views/settings/_tab_booking_cancellation.php:17, views/settings/_tab_booking_cancellation.php:91
 msgid "40 minutes"
 msgstr ""
 
-#: src/SLN/Func.php:189, views/settings/tab_general.php:392, views/settings/_tab_booking_rescheduling.php:73, src/SLN/Update/Manager.php:1568, src/SLN/Update/Manager.php:1563, src/SLN/Update/Page.php:324, src/SLN/Update/Page.php:318
+#: src/SLN/Func.php:233, views/settings/tab_general.php:392, views/settings/_tab_booking_rescheduling.php:73, src/SLN/Update/Manager.php:1630, src/SLN/Update/Manager.php:1625, src/SLN/Update/Page.php:398, src/SLN/Update/Page.php:392
 msgid "day"
 msgid_plural "days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Func.php:190, src/SLN/Func.php:191, src/SLN/Func.php:192, views/settings/tab_general.php:393, views/settings/tab_general.php:394, views/settings/tab_general.php:395, views/settings/tab_general.php:396, views/settings/_tab_booking_rescheduling.php:74, views/settings/_tab_booking_rescheduling.php:75, src/SLN/Action/InitEnvatoAutomaticPluginUpdate.php:396, src/SLN/Wrapper/Booking.php:1015
+#: src/SLN/Func.php:234, src/SLN/Func.php:235, src/SLN/Func.php:236, views/settings/tab_general.php:393, views/settings/tab_general.php:394, views/settings/tab_general.php:395, views/settings/tab_general.php:396, views/settings/_tab_booking_rescheduling.php:74, views/settings/_tab_booking_rescheduling.php:75, src/SLN/Action/InitEnvatoAutomaticPluginUpdate.php:396, src/SLN/Wrapper/Booking.php:1015
 msgid "days"
 msgstr ""
 
-#: src/SLN/Func.php:193, views/settings/tab_general.php:397, views/settings/_tab_booking_rescheduling.php:76
+#: src/SLN/Func.php:237, views/settings/tab_general.php:397, views/settings/_tab_booking_rescheduling.php:76
 msgid "week"
 msgstr ""
 
-#: src/SLN/Func.php:194, src/SLN/Func.php:195, views/settings/tab_general.php:398, views/settings/tab_general.php:399, views/settings/_tab_booking_rescheduling.php:77
+#: src/SLN/Func.php:238, src/SLN/Func.php:239, views/settings/tab_general.php:398, views/settings/tab_general.php:399, views/settings/_tab_booking_rescheduling.php:77
 msgid "weeks"
 msgstr ""
 
-#: src/SLN/Func.php:196, views/settings/tab_general.php:400
+#: src/SLN/Func.php:240, views/settings/tab_general.php:400
 msgid "month"
 msgstr ""
 
-#: src/SLN/Func.php:197, src/SLN/Func.php:198, src/SLN/Func.php:199, views/settings/tab_general.php:401, views/settings/tab_general.php:402, views/settings/tab_general.php:403, views/settings/tab_general.php:404, views/settings/tab_general.php:405
+#: src/SLN/Func.php:241, src/SLN/Func.php:242, src/SLN/Func.php:243, views/settings/tab_general.php:401, views/settings/tab_general.php:402, views/settings/tab_general.php:403, views/settings/tab_general.php:404, views/settings/tab_general.php:405
 msgid "months"
 msgstr ""
 
-#: src/SLN/Func.php:200, src/SLN/Func.php:201
+#: src/SLN/Func.php:244, src/SLN/Func.php:245
 msgid "years"
 msgstr ""
 
@@ -983,7 +983,7 @@ msgstr ""
 msgid "Booking Details"
 msgstr ""
 
-#: src/SLN/Plugin.php:384, src/SLN/Shortcode/Salon/ThankyouStep.php:91
+#: src/SLN/Plugin.php:384, src/SLN/Shortcode/Salon/ThankyouStep.php:95
 msgid "Booking Confirmation"
 msgstr ""
 
@@ -1051,11 +1051,11 @@ msgstr ""
 msgid "This email was generated using a basic template because the custom email template could not be loaded. Please contact the website administrator to restore full email functionality."
 msgstr ""
 
-#: src/SLN/Plugin.php:612
+#: src/SLN/Plugin.php:667
 msgid "An error occurred during the booking process. Please try again or contact the website administrator."
 msgstr ""
 
-#: src/SLN/Plugin.php:648
+#: src/SLN/Plugin.php:703
 msgid "A system error occurred. Please contact the website administrator."
 msgstr ""
 
@@ -1111,7 +1111,7 @@ msgstr ""
 msgid "All day"
 msgstr ""
 
-#: src/SLN/TimeFunc.php:447, views/admin/_tools_break_availability_diagnostics.php:151, views/settings/_email_settings.php:24, views/settings/_integrations_settings.php:80, views/settings/_sms_settings.php:121
+#: src/SLN/TimeFunc.php:447, views/admin/_tools_break_availability_diagnostics.php:151, views/settings/_email_settings.php:30, views/settings/_integrations_settings.php:80, views/settings/_sms_settings.php:151
 msgid "Time"
 msgstr ""
 
@@ -1155,7 +1155,7 @@ msgstr ""
 msgid "AI credits"
 msgstr ""
 
-#: views/admin/ai_setup.php:101, views/admin/_ai_calendar_assistant.php:65, views/settings/_email_settings.php:85, views/settings/_email_settings.php:165, views/settings/_followups_settings.php:120, views/settings/_followups_settings.php:168, views/settings/_sms_settings.php:254, views/settings/_tab_general_sms.php:96
+#: views/admin/ai_setup.php:101, views/admin/_ai_calendar_assistant.php:65, views/settings/_email_settings.php:98, views/settings/_email_settings.php:183, views/settings/_followups_settings.php:140, views/settings/_followups_settings.php:211, views/settings/_sms_settings.php:290, views/settings/_tab_general_sms.php:96
 msgid "Message"
 msgstr ""
 
@@ -1187,7 +1187,7 @@ msgstr ""
 msgid "Assistant users are users with the Salon staff role. With restricted customer data they cannot search customers or see customer email and phone."
 msgstr ""
 
-#: views/admin/ai_setup.php:142, views/admin/calendar.php:1073, views/admin/_customer_soap_modal.php:37, views/metabox/booking.php:1424, src/SLN/Admin/V2Welcome.php:237
+#: views/admin/ai_setup.php:142, views/admin/calendar.php:1064, views/admin/_customer_soap_modal.php:37, views/metabox/booking.php:1424, src/SLN/Admin/V2Welcome.php:237
 msgid "Save"
 msgstr ""
 
@@ -1195,435 +1195,466 @@ msgstr ""
 msgid "Can apply hours, holidays, identity, catalog, booking rules, style, and more after you confirm. Payments, SMS keys, OAuth, and license are guidance-only — never written by the assistant."
 msgstr ""
 
-#: views/admin/calendar.php:207, views/admin/_calendar_render_month_day.php:92
+#. translators: %d: number of days
+#: views/admin/calendar.php:94, src/SLN/Admin/LicenseRenewal.php:179, src/SLN/Update/Page.php:76
+msgid "Your licence has expired because the last payment did not go through"
+msgstr ""
+
+#: views/admin/calendar.php:94, src/SLN/Update/Page.php:77
+msgid "Your licence has expired"
+msgstr ""
+
+#: views/admin/calendar.php:94
+msgid "Your licence ends in %d day"
+msgid_plural "Your licence ends in %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin/calendar.php:95, src/SLN/Admin/LicenseRenewal.php:186
+msgid "Update your card and complete the payment: your licence turns back on by itself, with plugin updates, security fixes and support. Your bookings and settings are safe."
+msgstr ""
+
+#: views/admin/calendar.php:95, src/SLN/Admin/LicenseRenewal.php:194
+msgid "Plugin updates, security fixes and support are paused. Your bookings and settings are safe: renew to turn updates back on."
+msgstr ""
+
+#: views/admin/calendar.php:95, src/SLN/Admin/LicenseRenewal.php:202
+msgid "Automatic renewal is off. Renew now to keep plugin updates, security fixes and support without interruption."
+msgstr ""
+
+#: views/admin/calendar.php:97, src/SLN/Admin/LicenseRenewal.php:187, src/SLN/Update/Page.php:79
+msgid "Complete payment"
+msgstr ""
+
+#: views/admin/calendar.php:97, src/SLN/Admin/LicenseRenewal.php:175
+msgid "Renew my licence"
+msgstr ""
+
+#: views/admin/calendar.php:98, views/admin/_license_renewal_strip.php:19
+msgid "Remind me in 7 days"
+msgstr ""
+
+#: views/admin/calendar.php:213, views/admin/_calendar_render_month_day.php:92
 msgid "Go to daily view"
 msgstr ""
 
-#: views/admin/calendar.php:213
+#: views/admin/calendar.php:219
 msgid "Block"
 msgstr ""
 
-#: views/admin/calendar.php:214, src/SLN/Admin/BookingsOverview.php:105, src/SLN/Admin/BookingsOverview.php:120, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:239
+#: views/admin/calendar.php:220, src/SLN/Admin/BookingsOverview.php:105, src/SLN/Admin/BookingsOverview.php:120, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:239
 msgid "Confirm"
 msgstr ""
 
-#: views/admin/calendar.php:215, views/admin/calendar.php:216
+#: views/admin/calendar.php:221, views/admin/calendar.php:222
 msgid "Unlock"
 msgstr ""
 
-#: views/admin/calendar.php:217
+#: views/admin/calendar.php:223
 msgid "Unlock (Google Calendar)"
 msgstr ""
 
-#: views/admin/calendar.php:220
+#: views/admin/calendar.php:226
 msgid "Tot."
 msgstr ""
 
-#: views/admin/calendar.php:223, views/admin/_calendar_search_result.php:49
+#: views/admin/calendar.php:229, views/admin/_calendar_search_result.php:49
 msgid "No results"
 msgstr ""
 
-#: views/admin/calendar.php:226
+#: views/admin/calendar.php:232
 msgid "Add book"
 msgstr ""
 
 #. translators: %s the name of the expire days
-#: views/admin/calendar.php:441, views/admin/calendar.php:533
+#: views/admin/calendar.php:447, views/admin/calendar.php:524
 msgid "%s day"
 msgid_plural "%s days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: views/admin/calendar.php:454
-msgid "<strong>Attention:</strong> Please activate your license first"
-msgstr ""
-
-#: views/admin/calendar.php:456
-msgid "Activate your license"
-msgstr ""
-
-#: views/admin/calendar.php:555
+#: views/admin/calendar.php:546
 msgid "<strong>Your subscription is expired!</strong>"
 msgstr ""
 
 #. translators: %1$s the product/plan name, %2$s the license expiration time
-#: views/admin/calendar.php:565
+#: views/admin/calendar.php:556
 msgid "<strong>Attention:</strong> your subscription to <strong>%1$s</strong> is expired but your license is still active and <strong>it will expire in %2$s</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:559
+#: views/admin/calendar.php:550
 msgid "<strong>Attention:</strong> your subscription to <strong>%s</strong> and your license have both expired. Renew now to restore product updates, customer support and Pro features."
 msgstr ""
 
-#: views/admin/calendar.php:570
+#: views/admin/calendar.php:561
 msgid "<strong>Renew it now and get a discounted price.</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:572, views/admin/calendar.php:475
+#: views/admin/calendar.php:563, views/admin/calendar.php:466
 msgid "Renew your license"
 msgstr ""
 
-#: views/admin/calendar.php:492
+#: views/admin/calendar.php:483
 msgid "<strong>Your subscription is active</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:499
+#: views/admin/calendar.php:490
 msgid "Your license will expire in %s, then will be automatically renewed."
 msgstr ""
 
-#: views/admin/calendar.php:495
+#: views/admin/calendar.php:486
 msgid "Your license has lifetime access."
 msgstr ""
 
-#: views/admin/calendar.php:504
+#: views/admin/calendar.php:495
 msgid "<strong>If you are happy with us, please submit a positive review.</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:506, views/settings/_support.php:80
+#: views/admin/calendar.php:497, views/settings/_support.php:80
 msgid "Leave a review"
 msgstr ""
 
-#: views/admin/calendar.php:467
+#: views/admin/calendar.php:458
 msgid "<strong>Your subscription has been cancelled!</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:470
+#: views/admin/calendar.php:461
 msgid "Your license will expire in %s, then you need to purchase a new one at its full price to continue using our services."
 msgstr ""
 
-#: views/admin/calendar.php:473
+#: views/admin/calendar.php:464
 msgid "<strong>Renew it before the expiration and get a discounted price.</strong>"
 msgstr ""
 
-#: views/admin/calendar.php:254
+#: views/admin/calendar.php:260
 msgid "Premium features carousel"
 msgstr ""
 
-#: views/admin/calendar.php:255, views/admin/calendar.php:818, views/admin/calendar.php:820, views/admin/calendar.php:791, views/admin/calendar.php:793, views/admin/calendar.php:1088, views/admin/extensions.php:524, views/admin/tools.php:229, views/admin/tools.php:274, views/admin/_v2_welcome.php:44, views/metabox/booking.php:1434, views/metabox/_clone_popover.php:17, views/shortcode/_salon_date_pickers.php:33, src/SLN/Action/InitScripts.php:107, src/SLN/Action/InitScripts.php:303, src/SLN/Metabox/Booking.php:893, views/revenue_guard/admin/queue-modal.php:209, views/shortcode/salon_my_account/salon_my_account_details.php:138
+#: views/admin/calendar.php:261, views/admin/calendar.php:809, views/admin/calendar.php:811, views/admin/calendar.php:782, views/admin/calendar.php:784, views/admin/calendar.php:1079, views/admin/extensions.php:524, views/admin/tools.php:229, views/admin/tools.php:274, views/admin/_v2_welcome.php:44, views/metabox/booking.php:1434, views/metabox/_clone_popover.php:17, views/shortcode/_salon_date_pickers.php:33, src/SLN/Action/InitScripts.php:107, src/SLN/Action/InitScripts.php:311, src/SLN/Metabox/Booking.php:893, views/revenue_guard/admin/queue-modal.php:209, views/shortcode/salon_my_account/salon_my_account_details.php:138
 msgid "Close"
 msgstr ""
 
-#: views/admin/calendar.php:264
+#: views/admin/calendar.php:270
 msgid "Missing revenue from no-shows and cancellations?"
 msgstr ""
 
-#: views/admin/calendar.php:266
+#: views/admin/calendar.php:272
 msgid "Accept deposits via PayPal, Stripe, or Mollie"
 msgstr ""
 
-#: views/admin/calendar.php:267
+#: views/admin/calendar.php:273
 msgid "Reduce no-shows by 67% with upfront payments"
 msgstr ""
 
-#: views/admin/calendar.php:268
+#: views/admin/calendar.php:274
 msgid "Automated refund handling"
 msgstr ""
 
-#: views/admin/calendar.php:270
+#: views/admin/calendar.php:276
 msgid "Trusted by 2,000+ salon professionals worldwide"
 msgstr ""
 
-#: views/admin/calendar.php:272
+#: views/admin/calendar.php:278
 msgid "Start Accepting Payments"
 msgstr ""
 
-#: views/admin/calendar.php:286
+#: views/admin/calendar.php:292
 msgid "Still collecting cash and checks in 2026?"
 msgstr ""
 
-#: views/admin/calendar.php:288
+#: views/admin/calendar.php:294
 msgid "Accept Stripe, PayPal, Square, Mollie"
 msgstr ""
 
-#: views/admin/calendar.php:289
+#: views/admin/calendar.php:295
 msgid "22 payment gateways for any country"
 msgstr ""
 
-#: views/admin/calendar.php:290
+#: views/admin/calendar.php:296
 msgid "Automated payment reminders & receipts"
 msgstr ""
 
-#: views/admin/calendar.php:292
+#: views/admin/calendar.php:298
 msgid "Process payments in 50+ countries"
 msgstr ""
 
-#: views/admin/calendar.php:294
+#: views/admin/calendar.php:300
 msgid "View Payment Gateways"
 msgstr ""
 
-#: views/admin/calendar.php:308
+#: views/admin/calendar.php:314
 msgid "Staff can't manage bookings on the go?"
 msgstr ""
 
-#: views/admin/calendar.php:310
+#: views/admin/calendar.php:316
 msgid "Mobile Web App for iOS & Android"
 msgstr ""
 
-#: views/admin/calendar.php:311
+#: views/admin/calendar.php:317
 msgid "Staff view schedules from anywhere"
 msgstr ""
 
-#: views/admin/calendar.php:312
+#: views/admin/calendar.php:318
 msgid "Real-time booking notifications"
 msgstr ""
 
-#: views/admin/calendar.php:314
+#: views/admin/calendar.php:320
 msgid "Manage your salon from your phone"
 msgstr ""
 
-#: views/admin/calendar.php:316
+#: views/admin/calendar.php:322
 msgid "See All PRO Features"
 msgstr ""
 
-#: views/admin/calendar.php:330
+#: views/admin/calendar.php:336
 msgid "Want to sell memberships and package deals?"
 msgstr ""
 
-#: views/admin/calendar.php:332
+#: views/admin/calendar.php:338
 msgid "Create bundled service packages"
 msgstr ""
 
-#: views/admin/calendar.php:333
+#: views/admin/calendar.php:339
 msgid "Offer membership programs"
 msgstr ""
 
-#: views/admin/calendar.php:334
+#: views/admin/calendar.php:340
 msgid "Increase revenue with recurring bookings"
 msgstr ""
 
-#: views/admin/calendar.php:336
+#: views/admin/calendar.php:342
 msgid "Boost revenue by 40% with packages"
 msgstr ""
 
-#: views/admin/calendar.php:338
+#: views/admin/calendar.php:344
 msgid "Discover Package Solutions"
 msgstr ""
 
-#: views/admin/calendar.php:352
+#: views/admin/calendar.php:358
 msgid "Juggling bookings across multiple salon locations?"
 msgstr ""
 
-#: views/admin/calendar.php:354
+#: views/admin/calendar.php:360
 msgid "Centralized multi-location management"
 msgstr ""
 
-#: views/admin/calendar.php:355
+#: views/admin/calendar.php:361
 msgid "Auto-route customers to nearest branch"
 msgstr ""
 
-#: views/admin/calendar.php:356
+#: views/admin/calendar.php:362
 msgid "Unified reporting across all locations"
 msgstr ""
 
-#: views/admin/calendar.php:358
+#: views/admin/calendar.php:364
 msgid "Scale from 1 to 50+ locations"
 msgstr ""
 
-#: views/admin/calendar.php:360
+#: views/admin/calendar.php:366
 msgid "Explore Multi-Location Tools"
 msgstr ""
 
-#: views/admin/calendar.php:374
+#: views/admin/calendar.php:380
 msgid "Missing tools to enhance your daily job?"
 msgstr ""
 
-#: views/admin/calendar.php:376
+#: views/admin/calendar.php:382
 msgid "22 payment gateways for global reach"
 msgstr ""
 
-#: views/admin/calendar.php:377
+#: views/admin/calendar.php:383
 msgid "10 SMS & notification providers"
 msgstr ""
 
-#: views/admin/calendar.php:378
+#: views/admin/calendar.php:384
 msgid "Calendar sync, multi-location, analytics & more"
 msgstr ""
 
-#: views/admin/calendar.php:380
+#: views/admin/calendar.php:386
 msgid "Everything you need to run a professional salon"
 msgstr ""
 
-#: views/admin/calendar.php:382
+#: views/admin/calendar.php:388
 msgid "Explore All Add-ons"
 msgstr ""
 
-#: views/admin/calendar.php:395
+#: views/admin/calendar.php:401
 msgid "Productivity tools"
 msgstr ""
 
-#: views/admin/calendar.php:402
+#: views/admin/calendar.php:408
 msgid "Carousel navigation"
 msgstr ""
 
-#: views/admin/calendar.php:403
+#: views/admin/calendar.php:409
 msgid "Slide 1"
 msgstr ""
 
-#: views/admin/calendar.php:404
+#: views/admin/calendar.php:410
 msgid "Slide 2"
 msgstr ""
 
-#: views/admin/calendar.php:405
+#: views/admin/calendar.php:411
 msgid "Slide 3"
 msgstr ""
 
-#: views/admin/calendar.php:406
+#: views/admin/calendar.php:412
 msgid "Slide 4"
 msgstr ""
 
-#: views/admin/calendar.php:407
+#: views/admin/calendar.php:413
 msgid "Slide 5"
 msgstr ""
 
-#: views/admin/calendar.php:408
+#: views/admin/calendar.php:414
 msgid "Slide 6"
 msgstr ""
 
-#: views/admin/calendar.php:685
+#: views/admin/calendar.php:676
 msgid "We are loading your appointments calendar.."
 msgstr ""
 
-#: views/admin/calendar.php:702
+#: views/admin/calendar.php:693
 msgid "Performance Optimization:"
 msgstr ""
 
-#: views/admin/calendar.php:708
+#: views/admin/calendar.php:699
 msgid "Install Indexes Now"
 msgstr ""
 
-#: views/admin/calendar.php:722
+#: views/admin/calendar.php:713
 msgid "Installing..."
 msgstr ""
 
-#: views/admin/calendar.php:743, views/admin/calendar.php:748
+#: views/admin/calendar.php:734, views/admin/calendar.php:739
 msgid "Retry Installation"
 msgstr ""
 
-#: views/admin/calendar.php:747
+#: views/admin/calendar.php:738
 msgid "Connection error. Please try again."
 msgstr ""
 
-#: views/admin/calendar.php:822
+#: views/admin/calendar.php:813
 msgid "Check out our mobile web app — free"
 msgstr ""
 
-#: views/admin/calendar.php:823
+#: views/admin/calendar.php:814
 msgid "Book and manage appointments on the go, right from your phone."
 msgstr ""
 
-#: views/admin/calendar.php:825, views/admin/calendar.php:798
+#: views/admin/calendar.php:816, views/admin/calendar.php:789
 msgid "Open the Web App"
 msgstr ""
 
-#: views/admin/calendar.php:828, views/admin/onboarding.php:226, views/admin/reports-dashboard.php:279, views/admin/reports-dashboard.php:364, views/admin/reports-dashboard.php:432, views/admin/reports-dashboard.php:553, views/admin/reports-dashboard.php:573, views/admin/reports-dashboard.php:615
+#: views/admin/calendar.php:819, views/admin/onboarding.php:226, views/admin/reports-dashboard.php:279, views/admin/reports-dashboard.php:364, views/admin/reports-dashboard.php:432, views/admin/reports-dashboard.php:553, views/admin/reports-dashboard.php:573, views/admin/reports-dashboard.php:615
 msgid "Upgrade to PRO"
 msgstr ""
 
-#: views/admin/calendar.php:795
+#: views/admin/calendar.php:786
 msgid "Why don't you use our brand-new Web App?"
 msgstr ""
 
-#: views/admin/calendar.php:796
+#: views/admin/calendar.php:787
 msgid "It's easy and optimised for mobile device."
 msgstr ""
 
-#: views/admin/calendar.php:886, views/admin/reports-dashboard.php:51, views/settings/_week_preview_week.php:52, src/SLN/Admin/BookingsOverview.php:151, src/SLN/Helper/BookingForecaster.php:685, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:35, src/SLN/Admin/Reports/AbstractReport.php:522
+#: views/admin/calendar.php:877, views/admin/reports-dashboard.php:51, views/settings/_week_preview_week.php:52, src/SLN/Admin/BookingsOverview.php:151, src/SLN/Helper/BookingForecaster.php:685, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:35, src/SLN/Admin/Reports/AbstractReport.php:522
 msgid "Today"
 msgstr ""
 
-#: views/admin/calendar.php:899
+#: views/admin/calendar.php:890
 msgid "Day"
 msgstr ""
 
-#: views/admin/calendar.php:902
+#: views/admin/calendar.php:893
 msgid "Week"
 msgstr ""
 
-#: views/admin/calendar.php:905
+#: views/admin/calendar.php:896
 msgid "Month"
 msgstr ""
 
-#: views/admin/calendar.php:908
+#: views/admin/calendar.php:899
 msgid "Year"
 msgstr ""
 
-#: views/admin/calendar.php:926
+#: views/admin/calendar.php:917
 msgid "Free locked slots"
 msgstr ""
 
-#: views/admin/calendar.php:959, views/admin/calendar.php:976
+#: views/admin/calendar.php:950, views/admin/calendar.php:967
 msgid "Start typing customer name or booking ID"
 msgstr ""
 
-#: views/admin/calendar.php:999, views/admin/_booking_status_summary.php:25
+#: views/admin/calendar.php:990, views/admin/_booking_status_summary.php:25
 msgid "Paid/Confirmed"
 msgstr ""
 
-#: views/admin/calendar.php:1002, views/admin/_booking_status_summary.php:28, views/mail/weekly_report/template.php:157
+#: views/admin/calendar.php:993, views/admin/_booking_status_summary.php:28, views/mail/weekly_report/template.php:157
 msgid "Pay Later"
 msgstr ""
 
-#: views/admin/calendar.php:1008, views/admin/_booking_status_summary.php:34, src/SLN/Update/Manager.php:1047, views/mail/weekly_report/template.php:167
+#: views/admin/calendar.php:999, views/admin/_booking_status_summary.php:34, src/SLN/Update/Manager.php:1093, views/mail/weekly_report/template.php:167
 msgid "Cancelled"
 msgstr ""
 
-#: views/admin/calendar.php:1011, views/admin/_booking_status_summary.php:37
+#: views/admin/calendar.php:1002, views/admin/_booking_status_summary.php:37
 msgid "No Show"
 msgstr ""
 
-#: views/admin/calendar.php:1017
+#: views/admin/calendar.php:1008
 msgid "Booking Status Chart"
 msgstr ""
 
-#: views/admin/calendar.php:1038
+#: views/admin/calendar.php:1029
 msgid "We are loading your appointments.."
 msgstr ""
 
-#: views/admin/calendar.php:1051
+#: views/admin/calendar.php:1042
 msgid "We are processing your request.."
 msgstr ""
 
-#: views/admin/calendar.php:1056
+#: views/admin/calendar.php:1047
 msgid "Booking Saved"
 msgstr ""
 
-#: views/admin/calendar.php:1083, views/metabox/booking.php:1427, views/metabox/_clone_popover.php:54
+#: views/admin/calendar.php:1074, views/metabox/booking.php:1427, views/metabox/_clone_popover.php:54
 msgid "Clone"
 msgstr ""
 
-#: views/admin/calendar.php:1099
+#: views/admin/calendar.php:1090
 msgid "Refer a friend and get a 30% discount"
 msgstr ""
 
-#: views/admin/calendar.php:1127
+#: views/admin/calendar.php:1118
 msgid "Export reservations into a CSV file"
 msgstr ""
 
-#: views/admin/calendar.php:1135, views/admin/_calendar_render_day.php:130, views/shortcode/_services_item_400.php:38, views/shortcode/_services_item_600.php:38, views/shortcode/_services_item_900.php:38, src/SLN/Admin/Tools.php:239, src/SLN/Helper/Availability.php:564
+#: views/admin/calendar.php:1126, views/admin/_calendar_render_day.php:130, views/shortcode/_services_item_400.php:38, views/shortcode/_services_item_600.php:38, views/shortcode/_services_item_900.php:38, src/SLN/Admin/Tools.php:239, src/SLN/Helper/Availability.php:564
 msgid "from"
 msgstr ""
 
-#: views/admin/calendar.php:1145, views/admin/_calendar_render_day.php:131, views/settings/_rule_editor_row.php:143, views/settings/_rule_editor_row.php:201, src/SLN/Admin/Tools.php:240, src/SLN/Helper/Availability.php:565, src/SLN/Helper/Availability.php:582, views/discount/metabox/_discount_exclusion_rule_row_v2.php:132, views/discount/metabox/_discount_exclusion_rule_row_v2.php:173
+#: views/admin/calendar.php:1136, views/admin/_calendar_render_day.php:131, views/settings/_rule_editor_row.php:143, views/settings/_rule_editor_row.php:201, src/SLN/Admin/Tools.php:240, src/SLN/Helper/Availability.php:565, src/SLN/Helper/Availability.php:582, views/discount/metabox/_discount_exclusion_rule_row_v2.php:132, views/discount/metabox/_discount_exclusion_rule_row_v2.php:173
 msgid "to"
 msgstr ""
 
-#: views/admin/calendar.php:1164
+#: views/admin/calendar.php:1155
 msgid "All assistants"
 msgstr ""
 
-#: views/admin/calendar.php:1169
+#: views/admin/calendar.php:1160
 msgid "assistant"
 msgstr ""
 
-#: views/admin/calendar.php:1175
+#: views/admin/calendar.php:1166
 msgid "Export bookings to a CSV file"
 msgstr ""
 
-#: views/admin/calendar.php:1184
+#: views/admin/calendar.php:1175
 msgid "Bookings status legend"
 msgstr ""
 
-#: views/admin/calendar.php:1197, views/admin/calendar.php:1198, views/admin/utilities/settings-sidebar.php:34, views/admin/utilities/settings-sidebar.php:35
+#: views/admin/calendar.php:1188, views/admin/calendar.php:1189, views/admin/utilities/settings-sidebar.php:34, views/admin/utilities/settings-sidebar.php:35
 msgid "Do you need help ?"
 msgstr ""
 
@@ -1645,7 +1676,7 @@ msgid_plural "%d customers were not deleted: you can't delete accounts that also
 msgstr[0] ""
 msgstr[1] ""
 
-#: views/admin/extensions.php:456, src/SLN/Update/Page.php:441
+#: views/admin/extensions.php:456, src/SLN/Update/Page.php:515
 msgid "Activate License"
 msgstr ""
 
@@ -2269,7 +2300,7 @@ msgstr ""
 msgid "Performance by Hours"
 msgstr ""
 
-#: views/admin/reports-dashboard.php:502, views/metabox/service.php:438, views/settings/_sms_settings.php:271, views/settings/_sms_settings.php:300, src/SLN/Admin/Tools.php:244, src/SLN/PostType/Attendant.php:255
+#: views/admin/reports-dashboard.php:502, views/metabox/service.php:438, views/settings/_sms_settings.php:311, views/settings/_sms_settings.php:340, src/SLN/Admin/Tools.php:244, src/SLN/PostType/Attendant.php:255
 msgid "Assistant"
 msgstr ""
 
@@ -2313,7 +2344,7 @@ msgstr ""
 msgid "High-value customers who haven't returned in 60+ days"
 msgstr ""
 
-#: views/admin/reports-dashboard.php:595, views/settings/_sms_settings.php:286, src/SLB_Discount/Admin/DiscountsHistoryList.php:124, src/SLN/Admin/Customers/ListV2.php:30
+#: views/admin/reports-dashboard.php:595, views/settings/_sms_settings.php:326, src/SLB_Discount/Admin/DiscountsHistoryList.php:124, src/SLN/Admin/Customers/ListV2.php:30
 msgid "Customer"
 msgstr ""
 
@@ -2822,7 +2853,7 @@ msgstr ""
 msgid "Call"
 msgstr ""
 
-#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:88
+#: views/admin/_customer_v2.php:81, views/settings/_sms_settings.php:114
 msgid "New booking"
 msgstr ""
 
@@ -2891,7 +2922,7 @@ msgstr ""
 msgid "Booking"
 msgstr ""
 
-#: views/admin/_customer_v2.php:194, views/admin/_tools_import_matching.php:28, views/metabox/service.php:22, views/metabox/service.php:441, views/metabox/service_v2.php:85, views/settings/_integrations_settings.php:81, views/settings/_sms_settings.php:122, views/shortcode/salon_booking_services.php:50, views/sms/remind.php:59, src/SLN/PostType/Service.php:150, views/shortcode/salon_my_account/_salon_my_account_details_table.php:16
+#: views/admin/_customer_v2.php:194, views/admin/_tools_import_matching.php:28, views/metabox/service.php:22, views/metabox/service.php:441, views/metabox/service_v2.php:85, views/settings/_integrations_settings.php:81, views/settings/_sms_settings.php:152, views/shortcode/salon_booking_services.php:50, views/sms/remind.php:59, src/SLN/PostType/Service.php:150, views/shortcode/salon_my_account/_salon_my_account_details_table.php:16
 msgid "Price"
 msgstr ""
 
@@ -2952,6 +2983,25 @@ msgstr ""
 
 #: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
 msgid "Save changes"
+msgstr ""
+
+#: views/admin/_fifth_booking_offer.php:11
+msgid "Your customers book online: 40% off the Business Plan"
+msgstr ""
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:16
+msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
+msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin/_fifth_booking_offer.php:23
+msgid "Get 40% off"
+msgstr ""
+
+#: views/admin/_fifth_booking_offer.php:24
+msgid "No thanks"
 msgstr ""
 
 #: views/admin/_first_booking_checklist.php:11
@@ -3074,11 +3124,11 @@ msgstr ""
 msgid "validateDiscount() at booking date"
 msgstr ""
 
-#: views/admin/_tools_booking_discount_diagnostics.php:105, views/admin/_tools_cache_warmer.php:166, src/SLB_Discount/PostType/Discount.php:304, src/SLN/Admin/BookingDiscountDiagnostics.php:54, src/SLN/Update/Page.php:877
+#: views/admin/_tools_booking_discount_diagnostics.php:105, views/admin/_tools_cache_warmer.php:166, src/SLB_Discount/PostType/Discount.php:304, src/SLN/Admin/BookingDiscountDiagnostics.php:54, src/SLN/Update/Page.php:951
 msgid "Yes"
 msgstr ""
 
-#: views/admin/_tools_booking_discount_diagnostics.php:105, views/admin/_tools_cache_warmer.php:166, src/SLB_Discount/PostType/Discount.php:304, src/SLN/Admin/BookingDiscountDiagnostics.php:54, src/SLN/Update/Page.php:879
+#: views/admin/_tools_booking_discount_diagnostics.php:105, views/admin/_tools_cache_warmer.php:166, src/SLB_Discount/PostType/Discount.php:304, src/SLN/Admin/BookingDiscountDiagnostics.php:54, src/SLN/Update/Page.php:953
 msgid "No"
 msgstr ""
 
@@ -3436,7 +3486,7 @@ msgstr ""
 msgid "Ready to repair"
 msgstr ""
 
-#: views/admin/_tools_staff_bookings_repair.php:60, views/admin/_tools_staff_bookings_repair.php:102, views/metabox/booking.php:159, views/metabox/booking.php:701, views/settings/_email_settings.php:23, views/settings/_integrations_settings.php:79, views/settings/_sms_settings.php:120
+#: views/admin/_tools_staff_bookings_repair.php:60, views/admin/_tools_staff_bookings_repair.php:102, views/metabox/booking.php:159, views/metabox/booking.php:701, views/settings/_email_settings.php:29, views/settings/_integrations_settings.php:79, views/settings/_sms_settings.php:150
 msgid "Date"
 msgstr ""
 
@@ -3572,6 +3622,67 @@ msgstr ""
 
 #: views/mail/booking_rated.php:13
 msgid "Booking was rated"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:14
+msgid "Take payments and deposits online with Stripe and PayPal"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:15
+msgid "The staff mobile app to manage the agenda from the phone"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:16
+msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "Priority human support"
+msgstr ""
+
+#. translators: 1: site name, 2: number of bookings
+#: views/mail/fifth_booking_offer.php:33
+msgid "%1$s has received %2$d online booking"
+msgid_plural "%1$s has received %2$d online bookings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/mail/fifth_booking_offer.php:38
+msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:39
+msgid "For you, only for the next 72 hours: 40% off the Business Plan."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "first year"
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:47
+msgid "Get Business at 40% off"
+msgstr ""
+
+#. translators: %s: date and time
+#: views/mail/fifth_booking_offer.php:52
+msgid "The discount is applied automatically. Offer valid until %s."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:55
+msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
+msgstr ""
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:60
+msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
+msgstr ""
+
+#: views/mail/fifth_booking_offer.php:62
+msgid "Open Salon Booking System"
 msgstr ""
 
 #. translators: %1$s: service name, %2$s: salon name
@@ -4248,7 +4359,7 @@ msgstr ""
 msgid "Re-send payment link"
 msgstr ""
 
-#: views/metabox/resource.php:12, views/metabox/service.php:27, views/metabox/service_v2.php:256, src/SLN/PostType/Resource.php:116, src/SLN/AI/Tools/ExplainUnavailableSlot.php:893, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1019
+#: views/metabox/resource.php:12, views/metabox/service.php:27, views/metabox/service_v2.php:256, src/SLN/Helper/AvailabilityViolations.php:641, src/SLN/PostType/Resource.php:116, src/SLN/AI/Tools/ExplainUnavailableSlot.php:893, src/SLN/AI/Tools/ExplainUnavailableSlot.php:1019
 msgid "Units per session"
 msgstr ""
 
@@ -4518,7 +4629,7 @@ msgid "Longest session"
 msgstr ""
 
 #. translators: %s: name the option had in older versions
-#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:88, views/settings/_followups_settings.php:117, views/settings/_followups_settings.php:141, src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
+#: views/metabox/service_v2.php:126, views/settings/_email_settings.php:101, views/settings/_followups_settings.php:137, views/settings/_followups_settings.php:184, src/SLN/Admin/EntityForm.php:324, views/discount/metabox/discount_v2.php:63
 msgid "Was “%s”."
 msgstr ""
 
@@ -4638,7 +4749,7 @@ msgstr ""
 msgid "Time and capacity"
 msgstr ""
 
-#: views/metabox/service_v2.php:254
+#: views/metabox/service_v2.php:254, src/SLN/Helper/AvailabilityViolations.php:640
 msgid "Bookings at the same time"
 msgstr ""
 
@@ -4734,7 +4845,7 @@ msgstr ""
 msgid "This rule represents your open and close days, your open and close shift. Set carefully as it will affect your reservation system."
 msgstr ""
 
-#: views/metabox/_attendant_availability_row.php:24, views/settings/_availability_row.php:21, views/settings/_holiday_row.php:233, views/discount/metabox/discount_v2.php:152
+#: views/metabox/_attendant_availability_row.php:24, views/settings/_availability_row.php:21, views/settings/_holiday_row.php:238, views/discount/metabox/discount_v2.php:152
 msgid "Rule"
 msgstr ""
 
@@ -4846,7 +4957,7 @@ msgstr ""
 msgid "Service addded"
 msgstr ""
 
-#: views/metabox/_booking_services.php:186, views/metabox/_booking_services.php:367, views/settings/tab_general.php:92, views/settings/_holiday_row.php:266
+#: views/metabox/_booking_services.php:186, views/metabox/_booking_services.php:367, views/settings/tab_general.php:92, views/settings/_holiday_row.php:271
 msgid "Remove"
 msgstr ""
 
@@ -4899,44 +5010,64 @@ msgstr ""
 msgid "Opens an editable copy on the %1$sDate%2$s tab where you choose the new date & time (availability shown). Your original booking will not change."
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:16
+#: views/metabox/_pro_feature_tooltip.php:31
 msgid "Switch to PRO to unlock this feature! Click to know more."
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:16
+#: views/metabox/_pro_feature_tooltip.php:31
 msgid "Switch to PRO to unlock this feature!"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:18
+#: views/metabox/_pro_feature_tooltip.php:33
 msgid "Unlock this feature today for a special price."
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:21
+#: views/metabox/_pro_feature_tooltip.php:36
 msgid "Get access to all PRO features"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:22
+#: views/metabox/_pro_feature_tooltip.php:37
 msgid "Get access to Mobile Web App"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:23
+#: views/metabox/_pro_feature_tooltip.php:38
 msgid "Activate online payments"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:24
+#: views/metabox/_pro_feature_tooltip.php:39
 msgid "Get email priority support"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:25
+#: views/metabox/_pro_feature_tooltip.php:40
 msgid "Download our add-ons for free"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:50
+#: views/metabox/_pro_feature_tooltip.php:65
 msgid "Switch to <strong>PR<span>O</span></strong>"
 msgstr ""
 
-#: views/metabox/_pro_feature_tooltip.php:56
+#: views/metabox/_pro_feature_tooltip.php:71
 msgid "Get 15% discount"
+msgstr ""
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr ""
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr ""
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:63
+msgid "Activate your licence"
+msgstr ""
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
 msgstr ""
 
 #: views/metabox/_revenue_guard_attendance.php:14
@@ -5262,7 +5393,7 @@ msgstr ""
 msgid "e.g. You will receive a booking confirmation by email.If you do not receive an email in 5 minutes, check your Junk Mail or Spam Folder. If you need to change your reservation, please call <strong>[SALON PHONE]</strong> or send an e-mail to <strong>[SALON EMAIL]</strong>"
 msgstr ""
 
-#: views/settings/tab_checkout.php:448, views/settings/_checkout_options.php:99, src/SLN/AI/Edition.php:70, src/SLN/AI/Tools/ExplainSetting.php:171
+#: views/settings/tab_checkout.php:448, views/settings/_checkout_options.php:99, src/SLN/AI/Edition.php:68, src/SLN/AI/Tools/ExplainSetting.php:171
 msgid "Customer fidelity score"
 msgstr ""
 
@@ -5270,12 +5401,12 @@ msgstr ""
 msgid "Customers will collect a score based on their bookings value and their retention."
 msgstr ""
 
-#: views/settings/tab_checkout.php:475, views/settings/_checkout_options.php:106
+#: views/settings/tab_checkout.php:475
 msgid "Disable countdown on booking completion"
 msgstr ""
 
 #: views/settings/tab_checkout.php:483
-msgid "After the summing up step, skip the countdown to go to the \"Thank You\" page."
+msgid "Customers stay on the booking confirmation and are not sent to the \"Thank You\" page."
 msgstr ""
 
 #: views/settings/tab_documentation.php:23
@@ -5446,11 +5577,11 @@ msgstr ""
 msgid "Assistant selection"
 msgstr ""
 
-#: views/settings/tab_general.php:13, views/settings/_sms_settings.php:160, views/settings/_tab_general_sms.php:16
+#: views/settings/tab_general.php:13, views/settings/_sms_settings.php:193, views/settings/_tab_general_sms.php:16
 msgid "SMS services"
 msgstr ""
 
-#: views/settings/tab_general.php:14, views/settings/_email_settings.php:79
+#: views/settings/tab_general.php:14, views/settings/_email_settings.php:92
 msgid "New booking email"
 msgstr ""
 
@@ -5458,19 +5589,19 @@ msgstr ""
 msgid "Email notification services"
 msgstr ""
 
-#: views/settings/tab_general.php:15, views/settings/_email_settings.php:131
+#: views/settings/tab_general.php:15, views/settings/_email_settings.php:149
 msgid "Email reminder"
 msgstr ""
 
-#: views/settings/tab_general.php:16, views/settings/tab_general.php:371, views/settings/_followups_settings.php:90
+#: views/settings/tab_general.php:16, views/settings/tab_general.php:371, views/settings/_followups_settings.php:110
 msgid "Automatic follow-up"
 msgstr ""
 
-#: views/settings/tab_general.php:17, views/settings/_followups_settings.php:130
+#: views/settings/tab_general.php:17, views/settings/_followups_settings.php:153, views/settings/_followups_settings.php:173
 msgid "Review requests"
 msgstr ""
 
-#: views/settings/tab_general.php:17, views/settings/tab_general.php:448, views/settings/_followups_settings.php:141
+#: views/settings/tab_general.php:17, views/settings/tab_general.php:448, views/settings/_followups_settings.php:163, views/settings/_followups_settings.php:184
 msgid "Automatic feedback reminder"
 msgstr ""
 
@@ -5652,7 +5783,7 @@ msgstr ""
 msgid "If you need to add or manage your staff members."
 msgstr ""
 
-#: views/settings/tab_general.php:296, views/settings/_email_settings.php:88
+#: views/settings/tab_general.php:296, views/settings/_email_settings.php:101
 msgid "New booking email notification to customer"
 msgstr ""
 
@@ -5664,7 +5795,7 @@ msgstr ""
 msgid "You can use [DATE], [TIME], [SALON NAME]"
 msgstr ""
 
-#: views/settings/tab_general.php:305, views/settings/_email_settings.php:109
+#: views/settings/tab_general.php:305, views/settings/_email_settings.php:123
 msgid "Disable new user welcome email"
 msgstr ""
 
@@ -5680,7 +5811,7 @@ msgstr ""
 msgid "Email notifications service"
 msgstr ""
 
-#: views/settings/tab_general.php:327, views/settings/_email_settings.php:150
+#: views/settings/tab_general.php:327, views/settings/_email_settings.php:168
 msgid "Remind the appointment to the client with an Email"
 msgstr ""
 
@@ -5688,7 +5819,7 @@ msgstr ""
 msgid "Email Timing"
 msgstr ""
 
-#: views/settings/tab_general.php:344, views/settings/_sms_settings.php:113, views/settings/_tab_general_sms.php:176
+#: views/settings/tab_general.php:344, views/settings/_sms_settings.php:139, views/settings/_tab_general_sms.php:176
 msgid "Before the appointment"
 msgstr ""
 
@@ -5712,7 +5843,7 @@ msgstr ""
 msgid "Timing"
 msgstr ""
 
-#: views/settings/tab_general.php:406, views/settings/_followups_settings.php:117
+#: views/settings/tab_general.php:406, views/settings/_followups_settings.php:137
 msgid "Customer habit"
 msgstr ""
 
@@ -6345,7 +6476,7 @@ msgstr ""
 msgid "The form uses the standard colors. Your own colors are kept for when you switch this on again."
 msgstr ""
 
-#: views/settings/_booking_form_style.php:116, views/settings/_checkout_fields.php:42, views/settings/_email_settings.php:65, views/settings/_followups_settings.php:77, views/settings/_sms_settings.php:331, src/SLN/Admin/SettingsSection.php:194, views/admin/settings/_preview.php:16, views/admin/settings/_rail_general.php:19
+#: views/settings/_booking_form_style.php:116, views/settings/_checkout_fields.php:42, views/settings/_email_settings.php:78, views/settings/_followups_settings.php:97, views/settings/_sms_settings.php:374, src/SLN/Admin/SettingsSection.php:194, views/admin/settings/_preview.php:16, views/admin/settings/_rail_general.php:19
 msgid "Preview"
 msgstr ""
 
@@ -6718,239 +6849,271 @@ msgstr ""
 msgid "Based on how much they spend, how often they come and for how long they have been customers."
 msgstr ""
 
-#: views/settings/_checkout_options.php:106
-msgid "The 15 seconds before the customer is sent to the “Thank you” page."
+#: views/settings/_checkout_options.php:107
+msgid "Redirect to the “Thank you” page"
 msgstr ""
 
-#: views/settings/_checkout_options.php:108
-msgid "Turn off the countdown"
+#: views/settings/_checkout_options.php:107
+msgid "What happens after the booking confirmation."
 msgstr ""
 
 #: views/settings/_checkout_options.php:109
-msgid "Customers stay on the confirmation step and are not sent to the “Thank you” page."
+msgid "Immediately"
 msgstr ""
 
-#: views/settings/_email_settings.php:21, views/settings/_followups_settings.php:16, views/settings/_integrations_settings.php:77, views/settings/_sms_settings.php:118, src/SLN/Helper/CalendarLink.php:204, src/SLN/Third/GoogleScope.php:1158, src/SLN/Update/Page.php:263
+#: views/settings/_checkout_options.php:110, views/settings/_checkout_options.php:111, views/settings/_checkout_options.php:112, views/settings/_checkout_options.php:113
+msgid "After %d seconds"
+msgstr ""
+
+#: views/settings/_checkout_options.php:114
+msgid "Never: stay on the confirmation"
+msgstr ""
+
+#: views/settings/_checkout_options.php:116
+msgid "Send customers to the “Thank you” page"
+msgstr ""
+
+#: views/settings/_checkout_options.php:117
+msgid "The confirmation step shows the booking number and a countdown before the redirect."
+msgstr ""
+
+#: views/settings/_email_settings.php:27, views/settings/_followups_settings.php:22, views/settings/_integrations_settings.php:77, views/settings/_sms_settings.php:148, src/SLN/Helper/CalendarLink.php:204, src/SLN/Third/GoogleScope.php:1158, src/SLN/Update/Page.php:337
 msgid "Customer name"
 msgstr ""
 
-#: views/settings/_email_settings.php:22, views/settings/_followups_settings.php:17, views/settings/_integrations_settings.php:78, views/settings/_sms_settings.php:119, src/SLN/Helper/CalendarLink.php:186
+#: views/settings/_email_settings.php:28, views/settings/_followups_settings.php:23, views/settings/_integrations_settings.php:78, views/settings/_sms_settings.php:149, src/SLN/Helper/CalendarLink.php:186
 msgid "Salon name"
 msgstr ""
 
-#: views/settings/_email_settings.php:49, views/settings/_followups_settings.php:158, src/SLN/Admin/SettingsSection.php:167
+#: views/settings/_email_settings.php:62, views/settings/_followups_settings.php:201, src/SLN/Admin/SettingsSection.php:167
 msgid "Email subject"
 msgstr ""
 
-#: views/settings/_email_settings.php:52, views/settings/_email_settings.php:59, views/settings/_followups_settings.php:67, views/settings/_sms_settings.php:321, src/SLN/Admin/SettingsSection.php:170, src/SLN/Admin/SettingsSection.php:182
+#: views/settings/_email_settings.php:65, views/settings/_email_settings.php:72, views/settings/_followups_settings.php:87, views/settings/_sms_settings.php:364, src/SLN/Admin/SettingsSection.php:170, src/SLN/Admin/SettingsSection.php:182
 msgid "Add a detail:"
 msgstr ""
 
-#: views/settings/_email_settings.php:53, src/SLN/Admin/SettingsSection.php:164
+#: views/settings/_email_settings.php:66, src/SLN/Admin/SettingsSection.php:164
 msgid "Use the standard subject"
 msgstr ""
 
-#: views/settings/_email_settings.php:56
+#: views/settings/_email_settings.php:66
+msgid "Use the general subject"
+msgstr ""
+
+#: views/settings/_email_settings.php:69
 msgid "Email text"
 msgstr ""
 
-#: views/settings/_email_settings.php:60, views/settings/_followups_settings.php:68, views/settings/_sms_settings.php:322, src/SLN/Admin/SettingsSection.php:156
+#: views/settings/_email_settings.php:73, views/settings/_followups_settings.php:88, views/settings/_sms_settings.php:365, src/SLN/Admin/SettingsSection.php:156
 msgid "Use the standard text"
 msgstr ""
 
-#: views/settings/_email_settings.php:66, views/settings/_followups_settings.php:78, views/settings/_integrations_settings.php:92, views/settings/_sms_settings.php:332
+#: views/settings/_email_settings.php:73, views/settings/_followups_settings.php:88
+msgid "Use the general text"
+msgstr ""
+
+#: views/settings/_email_settings.php:79, views/settings/_followups_settings.php:98, views/settings/_integrations_settings.php:92, views/settings/_sms_settings.php:375
 msgid "With example details"
 msgstr ""
 
-#: views/settings/_email_settings.php:71
+#: views/settings/_email_settings.php:84
 msgid "Your logo, the booking details and the buttons to manage the booking are added around the text."
 msgstr ""
 
-#: views/settings/_email_settings.php:80
+#: views/settings/_email_settings.php:93
 msgid "The email customers get as soon as they book."
 msgstr ""
 
-#: views/settings/_email_settings.php:86
+#: views/settings/_email_settings.php:99
 msgid "If a booking waits for your confirmation, the email says so under your text."
 msgstr ""
 
-#: views/settings/_email_settings.php:100
+#: views/settings/_email_settings.php:114
 msgid "New accounts"
 msgstr ""
 
-#: views/settings/_email_settings.php:107
+#: views/settings/_email_settings.php:121
 msgid "Send a welcome email to new customers"
 msgstr ""
 
-#: views/settings/_email_settings.php:108
+#: views/settings/_email_settings.php:122
 msgid "When an account is created, the customer gets a link to choose a password and the site administrator gets a notice."
 msgstr ""
 
 #. translators: %s: length of time, for example "24 hours"
-#: views/settings/_email_settings.php:121, views/settings/_sms_settings.php:138
+#: views/settings/_email_settings.php:136, views/settings/_sms_settings.php:168
 msgid "%s before"
 msgstr ""
 
-#: views/settings/_email_settings.php:132
+#: views/settings/_email_settings.php:150
 msgid "Remind customers of their appointment by email."
 msgstr ""
 
-#: views/settings/_email_settings.php:141, views/settings/_followups_settings.php:111
+#: views/settings/_email_settings.php:159, views/settings/_followups_settings.php:131
 msgid "When to send it"
 msgstr ""
 
-#: views/settings/_email_settings.php:148
+#: views/settings/_email_settings.php:166
 msgid "Send a reminder by email"
 msgstr ""
 
-#: views/settings/_email_settings.php:149
+#: views/settings/_email_settings.php:167
 msgid "For confirmed, paid and pay-later bookings."
 msgstr ""
 
-#: views/settings/_email_settings.php:157, views/settings/_sms_settings.php:353
+#: views/settings/_email_settings.php:175, views/settings/_sms_settings.php:403
 msgid "Send the reminder"
 msgstr ""
 
-#: views/settings/_email_settings.php:158
+#: views/settings/_email_settings.php:176
 msgid "Whoever books later than this gets the reminder soon after booking."
 msgstr ""
 
-#: views/settings/_email_settings.php:166
+#: views/settings/_email_settings.php:184
 msgid "The same text is also used in the email customers get when their booking is changed, even with reminders off."
 msgstr ""
 
 #. translators: %d: number of months
-#: views/settings/_followups_settings.php:32
+#: views/settings/_followups_settings.php:43
 msgid "%d month after the last visit"
 msgid_plural "%d months after the last visit"
 msgstr[0] ""
 msgstr[1] ""
 
-#: views/settings/_followups_settings.php:29
+#: views/settings/_followups_settings.php:40
 msgid "%d week after the last visit"
 msgid_plural "%d weeks after the last visit"
 msgstr[0] ""
 msgstr[1] ""
 
-#: views/settings/_followups_settings.php:26
+#: views/settings/_followups_settings.php:37
 msgid "%d day after the last visit"
 msgid_plural "%d days after the last visit"
 msgstr[0] ""
 msgstr[1] ""
 
-#: views/settings/_followups_settings.php:37
+#: views/settings/_followups_settings.php:48
 msgid "2 days before the next expected visit"
 msgstr ""
 
-#: views/settings/_followups_settings.php:48
+#: views/settings/_followups_settings.php:62
 msgid "Send by email"
 msgstr ""
 
-#: views/settings/_followups_settings.php:49
+#: views/settings/_followups_settings.php:63
 msgid "Send by SMS"
 msgstr ""
 
-#: views/settings/_followups_settings.php:53
+#: views/settings/_followups_settings.php:67
 msgid "SMS is in test mode: customers do not receive these messages."
 msgstr ""
 
-#: views/settings/_followups_settings.php:53
+#: views/settings/_followups_settings.php:67
 msgid "Set up SMS"
 msgstr ""
 
-#: views/settings/_followups_settings.php:82
+#: views/settings/_followups_settings.php:102
 msgid "A text this long is sent as more than one SMS, which can cost more."
 msgstr ""
 
-#: views/settings/_followups_settings.php:91
+#: views/settings/_followups_settings.php:111
 msgid "Invite customers to book again some time after their last visit."
 msgstr ""
 
-#: views/settings/_followups_settings.php:100
+#: views/settings/_followups_settings.php:120
 msgid "How and when"
 msgstr ""
 
-#: views/settings/_followups_settings.php:104
+#: views/settings/_followups_settings.php:124
 msgid "Your salon name is the subject of the email."
 msgstr ""
 
-#: views/settings/_followups_settings.php:105
+#: views/settings/_followups_settings.php:125
 msgid "Only to customers with a phone number."
 msgstr ""
 
-#: views/settings/_followups_settings.php:112
+#: views/settings/_followups_settings.php:132
 msgid "Messages go out once a day."
 msgstr ""
 
-#: views/settings/_followups_settings.php:117
+#: views/settings/_followups_settings.php:137
 msgid "The next visit is worked out for each customer from how often they usually come."
 msgstr ""
 
-#: views/settings/_followups_settings.php:121, views/settings/_followups_settings.php:169
+#: views/settings/_followups_settings.php:141, views/settings/_followups_settings.php:212
 msgid "The same text is used for email and SMS."
 msgstr ""
 
-#: views/settings/_followups_settings.php:122
+#: views/settings/_followups_settings.php:142
 msgid "Follow-up text"
 msgstr ""
 
-#: views/settings/_followups_settings.php:122
+#: views/settings/_followups_settings.php:142
 msgid "An SMS ends with a link to your site."
 msgstr ""
 
-#: views/settings/_followups_settings.php:131
+#: views/settings/_followups_settings.php:154, views/settings/_followups_settings.php:174
 msgid "Ask customers for a review the day after their visit."
 msgstr ""
 
-#: views/settings/_followups_settings.php:140
+#: views/settings/_followups_settings.php:161
+msgid "Ask for reviews"
+msgstr ""
+
+#: views/settings/_followups_settings.php:162
+msgid "With the channels, review page link and text of the general settings."
+msgstr ""
+
+#: views/settings/_followups_settings.php:183
 msgid "How to ask"
 msgstr ""
 
-#: views/settings/_followups_settings.php:141
+#: views/settings/_followups_settings.php:184
 msgid "Each booking gets one request. Only confirmed, paid and pay-later bookings are asked."
 msgstr ""
 
-#: views/settings/_followups_settings.php:145
+#: views/settings/_followups_settings.php:188
 msgid "With a button that opens the review page."
 msgstr ""
 
-#: views/settings/_followups_settings.php:146
+#: views/settings/_followups_settings.php:189
 msgid "With a link to the review page. Only to customers with a phone number."
 msgstr ""
 
-#: views/settings/_followups_settings.php:152
+#: views/settings/_followups_settings.php:195
 msgid "Review page link"
 msgstr ""
 
-#: views/settings/_followups_settings.php:153
+#: views/settings/_followups_settings.php:196
 msgid "For example your Google reviews page. Leave empty to collect reviews on this site."
 msgstr ""
 
-#: views/settings/_followups_settings.php:159
+#: views/settings/_followups_settings.php:202
 msgid "Leave empty to use your salon name."
 msgstr ""
 
-#: views/settings/_followups_settings.php:165
+#: views/settings/_followups_settings.php:208
 msgid "Without a link, customers who booked as guests are not asked: only registered customers can leave a review on this site."
 msgstr ""
 
-#: views/settings/_followups_settings.php:170
+#: views/settings/_followups_settings.php:213
 msgid "Review request text"
 msgstr ""
 
-#: views/settings/_followups_settings.php:170
+#: views/settings/_followups_settings.php:213
 msgid "The link to the review page is added after the text."
 msgstr ""
 
-#: views/settings/_followups_settings.php:173
+#: views/settings/_followups_settings.php:216
 msgid "Ask recent customers now"
 msgstr ""
 
-#: views/settings/_followups_settings.php:174
+#: views/settings/_followups_settings.php:217
 msgid "For bookings of the last 30 days that have not been asked yet. Nothing is sent until you confirm."
 msgstr ""
 
-#: views/settings/_followups_settings.php:176
+#: views/settings/_followups_settings.php:219
 msgid "See how many"
 msgstr ""
 
@@ -7160,15 +7323,15 @@ msgstr ""
 msgid "Remove the events"
 msgstr ""
 
-#: views/settings/_holiday_row.php:237
+#: views/settings/_holiday_row.php:242
 msgid "Start on"
 msgstr ""
 
-#: views/settings/_holiday_row.php:241, views/settings/_holiday_row.php:254, views/sms/remind.php:47
+#: views/settings/_holiday_row.php:246, views/settings/_holiday_row.php:259, views/sms/remind.php:47
 msgid "at"
 msgstr ""
 
-#: views/settings/_holiday_row.php:250
+#: views/settings/_holiday_row.php:255
 msgid "End on"
 msgstr ""
 
@@ -7236,7 +7399,7 @@ msgstr ""
 msgid "Notification"
 msgstr ""
 
-#: views/settings/_integrations_settings.php:82, views/settings/_sms_settings.php:123, views/shortcode/_salon_thankyou_okbox.php:47
+#: views/settings/_integrations_settings.php:82, views/settings/_sms_settings.php:153, views/shortcode/_salon_thankyou_okbox.php:47
 msgid "Booking number"
 msgstr ""
 
@@ -7715,252 +7878,273 @@ msgstr ""
 msgid "After %1$d attempts from the same internet connection, the next one has to wait %2$d minutes. You and your team are never limited. Recommended."
 msgstr ""
 
-#: views/settings/_sms_settings.php:21
+#: views/settings/_sms_settings.php:27
 msgid "Test mode (messages go to your email)"
 msgstr ""
 
-#: views/settings/_sms_settings.php:23
+#: views/settings/_sms_settings.php:29
 msgid "IP1SMS (old connection, SOAP)"
 msgstr ""
 
-#: views/settings/_sms_settings.php:24
+#: views/settings/_sms_settings.php:30
 msgid "IP1SMS (old connection, HTTP)"
 msgstr ""
 
-#: views/settings/_sms_settings.php:44
+#: views/settings/_sms_settings.php:50
 msgid "In the Twilio Console, under Account Info."
 msgstr ""
 
-#: views/settings/_sms_settings.php:46
+#: views/settings/_sms_settings.php:52
 msgid "Next to the Account SID."
 msgstr ""
 
-#: views/settings/_sms_settings.php:47
+#: views/settings/_sms_settings.php:53
 msgid "Your Twilio phone number, with its country code."
 msgstr ""
 
-#: views/settings/_sms_settings.php:51
+#: views/settings/_sms_settings.php:57
 msgid "On the first page of the Plivo console."
 msgstr ""
 
-#: views/settings/_sms_settings.php:53
+#: views/settings/_sms_settings.php:59
 msgid "Next to the Auth ID."
 msgstr ""
 
-#: views/settings/_sms_settings.php:54
+#: views/settings/_sms_settings.php:60
 msgid "Your Plivo phone number, with its country code."
 msgstr ""
 
-#: views/settings/_sms_settings.php:57
+#: views/settings/_sms_settings.php:63
 msgid "Must be registered in the IP1SMS portal. Country code first, without +."
 msgstr ""
 
-#: views/settings/_sms_settings.php:60, views/settings/_sms_settings.php:203, views/settings/_tab_general_sms.php:55
+#: views/settings/_sms_settings.php:66, views/settings/_sms_settings.php:239, views/settings/_tab_general_sms.php:55
 msgid "Account ID"
 msgstr ""
 
-#: views/settings/_sms_settings.php:62
+#: views/settings/_sms_settings.php:68
 msgid "Password or token"
 msgstr ""
 
-#: views/settings/_sms_settings.php:64
+#: views/settings/_sms_settings.php:70
 msgid "The number or name your provider gave you."
 msgstr ""
 
-#: views/settings/_sms_settings.php:89
-msgid "As soon as it is made"
-msgstr ""
-
-#: views/settings/_sms_settings.php:96
-msgid "Changed booking"
-msgstr ""
-
-#: views/settings/_sms_settings.php:97
-msgid "When its details change"
+#. translators: %s: value of the general settings, for example "24 hours before"
+#: views/settings/_sms_settings.php:104, src/SLN/Admin/SettingsSection.php:420
+msgid "Same as the general settings (%s)"
 msgstr ""
 
 #: views/settings/_sms_settings.php:104
+msgid "Test mode"
+msgstr ""
+
+#: views/settings/_sms_settings.php:115
+msgid "As soon as it is made"
+msgstr ""
+
+#: views/settings/_sms_settings.php:122
+msgid "Changed booking"
+msgstr ""
+
+#: views/settings/_sms_settings.php:123
+msgid "When its details change"
+msgstr ""
+
+#: views/settings/_sms_settings.php:130
 msgid "Canceled booking"
 msgstr ""
 
-#: views/settings/_sms_settings.php:105
+#: views/settings/_sms_settings.php:131
 msgid "When it is canceled"
 msgstr ""
 
-#: views/settings/_sms_settings.php:112
+#: views/settings/_sms_settings.php:138
 msgid "Reminder"
 msgstr ""
 
-#: views/settings/_sms_settings.php:161
+#: views/settings/_sms_settings.php:194
 msgid "Text messages to your customers and your team."
 msgstr ""
 
-#: views/settings/_sms_settings.php:171
+#: views/settings/_sms_settings.php:204
 msgid "SMS provider"
 msgstr ""
 
-#: views/settings/_sms_settings.php:172
+#: views/settings/_sms_settings.php:205
 msgid "The company that delivers your messages. You need an account with them, and they may charge for each message."
 msgstr ""
 
-#: views/settings/_sms_settings.php:175
+#: views/settings/_sms_settings.php:208
 msgid "Provider"
 msgstr ""
 
-#: views/settings/_sms_settings.php:180
+#: views/settings/_sms_settings.php:214
+msgid "This shop sends its messages with the provider and account of the general settings."
+msgstr ""
+
+#: views/settings/_sms_settings.php:216
 msgid "Nobody receives an SMS in test mode. Every message is sent to your salon email instead, so you can check the texts first."
 msgstr ""
 
-#: views/settings/_sms_settings.php:181
+#: views/settings/_sms_settings.php:217
 msgid "This IP1SMS connection is out of date."
 msgstr ""
 
-#: views/settings/_sms_settings.php:181
+#: views/settings/_sms_settings.php:217
 msgid "Choose “IP1SMS” in the list and add your new API key. Your sender and country code are kept."
 msgstr ""
 
 #. translators: 1: link to the IP1SMS portal, 2, 3 and 4: names of the menus and of the button in the portal, in Swedish
-#: views/settings/_sms_settings.php:185
+#: views/settings/_sms_settings.php:221
 msgid "In the %1$s, open %2$s, then %3$s, and choose %4$s. Paste the new key here."
 msgstr ""
 
-#: views/settings/_sms_settings.php:186
+#: views/settings/_sms_settings.php:222
 msgid "IP1SMS portal"
 msgstr ""
 
-#: views/settings/_sms_settings.php:215, src/SLN/Action/InitScripts.php:300, src/SLN/Action/InitScripts.php:357, src/SLN/Admin/SettingsSection.php:238
+#: views/settings/_sms_settings.php:251, src/SLN/Action/InitScripts.php:308, src/SLN/Action/InitScripts.php:367, src/SLN/Admin/SettingsSection.php:238
 msgid "Show"
 msgstr ""
 
-#: views/settings/_sms_settings.php:217
+#: views/settings/_sms_settings.php:253
 msgid "Created in the IP1SMS portal."
 msgstr ""
 
-#: views/settings/_sms_settings.php:222
+#: views/settings/_sms_settings.php:258
 msgid "Sender"
 msgstr ""
 
-#: views/settings/_sms_settings.php:228, views/settings/_tab_general_sms.php:67, src/SLN/Enum/CheckoutFields.php:423, src/SLN/Action/Sms/Ip1SmsV2.php:339
+#: views/settings/_sms_settings.php:264, views/settings/_tab_general_sms.php:67, src/SLN/Enum/CheckoutFields.php:423, src/SLN/Action/Sms/Ip1SmsV2.php:339
 msgid "Country code"
 msgstr ""
 
-#: views/settings/_sms_settings.php:229
+#: views/settings/_sms_settings.php:265
 msgid "Added to phone numbers saved without one."
 msgstr ""
 
-#: views/settings/_sms_settings.php:237
+#: views/settings/_sms_settings.php:273
 msgid "Remove the first 0 from phone numbers"
 msgstr ""
 
-#: views/settings/_sms_settings.php:238
+#: views/settings/_sms_settings.php:274
 msgid "Send on WhatsApp instead of SMS"
 msgstr ""
 
-#: views/settings/_sms_settings.php:238
+#: views/settings/_sms_settings.php:274
 msgid "All messages go through WhatsApp. Your sender must be approved for WhatsApp in Twilio first."
 msgstr ""
 
-#: views/settings/_sms_settings.php:245
+#: views/settings/_sms_settings.php:281
 msgid "Send a test"
 msgstr ""
 
-#: views/settings/_sms_settings.php:246
+#: views/settings/_sms_settings.php:282
 msgid "Uses the details above, even before you save them."
 msgstr ""
 
-#: views/settings/_sms_settings.php:250
+#: views/settings/_sms_settings.php:286
 msgid "Phone number"
 msgstr ""
 
 #. translators: %s: name of the salon
-#: views/settings/_sms_settings.php:257
+#: views/settings/_sms_settings.php:293
 msgid "Hello from %s"
 msgstr ""
 
-#: views/settings/_sms_settings.php:260, src/SLN/Action/InitScripts.php:304
+#: views/settings/_sms_settings.php:296, src/SLN/Action/InitScripts.php:312
 msgid "Send test"
 msgstr ""
 
-#: views/settings/_sms_settings.php:266
+#: views/settings/_sms_settings.php:302
 msgid "Who gets a message"
 msgstr ""
 
-#: views/settings/_sms_settings.php:267
+#: views/settings/_sms_settings.php:305
 msgid "Choose who is told about each event. Open a row to change its text."
 msgstr ""
 
-#: views/settings/_sms_settings.php:270, views/settings/_sms_settings.php:286
+#: views/settings/_sms_settings.php:306
+msgid "Choose who is told about each event. The texts are the ones of the general settings."
+msgstr ""
+
+#: views/settings/_sms_settings.php:310, views/settings/_sms_settings.php:326
 msgid "Customer and salon number"
 msgstr ""
 
 #. translators: %s: event, for example "Reminder"
-#: views/settings/_sms_settings.php:291
+#: views/settings/_sms_settings.php:331
 msgid "%s: message the customer"
 msgstr ""
 
 #. translators: %s: event, for example "New booking"
-#: views/settings/_sms_settings.php:293
+#: views/settings/_sms_settings.php:333
 msgid "%s: message the customer and the salon number"
 msgstr ""
 
-#: views/settings/_sms_settings.php:305
+#: views/settings/_sms_settings.php:345
 msgid "Not sent to assistants"
 msgstr ""
 
-#: views/settings/_sms_settings.php:303
+#: views/settings/_sms_settings.php:343
 msgid "%s: message the assistant"
 msgstr ""
 
-#: views/settings/_sms_settings.php:309, src/SLN/Action/InitScripts.php:302
+#: views/settings/_sms_settings.php:350, src/SLN/Action/InitScripts.php:310
 msgid "Edit text"
 msgstr ""
 
 #. translators: %s: event, for example "New booking"
-#: views/settings/_sms_settings.php:317
+#: views/settings/_sms_settings.php:360
 msgid "Text: %s"
 msgstr ""
 
-#: views/settings/_sms_settings.php:337
+#: views/settings/_sms_settings.php:380
 msgid "Customers whose booking waits for your confirmation get a fixed text instead."
 msgstr ""
 
-#: views/settings/_sms_settings.php:347
+#: views/settings/_sms_settings.php:392
 msgid "Salon number"
 msgstr ""
 
-#: views/settings/_sms_settings.php:348
+#: views/settings/_sms_settings.php:394
+msgid "Gets a copy of new, changed and canceled bookings. Leave empty to use the number of the general settings."
+msgstr ""
+
+#: views/settings/_sms_settings.php:395
 msgid "Gets a copy of new, changed and canceled bookings. Leave empty to message customers only."
 msgstr ""
 
-#: views/settings/_sms_settings.php:354
+#: views/settings/_sms_settings.php:404
 msgid "If a customer has no phone number or asked for no messages, the salon number gets the reminder."
 msgstr ""
 
-#: views/settings/_sms_settings.php:359
+#: views/settings/_sms_settings.php:410
 msgid "Assistants are messaged on the mobile number saved on their own page."
 msgstr ""
 
-#: views/settings/_sms_settings.php:361
+#: views/settings/_sms_settings.php:412
 msgid "Replace accented letters"
 msgstr ""
 
-#: views/settings/_sms_settings.php:361
+#: views/settings/_sms_settings.php:412
 msgid "“è” becomes “e”. Accented letters can make a message cost more."
 msgstr ""
 
-#: views/settings/_sms_settings.php:366
+#: views/settings/_sms_settings.php:417
 msgid "Phone check for new customers"
 msgstr ""
 
-#: views/settings/_sms_settings.php:368
+#: views/settings/_sms_settings.php:419
 msgid "Ask new customers for a code"
 msgstr ""
 
-#: views/settings/_sms_settings.php:368
+#: views/settings/_sms_settings.php:419
 msgid "The first time they register, customers type a code they receive by message. It keeps out fake bookings."
 msgstr ""
 
-#: views/settings/_sms_settings.php:370
+#: views/settings/_sms_settings.php:421
 msgid "In test mode customers do not receive the code, so new customers cannot finish booking."
 msgstr ""
 
@@ -9122,7 +9306,7 @@ msgstr ""
 msgid "Search services…"
 msgstr ""
 
-#: views/shortcode/salon_services.php:89, views/shortcode/salon_services.php:77, src/SLN/Action/InitScripts.php:919, src/SLN/Action/InitScripts.php:933
+#: views/shortcode/salon_services.php:89, views/shortcode/salon_services.php:77, src/SLN/Action/InitScripts.php:930, src/SLN/Action/InitScripts.php:944
 msgid "Clear search"
 msgstr ""
 
@@ -10171,31 +10355,35 @@ msgstr ""
 msgid "Is all services."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:26, src/SLB_API_Mobile/Controller/HolidayRules_Controller.php:463
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:28, src/SLB_API_Mobile/Controller/HolidayRules_Controller.php:463
 msgid "From date."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:33, src/SLB_API_Mobile/Controller/HolidayRules_Controller.php:473
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:35, src/SLB_API_Mobile/Controller/HolidayRules_Controller.php:473
 msgid "To date."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:40, src/SLB_API_Mobile/Controller/Bookings_Controller.php:93
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:42, src/SLB_API_Mobile/Controller/Bookings_Controller.php:93
 msgid "Shop id."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:44
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:46
 msgid "Enable diagnostic mode."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:49
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:51
 msgid "Staff mode: bypasses advance-booking minimum so staff can view today's schedule. Requires authenticated user."
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:127, src/SLN/Action/Ajax/Calendar.php:200
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:73
+msgid "Sorry, you cannot view these statistics."
+msgstr ""
+
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:144, src/SLN/Action/Ajax/Calendar.php:200
 msgid "Holiday Rule"
 msgstr ""
 
-#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:117, src/SLN/Action/Ajax/Calendar.php:202
+#: src/SLB_API_Mobile/Controller/AvailabilityStats_Controller.php:134, src/SLN/Action/Ajax/Calendar.php:202
 msgid "Booking Rule"
 msgstr ""
 
@@ -10676,7 +10864,7 @@ msgstr ""
 msgid "Invalid booking ID."
 msgstr ""
 
-#: src/SLN/Action/CancelBookingLink.php:92, src/SLN/Update/Page.php:50, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:18, src/SLB_Discount/Action/Ajax/ApplyDiscountIdOnStart.php:12, src/SLN/Action/Ajax/AddHolydayRule.php:18, src/SLN/Action/Ajax/ApplyTipsAmount.php:18, src/SLN/Action/Ajax/CancelBooking.php:16, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:15, src/SLN/Action/Ajax/DuplicateClone.php:25, src/SLN/Action/Ajax/MyAccountDetails.php:21, src/SLN/Action/Ajax/RemoveDailyHolydays.php:19, src/SLN/Action/Ajax/RemoveHolydayRule.php:19, src/SLN/Action/Ajax/RescheduleBooking.php:13, src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:203, src/SLN/Action/Ajax/SalonCalendar.php:11, src/SLN/Action/Ajax/SetBookingOnProcess.php:12, src/SLN/Action/Ajax/SetBookingRating.php:15, src/SLN/Action/Ajax/SetBookingStatus.php:14, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:14, src/SLN/Action/Ajax/UpdateProfile.php:14
+#: src/SLN/Action/CancelBookingLink.php:92, src/SLN/Update/Page.php:133, src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:18, src/SLB_Discount/Action/Ajax/ApplyDiscountIdOnStart.php:12, src/SLN/Action/Ajax/AddHolydayRule.php:18, src/SLN/Action/Ajax/ApplyTipsAmount.php:18, src/SLN/Action/Ajax/CancelBooking.php:16, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:15, src/SLN/Action/Ajax/DuplicateClone.php:25, src/SLN/Action/Ajax/MyAccountDetails.php:21, src/SLN/Action/Ajax/RemoveDailyHolydays.php:19, src/SLN/Action/Ajax/RemoveHolydayRule.php:19, src/SLN/Action/Ajax/RescheduleBooking.php:13, src/SLN/Action/Ajax/RescheduleBookingCheckDate.php:203, src/SLN/Action/Ajax/SalonCalendar.php:11, src/SLN/Action/Ajax/SetBookingOnProcess.php:12, src/SLN/Action/Ajax/SetBookingRating.php:15, src/SLN/Action/Ajax/SetBookingStatus.php:14, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:14, src/SLN/Action/Ajax/UpdateProfile.php:14
 msgid "Invalid security token. Please refresh the page and try again."
 msgstr ""
 
@@ -10701,30 +10889,30 @@ msgid "Unsubscribed"
 msgstr ""
 
 #. translators: %s: booking status label
-#: src/SLN/Action/Init.php:317, src/SLN/Action/InitScripts.php:863
+#: src/SLN/Action/Init.php:323, src/SLN/Action/InitScripts.php:873
 msgid "Set status: %s"
 msgstr ""
 
 #. translators: 1: number of bookings, 2: status label
-#: src/SLN/Action/Init.php:385
+#: src/SLN/Action/Init.php:391
 msgid "%1$d booking updated to \"%2$s\". No notifications were sent to customers."
 msgid_plural "%1$d bookings updated to \"%2$s\". No notifications were sent to customers."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/SLN/Action/Init.php:915, src/SLN/Action/Init.php:917
+#: src/SLN/Action/Init.php:922, src/SLN/Action/Init.php:924
 msgid "Access Denied"
 msgstr ""
 
-#: src/SLN/Action/Init.php:916
+#: src/SLN/Action/Init.php:923
 msgid "Too many login attempts. Please try again later."
 msgstr ""
 
-#: src/SLN/Action/Init.php:1021
+#: src/SLN/Action/Init.php:1028
 msgid "Weekly"
 msgstr ""
 
-#: src/SLN/Action/Init.php:1027
+#: src/SLN/Action/Init.php:1034
 msgid "Every 25 Minutes"
 msgstr ""
 
@@ -11061,384 +11249,389 @@ msgstr ""
 msgid "Simplified, with the standard colors."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:299, src/SLN/Service/Sms.php:121
+#: src/SLN/Action/InitScripts.php:307, src/SLN/Service/Sms.php:121
 msgid "...more details in the email confirmation"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:301, src/SLN/Action/InitScripts.php:358
+#: src/SLN/Action/InitScripts.php:309, src/SLN/Action/InitScripts.php:368
 msgid "Hide"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:305, src/SLN/Action/InitScripts.php:435
+#: src/SLN/Action/InitScripts.php:313, src/SLN/Action/InitScripts.php:445
 msgid "Sending…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:306
+#: src/SLN/Action/InitScripts.php:314
 msgid "Test mode: customers receive nothing"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:307
+#: src/SLN/Action/InitScripts.php:315
 msgid "Choose a provider to start sending real messages."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:308
+#: src/SLN/Action/InitScripts.php:316
 msgid "Your SMS connection is out of date"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:309
+#: src/SLN/Action/InitScripts.php:317
 msgid "Messages may not arrive until you change it."
 msgstr ""
 
 #. translators: %s: name of the SMS provider
-#: src/SLN/Action/InitScripts.php:311
+#: src/SLN/Action/InitScripts.php:319
 msgid "%s details are filled in"
 msgstr ""
 
 #. translators: %d: number of messages that are on, %total: number of messages. Keep %total as it is.
-#: src/SLN/Action/InitScripts.php:313
+#: src/SLN/Action/InitScripts.php:321
 msgid "%d of %total messages are on. Send a test to check that the details work."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:314
+#: src/SLN/Action/InitScripts.php:322
 msgid "No message is switched on yet."
 msgstr ""
 
 #. translators: %s: name of the SMS provider
-#: src/SLN/Action/InitScripts.php:316
+#: src/SLN/Action/InitScripts.php:324
 msgid "Finish setting up %s"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:317
+#: src/SLN/Action/InitScripts.php:325
 msgid "Fill in the details below, then send a test."
 msgstr ""
 
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:327
+msgid "Sent with %s, as in the general settings"
+msgstr ""
+
 #. translators: %s: country code, used twice
-#: src/SLN/Action/InitScripts.php:319
+#: src/SLN/Action/InitScripts.php:329
 msgid "0700 000000 is sent to %s 0700 000000. Switch on to send to %s 700 000000."
 msgstr ""
 
 #. translators: %s: country code
-#: src/SLN/Action/InitScripts.php:321
+#: src/SLN/Action/InitScripts.php:331
 msgid "0700 000000 is sent to %s 700 000000."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:322
+#: src/SLN/Action/InitScripts.php:332
 msgid "In test mode it arrives at your salon email."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:323
+#: src/SLN/Action/InitScripts.php:333
 msgid "It sends one real message, which your provider may charge for."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:324, src/SLN/Action/Ajax/SendTestSms.php:23
+#: src/SLN/Action/InitScripts.php:334, src/SLN/Action/Ajax/SendTestSms.php:28
 msgid "Add a phone number and a message."
 msgstr ""
 
 #. translators: %s: name of the SMS provider
-#: src/SLN/Action/InitScripts.php:326
+#: src/SLN/Action/InitScripts.php:336
 msgid "Fill in the %s details first."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:327
+#: src/SLN/Action/InitScripts.php:337
 msgid "The test was not sent."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:328, src/SLN/Action/InitScripts.php:360, src/SLN/Action/InitScripts.php:443
+#: src/SLN/Action/InitScripts.php:338, src/SLN/Action/InitScripts.php:370, src/SLN/Action/InitScripts.php:453
 msgid "Something went wrong. Check your connection and try again."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:329
+#: src/SLN/Action/InitScripts.php:339
 msgid "Test sent to your salon email."
 msgstr ""
 
 #. translators: %s: name of the SMS provider
-#: src/SLN/Action/InitScripts.php:331
+#: src/SLN/Action/InitScripts.php:341
 msgid "%s accepted the message. Check that it arrived on the phone."
 msgstr ""
 
 #. translators: 1: number of characters, 2: the limit
-#: src/SLN/Action/InitScripts.php:333, src/SLN/Action/InitScripts.php:410, src/SLN/Admin/SettingsSection.php:209
+#: src/SLN/Action/InitScripts.php:343, src/SLN/Action/InitScripts.php:420, src/SLN/Admin/SettingsSection.php:209
 msgid "%1$d of %2$d characters"
 msgstr ""
 
 #. translators: %d: number of characters
-#: src/SLN/Action/InitScripts.php:335
+#: src/SLN/Action/InitScripts.php:345
 msgid "Too long. Customers would see it cut, as in the preview. Characters to remove: %d or more."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:359, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+#: src/SLN/Action/InitScripts.php:369, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
 msgid "Copied"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:362
+#: src/SLN/Action/InitScripts.php:372
 msgid "Adding…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:363
+#: src/SLN/Action/InitScripts.php:373
 msgid "Upcoming bookings are in Google Calendar."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:366
+#: src/SLN/Action/InitScripts.php:376
 msgid "Removing…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:367
+#: src/SLN/Action/InitScripts.php:377
 msgid "The events were removed from Google Calendar."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:370
+#: src/SLN/Action/InitScripts.php:380
 msgid "Creating…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:371
+#: src/SLN/Action/InitScripts.php:381
 msgid "The app was created and its details are saved."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:372
+#: src/SLN/Action/InitScripts.php:382
 msgid "OneSignal didn’t create the app. Try again later, or create it on their website and paste the details here."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:375
+#: src/SLN/Action/InitScripts.php:385
 msgid "Notifications are off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:376
+#: src/SLN/Action/InitScripts.php:386
 msgid "Switch them on to tell your team about new bookings."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:377
+#: src/SLN/Action/InitScripts.php:387
 msgid "Finish setting up OneSignal"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:378
+#: src/SLN/Action/InitScripts.php:388
 msgid "Notifications need an App ID and an API key."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:379
+#: src/SLN/Action/InitScripts.php:389
 msgid "Notifications are on"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:380
+#: src/SLN/Action/InitScripts.php:390
 msgid "Your team is told about every new confirmed or paid booking."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:383
+#: src/SLN/Action/InitScripts.php:393
 msgid "Suggestions are off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:384
+#: src/SLN/Action/InitScripts.php:394
 msgid "Add a Google key to switch them on."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:385
+#: src/SLN/Action/InitScripts.php:395
 msgid "Checking the key with Google…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:386
+#: src/SLN/Action/InitScripts.php:396
 msgid "Wait for the answer before you save."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:387
+#: src/SLN/Action/InitScripts.php:397
 msgid "Google didn’t accept this key"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:388
+#: src/SLN/Action/InitScripts.php:398
 msgid "Suggestions stay off. Check the key, and that both APIs are enabled."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:389
+#: src/SLN/Action/InitScripts.php:399
 msgid "Suggestions are on"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:390
+#: src/SLN/Action/InitScripts.php:400
 msgid "Google accepted the key."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:393
+#: src/SLN/Action/InitScripts.php:403
 msgid "Bot protection is off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:394
+#: src/SLN/Action/InitScripts.php:404
 msgid "Switch it on and add your two keys."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:395
+#: src/SLN/Action/InitScripts.php:405
 msgid "Add your keys to finish"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:396
+#: src/SLN/Action/InitScripts.php:406
 msgid "Bookings are not checked until both keys are filled in."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:397
+#: src/SLN/Action/InitScripts.php:407
 msgid "Bot protection is on"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:398
+#: src/SLN/Action/InitScripts.php:408
 msgid "Bookings are checked by Google reCAPTCHA."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:412
+#: src/SLN/Action/InitScripts.php:422
 msgid "Reminders are sent by email"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:413
+#: src/SLN/Action/InitScripts.php:423
 msgid "Email reminders are off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:414
+#: src/SLN/Action/InitScripts.php:424
 msgid "Switch them on to remind customers of their appointment."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:417
+#: src/SLN/Action/InitScripts.php:427
 msgid "Follow-ups are off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:418, src/SLN/Action/InitScripts.php:425
+#: src/SLN/Action/InitScripts.php:428, src/SLN/Action/InitScripts.php:435
 msgid "Switch on email or SMS to start."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:419
+#: src/SLN/Action/InitScripts.php:429
 msgid "Follow-ups are sent by email"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:420
+#: src/SLN/Action/InitScripts.php:430
 msgid "Follow-ups are sent by SMS"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:421
+#: src/SLN/Action/InitScripts.php:431
 msgid "Follow-ups are sent by email and SMS"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:424
+#: src/SLN/Action/InitScripts.php:434
 msgid "Review requests are off"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:426
+#: src/SLN/Action/InitScripts.php:436
 msgid "Review requests are sent by email"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:427
+#: src/SLN/Action/InitScripts.php:437
 msgid "Review requests are sent by SMS"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:428
+#: src/SLN/Action/InitScripts.php:438
 msgid "Review requests are sent by email and SMS"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:430
+#: src/SLN/Action/InitScripts.php:440
 msgid "Customers are sent to your review page."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:431
+#: src/SLN/Action/InitScripts.php:441
 msgid "Reviews are collected on this site."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:432
+#: src/SLN/Action/InitScripts.php:442
 msgid "Save your changes first: requests use the saved settings."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:433
+#: src/SLN/Action/InitScripts.php:443
 msgid "Switch on email or SMS above and save first."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:434
+#: src/SLN/Action/InitScripts.php:444
 msgid "Counting…"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:436
+#: src/SLN/Action/InitScripts.php:446
 msgid "No bookings to ask right now."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:437
+#: src/SLN/Action/InitScripts.php:447
 msgid "1 booking can be asked."
 msgstr ""
 
 #. translators: %d: number of bookings
-#: src/SLN/Action/InitScripts.php:439
+#: src/SLN/Action/InitScripts.php:449
 msgid "%d bookings can be asked."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:440
+#: src/SLN/Action/InitScripts.php:450
 msgid "Send 1 request"
 msgstr ""
 
 #. translators: %d: number of requests
-#: src/SLN/Action/InitScripts.php:442
+#: src/SLN/Action/InitScripts.php:452
 msgid "Send %d requests"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:594
+#: src/SLN/Action/InitScripts.php:604
 msgid "break"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:629
+#: src/SLN/Action/InitScripts.php:639
 msgid "Could be not available"
 msgstr ""
 
 #. translators: %d: number of selected rows
-#: src/SLN/Action/InitScripts.php:857, src/SLN/Action/InitScripts.php:859
+#: src/SLN/Action/InitScripts.php:867, src/SLN/Action/InitScripts.php:869
 msgid "%d selected"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:860, src/SLN/Admin/EntityForm.php:291
+#: src/SLN/Action/InitScripts.php:870, src/SLN/Admin/EntityForm.php:291
 msgid "Clear selection"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:861
+#: src/SLN/Action/InitScripts.php:871
 msgid "More actions"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:864
+#: src/SLN/Action/InitScripts.php:874
 msgid "Decline this booking? It will be canceled."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:865
+#: src/SLN/Action/InitScripts.php:875
 msgid "Error updating booking status. Please try again."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:884
+#: src/SLN/Action/InitScripts.php:895
 msgid "Search by customer, phone, e-mail or booking number"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:886
+#: src/SLN/Action/InitScripts.php:897
 msgid "Search by name or coupon code"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:913
+#: src/SLN/Action/InitScripts.php:924
 msgid "Search by name, category or ID"
 msgstr ""
 
 #. translators: %s: what the merchant typed
-#: src/SLN/Action/InitScripts.php:915
+#: src/SLN/Action/InitScripts.php:926
 msgid "No services match “%s”."
 msgstr ""
 
 #. translators: 1: services shown, 2: services on the page
-#: src/SLN/Action/InitScripts.php:917
+#: src/SLN/Action/InitScripts.php:928
 msgid "%1$d of %2$d services"
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:918, src/SLN/Action/InitScripts.php:932
+#: src/SLN/Action/InitScripts.php:929, src/SLN/Action/InitScripts.php:943
 msgid "Only this page is searched: press Enter to search all."
 msgstr ""
 
-#: src/SLN/Action/InitScripts.php:927
+#: src/SLN/Action/InitScripts.php:938
 msgid "Search by name, service, e-mail or phone"
 msgstr ""
 
 #. translators: %s: what the merchant typed
-#: src/SLN/Action/InitScripts.php:929
+#: src/SLN/Action/InitScripts.php:940
 msgid "No assistants match “%s”."
 msgstr ""
 
 #. translators: 1: assistants shown, 2: assistants on the page
-#: src/SLN/Action/InitScripts.php:931
+#: src/SLN/Action/InitScripts.php:942
 msgid "%1$d of %2$d assistants"
 msgstr ""
 
 #. translators: %s will be replaced by decimal separator
-#: src/SLN/Action/InitScripts.php:988
+#: src/SLN/Action/InitScripts.php:999
 msgid "Please enter in monetary decimal (%s) format without thousand separators and currency symbols."
 msgstr ""
 
@@ -12314,6 +12507,13 @@ msgstr ""
 msgid "Insufficient permissions."
 msgstr ""
 
+#. translators: %d: number of bookings
+#: src/SLN/Admin/FifthBookingOffer.php:143
+msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
+msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
+msgstr[0] ""
+msgstr[1] ""
+
 #: src/SLN/Admin/FirstBookingChecklist.php:157, src/SLN/Admin/FirstBookingChecklist.php:145
 msgid "Add your services"
 msgstr ""
@@ -12380,6 +12580,29 @@ msgstr ""
 
 #: src/SLN/Admin/FirstBookingChecklist.php:193
 msgid "Choose your booking page"
+msgstr ""
+
+#. translators: 1: number of days, 2: expiry date
+#: src/SLN/Admin/LicenseRenewal.php:198
+msgid "Your licence ends in %1$d day (%2$s)"
+msgid_plural "Your licence ends in %1$d days (%2$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/SLN/Admin/LicenseRenewal.php:192
+msgid "Your Salon Booking System licence expired on %s"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php:193
+msgid "Your Salon Booking System licence has expired"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php:183
+msgid "Your last payment did not go through: your licence ends on %s"
+msgstr ""
+
+#: src/SLN/Admin/LicenseRenewal.php:184
+msgid "Your last payment did not go through"
 msgstr ""
 
 #: src/SLN/Admin/Onboarding.php:51, src/SLN/Admin/Onboarding.php:52
@@ -12474,6 +12697,10 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr ""
+
 #: src/SLN/Admin/SettingsSection.php:259, views/discount/metabox/discount_v2.php:76, views/discount/shortcode/_salon_my_account_content.php:128
 msgid "Copy"
 msgstr ""
@@ -12487,7 +12714,7 @@ msgstr[1] ""
 
 #. translators: %d: number of minutes
 #. translators: %d minutes
-#: src/SLN/Admin/SettingsSection.php:326, src/SLN/Helper/AvailabilityViolations.php:907
+#: src/SLN/Admin/SettingsSection.php:326, src/SLN/Helper/AvailabilityViolations.php:913
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
@@ -12506,6 +12733,10 @@ msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] ""
 msgstr[1] ""
+
+#: src/SLN/Admin/SettingsSection.php:421
+msgid "Same as the general settings"
+msgstr ""
 
 #: src/SLN/Admin/SettingsShell.php:37
 msgid "Business"
@@ -12846,11 +13077,11 @@ msgstr ""
 msgid "The rule says %1$s, but the shop is only open %2$s."
 msgstr ""
 
-#: src/SLN/Admin/WeekPreview.php:436, src/SLN/Admin/WeekPreview.php:649, src/SLN/Helper/AvailabilityViolations.php:785
+#: src/SLN/Admin/WeekPreview.php:436, src/SLN/Admin/WeekPreview.php:649, src/SLN/Helper/AvailabilityViolations.php:791
 msgid "all day"
 msgstr ""
 
-#: src/SLN/Admin/WeekPreview.php:513, src/SLN/Update/Manager.php:1024, src/SLN/Update/Page.php:258, src/SLN/Update/Page.php:266, src/SLN/Update/Page.php:274, src/SLN/Update/Page.php:286
+#: src/SLN/Admin/WeekPreview.php:513, src/SLN/Update/Manager.php:1070, src/SLN/Update/Page.php:332, src/SLN/Update/Page.php:340, src/SLN/Update/Page.php:348, src/SLN/Update/Page.php:360
 msgid "Not available"
 msgstr ""
 
@@ -13098,7 +13329,7 @@ msgstr ""
 msgid "Recent Salon Booking System changelog (installed: %s)"
 msgstr ""
 
-#: src/SLN/AI/Changelog.php:122, src/SLN/Update/Page.php:243
+#: src/SLN/AI/Changelog.php:122, src/SLN/Update/Page.php:317
 msgid "unknown"
 msgstr ""
 
@@ -13130,58 +13361,58 @@ msgstr ""
 msgid "Free"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:65
+#: src/SLN/AI/Edition.php:63
 msgid "Online payments (Stripe/PayPal), deposits, tips, tax"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:66
+#: src/SLN/AI/Edition.php:64
 msgid "Resources (rooms/equipment) in the booking flow"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:67
+#: src/SLN/AI/Edition.php:65
 msgid "OneSignal push notifications"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:68, src/SLN/AI/Tools/ExplainSetting.php:164
+#: src/SLN/AI/Edition.php:66, src/SLN/AI/Tools/ExplainSetting.php:164
 msgid "Nested bookings"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:69
+#: src/SLN/AI/Edition.php:67
 msgid "Availability rules limited to specific dates"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:71
+#: src/SLN/AI/Edition.php:69
 msgid "Disable summary skip countdown"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:72
+#: src/SLN/AI/Edition.php:70
 msgid "Display slots in the customer’s timezone"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:73
+#: src/SLN/AI/Edition.php:71
 msgid "Google Calendar lock busy slots (advanced GCal option)"
 msgstr ""
 
-#: src/SLN/AI/Edition.php:111
+#: src/SLN/AI/Edition.php:109
 msgid "This feature"
 msgstr ""
 
 #. translators: %s: feature label
-#: src/SLN/AI/Edition.php:117
+#: src/SLN/AI/Edition.php:115
 msgid "%s is available on the PRO edition."
 msgstr ""
 
 #. translators: %s: current edition label
-#: src/SLN/AI/Edition.php:123
+#: src/SLN/AI/Edition.php:121
 msgid "This site is running the %s edition."
 msgstr ""
 
-#: src/SLN/AI/Edition.php:127
+#: src/SLN/AI/Edition.php:125
 msgid "Upgrade to PRO to unlock it, then configure it in Settings (or ask again after upgrading)."
 msgstr ""
 
 #. translators: %s: admin URL
-#: src/SLN/AI/Edition.php:131
+#: src/SLN/AI/Edition.php:129
 msgid "Open Extensions: %s"
 msgstr ""
 
@@ -13288,11 +13519,11 @@ msgstr ""
 msgid "AI usage service is unavailable."
 msgstr ""
 
-#: src/SLN/AI/ProxyClient.php:955, src/SLN/AI/ProxyClient.php:968, src/SLN/AI/Usage.php:299
+#: src/SLN/AI/ProxyClient.php:955, src/SLN/AI/ProxyClient.php:968, src/SLN/AI/Usage.php:297
 msgid "Credit purchase is not available yet. Please try again later or contact support."
 msgstr ""
 
-#: src/SLN/AI/ProxyClient.php:1009, src/SLN/AI/Usage.php:337
+#: src/SLN/AI/ProxyClient.php:1009, src/SLN/AI/Usage.php:335
 msgid "You have used all included AI queries for this month. Buy credits to continue."
 msgstr ""
 
@@ -13492,11 +13723,11 @@ msgstr ""
 msgid "%d queries"
 msgstr ""
 
-#: src/SLN/AI/Usage.php:281
+#: src/SLN/AI/Usage.php:279
 msgid "Unknown credit pack."
 msgstr ""
 
-#: src/SLN/AI/Usage.php:329
+#: src/SLN/AI/Usage.php:327
 msgid "You have used all %1$d free AI queries for this month. Upgrade to PRO to get %2$d AI queries every month, or buy credits to continue now."
 msgstr ""
 
@@ -13600,7 +13831,7 @@ msgstr ""
 msgid "High end (evaluates also service duration and priority)"
 msgstr ""
 
-#: src/SLN/Enum/BookingStatus.php:117, src/SLN/AI/Tools/CountBookings.php:406, src/SLN/AI/Tools/FindBooking.php:475
+#: src/SLN/Enum/BookingStatus.php:126, src/SLN/AI/Tools/CountBookings.php:406, src/SLN/AI/Tools/FindBooking.php:475
 msgid "ERROR"
 msgstr ""
 
@@ -13899,28 +14130,33 @@ msgstr ""
 msgid "%1$s is fully booked at %2$s (maximum %3$d at the same time)."
 msgstr ""
 
-#: src/SLN/Helper/AvailabilityViolations.php:656
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr ""
+
+#: src/SLN/Helper/AvailabilityViolations.php:662
 msgid "Resource in use"
 msgstr ""
 
 #. translators: %1$s resource name, %2$s time
-#: src/SLN/Helper/AvailabilityViolations.php:659
+#: src/SLN/Helper/AvailabilityViolations.php:665
 msgid "%1$s is already in use at %2$s."
 msgstr ""
 
 #. translators: %1$s start date, %2$s end date
 #. translators: %1$s start date and time, %2$s end date and time
-#: src/SLN/Helper/AvailabilityViolations.php:845, src/SLN/Helper/AvailabilityViolations.php:853, src/SLN/AI/Tools/CountBookings.php:363
+#: src/SLN/Helper/AvailabilityViolations.php:851, src/SLN/Helper/AvailabilityViolations.php:859, src/SLN/AI/Tools/CountBookings.php:363
 msgid "from %1$s to %2$s"
 msgstr ""
 
 #. translators: %1$d hours, %2$d minutes
-#: src/SLN/Helper/AvailabilityViolations.php:899
+#: src/SLN/Helper/AvailabilityViolations.php:905
 msgid "%1$dh %2$dm"
 msgstr ""
 
 #. translators: %d hours
-#: src/SLN/Helper/AvailabilityViolations.php:903
+#: src/SLN/Helper/AvailabilityViolations.php:909
 msgid "%dh"
 msgstr ""
 
@@ -14571,7 +14807,7 @@ msgstr ""
 msgid "Removed customer \"%s\""
 msgstr ""
 
-#: src/SLN/Shortcode/SalonCalendar.php:119, src/SLN/Action/Ajax/SalonCalendar.php:25
+#: src/SLN/Shortcode/SalonCalendar.php:120, src/SLN/Action/Ajax/SalonCalendar.php:25
 msgid "You are not allowed to view this calendar."
 msgstr ""
 
@@ -14702,493 +14938,553 @@ msgstr ""
 msgid "Net total amount"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:233
+#: src/SLN/Update/Manager.php:234
 msgid "The license server returned an unexpected response, so the license is still active on this site. Please try again later."
 msgstr ""
 
 #. translators: %s: status code returned by the license server
-#: src/SLN/Update/Manager.php:244
+#: src/SLN/Update/Manager.php:245
 msgid "The license server did not deactivate the license (response: %s), so it is still active on this site."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:334
+#: src/SLN/Update/Manager.php:335
 msgid "Activate your license to install add-ons."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:349
+#: src/SLN/Update/Manager.php:350
 msgid "The store cannot be reached. Please try again later."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:354
+#: src/SLN/Update/Manager.php:355
 msgid "The store did not return a download for this add-on."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:389, src/SLN/Action/Ajax/CalcBookingTotal.php:11, src/SLN/Action/Ajax/CheckBookingAvailability.php:21, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:11, src/SLN/Action/Ajax/DuplicateClone.php:29, src/SLN/Action/Ajax/InstallPerformanceIndexes.php:13, src/SLN/Action/Ajax/SetBookingOnProcess.php:8, src/SLN/Action/Ajax/SetBookingStatus.php:18, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:18
+#: src/SLN/Update/Manager.php:390, src/SLN/Action/Ajax/CalcBookingTotal.php:11, src/SLN/Action/Ajax/CheckBookingAvailability.php:21, src/SLN/Action/Ajax/DismissPerformanceIndexesNotice.php:11, src/SLN/Action/Ajax/DuplicateClone.php:29, src/SLN/Action/Ajax/InstallPerformanceIndexes.php:13, src/SLN/Action/Ajax/SetBookingOnProcess.php:8, src/SLN/Action/Ajax/SetBookingStatus.php:18, src/SLN/Action/Ajax/SetDefaultBookingStatus.php:18
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:442
+#: src/SLN/Update/Manager.php:443
 msgid "Subscription status refreshed successfully"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:533
+#: src/SLN/Update/Manager.php:534
 msgid "No license data available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:547
+#: src/SLN/Update/Manager.php:548
 msgid "No customer email or payment ID available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:574
+#: src/SLN/Update/Manager.php:575
 msgid "Cache cleared and fresh data fetched"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:636, src/SLN/Update/Page.php:241
+#: src/SLN/Update/Manager.php:640, src/SLN/Update/Page.php:315
 msgid "error"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:672, src/SLN/Update/Page.php:223
+#: src/SLN/Update/Manager.php:676, src/SLN/Update/Page.php:297
 msgid "invalid"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:661, src/SLN/Update/Page.php:217
+#: src/SLN/Update/Manager.php:665, src/SLN/Update/Page.php:291
 msgid "active"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1050
+#: src/SLN/Update/Manager.php:1096
 msgid "Expired"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1045
+#: src/SLN/Update/Manager.php:1091
 msgid "Cancelled (expires %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1039
+#: src/SLN/Update/Manager.php:1085
 msgid "Active via Dodo Payments (renews %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1040
+#: src/SLN/Update/Manager.php:1086
 msgid "Active (expires %s)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1034
+#: src/SLN/Update/Manager.php:1080
 msgid "Active via Dodo Payments (lifetime)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1035
+#: src/SLN/Update/Manager.php:1081
 msgid "Active (lifetime)"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1399
-msgid "No diagnostic data yet"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1400
-msgid "Try activating or refreshing the license to generate a diagnostic report."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1411
-msgid "Could not reach the license server"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1413
-msgid "The plugin could not contact salonbookingsystem.com. This is a connectivity/firewall issue on the hosting server, not a problem with your license. Technical detail: %s"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1426
-msgid "License is valid and active on this site"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1427
-msgid "The store confirmed the license and it is activated on this URL."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1433
-msgid "License is valid but not activated on this site"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1434
-msgid "The key is genuine and has free activations. Click \"Activate License\" to register this URL."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1439
-msgid "Product name mismatch (the key is genuine)"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1441
-msgid "The license exists on the store but is registered to a different product than the name this plugin sends (\"%s\"). This is NOT a fake/expired key — it is a product/item-name mismatch. The license usually belongs to a different Salon plan/download."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1448
-msgid "Product/download-ID mismatch (the key is genuine)"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1449
-msgid "The store recognised the license but it is registered to a different EDD download than the item_id this build sends. This is NOT an expired or fake key. The plugin automatically retries validating on the license key alone, which resolves it."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1454
-msgid "Activation limit reached"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1455
-msgid "The license is valid but every allowed site slot is already in use. Deactivate it on another site first."
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1460
-msgid "License expired"
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 
 #: src/SLN/Update/Manager.php:1461
-msgid "The store reports this license as expired. Renew it to reactivate."
+msgid "No diagnostic data yet"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1467
-msgid "License disabled/revoked"
-msgstr ""
-
-#: src/SLN/Update/Manager.php:1468
-msgid "This license has been disabled on the store. Contact support."
+#: src/SLN/Update/Manager.php:1462
+msgid "Try activating or refreshing the license to generate a diagnostic report."
 msgstr ""
 
 #: src/SLN/Update/Manager.php:1473
+msgid "Could not reach the license server"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1475
+msgid "The plugin could not contact salonbookingsystem.com. This is a connectivity/firewall issue on the hosting server, not a problem with your license. Technical detail: %s"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1488
+msgid "License is valid and active on this site"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1489
+msgid "The store confirmed the license and it is activated on this URL."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1495
+msgid "License is valid but not activated on this site"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1496
+msgid "The key is genuine and has free activations. Click \"Activate License\" to register this URL."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1501
+msgid "Product name mismatch (the key is genuine)"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1503
+msgid "The license exists on the store but is registered to a different product than the name this plugin sends (\"%s\"). This is NOT a fake/expired key — it is a product/item-name mismatch. The license usually belongs to a different Salon plan/download."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1510
+msgid "Product/download-ID mismatch (the key is genuine)"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1511
+msgid "The store recognised the license but it is registered to a different EDD download than the item_id this build sends. This is NOT an expired or fake key. The plugin automatically retries validating on the license key alone, which resolves it."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1516
+msgid "Activation limit reached"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1517
+msgid "The license is valid but every allowed site slot is already in use. Deactivate it on another site first."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1522
+msgid "License expired"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1523
+msgid "The store reports this license as expired. Renew it to reactivate."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1529
+msgid "License disabled/revoked"
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1530
+msgid "This license has been disabled on the store. Contact support."
+msgstr ""
+
+#: src/SLN/Update/Manager.php:1535
 msgid "Key/URL mismatch"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1474
+#: src/SLN/Update/Manager.php:1536
 msgid "The license key does not match the site it is being validated against."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1480
+#: src/SLN/Update/Manager.php:1542
 msgid "License key not found on the store"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1481
+#: src/SLN/Update/Manager.php:1543
 msgid "The store did not recognise this key at all (typo, wrong key, or not issued for this product)."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1486
+#: src/SLN/Update/Manager.php:1548
 msgid "Store returned status: %s"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1487
+#: src/SLN/Update/Manager.php:1549
 msgid "See the raw response below for details."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1540, src/SLN/Update/Page.php:953
+#: src/SLN/Update/Manager.php:1602, src/SLN/Update/Page.php:1025
 msgid "Unknown Product"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1551, src/SLN/Update/Page.php:328, views/discount/shortcode/_salon_my_account_content.php:153
+#: src/SLN/Update/Manager.php:1613, src/SLN/Update/Page.php:402, views/discount/shortcode/_salon_my_account_content.php:153
 msgid "No expiration date"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1568, src/SLN/Update/Page.php:325
+#: src/SLN/Update/Manager.php:1630, src/SLN/Update/Page.php:399
 msgid "overdue"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1566, src/SLN/Update/Page.php:321
+#: src/SLN/Update/Manager.php:1628, src/SLN/Update/Page.php:395
 msgid "Expires today"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1563, src/SLN/Update/Page.php:319
+#: src/SLN/Update/Manager.php:1625, src/SLN/Update/Page.php:393
 msgid "remaining"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:1626, src/SLN/Update/Manager.php:1728, src/SLN/Update/Manager.php:1761, src/SLN/Update/Manager.php:1862
+#: src/SLN/Update/Manager.php:1688, src/SLN/Update/Manager.php:1780
 msgid "Date not available"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2118
+#: src/SLN/Update/Manager.php:1819
 msgid "⚠️ Slow License API Response"
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2121
+#: src/SLN/Update/Manager.php:1822
 msgid "The license validation API is responding slowly (took %s seconds). This may cause admin pages to load slowly."
 msgstr ""
 
-#: src/SLN/Update/Manager.php:2127
+#: src/SLN/Update/Manager.php:1828
 msgid "This is usually caused by slow network connectivity or high load on the license server. The plugin will continue to work normally using cached license data."
 msgstr ""
 
-#: src/SLN/Update/Page.php:25
-msgid " needs a valid license"
+#: src/SLN/Update/Page.php:36
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
 msgstr ""
 
-#: src/SLN/Update/Page.php:26
-msgid "<p>Please insert your license key"
+#: src/SLN/Update/Page.php:57
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
 msgstr ""
 
-#: src/SLN/Update/Page.php:125
-msgid "License status: "
+#: src/SLN/Update/Page.php:61
+msgid "Activate your licence to turn on the PRO features"
 msgstr ""
 
-#: src/SLN/Update/Page.php:119
-msgid "License has reached its activation limit. You may need to deactivate it from another site first."
+#: src/SLN/Update/Page.php:66
+msgid "No licence yet? See the plans"
 msgstr ""
 
-#: src/SLN/Update/Page.php:113
-msgid "License is already active on this site."
+#: src/SLN/Update/Page.php:78
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
 msgstr ""
 
-#: src/SLN/Update/Page.php:107
-msgid "License is over-activated. You have more sites using this license than allowed. Please deactivate it from some sites first."
+#: src/SLN/Update/Page.php:79
+msgid "Renew your licence"
 msgstr ""
 
-#: src/SLN/Update/Page.php:101
-msgid "Invalid license key. Please check your license key."
-msgstr ""
-
-#: src/SLN/Update/Page.php:95
-msgid "License has been disabled. Please contact support."
+#: src/SLN/Update/Page.php:82
+msgid "Already renewed? Check your licence again"
 msgstr ""
 
 #: src/SLN/Update/Page.php:89
+msgid "Your licence is not active on this site"
+msgstr ""
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+
+#: src/SLN/Update/Page.php:91
+msgid "Activate on this site"
+msgstr ""
+
+#: src/SLN/Update/Page.php:99
+msgid "Your licence has been disabled"
+msgstr ""
+
+#: src/SLN/Update/Page.php:100
+msgid "Please contact our support to turn it back on."
+msgstr ""
+
+#: src/SLN/Update/Page.php:101
+msgid "See licence details"
+msgstr ""
+
+#: src/SLN/Update/Page.php:108
+msgid "Your licence key is not valid"
+msgstr ""
+
+#: src/SLN/Update/Page.php:109
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+
+#: src/SLN/Update/Page.php:110
+msgid "Enter your licence key"
+msgstr ""
+
+#: src/SLN/Update/Page.php:208
+msgid "License status: "
+msgstr ""
+
+#: src/SLN/Update/Page.php:202
+msgid "License has reached its activation limit. You may need to deactivate it from another site first."
+msgstr ""
+
+#: src/SLN/Update/Page.php:196
+msgid "License is already active on this site."
+msgstr ""
+
+#: src/SLN/Update/Page.php:190
+msgid "License is over-activated. You have more sites using this license than allowed. Please deactivate it from some sites first."
+msgstr ""
+
+#: src/SLN/Update/Page.php:184
+msgid "Invalid license key. Please check your license key."
+msgstr ""
+
+#: src/SLN/Update/Page.php:178
+msgid "License has been disabled. Please contact support."
+msgstr ""
+
+#: src/SLN/Update/Page.php:172
 msgid "License has expired. Please renew your license."
 msgstr ""
 
-#: src/SLN/Update/Page.php:83
+#: src/SLN/Update/Page.php:166
 msgid "License is valid but inactive. Please check your license status."
 msgstr ""
 
-#: src/SLN/Update/Page.php:77
+#: src/SLN/Update/Page.php:160
 msgid "License is valid but already active on another site. You may need to deactivate it from the other site first."
 msgstr ""
 
-#: src/SLN/Update/Page.php:71
+#: src/SLN/Update/Page.php:154
 msgid "License activated successfully"
 msgstr ""
 
-#: src/SLN/Update/Page.php:145
+#: src/SLN/Update/Page.php:228
 msgid "License deactivated with success"
 msgstr ""
 
-#: src/SLN/Update/Page.php:136
+#: src/SLN/Update/Page.php:219
 msgid "The license could not be deactivated."
 msgstr ""
 
-#: src/SLN/Update/Page.php:185
+#: src/SLN/Update/Page.php:259
 msgid "License Key"
 msgstr ""
 
-#: src/SLN/Update/Page.php:198
+#: src/SLN/Update/Page.php:272
 msgid "Refresh All License Data"
 msgstr ""
 
-#: src/SLN/Update/Page.php:201
+#: src/SLN/Update/Page.php:275
 msgid "Clear & Reset License"
 msgstr ""
 
-#: src/SLN/Update/Page.php:205
+#: src/SLN/Update/Page.php:279
 msgid "Click \"Refresh All\" to update license status, subscription, and customer data"
 msgstr ""
 
-#: src/SLN/Update/Page.php:192
+#: src/SLN/Update/Page.php:266
 msgid "Enter your license key"
 msgstr ""
 
-#: src/SLN/Update/Page.php:213
+#: src/SLN/Update/Page.php:287
 msgid "License State"
 msgstr ""
 
-#: src/SLN/Update/Page.php:234
+#: src/SLN/Update/Page.php:308
 msgid "over activated"
 msgstr ""
 
-#: src/SLN/Update/Page.php:235
+#: src/SLN/Update/Page.php:309
 msgid "License is being used on more sites than allowed. Please deactivate it from some sites first."
 msgstr ""
 
-#: src/SLN/Update/Page.php:232
+#: src/SLN/Update/Page.php:306
 msgid "disabled"
 msgstr ""
 
-#: src/SLN/Update/Page.php:229
+#: src/SLN/Update/Page.php:303
 msgid "site inactive"
 msgstr ""
 
-#: src/SLN/Update/Page.php:230
+#: src/SLN/Update/Page.php:304
 msgid "License is valid but not activated on this site. You may need to deactivate it from another site first."
 msgstr ""
 
-#: src/SLN/Update/Page.php:227
+#: src/SLN/Update/Page.php:301
 msgid "inactive"
 msgstr ""
 
-#: src/SLN/Update/Page.php:225
+#: src/SLN/Update/Page.php:299
 msgid "expired"
 msgstr ""
 
-#: src/SLN/Update/Page.php:220
+#: src/SLN/Update/Page.php:294
 msgid "Deactivate License"
 msgstr ""
 
-#: src/SLN/Update/Page.php:255
+#: src/SLN/Update/Page.php:329
 msgid "Payment id"
 msgstr ""
 
-#: src/SLN/Update/Page.php:271
+#: src/SLN/Update/Page.php:345
 msgid "Customer email"
 msgstr ""
 
-#: src/SLN/Update/Page.php:279
+#: src/SLN/Update/Page.php:353
 msgid "Customer since"
 msgstr ""
 
-#: src/SLN/Update/Page.php:293
+#: src/SLN/Update/Page.php:367
 msgid "Product Name"
 msgstr ""
 
-#: src/SLN/Update/Page.php:301
+#: src/SLN/Update/Page.php:375
 msgid "Expires"
 msgstr ""
 
-#: src/SLN/Update/Page.php:335
+#: src/SLN/Update/Page.php:409
 msgid "Version installed"
 msgstr ""
 
-#: src/SLN/Update/Page.php:348
+#: src/SLN/Update/Page.php:422
 msgid "Subscription Status"
 msgstr ""
 
-#: src/SLN/Update/Page.php:373
+#: src/SLN/Update/Page.php:447
 msgid "License Usage"
 msgstr ""
 
-#: src/SLN/Update/Page.php:382
+#: src/SLN/Update/Page.php:456
 msgid "%d of %d sites used (%d remaining)"
 msgstr ""
 
-#: src/SLN/Update/Page.php:389
+#: src/SLN/Update/Page.php:463
 msgid "License activation limit reached. Deactivate from another site to use on this site."
 msgstr ""
 
-#: src/SLN/Update/Page.php:399
+#: src/SLN/Update/Page.php:473
 msgid "Plugin Actions"
 msgstr ""
 
-#: src/SLN/Update/Page.php:407
+#: src/SLN/Update/Page.php:481
 msgid "Check for Updates"
 msgstr ""
 
-#: src/SLN/Update/Page.php:420
+#: src/SLN/Update/Page.php:494
 msgid "Rollback Options"
 msgstr ""
 
-#: src/SLN/Update/Page.php:414
+#: src/SLN/Update/Page.php:488
 msgid "Are you sure you want to rollback? This will revert to the previous version."
 msgstr ""
 
-#: src/SLN/Update/Page.php:415
+#: src/SLN/Update/Page.php:489
 msgid "Rollback to Previous Version"
 msgstr ""
 
-#: src/SLN/Update/Page.php:428
+#: src/SLN/Update/Page.php:502
 msgid "Available Rollback Versions:"
 msgstr ""
 
-#: src/SLN/Update/Page.php:430
+#: src/SLN/Update/Page.php:504
 msgid "Loading available versions..."
 msgstr ""
 
-#: src/SLN/Update/Page.php:516
+#: src/SLN/Update/Page.php:590
 msgid "Refreshing all data..."
 msgstr ""
 
-#: src/SLN/Update/Page.php:539
+#: src/SLN/Update/Page.php:613
 msgid "All license data refreshed successfully!"
 msgstr ""
 
-#: src/SLN/Update/Page.php:541
+#: src/SLN/Update/Page.php:615
 msgid "Customer Since Method:"
 msgstr ""
 
-#: src/SLN/Update/Page.php:545
+#: src/SLN/Update/Page.php:619
 msgid "Error refreshing data: "
 msgstr ""
 
-#: src/SLN/Update/Page.php:550
+#: src/SLN/Update/Page.php:624
 msgid "Error refreshing license data. Please try again."
 msgstr ""
 
-#: src/SLN/Update/Page.php:560
+#: src/SLN/Update/Page.php:634
 msgid "Are you sure you want to clear the license status? This will reset the license information."
 msgstr ""
 
-#: src/SLN/Update/Page.php:563
+#: src/SLN/Update/Page.php:637
 msgid "Clearing..."
 msgstr ""
 
-#: src/SLN/Update/Page.php:574
+#: src/SLN/Update/Page.php:648
 msgid "License status cleared. Please refresh the page."
 msgstr ""
 
-#: src/SLN/Update/Page.php:577
+#: src/SLN/Update/Page.php:651
 msgid "Error clearing license status."
 msgstr ""
 
-#: src/SLN/Update/Page.php:582
+#: src/SLN/Update/Page.php:656
 msgid "Error clearing license status. Please try again."
 msgstr ""
 
-#: src/SLN/Update/Page.php:822
+#: src/SLN/Update/Page.php:896
 msgid "License Diagnostics"
 msgstr ""
 
-#: src/SLN/Update/Page.php:825
+#: src/SLN/Update/Page.php:899
 msgid "Shows the exact response from the license server for the most recent check, to explain why the license state above is what it is."
 msgstr ""
 
-#: src/SLN/Update/Page.php:837
+#: src/SLN/Update/Page.php:911
 msgid "Checked at"
 msgstr ""
 
-#: src/SLN/Update/Page.php:839
+#: src/SLN/Update/Page.php:913
 msgid "ago"
 msgstr ""
 
-#: src/SLN/Update/Page.php:843
+#: src/SLN/Update/Page.php:917
 msgid "API action"
 msgstr ""
 
-#: src/SLN/Update/Page.php:847
+#: src/SLN/Update/Page.php:921
 msgid "Item name sent"
 msgstr ""
 
-#: src/SLN/Update/Page.php:851
+#: src/SLN/Update/Page.php:925
 msgid "Item ID sent"
 msgstr ""
 
-#: src/SLN/Update/Page.php:855
+#: src/SLN/Update/Page.php:929
 msgid "Site URL sent"
 msgstr ""
 
-#: src/SLN/Update/Page.php:859
+#: src/SLN/Update/Page.php:933
 msgid "HTTP status"
 msgstr ""
 
-#: src/SLN/Update/Page.php:865
+#: src/SLN/Update/Page.php:939
 msgid "license field"
 msgstr ""
 
-#: src/SLN/Update/Page.php:869
+#: src/SLN/Update/Page.php:943
 msgid "error field"
 msgstr ""
 
-#: src/SLN/Update/Page.php:873
+#: src/SLN/Update/Page.php:947
 msgid "Fallback retry used"
 msgstr ""
 
-#: src/SLN/Update/Page.php:888
+#: src/SLN/Update/Page.php:962
 msgid "Raw response from store:"
 msgstr ""
 
 #. translators: %s: link to the support page
-#: src/SLN/Update/Page.php:966
+#: src/SLN/Update/Page.php:1038
 msgid "Deactivating the license only disconnects this website. It does not cancel your subscription or free trial, and it does not stop renewals. To cancel, manage the subscription from your account or %s."
 msgstr ""
 
-#: src/SLN/Update/Page.php:967
+#: src/SLN/Update/Page.php:1039
 msgid "contact our support team"
 msgstr ""
 
@@ -16677,11 +16973,11 @@ msgstr ""
 msgid "Your session has expired. Reload the page and try again."
 msgstr ""
 
-#: src/SLN/Action/Ajax/SendTestSms.php:29
+#: src/SLN/Action/Ajax/SendTestSms.php:34
 msgid "Choose a provider first."
 msgstr ""
 
-#: src/SLN/Action/Ajax/SendTestSms.php:36
+#: src/SLN/Action/Ajax/SendTestSms.php:41
 msgid "Twilio did not recognize your details. Copy the Account SID and the Auth Token again."
 msgstr ""
 
@@ -19588,178 +19884,18 @@ msgstr ""
 msgid "Leave empty to use the booking page set in Salon Booking settings."
 msgstr ""
 
-#: src/SLN/Wrapper/Booking/Builder.php:102
+#: src/SLN/Wrapper/Booking/Builder.php:133
 msgid "Booking data not found. Your session may have expired. Please start the booking process again."
 msgstr ""
 
-#: src/SLN/Wrapper/Booking/Builder.php:451
+#: src/SLN/Wrapper/Booking/Builder.php:485
 msgid "Unable to create booking: "
 msgstr ""
 
-#: src/SLN/Wrapper/Booking/Builder.php:466
+#: src/SLN/Wrapper/Booking/Builder.php:500
 msgid "Unable to create booking. Please try again or contact the website administrator."
 msgstr ""
 
-#: src/SLN/Wrapper/Booking/Builder.php:1018
+#: src/SLN/Wrapper/Booking/Builder.php:1052
 msgid "Unable to create booking: Required customer information is missing (%s). Please ensure all required fields are filled."
-msgstr ""
-
-#. translators: %s: expiry date
-#: src/SLN/Admin/LicenseRenewal.php
-#, php-format
-msgid "Your Salon Booking System licence expired on %s"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php
-msgid "Your Salon Booking System licence has expired"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
-msgid "Plugin updates, security fixes and support are paused. Your bookings and settings are safe: renew to turn updates back on."
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
-msgid "Automatic renewal is off. Renew now to keep plugin updates, security fixes and support without interruption."
-msgstr ""
-
-#: views/admin/_license_renewal_strip.php views/admin/calendar.php
-msgid "Renew my licence"
-msgstr ""
-
-#: views/admin/_license_renewal_strip.php views/admin/calendar.php
-msgid "Remind me in 7 days"
-msgstr ""
-
-#: views/admin/calendar.php
-msgid "Your licence has expired"
-msgstr ""
-
-#. translators: 1: number of days, 2: expiry date
-#: src/SLN/Admin/LicenseRenewal.php
-#, php-format
-msgid "Your licence ends in %1$d day (%2$s)"
-msgid_plural "Your licence ends in %1$d days (%2$s)"
-msgstr[0] ""
-msgstr[1] ""
-
-#. translators: %d: number of days
-#: views/admin/calendar.php
-#, php-format
-msgid "Your licence ends in %d day"
-msgid_plural "Your licence ends in %d days"
-msgstr[0] ""
-msgstr[1] ""
-
-#. translators: %d: number of bookings
-#: src/SLN/Admin/FifthBookingOffer.php:143
-#, php-format
-msgid "%d online booking already: 40%% off the Business Plan for 72 hours"
-msgid_plural "%d online bookings already: 40%% off the Business Plan for 72 hours"
-msgstr[0] ""
-msgstr[1] ""
-
-#: views/mail/fifth_booking_offer.php:14
-msgid "Take payments and deposits online with Stripe and PayPal"
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:15
-msgid "The staff mobile app to manage the agenda from the phone"
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:16
-msgid "All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more"
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:17
-msgid "Multi-location, white label and the AI Setup Assistant, on 2 sites"
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:18
-msgid "Priority human support"
-msgstr ""
-
-#. translators: 1: site name, 2: number of bookings
-#: views/mail/fifth_booking_offer.php:33
-#, php-format
-msgid "%1$s has received %2$d online booking"
-msgid_plural "%1$s has received %2$d online bookings"
-msgstr[0] ""
-msgstr[1] ""
-
-#: views/mail/fifth_booking_offer.php:38
-msgid "Your customers are already booking by themselves. It is the right moment to get even more from your booking system."
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:39
-msgid "For you, only for the next 72 hours: 40% off the Business Plan."
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:40
-msgid "first year"
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:47
-msgid "Get Business at 40% off"
-msgstr ""
-
-#. translators: %s: date and time
-#: views/mail/fifth_booking_offer.php:52
-#, php-format
-msgid "The discount is applied automatically. Offer valid until %s."
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:55
-msgid "The discount applies to the first year; from the second year the Business Plan renews at the regular price, and you can cancel at any time. Your bookings, services and settings stay as they are: the PRO version is installed over the free one."
-msgstr ""
-
-#. translators: %s: site name
-#: views/mail/fifth_booking_offer.php:60
-#, php-format
-msgid "You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again."
-msgstr ""
-
-#: views/mail/fifth_booking_offer.php:62
-msgid "Open Salon Booking System"
-msgstr ""
-
-#: views/admin/_fifth_booking_offer.php:11
-msgid "Your customers book online: 40% off the Business Plan"
-msgstr ""
-
-#. translators: %d: hours left
-#: views/admin/_fifth_booking_offer.php:16
-#, php-format
-msgid "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hour."
-msgid_plural "Online payments, staff app and all add-ons for €101.40 instead of €169 the first year. Ends in %d hours."
-msgstr[0] ""
-msgstr[1] ""
-
-#: views/admin/_fifth_booking_offer.php:23
-msgid "Get 40% off"
-msgstr ""
-
-#: views/admin/_fifth_booking_offer.php:24
-msgid "No thanks"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
-msgid "Your licence has expired because the last payment did not go through"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php
-#, php-format
-#. translators: %s: expiry date
-msgid "Your last payment did not go through: your licence ends on %s"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php
-msgid "Your last payment did not go through"
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
-msgid "Update your card and complete the payment: your licence turns back on by itself, with plugin updates, security fixes and support. Your bookings and settings are safe."
-msgstr ""
-
-#: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
-msgid "Complete payment"
 msgstr ""

@@ -17545,3 +17545,100 @@ msgstr "立减 40%"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "不用了，谢谢"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "如需允许更多，请在服务设置中调高“%s”。"
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "激活您的许可证以使用此 PRO 功能。"
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "在许可证激活之前，PRO 功能处于关闭状态。"
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr "您的设置和预约都会保留。许可证一经激活，它们将立即恢复使用。"
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "激活您的许可证"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "关闭对话框"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "激活您的许可证以使用此 PRO 功能"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr "您的预约、客户和设置都会保留：许可证一经激活，一切将立即恢复。"
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr "在线支付和订金、员工手机应用、附加组件、高级可用性规则以及其他 PRO 功能均已关闭。"
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "激活您的许可证以开启 PRO 功能"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "还没有许可证？查看方案"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr "续订即可重新开启这些功能，并获得插件更新、安全修复和支持。"
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "续订您的许可证"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "已经续订？重新检查您的许可证"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "您的许可证未在此站点上激活"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr "请在此站点上激活许可证。如果其所有站点名额都已用完，请先在不再使用的站点上停用它。"
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "在此站点上激活"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "您的许可证已被禁用"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "请联系我们的支持团队重新开启。"
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "查看许可证详情"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "您的许可证密钥无效"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr "请在 salonbookingsystem.com 的账户中核对密钥，然后重新输入。"
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "输入您的许可证密钥"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr "无法连接许可证服务器。请几分钟后再试。"

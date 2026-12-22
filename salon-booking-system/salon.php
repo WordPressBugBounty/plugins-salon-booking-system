@@ -5,7 +5,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /*
 Plugin Name: Salon Booking System - Free Version
 Description: Let your customers book you services through your website. Perfect for hairdressing salons, barber shops and beauty centers.
-Version: 10.32.1
+Version: 10.33.1
 Requires at least: 6.0
 Requires PHP: 7.4.8
 Plugin URI: http://salonbookingsystem.com/
@@ -49,7 +49,7 @@ if (defined('SLN_PLUGIN_BASENAME')) {
 define('SLN_PLUGIN_BASENAME', plugin_basename(__FILE__));
 define('SLN_PLUGIN_DIR', untrailingslashit(dirname(__FILE__)));
 define('SLN_PLUGIN_URL', untrailingslashit(plugins_url('', __FILE__)));
-define('SLN_VERSION', '10.32.1');
+define('SLN_VERSION', '10.33.1');
 define('SLN_STORE_URL', 'https://salonbookingsystem.com');
 define('SLN_PRICING_URL', 'https://www.salonbookingsystem.com/plugin-pricing-2/');
 define('SLN_AUTHOR', 'Salon Booking');
@@ -67,6 +67,26 @@ define('SLN_ITEM_DOWNLOAD_ID', 23261);
 
 
 
+// SLN_PRO_BUILD says which zip this is; SLN_VERSION_PAY says the PRO features run.
+// The PRO and Special Edition zips run them only while their licence is active on
+// this site ("valid"). CodeCanyon is licensed by Envato: always on.
+// A failed licence check keeps the last status (SLN_Update_Manager::checkLicense),
+// so the store being unreachable never switches PRO off.
+if (!function_exists('sln_license_is_active')) {
+	function sln_license_is_active() {
+		$status = (string) get_option(SLN_ITEM_SLUG . '_license_status');
+		// Up to 10.32.2 a failed check saved the error text ("cURL error 28: …") as the status.
+		// Store codes are lowercase words: for anything else use the last answer from the store.
+		if ($status !== '' && !preg_match('/^[a-z_]+$/', $status)) {
+			$data   = get_option(SLN_ITEM_SLUG . '_license_data');
+			$status = is_object($data) && isset($data->license) ? (string) $data->license : $status;
+		}
+		return 'valid' === $status;
+	}
+}
+if (defined('SLN_PRO_BUILD') && (defined('SLN_VERSION_CODECANYON') || sln_license_is_active())) {
+	define('SLN_VERSION_PAY', 1);
+}
 
 
 $sln_autoload = function ($className) {

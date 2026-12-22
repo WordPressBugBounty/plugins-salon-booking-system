@@ -17563,3 +17563,105 @@ msgstr "รับส่วนลด 40%"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "ไม่ล่ะ ขอบคุณ"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "หากต้องการอนุญาตมากขึ้น ให้เพิ่ม \"%s\" ในการตั้งค่าบริการ"
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "เปิดใช้งานใบอนุญาตของคุณเพื่อใช้ฟีเจอร์ PRO นี้"
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "ฟีเจอร์ PRO จะปิดอยู่จนกว่าใบอนุญาตของคุณจะเปิดใช้งาน"
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"การตั้งค่าและการจองของคุณยังคงอยู่ และจะกลับมาใช้งานได้ทันทีที่ใบอนุญาตเปิดใช้งาน"
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "เปิดใช้งานใบอนุญาตของคุณ"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "ปิดหน้าต่าง"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "เปิดใช้งานใบอนุญาตของคุณเพื่อใช้ฟีเจอร์ PRO นี้"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"การจอง ลูกค้า และการตั้งค่าของคุณยังคงอยู่ ทุกอย่างจะกลับมาใช้งานได้ทันทีที่ใบอนุญาตเปิดใช้งาน"
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"การชำระเงินออนไลน์และเงินมัดจำ แอปมือถือสำหรับพนักงาน ส่วนเสริม กฎความพร้อมให้บริการขั้นสูง และฟีเจอร์ PRO อื่น ๆ ถูกปิดอยู่"
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "เปิดใช้งานใบอนุญาตของคุณเพื่อเปิดฟีเจอร์ PRO"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "ยังไม่มีใบอนุญาต? ดูแพ็กเกจ"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"ต่ออายุเพื่อเปิดใช้งานอีกครั้ง พร้อมการอัปเดตปลั๊กอิน การแก้ไขด้านความปลอดภัย และการสนับสนุน"
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "ต่ออายุใบอนุญาตของคุณ"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "ต่ออายุแล้ว? ตรวจสอบใบอนุญาตของคุณอีกครั้ง"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "ใบอนุญาตของคุณไม่ได้เปิดใช้งานบนเว็บไซต์นี้"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"เปิดใช้งานใบอนุญาตบนเว็บไซต์นี้ หากเว็บไซต์ทั้งหมดของใบอนุญาตถูกใช้ครบแล้ว ให้ปิดใช้งานบนเว็บไซต์ที่คุณไม่ได้ใช้แล้วก่อน"
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "เปิดใช้งานบนเว็บไซต์นี้"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "ใบอนุญาตของคุณถูกปิดใช้งาน"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "โปรดติดต่อทีมสนับสนุนของเราเพื่อเปิดใช้งานอีกครั้ง"
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "ดูรายละเอียดใบอนุญาต"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "คีย์ใบอนุญาตของคุณไม่ถูกต้อง"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr "ตรวจสอบคีย์ในบัญชีของคุณบน salonbookingsystem.com แล้วป้อนอีกครั้ง"
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "ป้อนคีย์ใบอนุญาตของคุณ"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr "ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์ใบอนุญาตได้ โปรดลองอีกครั้งในอีกสักครู่"

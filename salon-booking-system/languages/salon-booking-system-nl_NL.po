@@ -22513,3 +22513,107 @@ msgstr "Werk je kaart bij en rond de betaling af: je licentie gaat vanzelf weer 
 #: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
 msgid "Complete payment"
 msgstr "Betaling afronden"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Verhoog „%s” in de instellingen van de dienst om meer toe te staan."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Activeer uw licentie om deze PRO-functie te gebruiken."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "PRO-functies zijn uitgeschakeld totdat uw licentie actief is."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Uw instellingen en boekingen blijven bewaard. Ze werken weer zodra de licentie actief is."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Activeer uw licentie"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Dialoogvenster sluiten"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "activeer uw licentie om deze PRO-functie te gebruiken"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Uw boekingen, klanten en instellingen blijven bewaard: alles wordt weer ingeschakeld zodra de licentie actief is."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Online betalingen en aanbetalingen, de mobiele app voor medewerkers, add-ons, geavanceerde beschikbaarheidsregels en de andere PRO-functies zijn uitgeschakeld."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Activeer uw licentie om de PRO-functies in te schakelen"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Nog geen licentie? Bekijk de abonnementen"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Verleng om ze weer in te schakelen, samen met plugin-updates, beveiligingsfixes en support."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Verleng uw licentie"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Al verlengd? Controleer uw licentie opnieuw"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "Uw licentie is niet actief op deze site"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Activeer de licentie op deze site. Als alle sites in gebruik zijn, deactiveer de licentie dan eerst op een site die u niet meer gebruikt."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Activeren op deze site"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "Uw licentie is uitgeschakeld"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Neem contact op met onze support om de licentie weer in te schakelen."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Licentiegegevens bekijken"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "Uw licentiesleutel is niet geldig"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Controleer de sleutel in uw account op salonbookingsystem.com en voer hem opnieuw in."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Voer uw licentiesleutel in"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"De licentieserver is niet bereikbaar. Probeer het over een paar minuten opnieuw."

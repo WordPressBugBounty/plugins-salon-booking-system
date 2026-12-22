@@ -120,11 +120,29 @@ class SLN_TaxonomyType_ServiceCategory extends SLN_TaxonomyType_Abstract
     {
 
         if ($taxonomy[0] == SLN_Plugin::TAXONOMY_SERVICE_CATEGORY && get_option(SLN_Plugin::CATEGORY_ORDER)) {
-            $order = get_option(SLN_Plugin::CATEGORY_ORDER, '""');
-            return "FIELD(t.term_id, $order)";
+            // SECURITY: re-sanitized on read too, a bad value may already be stored.
+            $order = self::sanitizeOrder(get_option(SLN_Plugin::CATEGORY_ORDER, ''));
+            if ($order !== '') {
+                return "FIELD(t.term_id, $order)";
+            }
         }
 
         return $terms;
+    }
+
+    /**
+     * Category order as a comma-separated list of positive integers (term IDs).
+     *
+     * @param mixed $order
+     *
+     * @return string
+     */
+    public static function sanitizeOrder($order)
+    {
+        $ids = is_array($order) ? $order : explode(',', (string) $order);
+        $ids = array_values(array_unique(array_filter(array_map('absint', $ids))));
+
+        return implode(',', $ids);
     }
 
     function terms_radiolist($post_id, $taxonomy, $echo = true)

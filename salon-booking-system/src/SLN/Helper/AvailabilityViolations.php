@@ -633,6 +633,12 @@ class SLN_Helper_AvailabilityViolations
                         $service->getName(),
                         $this->time($minute),
                         $unit
+                    ).' '.sprintf(
+                        // translators: %s service setting name
+                        __('To allow more, raise "%s" in the service settings.', 'salon-booking-system'),
+                        SLN_Action_InitScripts::isAdminUiV2()
+                            ? __('Bookings at the same time', 'salon-booking-system')
+                            : __('Units per session', 'salon-booking-system')
                     )
                 );
 

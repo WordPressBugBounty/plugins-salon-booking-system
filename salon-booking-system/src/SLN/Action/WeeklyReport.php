@@ -59,7 +59,7 @@ class SLN_Action_WeeklyReport
         $p = $this->plugin;
         if (self::EMAIL == $this->mode) {
             $lifetime = $this->getLifetimeStats();
-            $is_free  = !(defined('SLN_VERSION_PAY') || defined('SLN_VERSION_CODECANYON'));
+            $is_free  = !(defined('SLN_PRO_BUILD') || defined('SLN_VERSION_CODECANYON'));
             $args     = compact('stats', 'lifetime', 'is_free');
             $p->sendMail('mail/weekly_report', $args);
         } else {

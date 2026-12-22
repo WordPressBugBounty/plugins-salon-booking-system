@@ -18051,3 +18051,107 @@ msgstr "Hanki 40 % alennus"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "Ei kiitos"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Jos haluat sallia useampia, nosta asetusta ”%s” palvelun asetuksissa."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Aktivoi lisenssisi käyttääksesi tätä PRO-ominaisuutta."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "PRO-ominaisuudet ovat pois päältä, kunnes lisenssisi on aktiivinen."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Asetuksesi ja varauksesi säilyvät. Ne toimivat taas heti, kun lisenssi on aktiivinen."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Aktivoi lisenssisi"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Sulje valintaikkuna"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "aktivoi lisenssisi käyttääksesi tätä PRO-ominaisuutta"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Varauksesi, asiakkaasi ja asetuksesi säilyvät: kaikki toimii taas heti, kun lisenssi on aktiivinen."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Verkkomaksut ja talletukset, henkilökunnan mobiilisovellus, lisäosat, edistyneet saatavuussäännöt ja muut PRO-ominaisuudet ovat pois päältä."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Aktivoi lisenssisi ottaaksesi PRO-ominaisuudet käyttöön"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Eikö sinulla ole vielä lisenssiä? Katso paketit"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Uusi lisenssi ottaaksesi ne uudelleen käyttöön sekä saadaksesi lisäosan päivitykset, tietoturvakorjaukset ja tuen."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Jatka lisenssiäsi"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Oletko jo uusinut? Tarkista lisenssisi uudelleen"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "Lisenssisi ei ole aktiivinen tällä sivustolla"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Aktivoi lisenssi tällä sivustolla. Jos kaikki sen sivustot ovat käytössä, poista se ensin käytöstä sivustolla, jota et enää käytä."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Aktivoi tällä sivustolla"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "Lisenssisi on poistettu käytöstä"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Ota yhteyttä tukeemme, niin se otetaan uudelleen käyttöön."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Näytä lisenssin tiedot"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "Lisenssiavaimesi ei kelpaa"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Tarkista avain tililtäsi osoitteessa salonbookingsystem.com ja anna se uudelleen."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Anna lisenssiavaimesi"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"Lisenssipalvelimeen ei saatu yhteyttä. Yritä uudelleen muutaman minuutin kuluttua."

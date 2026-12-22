@@ -89,7 +89,6 @@ $config = array(
 		'hours' => __('%d h', 'salon-booking-system'),
 		/* translators: %d: minutes */
 		'minutes' => __('%d min', 'salon-booking-system'),
-		'fiveMinutes' => __('Show every 5 minutes', 'salon-booking-system'),
 		'midnight' => __('midnight', 'salon-booking-system'),
 		'overlap' => __('The second shift starts before the first one ends.', 'salon-booking-system'),
 		'reversed' => __('This shift ends before it starts.', 'salon-booking-system'),

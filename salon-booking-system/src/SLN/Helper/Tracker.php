@@ -68,7 +68,7 @@ class SLN_Helper_Tracker
      */
     public static function getEdition()
     {
-        return defined('SLN_VERSION_PAY') && SLN_VERSION_PAY ? 'pro' : 'free';
+        return defined('SLN_PRO_BUILD') ? 'pro' : 'free'; // the zip, even while PRO is locked
     }
 
     /**

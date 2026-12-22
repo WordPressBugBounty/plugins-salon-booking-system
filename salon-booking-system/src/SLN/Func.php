@@ -20,6 +20,11 @@ class SLN_Func
      */
     public static function storeUrl($medium, $campaign = 'upgrade', $url = null)
     {
+        // A PRO zip without an active licence already owns PRO: its "upgrade" links lead to
+        // the licence page, not to the pricing page.
+        if (self::isProLocked() && 'upgrade' === $campaign && (null === $url || '' === $url)) {
+            return self::licensePageUrl();
+        }
         if (null === $url || '' === $url) {
             $url = defined('SLN_PRICING_URL') ? SLN_PRICING_URL : 'https://www.salonbookingsystem.com/plugin-pricing-2/';
         }
@@ -28,8 +33,24 @@ class SLN_Func
             'utm_source'   => 'plugin',
             'utm_medium'   => sanitize_key($medium),
             'utm_campaign' => sanitize_key($campaign),
-            'utm_content'  => defined('SLN_VERSION_PAY') ? 'pro' : 'free',
+            'utm_content'  => defined('SLN_PRO_BUILD') ? 'pro' : 'free',
         ), $url);
+    }
+
+    /**
+     * PRO zip whose PRO features are off because the licence is not active (see salon.php).
+     */
+    public static function isProLocked()
+    {
+        return defined('SLN_PRO_BUILD') && !defined('SLN_VERSION_PAY');
+    }
+
+    /**
+     * @return string raw URL of the licence page: escape it on output
+     */
+    public static function licensePageUrl()
+    {
+        return admin_url('plugins.php?page=' . SLN_ITEM_SLUG . '-license');
     }
 
     public static function getDays()

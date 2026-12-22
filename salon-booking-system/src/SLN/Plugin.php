@@ -538,6 +538,60 @@ class SLN_Plugin
         return $obj;
     }
 
+    /**
+     * AJAX methods of the booking form and My Account => repositories limited to
+     * published posts. Several also serve the back-end booking editor (CheckServices,
+     * checkDate, CheckAttendants, CalcBookingTotal...), which keeps drafts.
+     * Reschedule limits assistants only: its services are those of the customer's
+     * existing booking, which must keep counting even if a service is now a draft.
+     */
+    const BOOKING_FORM_AJAX_METHODS = array(
+        'salonstep'                  => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkservices'              => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkdate'                  => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkattendants'            => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkresources'             => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkoverbooking'           => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'getfreshdates'              => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'applytipsamount'            => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'applydiscountidonstart'     => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'packagesstep'               => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'calcbookingtotal'           => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'checkbookingavailability'   => array(self::POST_TYPE_SERVICE, self::POST_TYPE_ATTENDANT),
+        'reschedulebooking'          => array(self::POST_TYPE_ATTENDANT),
+        'reschedulebookingcheckdate' => array(self::POST_TYPE_ATTENDANT),
+    );
+
+    /**
+     * In admin-ajax WP_Query returns draft, pending and future services and
+     * assistants (is_admin() is true), so the booking form could list them, skip
+     * or show the services step depending on the request, and book them.
+     * Limit the booking form's requests to published ones, except the back-end
+     * booking editor's requests (post_ID of a booking the user can edit).
+     *
+     * @param string $method
+     */
+    private function maybeBookingFormPublishedOnly($method)
+    {
+        $method = strtolower($method);
+        if ( ! isset(self::BOOKING_FORM_AJAX_METHODS[$method])) {
+            return;
+        }
+        // The back-end booking editor posts its whole form, post_ID included.
+        // The field is client-controlled: it counts only for a user who can edit that booking.
+        $nonce  = isset($_POST['security']) ? sanitize_text_field(wp_unslash($_POST['security'])) : '';
+        $postId = 0;
+        if ($nonce !== '' && wp_verify_nonce($nonce, 'ajax_post_validation') && isset($_POST['post_ID'])) {
+            $postId = absint(wp_unslash($_POST['post_ID']));
+        }
+        if ($postId && get_post_type($postId) === self::POST_TYPE_BOOKING && current_user_can('edit_post', $postId)) {
+            return;
+        }
+        foreach (self::BOOKING_FORM_AJAX_METHODS[$method] as $postType) {
+            $this->getRepository($postType)->setPublishedOnly(true);
+        }
+    }
+
     public function ajax()
     {
         // Start output buffering to prevent PHP notices from corrupting JSON response
@@ -557,6 +611,7 @@ class SLN_Plugin
                     $className = $classAltName;
                 }
                 SLN_Plugin::addLog('calling ajax '.$className);
+                $this->maybeBookingFormPublishedOnly($method);
                 /** @var SLN_Action_Ajax_Abstract $obj */
                 $obj = new $className($this);
                 $ret = $obj->execute();

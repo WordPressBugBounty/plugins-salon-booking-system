@@ -358,7 +358,11 @@ class SLB_Discount_PostType_Discount extends SLN_PostType_Abstract
     {
         return array(
             'public' => true,
-            'publicly_queryable' => true,
+            'show_ui' => true,
+            // SECURITY: discounts are never listed on the front end (?post_type=sln_discount).
+            'publicly_queryable' => false,
+            'query_var' => false,
+            'show_in_nav_menus' => false,
             'exclude_from_search' => true,
             'show_in_menu' => 'salon',
             'rewrite' => false,

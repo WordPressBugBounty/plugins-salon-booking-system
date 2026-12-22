@@ -231,9 +231,6 @@
 				o.selected = v === value;
 				select.appendChild(o);
 			}
-			if (step > STEP) {
-				add("more", t.fiveMinutes);
-			}
 			var end = /-1$/.test(select.getAttribute("data-time"));
 			var shown = false;
 			for (var m = 0; m <= DAY; m += step) {
@@ -285,7 +282,8 @@
 			// Dates need no period; one already saved still limits them, so show it.
 			rule.querySelector(".sbs-rule__row--valid").hidden = state.specific && state.always;
 
-			var step = rule.hasAttribute("data-fine") ? STEP : 15;
+			// Every 5 minutes, as the classic slider allowed (9:20, 10:20…).
+			var step = STEP;
 			$$(".sbs-rule__shift", rule).forEach(function (row, i) {
 				var s = state.shifts[i];
 				row.hidden = !s;
@@ -583,9 +581,6 @@
 					field.checked = from[i].checked;
 				}
 			});
-			if (rule.hasAttribute("data-fine")) {
-				copy.setAttribute("data-fine", "");
-			}
 			finish(copy);
 		}
 
@@ -637,11 +632,6 @@
 			var at = select.getAttribute("data-time").split("-");
 			var shift = +at[0];
 			var edge = +at[1];
-			if (select.value === "more") {
-				rule.setAttribute("data-fine", "");
-				draw(rule);
-				return;
-			}
 			var s = read(rule).shifts[shift];
 			var min = +select.value;
 			// Starting after the end moves the whole shift, as in a calendar.

@@ -43,7 +43,7 @@ class SLN_Admin_SettingsSection
 	<h2 class="sln-box-title sln-box__paneltitle<?php echo $args['open'] ? ' sln-box__paneltitle--open' : ''; ?>">
 		<?php echo esc_html($title); ?>
 		<?php if ($locked && !$args['tooltip']) : ?>
-		<span class="sln-pro-badge">(<?php esc_html_e('available on PRO edition', 'salon-booking-system'); ?>)<span class="sln-pro-badge__crown" aria-hidden="true"></span></span>
+		<span class="sln-pro-badge">(<?php echo SLN_Func::isProLocked() ? esc_html__('activate your licence to use this PRO feature', 'salon-booking-system') : esc_html__('available on PRO edition', 'salon-booking-system'); ?>)<span class="sln-pro-badge__crown" aria-hidden="true"></span></span>
 		<?php endif; ?>
 		<?php if ($subtitle) : ?>
 		<span class="block"><?php echo esc_html($subtitle); ?></span>

@@ -513,6 +513,29 @@ class SLB_Discount_Wrapper_Discount extends SLN_Wrapper_Abstract
         return empty($errors);
     }
 
+    /**
+     * Whether a discount taken from a request or the booking session may enter a
+     * front-end booking: it must be a published discount, and a "Coupon code"
+     * discount only with its own code (a known ID alone is never enough).
+     *
+     * @param string|null $code code the customer gave
+     *
+     * @return bool
+     */
+    public function canApplyOnFrontend($code = null) {
+        $post = $this->getId() ? get_post($this->getId()) : null;
+        if (!$post || $post->post_type !== SLB_Discount_Plugin::POST_TYPE_DISCOUNT || $post->post_status !== 'publish') {
+            return false;
+        }
+        if ($this->getDiscountType() !== SLB_Discount_Enum_DiscountType::DISCOUNT_CODE) {
+            return true;
+        }
+        $expected = strtolower(trim($this->getCouponCode()));
+        $given    = strtolower(trim((string) $code));
+
+        return $expected !== '' && $given !== '' && hash_equals($expected, $given);
+    }
+
     public function isHideFromAccount(){
         $ret = $this->getMeta('hide_from_account');
         return !empty($ret) && $ret;

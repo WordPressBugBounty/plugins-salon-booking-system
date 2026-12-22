@@ -624,6 +624,9 @@ class SLN_Action_InitScripts
 			SLN_Action_InitScripts::ASSETS_VERSION,
 			true
 		);
+		wp_localize_script('salon-customMetaService', 'slnListReorder', array(
+			'nonce' => wp_create_nonce('sln_list_reorder'),
+		));
 	}
 
 	public static function enqueueCustomBookingUser()

@@ -14,7 +14,7 @@ class PwaLicensePromo {
         $promo = null;
 
         $edition_cc  = defined( 'SLN_VERSION_CODECANYON' ) && SLN_VERSION_CODECANYON;
-        $edition_pay = ! $edition_cc && defined( 'SLN_VERSION_PAY' ) && SLN_VERSION_PAY;
+        $edition_pay = ! $edition_cc && defined( 'SLN_PRO_BUILD' );
 
         if ( $edition_pay && defined( 'SLN_ITEM_SLUG' ) ) {
             $status = (string) get_option( SLN_ITEM_SLUG . '_license_status', '' );
@@ -22,7 +22,7 @@ class PwaLicensePromo {
                 $data     = get_option( SLN_ITEM_SLUG . '_license_data' );
                 $price_id = self::read_price_id( $data );
                 if ( 1 === $price_id ) {
-                    $default_href = SLN_Func::storeUrl('pwa_business_upgrade');
+                    $default_href = \SLN_Func::storeUrl('pwa_business_upgrade');
                     $promo = array(
                         'kind' => 'basic_business',
                         'href' => (string) apply_filters( 'sln_pwa_business_plan_upgrade_url', $default_href ),
@@ -40,7 +40,7 @@ class PwaLicensePromo {
                     'kind' => 'free_pro',
                     'href' => (string) apply_filters(
                         'sln_pwa_pro_pricing_url',
-                        SLN_Func::storeUrl('pwa_free_promo')
+                        \SLN_Func::storeUrl('pwa_free_promo')
                     ),
                 );
             }

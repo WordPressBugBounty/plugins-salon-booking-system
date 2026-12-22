@@ -8,6 +8,8 @@ abstract class SLN_Repository_AbstractWrapperRepository extends SLN_Repository_A
     protected $plugin;
     protected $postType;
     protected $cache = array();
+    /** @var bool see setPublishedOnly() */
+    protected $publishedOnly = false;
 
     public function __construct(SLN_Plugin $plugin, SLN_PostType_Abstract $postType)
     {
@@ -60,7 +62,7 @@ abstract class SLN_Repository_AbstractWrapperRepository extends SLN_Repository_A
     public function count($criteria = array()){
         if(!isset($criteria['@wp_query']) || !is_array($criteria['@wp_query']))
             $criteria['@wp_query'] = array();
-        $args = $this->processCriteria($criteria);
+        $args = $this->processCriteria($this->applyPublishedOnly($criteria));
         global $post_type;
         $tmp = $post_type;
         $post_type = $args['post_type'];
@@ -75,7 +77,7 @@ abstract class SLN_Repository_AbstractWrapperRepository extends SLN_Repository_A
 
     protected function getPosts($criteria)
     {
-        $args = $this->processCriteria($criteria);
+        $args = $this->processCriteria($this->applyPublishedOnly($criteria));
         global $post_type;
         $tmp = $post_type;
         $post_type = $args['post_type'];
@@ -89,6 +91,38 @@ abstract class SLN_Repository_AbstractWrapperRepository extends SLN_Repository_A
         wp_reset_postdata();
         $post_type = $tmp;
         return $posts;
+    }
+
+    /**
+     * Return only published posts from get(), getIDs() and count() when the caller
+     * sets no status. Used for the booking form's admin-ajax requests: there
+     * is_admin() is true, so WP_Query also returns drafts, pending and future posts.
+     * Not applied in processCriteria(): the admin list screens copy it.
+     *
+     * @param bool $on
+     */
+    public function setPublishedOnly($on)
+    {
+        $this->publishedOnly = (bool) $on;
+        $this->cache = array();
+        $this->resetCache();
+    }
+
+    /**
+     * Drop per-request lists cached by subclasses (getAll()).
+     */
+    protected function resetCache()
+    {
+    }
+
+    protected function applyPublishedOnly($criteria)
+    {
+        if ($this->publishedOnly && ! isset($criteria['post_status'])
+            && ! isset($criteria['@wp_query']['post_status'])) {
+            $criteria['post_status'] = 'publish';
+        }
+
+        return $criteria;
     }
 
     public function getOne($criteria)

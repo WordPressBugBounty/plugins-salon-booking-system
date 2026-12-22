@@ -185,6 +185,7 @@ class Users_Controller extends REST_Controller
                     'id' => $user->ID,
                     'name' => $user->display_name,
                     'role' => $readable_role,
+                    'can_logout' => current_user_can('edit_user', $user->ID),
                 );
             }
         }
@@ -208,6 +209,12 @@ class Users_Controller extends REST_Controller
         $target_user = get_user_by('id', $user_id);
         if (!$target_user) {
             return new WP_Error('user_not_found', __('User not found.', 'salon-booking-system'), array('status' => 404));
+        }
+
+        // SECURITY: only someone who may manage that account (WordPress edit_user,
+        // i.e. administrators) can end its sessions; staff cannot log out admins.
+        if (!current_user_can('edit_user', $user_id)) {
+            return new WP_Error('salon_rest_cannot_logout', __('Sorry, you are not allowed to log out this user.', 'salon-booking-system'), array('status' => 403));
         }
 
         // Destroy all sessions for the target user

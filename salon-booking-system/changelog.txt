@@ -1,5 +1,29 @@
 Salon Booking System – full changelog
 
+22.12.2026 - 10.33.1
+
+* Security fix: a coupon could be applied by its ID without knowing its code, also when it was hidden from My Account or still a draft. A coupon now needs its code and must be published, and discounts are no longer listed on the website. Reported by vuxvinh (WPScan)
+* Security fix: a Salon staff user could read data from the database through the order of the service categories (SQL injection). Reported by Raphael P. Cigana (WPScan)
+* Security fix: the reschedule link could show visitors the service and assistant of any booking. It now opens only with the booking's secure link, or for the customer or the salon. Reported by tk3n (WPScan)
+* Security fix: in the staff web app, a Salon staff user could log out other users, administrators included. Now only administrators can log out other users: salon managers and staff no longer can (PRO). Reported by Naiches (WPScan)
+
+22.12.2026 - 10.33.0
+
+* Changed: PRO features now run only while the licence is active on the site. Without an active licence (none entered, expired, disabled, or not activated on this site) the plugin works with the free features. Bookings, customers and settings are kept, and everything turns back on as soon as the licence is active. One notice says what to do: activate, renew or complete the payment (PRO)
+* Improved: when a time is fully booked, the availability check tells staff which service setting to raise to allow more bookings at the same time
+* Fixed: in the new admin, opening hours could only be picked in 15-minute steps (9:00, 9:15…), so times like 10:20 were hard to set. The start and end lists now go in 5-minute steps, as before
+* Fixed: when the licence server could not be reached, the licence status was replaced by the error message (PRO)
+* Fixed: the booking form could keep a service that is no longer bookable (unpublished, draft, trashed, or left over from an old visit) and show it on the summary and save it in the booking
+* Fixed: draft, pending and scheduled services and assistants could appear on the booking form (for example a second service that made the services step show up halfway through). The back-end booking editor still lists them. When a customer moves a booking from My Account, a draft assistant no longer counts as available
+* Fixed: saving an assistant, or the holiday rules, could move the end time of saved holidays to another time (for example 23:45 to 00:00, so the holiday ended a day early) when the time interval had changed or, with Multi-Shops, when the shop uses a different interval
+* Fixed: after paying on an external page (Mollie, PayPal, Stripe), the booking form now scrolls to the confirmation instead of staying at the top of the page
+
+21.12.2026 - 10.32.2
+
+* Fixed: on the booking form, a service with the +/- counter taken back to 0 looked removed but came back on the summary page (PRO)
+* Fixed: the staff mobile web app (/salon-booking-pwa) showed a critical error after updating to 10.32.1 (PRO)
+* Fixed: the staff mobile web app could stop loading its settings when the booking time interval setting was empty (PRO)
+
 20.12.2026 - 10.32.1
 
 * Security fix: the plugin no longer contains a store access key. Licence, subscription and add-on checks now use only your own licence key

@@ -128,7 +128,7 @@ class Plugin {
 
         $data = array(
             'is_pro'                           => defined('SLN_VERSION_PAY') && SLN_VERSION_PAY,
-            'pro_pricing_url'                  => apply_filters('sln_pwa_pro_pricing_url', SLN_Func::storeUrl('pwa')),
+            'pro_pricing_url'                  => apply_filters('sln_pwa_pro_pricing_url', \SLN_Func::storeUrl('pwa')),
             'api'                              => home_url('wp-json/salon/api/mobile/v1/'),
             'token'                            => (new TokenHelper())->getSessionAccessToken($user->ID, wp_get_session_token()),
             'onesignal_app_id'                 => \SLN_Plugin::getInstance()->getSettings()->get('onesignal_app_id'),

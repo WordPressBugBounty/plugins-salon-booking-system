@@ -47,6 +47,11 @@ if (!empty($row['select_specific_dates'])) {
                         array('attrs' => $attrs)
                     ); ?>
                 </div>
+                <?php if (!defined('SLN_VERSION_PAY') && !empty($row['select_specific_dates'])): ?>
+                    <?php // PRO off: the switch and dates are disabled and not posted, so keep the saved values. ?>
+                    <input type="hidden" name="<?php echo esc_attr($prefix . '[select_specific_dates]'); ?>" value="1">
+                    <input type="hidden" name="<?php echo esc_attr($prefix . '[specific_dates]'); ?>" value="<?php echo esc_attr(isset($row['specific_dates']) ? $row['specific_dates'] : ''); ?>">
+                <?php endif; ?>
             </div>
         <?php endif; ?>
     </div>

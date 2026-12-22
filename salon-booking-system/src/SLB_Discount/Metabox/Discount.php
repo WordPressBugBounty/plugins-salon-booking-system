@@ -278,16 +278,18 @@ class SLB_Discount_Metabox_Discount extends SLN_Metabox_Abstract
         }
 
         $exclusionKey = $h::getFieldName($pt, 'exclusion_rules');
+        $fieldList = $this->getFieldList();
         if (defined('SLN_VERSION_PAY')) {
             if (isset($_POST[$exclusionKey])) {
                 $_POST[$exclusionKey] = self::processExclusionRules($_POST[$exclusionKey]);
             }
         } else {
-            // Free edition: strip any submitted exclusion rules to prevent saving
-            unset($_POST[$exclusionKey]);
+            // PRO off (Free, or PRO without an active licence): ignore submitted exclusion
+            // rules and leave the saved ones untouched, so they are back when PRO is.
+            unset($_POST[$exclusionKey], $fieldList['exclusion_rules']);
         }
 
-        $meta = $h->processRequest($pt, $this->getFieldList());
+        $meta = $h->processRequest($pt, $fieldList);
         foreach ($meta as $meta_key => $new_meta_value) {
             update_post_meta($post_id, $meta_key, $new_meta_value);
         }

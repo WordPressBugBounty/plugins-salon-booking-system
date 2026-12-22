@@ -32,7 +32,7 @@
                 <span class="active-user-role">{{ activeUser.role }}</span>
               </div>
               <button 
-                v-if="activeUser.id !== user.id"
+                v-if="activeUser.id !== user.id && activeUser.can_logout !== false"
                 class="active-user-logout-btn"
                 @click="logoutUser(activeUser.id)"
                 :disabled="activeUser.isLoggingOut"
@@ -42,7 +42,7 @@
                   :class="{ 'fa-spin': activeUser.isLoggingOut }"
                 />
               </button>
-              <span v-else class="active-user-indicator active-user-indicator--self">
+              <span v-else-if="activeUser.id === user.id" class="active-user-indicator active-user-indicator--self">
                 You
               </span>
             </div>

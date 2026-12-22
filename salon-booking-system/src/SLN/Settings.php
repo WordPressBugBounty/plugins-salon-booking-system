@@ -18,6 +18,20 @@ class SLN_Settings {
 
 	public function get($k) {
 		$val = isset($this->settings[$k]) ? $this->settings[$k] : null;
+		// PRO-only features that are read without a PRO check elsewhere: off without PRO
+		// (Free, or a PRO zip whose licence is not active). getStored() keeps the value.
+		if (!defined('SLN_VERSION_PAY') && in_array($k, array('enable_booking_tax_calculation', 'enable_pay_deposit_advanced_rules'), true)) {
+			$val = null;
+		}
+
+		return apply_filters('sln.settings.get', $val, $k);
+	}
+
+	/**
+	 * Saved value, as get() but without the PRO switch-off: to keep PRO values on save.
+	 */
+	public function getStored($k) {
+		$val = isset($this->settings[$k]) ? $this->settings[$k] : null;
 
 		return apply_filters('sln.settings.get', $val, $k);
 	}

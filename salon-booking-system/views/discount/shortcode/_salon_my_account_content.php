@@ -199,7 +199,7 @@ $sln_available_count = count(array_filter($sln_discount_cards, function ($card) 
                         </ul>
                     </div>
                 <?php endif; ?>
-                <a class="sln-account__btn sln-account__btn--primary sln-account__btn--wide sln-reschedule-booknow--button" href="<?php echo esc_url(add_query_arg(array('discount_id' => $discount->getID()), get_permalink($plugin->getSettings()->getPayPageId()))); ?>">
+                <a class="sln-account__btn sln-account__btn--primary sln-account__btn--wide sln-reschedule-booknow--button" href="<?php echo esc_url(add_query_arg($sln_is_auto ? array('discount_id' => $discount->getID()) : array('discount_id' => $discount->getID(), 'discount_code' => rawurlencode($discount->getCouponCode())), get_permalink($plugin->getSettings()->getPayPageId()))); ?>">
                     <?php esc_html_e('Book now', 'salon-booking-system'); ?>
                 </a>
             </footer>

@@ -30,7 +30,13 @@ class SLN_Action_RescheduleBooking
 
 	try {
 
-	    $booking = $this->plugin->createBooking($_GET['booking_id']);
+	    // SECURITY: only a booking the visitor may see (secure "{id}-{hash}" link,
+	    // own session booking, own account or salon manager), never a bare ID.
+	    $raw     = isset($_GET['booking_id']) ? sanitize_text_field(wp_unslash($_GET['booking_id'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- e-mail link: the secure booking token is checked by BookingAccess::resolve()
+	    $booking = SLN_Helper_BookingAccess::resolve($this->plugin, $raw);
+	    if ( ! $booking ) {
+		return;
+	    }
 	    $bb	     = $this->plugin->getBookingBuilder();
 
 	    $nextStep = $this->init_booking_form($booking, $bb);

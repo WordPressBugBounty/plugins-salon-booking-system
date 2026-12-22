@@ -55,6 +55,10 @@ $dates = array(
 		<?php if ($specific): ?>
 			<input type="checkbox" data-specific name="<?php echo esc_attr($prefix . '[select_specific_dates]'); ?>" value="1" <?php checked(!empty($row['select_specific_dates'])); ?>>
 			<input type="hidden" data-dates name="<?php echo esc_attr($prefix . '[specific_dates]'); ?>" value="<?php echo esc_attr(isset($row['specific_dates']) ? $row['specific_dates'] : ''); ?>">
+		<?php elseif (!empty($row['select_specific_dates'])): ?>
+			<?php // PRO off (no active licence): keep the saved dates, a save must not turn the rule into a weekly one. ?>
+			<input type="hidden" name="<?php echo esc_attr($prefix . '[select_specific_dates]'); ?>" value="1">
+			<input type="hidden" name="<?php echo esc_attr($prefix . '[specific_dates]'); ?>" value="<?php echo esc_attr(isset($row['specific_dates']) ? $row['specific_dates'] : ''); ?>">
 		<?php endif; ?>
 		<?php if ($dayService): ?>
 			<?php if ($withResources): ?>

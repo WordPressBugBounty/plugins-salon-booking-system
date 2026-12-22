@@ -642,10 +642,20 @@ class SLB_Discount_Plugin {
                 $discountValue = $discount->applyDiscountToBookingServices($bb->getBookingServices(), false, $bb->getAttendantsIds());
                 if($discountValue){
                     $discount      = $discountItems->getDiscountForBB($bb);
-                    $discountData['id'] = $discount->getId();
+                    $discountData['id']   = $discount->getId();
+                    $discountData['auto'] = true;
                 }
             }
         }
+		if (!empty($discountData) && empty($discountData['auto'])) {
+			// SECURITY: a discount kept in the booking session (My Account link) is
+			// checked again here: published, and for a coupon its code.
+			$sessionDiscount = $this->createDiscount($discountData['id']);
+			if (!$sessionDiscount->canApplyOnFrontend(isset($discountData['code']) ? $discountData['code'] : null)
+				|| $sessionDiscount->validateDiscountFullForBB($bb)) {
+				$discountData = null;
+			}
+		}
 		if (!empty($discountData)) {
 			$discountId = $discountData['id'];
 			$items      = $bb->get('services');
@@ -713,6 +723,9 @@ class SLB_Discount_Plugin {
 			$discount   = $this->createDiscount($discountId);
 
 			$errors     = $discount->validateDiscountFullForBB($bb);
+			if (empty($errors) && !$discount->canApplyOnFrontend(isset($discountData['code']) ? $discountData['code'] : null)) {
+				$errors = array(__('Discount id is not valid', 'salon-booking-system'));
+			}
 			if (!empty($errors)) {
 				$bb->set('discount', null);
 				$bb->save();

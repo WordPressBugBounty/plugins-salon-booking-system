@@ -24114,3 +24114,111 @@ msgstr "Aggiorna la carta e completa il pagamento: la licenza si riattiva da sol
 #: src/SLN/Admin/LicenseRenewal.php views/admin/calendar.php
 msgid "Complete payment"
 msgstr "Completa il pagamento"
+
+#: src/SLB_API_Mobile/Controller/Discounts_Controller.php:104
+msgid "Please update the app to see the discounts."
+msgstr "Aggiorna l'app per vedere gli sconti."
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Per consentirne di più, aumenta «%s» nelle impostazioni del servizio."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Attiva la tua licenza per usare questa funzione PRO."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "Le funzioni PRO sono disattivate finché la licenza non è attiva."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Impostazioni e prenotazioni restano salvate. Tornano a funzionare appena la licenza è attiva."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Attiva la tua licenza"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Chiudi"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "attiva la tua licenza per usare questa funzione PRO"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Prenotazioni, clienti e impostazioni restano salvati: tutto si riattiva appena la licenza è attiva."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Pagamenti online e acconti, l'app mobile per lo staff, gli add-on, le regole di disponibilità avanzate e le altre funzioni PRO sono disattivati."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Attiva la tua licenza per accendere le funzioni PRO"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Non hai ancora una licenza? Guarda i piani"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Rinnovala per riattivarli, insieme ad aggiornamenti del plugin, correzioni di sicurezza e assistenza."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Rinnova la tua licenza"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Hai già rinnovato? Controlla di nuovo la licenza"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "La tua licenza non è attiva su questo sito"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Attiva la licenza su questo sito. Se tutti i siti della licenza sono già in uso, disattivala prima su un sito che non usi più."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Attiva su questo sito"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "La tua licenza è stata disabilitata"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Contatta la nostra assistenza per riattivarla."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Vedi i dettagli della licenza"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "La tua chiave di licenza non è valida"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Controlla la chiave nel tuo account su salonbookingsystem.com e inseriscila di nuovo."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Inserisci la tua chiave di licenza"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"Impossibile contattare il server delle licenze. Riprova tra qualche minuto."

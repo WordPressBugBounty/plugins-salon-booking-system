@@ -104,6 +104,9 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
         if(!current_user_can('edit_sln_services')){
             wp_die('<p>' . esc_html__('Sory, you not allowed to ajax.'). '</p>', 403);
         }
+        if (!isset($_POST['security']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['security'])), 'sln_list_reorder')) {
+            wp_die('<p>' . esc_html__('Invalid security token. Please refresh the page and try again.', 'salon-booking-system') . '</p>', 403);
+        }
         if (isset($_POST['method'])) {
             $method = 'ajax_'.sanitize_text_field(wp_unslash($_POST['method']));
             if (method_exists($this, $method)) {
@@ -122,21 +125,24 @@ class SLN_PostType_Service extends SLN_PostType_Abstract
         }
 
         foreach (explode(',', $params['positions']) as $item) {
-            list($post_id, $pos) = explode('_', $item);
-            update_post_meta($post_id, '_sln_service_order', $pos);
+            $parts = explode('_', $item);
+            if (count($parts) !== 2 || get_post_type(absint($parts[0])) !== $this->getPostType()) {
+                continue;
+            }
+            update_post_meta(absint($parts[0]), '_sln_service_order', absint($parts[1]));
         }
     }
 
     public function ajax_save_cat_position()
     {
-        global $wpdb;
         parse_str(sanitize_text_field(wp_unslash($_POST['data'])), $params);
 
         if (!isset($params['positions'])) {
             return;
         }
 
-        update_option(SLN_Plugin::CATEGORY_ORDER, $params['positions']);
+        // SECURITY: only a list of term IDs is stored; the value ends up in an ORDER BY.
+        update_option(SLN_Plugin::CATEGORY_ORDER, SLN_TaxonomyType_ServiceCategory::sanitizeOrder($params['positions']));
     }
 
     public function manage_columns($columns)

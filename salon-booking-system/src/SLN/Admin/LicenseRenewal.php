@@ -35,7 +35,7 @@ class SLN_Admin_LicenseRenewal
     public static function getState()
     {
         global $sln_license;
-        if (!defined('SLN_VERSION_PAY') || !SLN_VERSION_PAY || !$sln_license || !$sln_license->get('license_key')) {
+        if (!defined('SLN_PRO_BUILD') || !$sln_license || !$sln_license->get('license_key')) {
             return null;
         }
 
@@ -88,7 +88,7 @@ class SLN_Admin_LicenseRenewal
     public static function paymentFailure()
     {
         global $sln_license;
-        if (!defined('SLN_VERSION_PAY') || !SLN_VERSION_PAY || !$sln_license || !method_exists($sln_license, 'getPaymentFailure')) {
+        if (!defined('SLN_PRO_BUILD') || !$sln_license || !method_exists($sln_license, 'getPaymentFailure')) {
             return null;
         }
 
@@ -162,6 +162,9 @@ class SLN_Admin_LicenseRenewal
     {
         if (!$this->isPluginPage() || !self::canSee() || $this->isSnoozed()) {
             return;
+        }
+        if (SLN_Func::isProLocked()) {
+            return; // the licence notice (SLN_Update_Page) already asks to renew or pay
         }
         $state = self::getState();
         if (!$state) {

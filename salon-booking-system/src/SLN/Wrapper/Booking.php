@@ -899,7 +899,7 @@ class SLN_Wrapper_Booking extends SLN_Wrapper_Abstract
     {
         return add_query_arg(
             array(
-                'booking_id'		 => $this->getId(),
+                'booking_id'		 => $this->getUniqueId(),
                 'sln_reschedule_booking' => 1,
             ),
             get_permalink(SLN_Plugin::getInstance()->getSettings()->getPayPageId() )

@@ -18170,3 +18170,107 @@ msgstr "Odbierz 40% rabatu"
 #: views/admin/_fifth_booking_offer.php:24
 msgid "No thanks"
 msgstr "Nie, dziękuję"
+
+#. translators: %s service setting name
+#: src/SLN/Helper/AvailabilityViolations.php:638
+msgid "To allow more, raise \"%s\" in the service settings."
+msgstr "Aby zezwolić na więcej, zwiększ „%s” w ustawieniach usługi."
+
+#: views/metabox/_pro_feature_tooltip.php:8, views/metabox/_pro_feature_tooltip.php:8
+msgid "Activate your licence to use this PRO feature."
+msgstr "Aktywuj licencję, aby korzystać z tej funkcji PRO."
+
+#: views/metabox/_pro_feature_tooltip.php:10
+msgid "PRO features are off until your licence is active."
+msgstr "Funkcje PRO są wyłączone, dopóki licencja nie zostanie aktywowana."
+
+#: views/metabox/_pro_feature_tooltip.php:11
+msgid "Your settings and bookings are kept. They work again as soon as the licence is active."
+msgstr ""
+"Twoje ustawienia i rezerwacje są zachowane. Znów będą działać, gdy tylko licencja zostanie aktywowana."
+
+#: views/metabox/_pro_feature_tooltip.php:13, src/SLN/Update/Page.php:62
+msgid "Activate your licence"
+msgstr "Aktywuj licencję"
+
+#: views/metabox/_pro_feature_tooltip.php:15
+msgid "Close dialog"
+msgstr "Zamknij okno dialogowe"
+
+#: src/SLN/Admin/SettingsSection.php:46
+msgid "activate your licence to use this PRO feature"
+msgstr "aktywuj licencję, aby korzystać z tej funkcji PRO"
+
+#: src/SLN/Update/Page.php:35
+msgid "Your bookings, customers and settings are kept: everything turns back on as soon as the licence is active."
+msgstr ""
+"Twoje rezerwacje, klienci i ustawienia są zachowane: wszystko znów zadziała, gdy tylko licencja zostanie aktywowana."
+
+#: src/SLN/Update/Page.php:56
+msgid "Online payments and deposits, the staff mobile app, add-ons, advanced availability rules and the other PRO features are turned off."
+msgstr ""
+"Płatności online i zadatki, mobilna aplikacja dla personelu, dodatki, zaawansowane reguły dostępności oraz pozostałe funkcje PRO są wyłączone."
+
+#: src/SLN/Update/Page.php:60
+msgid "Activate your licence to turn on the PRO features"
+msgstr "Aktywuj licencję, aby włączyć funkcje PRO"
+
+#: src/SLN/Update/Page.php:65
+msgid "No licence yet? See the plans"
+msgstr "Nie masz jeszcze licencji? Zobacz plany"
+
+#: src/SLN/Update/Page.php:77
+msgid "Renew to turn them back on, together with plugin updates, security fixes and support."
+msgstr ""
+"Odnów licencję, aby je ponownie włączyć, razem z aktualizacjami wtyczki, poprawkami bezpieczeństwa i wsparciem."
+
+#: src/SLN/Update/Page.php:78
+msgid "Renew your licence"
+msgstr "Odnów licencję"
+
+#: src/SLN/Update/Page.php:81
+msgid "Already renewed? Check your licence again"
+msgstr "Już odnowiono? Sprawdź licencję ponownie"
+
+#: src/SLN/Update/Page.php:88
+msgid "Your licence is not active on this site"
+msgstr "Twoja licencja nie jest aktywna na tej stronie"
+
+#: src/SLN/Update/Page.php:89
+msgid "Activate the licence on this site. If all its sites are in use, deactivate it on a site you no longer use first."
+msgstr ""
+"Aktywuj licencję na tej stronie. Jeśli wszystkie jej strony są już używane, najpierw dezaktywuj ją na stronie, z której już nie korzystasz."
+
+#: src/SLN/Update/Page.php:90
+msgid "Activate on this site"
+msgstr "Aktywuj na tej stronie"
+
+#: src/SLN/Update/Page.php:98
+msgid "Your licence has been disabled"
+msgstr "Twoja licencja została wyłączona"
+
+#: src/SLN/Update/Page.php:99
+msgid "Please contact our support to turn it back on."
+msgstr "Skontaktuj się z naszym wsparciem, aby ją ponownie włączyć."
+
+#: src/SLN/Update/Page.php:100
+msgid "See licence details"
+msgstr "Zobacz szczegóły licencji"
+
+#: src/SLN/Update/Page.php:107
+msgid "Your licence key is not valid"
+msgstr "Klucz licencyjny jest nieprawidłowy"
+
+#: src/SLN/Update/Page.php:108
+msgid "Check the key in your account on salonbookingsystem.com and enter it again."
+msgstr ""
+"Sprawdź klucz na swoim koncie na salonbookingsystem.com i wprowadź go ponownie."
+
+#: src/SLN/Update/Page.php:109
+msgid "Enter your licence key"
+msgstr "Wprowadź klucz licencyjny"
+
+#: src/SLN/Update/Manager.php:1404
+msgid "Could not reach the licence server. Please try again in a few minutes."
+msgstr ""
+"Nie udało się połączyć z serwerem licencji. Spróbuj ponownie za kilka minut."

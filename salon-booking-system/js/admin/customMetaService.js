@@ -204,6 +204,8 @@ function sln_wpListTableSortableAjaxReorder(action, method, positionsArray) {
             action: action,
             method: method,
             data: "positions=" + positionsArray,
+            security:
+                typeof slnListReorder !== "undefined" ? slnListReorder.nonce : "",
         },
     });
 }

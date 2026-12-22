@@ -7,6 +7,11 @@ class SLN_Repository_AttendantRepository extends SLN_Repository_AbstractWrapperR
 
     private $attendants;
 
+    protected function resetCache()
+    {
+        $this->attendants = null;
+    }
+
     public function getWrapperClass()
     {
         return SLN_Wrapper_Attendant::_CLASS;
