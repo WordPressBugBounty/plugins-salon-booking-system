@@ -185,7 +185,7 @@ abstract class SLN_Shortcode_Salon_AbstractUserStep extends SLN_Shortcode_Salon_
                     $newBuilderId, $newClientId, $newBb->isUsingTransient() ? 'transient' : 'session', count($newBb->getData())));
             }
             
-            SLN_Plugin::addLog(sprintf('[Login] Login successful, client_id preserved and BookingBuilder reset: %s', $clientId));
+            SLN_Plugin::addLog(sprintf('[Login] Login successful, client_id preserved and BookingBuilder reset (client_id=%s)', $clientId));
         }
 
         return true;

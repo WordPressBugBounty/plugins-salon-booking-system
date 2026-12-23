@@ -503,7 +503,9 @@ class SLN_Wrapper_Customer {
 
 	public function getHash() {
 	    $hash = $this->getMeta('hash');
-	    if (empty($hash)) {
+	    // An expired token is replaced, never made valid again: reuse the stored hash only
+	    // while its one-hour transient is still alive.
+	    if (empty($hash) || get_transient("sln_customer_login_{$this->getId()}") !== $hash) {
             $hash = $this->generateHash();
             $this->setMeta('hash', $hash);
         }

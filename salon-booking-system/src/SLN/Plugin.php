@@ -17,6 +17,7 @@ class SLN_Plugin
     const DEBUG_ENABLED = false;
     const DEBUG_CACHE_ENABLED = false;
     const CATEGORY_ORDER = 'sln_service_category_order';
+    const LOG_GUARD = "<?php exit; ?>\r\n";
 
     private static $instance;
     /**
@@ -726,49 +727,144 @@ class SLN_Plugin
     public static function addLogVerbose($txt)
     {
         if (self::isDebugEnabled() && self::isAvailabilityVerboseEnabled()) {
-            $logPath = self::getLogFilePath('log.txt');
-            if ($logPath) {
-                file_put_contents($logPath, '['.date('Y-m-d H:i:s').'] '.$txt."\r\n", FILE_APPEND | LOCK_EX);
-            }
+            self::writeLogLine('log.txt', $txt);
         }
     }
 
     public static function addLog($txt)
     {
         if (self::isDebugEnabled()) {
-            $logPath = self::getLogFilePath('log.txt');
-            if (!$logPath) {
-                error_log('Salon Booking System: Unable to write to log.txt. Please review filesystem permissions.');
-                return;
+            if (!self::writeLogLine('log.txt', $txt)) {
+                error_log('Salon Booking System: Unable to write to the debug log. Please review filesystem permissions.');
             }
-
-            file_put_contents(
-                $logPath,
-                '['.date('Y-m-d H:i:s').'] '.$txt."\r\n",
-                FILE_APPEND | LOCK_EX
-            );
         }
     }
 
     public static function addLogCacheData($txt)
     {
         if (self::isDebugCacheEnabled()) {
-            $logPath = self::getLogFilePath('log-cache.txt');
-            if (!$logPath) {
-                error_log('Salon Booking System: Unable to write to log-cache.txt. Please review filesystem permissions.');
-                return;
+            if (!self::writeLogLine('log-cache.txt', $txt)) {
+                error_log('Salon Booking System: Unable to write to the cache log. Please review filesystem permissions.');
             }
-
-            file_put_contents(
-                $logPath,
-                '['.date('Y-m-d H:i:s').'] '.$txt."\r\n",
-                FILE_APPEND | LOCK_EX
-            );
         }
     }
 
     /**
-     * Resolve the writable path for a log file.
+     * Append one redacted line to a log file.
+     *
+     * @param string $fileName
+     * @param mixed  $txt
+     * @return bool
+     */
+    private static function writeLogLine($fileName, $txt)
+    {
+        $logPath = self::getLogFilePath($fileName);
+        if (!$logPath) {
+            return false;
+        }
+        // Deleted since the path was resolved: recreate it with the exit guard first.
+        clearstatcache(true, $logPath);
+        if (!file_exists($logPath)) {
+            if (false === @file_put_contents($logPath, self::LOG_GUARD, LOCK_EX)) {
+                return false;
+            }
+        }
+
+        file_put_contents(
+            $logPath,
+            '['.date('Y-m-d H:i:s').'] '.self::redactLogText((string) $txt)."\r\n",
+            FILE_APPEND | LOCK_EX
+        );
+
+        return true;
+    }
+
+    /**
+     * Mask login/booking tokens, client IDs, nonces, passwords and customer contact data
+     * before they reach a log file.
+     *
+     * @param string $txt
+     * @return string
+     */
+    public static function redactLogText($txt)
+    {
+        // Sensitive words; a key matches when it contains one of them, with any prefix or
+        // suffix (client_id_in_GET, new_client_id, customer_email, "Client ID", "Phone" ...).
+        $words = 'customer[_ ]?login|client[_ ]?id|clientid|booking[_ ]?id|hash|token|nonce|security|'
+            .'pass|pwd|session[_ ]?id|phpsessid|cookie|e-?mail|phone|mobile|first[_ ]?name|last[_ ]?name|'
+            .'address|license|licence|api[_ ]?key|secret|key|auth';
+        // Starts only at the beginning of a name, with bounded lengths: no runaway backtracking
+        // on long tokens or base64/hex blobs.
+        $key   = '(?<![A-Za-z0-9_\-])[A-Za-z0-9_\-]{0,40}?(?:'.$words.')[A-Za-z0-9_\-]{0,40}+';
+
+        $rules = array(
+            // URL-encoded query strings (e.g. inside redirect_to): name%3Dvalue
+            '/('.$key.')%3D[^&\s%]++/i' => '$1%3D[redacted]',
+            // Phone numbers may contain spaces: "Phone: +39 333 1234567"
+            '/((?<![A-Za-z0-9_\-])[A-Za-z0-9_\-]{0,40}?(?:phone|mobile)[A-Za-z0-9_\-]{0,40}+)(\s*[=:]\s*)\+?[0-9][0-9 ()\-.\/]{0,30}[0-9]/i' => '$1$2[redacted]',
+            // key=value and key: value (query strings, "k=v" and "Label: value" log fragments)
+            '/('.$key.')(\s*[=:]\s*)(?!\s|\[redacted\])[^&\s,;"\')\]]++/i' => '$1$2[redacted]',
+            // print_r style: [key] => value
+            '/\[('.$key.')\] => [^\r\n]*+/i' => '[$1] => [redacted]',
+            // JSON style: "key":"value"
+            '/"('.$key.')"\s*:\s*"[^"]*+"/i' => '"$1":"[redacted]"',
+            // Any remaining e-mail address
+            '/(?<![A-Z0-9._%+\-])[A-Z0-9._%+\-]{1,64}@[A-Z0-9\-]{1,63}(?:\.[A-Z0-9\-]{1,63}){0,8}\.[A-Z]{2,24}/i' => '[email]',
+        );
+        foreach ($rules as $pattern => $replacement) {
+            $txt = preg_replace($pattern, $replacement, $txt);
+            if ($txt === null) {
+                // Never fall back to the raw text: it may contain tokens or personal data.
+                return '[log line not written: redaction failed]';
+            }
+        }
+        // The log file is PHP behind an exit guard: never let logged text open a PHP tag.
+        $txt = str_replace('<?', '<_?', $txt);
+
+        return $txt;
+    }
+
+    /**
+     * Directory that holds the plugin logs (uploads/salon-booking-system/logs),
+     * protected against web access.
+     *
+     * @return string|false
+     */
+    private static function getLogDir()
+    {
+        if (!function_exists('wp_upload_dir')) {
+            return false;
+        }
+        $uploadDir = wp_upload_dir(null, false);
+        if (empty($uploadDir['basedir'])) {
+            return false;
+        }
+
+        $dir = rtrim($uploadDir['basedir'], '/\\').'/salon-booking-system/logs';
+        if (!is_dir($dir) && !wp_mkdir_p($dir)) {
+            return false;
+        }
+        if (!is_writable($dir)) {
+            return false;
+        }
+
+        // Apache: deny all. nginx and other servers ignore .htaccess, which is why the
+        // log files themselves are PHP files that exit before printing anything.
+        if (!file_exists($dir.'/.htaccess')) {
+            @file_put_contents($dir.'/.htaccess', "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n");
+        }
+        if (!file_exists($dir.'/index.php')) {
+            @file_put_contents($dir.'/index.php', "<?php\n// Silence is golden.\n");
+        }
+
+        return $dir;
+    }
+
+    /**
+     * Resolve the writable path for a log file. "log.txt" is stored as
+     * uploads/salon-booking-system/logs/log-<site key>.php: it starts with an exit guard so
+     * that it never prints its content when requested from the web, on any server, and its
+     * name cannot be guessed in case a server serves PHP files in uploads as plain text.
      *
      * @param string $fileName
      * @return string|false
@@ -779,73 +875,74 @@ class SLN_Plugin
             return self::$logFilePaths[$fileName];
         }
 
-        $candidates = array(
-            array(
-                'dir'    => SLN_PLUGIN_DIR,
-                'create' => false,
-            ),
-        );
-
-        if (function_exists('wp_upload_dir')) {
-            $uploadDir = wp_upload_dir(null, false);
-            if (!empty($uploadDir['basedir'])) {
-                $logsDir = rtrim($uploadDir['basedir'], '/\\').'/salon-booking-system/logs';
-                $candidates[] = array(
-                    'dir'    => $logsDir,
-                    'create' => true,
-                );
-            }
+        $dir = self::getLogDir();
+        if (!$dir) {
+            self::$logFilePaths[$fileName] = false;
+            return false;
         }
 
-        foreach ($candidates as $candidate) {
-            $dir = $candidate['dir'];
+        // wp_hash()/wp_salt() are pluggable and may not be loaded yet: use the salt constants.
+        $siteKey = substr(hash('sha256', 'sln-log|'.(defined('AUTH_KEY') ? AUTH_KEY : '').'|'.(defined('AUTH_SALT') ? AUTH_SALT : '').'|'.ABSPATH), 0, 16);
+        $path    = $dir.'/'.sanitize_file_name(pathinfo($fileName, PATHINFO_FILENAME)).'-'.$siteKey.'.php';
 
-            if ($candidate['create'] && !is_dir($dir)) {
-                if (function_exists('wp_mkdir_p')) {
-                    if (!wp_mkdir_p($dir)) {
-                        continue;
-                    }
-                } else {
-                    if (!@mkdir($dir, 0755, true) && !is_dir($dir)) {
-                        continue;
-                    }
-                }
+        if (!file_exists($path)) {
+            if (false === @file_put_contents($path, self::LOG_GUARD, LOCK_EX)) {
+                self::$logFilePaths[$fileName] = false;
+                return false;
             }
-
-            if (!is_dir($dir)) {
-                continue;
-            }
-
-            if (!is_writable($dir)) {
-                @chmod($dir, 0755);
-                if (!is_writable($dir)) {
-                    continue;
-                }
-            }
-
-            $path = rtrim($dir, '/\\').'/'.$fileName;
-
-            if (!file_exists($path)) {
-                $handle = @fopen($path, 'a');
-                if ($handle === false) {
-                    continue;
-                }
-                fclose($handle);
-            } elseif (!is_writable($path)) {
-                @chmod($path, 0644);
-                if (!is_writable($path)) {
-                    continue;
-                }
-            }
-
-            self::$logFilePaths[$fileName] = $path;
-
-            return $path;
+        } elseif (!is_writable($path)) {
+            self::$logFilePaths[$fileName] = false;
+            return false;
         }
 
-        self::$logFilePaths[$fileName] = false;
+        self::$logFilePaths[$fileName] = $path;
 
-        return false;
+        return $path;
+    }
+
+    /**
+     * Delete log files that earlier versions wrote as plain text in web-readable places
+     * (plugin folder and uploads). Done once per plugin version; retried on later requests
+     * while a file could not be deleted.
+     */
+    public static function purgeLegacyLogFiles()
+    {
+        if (get_option('sln_legacy_logs_purged') === SLN_VERSION) {
+            return;
+        }
+
+        $files = array();
+        $pluginDir = rtrim(SLN_PLUGIN_DIR, '/\\');
+        foreach (array('log.txt', 'log-cache.txt', 'availability-debug.log') as $name) {
+            $files[] = $pluginDir.'/'.$name;
+        }
+        $files[] = $pluginDir.'/src/SLN/Third/debug.log';
+        $uploadDir = wp_upload_dir(null, false);
+        if (!empty($uploadDir['basedir'])) {
+            $base = rtrim($uploadDir['basedir'], '/\\');
+            foreach (array('log.txt', 'log-cache.txt', 'availability-debug.log') as $name) {
+                $files[] = $base.'/salon-booking-system/logs/'.$name;
+            }
+            $files[] = $base.'/sln_uploads/log.txt';
+        }
+
+        $done   = true;
+        $notify = !get_transient('sln_legacy_logs_purge_failed');
+        foreach ($files as $file) {
+            if (is_file($file) && !@unlink($file)) {
+                $done = false;
+                if ($notify) {
+                    error_log('Salon Booking System: could not delete the old log file '.$file.'. Please delete it: it may be readable from the web.');
+                }
+            }
+        }
+        if (!$done && $notify) {
+            set_transient('sln_legacy_logs_purge_failed', 1, DAY_IN_SECONDS);
+        }
+
+        if ($done) {
+            update_option('sln_legacy_logs_purged', SLN_VERSION, true);
+        }
     }
 
     /**

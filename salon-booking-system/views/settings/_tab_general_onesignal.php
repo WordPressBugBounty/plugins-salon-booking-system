@@ -41,7 +41,7 @@ if(defined('SLN_VERSION_PAY') && SLN_VERSION_PAY) :
                 <div class="sln-checkbox">
                 <?php $helper->row_input_checkbox('onesignal_new', __('Send Onesignal notification on new bookings', 'salon-booking-system'));?>            
                 <div class="sln-box-maininfo">
-                    <p class="sln-box-info"><?php esc_html_e('Push is sent to staff devices registered in the PWA, or to all subscribers of this OneSignal app when a REST API Key is set. Enable debug logs (Settings → Documentation) to see [OneSignal] entries in log.txt.', 'salon-booking-system');?></p>
+                    <p class="sln-box-info"><?php esc_html_e('Push is sent to staff devices registered in the PWA, or to all subscribers of this OneSignal app when a REST API Key is set. Enable debug logs (Settings → Documentation) to see [OneSignal] entries in the plugin log.', 'salon-booking-system');?></p>
                 </div>
                 </div>
             </div>

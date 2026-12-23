@@ -93,6 +93,8 @@ class SLN_Action_Init
         SLB_RevenueGuard_Plugin::getInstance();
 
         add_action('init', array($this, 'hook_action_init'));
+        // Remove plain-text logs left in web-readable places by earlier versions (once per version).
+        add_action('init', array('SLN_Plugin', 'purgeLegacyLogFiles'));
         if (!SLN_Action_Install::isInstalled()) {
             add_action('init', function(){
                 SLN_Action_Install::execute();
@@ -898,8 +900,7 @@ class SLN_Action_Init
             // Log all auto-login attempts for security monitoring
             $user_agent = isset($_SERVER['HTTP_USER_AGENT']) ? substr(sanitize_text_field(wp_unslash($_SERVER['HTTP_USER_AGENT'])), 0, 100) : 'unknown';
             SLN_Plugin::addLog(sprintf(
-                '[Security] Auto-login attempt - Hash: %s, IP: %s, User-Agent: %s',
-                substr($customerHash, 0, 16) . '...',
+                '[Security] Auto-login attempt - IP: %s, User-Agent: %s',
                 $client_ip,
                 $user_agent
             ));
@@ -947,11 +948,10 @@ class SLN_Action_Init
             if ($stored_hash !== $customerHash) {
                 // Log failed attempts - expired or mismatched token
                 SLN_Plugin::addLog(sprintf(
-                    '[Security] FAILED - Expired/invalid token for user %d from IP: %s (stored: %s, provided: %s)',
+                    '[Security] FAILED - Expired/invalid token for user %d from IP: %s (valid token stored: %s)',
                     $userid,
                     $client_ip,
-                    $stored_hash ? substr($stored_hash, 0, 16) . '...' : 'none',
-                    substr($customerHash, 0, 16) . '...'
+                    $stored_hash ? 'yes' : 'none'
                 ));
                 SLN_Plugin::addLog(sprintf(
                     '[Salon Security] Auto-login failed - Expired/mismatched token for user %d from IP: %s',
@@ -1000,7 +1000,6 @@ class SLN_Action_Init
                     }
                     
                     // Debug logging
-                    SLN_Plugin::addLog('[Salon Auto-Login] Customer hash: ' . substr($customerHash, 0, 16) . '...');
                     SLN_Plugin::addLog('[Salon Auto-Login] User ID: ' . $userid);
                     SLN_Plugin::addLog('[Salon Auto-Login] Booking My Account Page ID: ' . ($id ? $id : 'NOT SET'));
                     SLN_Plugin::addLog('[Salon Auto-Login] Current locale: ' . get_locale());

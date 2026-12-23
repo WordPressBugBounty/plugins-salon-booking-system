@@ -14,9 +14,17 @@ class SLN_Action_Ajax_SalonCalendar extends SLN_Action_Ajax_Abstract
             // Attributes come from the signed token the shortcode printed. Without a
             // valid token, the request's own attributes are used but can never make
             // the calendar public: visibility is the site owner's choice, not the visitor's.
-            $token = isset($_REQUEST['attrs_token']) ? sanitize_text_field(wp_unslash($_REQUEST['attrs_token'])) : '';
-            $atts  = SLN_Shortcode_SalonCalendar::verifySignedAttrs($token);
-            if ($atts === null) {
+            // The token is tied to its page: once that page is unpublished, deleted or no
+            // longer has a public calendar written by a salon manager, it stops working.
+            $token  = isset($_REQUEST['attrs_token']) ? sanitize_text_field(wp_unslash($_REQUEST['attrs_token'])) : '';
+            $signed  = SLN_Shortcode_SalonCalendar::verifySignedAttrs($token);
+            $postId  = 0;
+            $expires = null;
+            if ($signed !== null) {
+                $atts    = $signed['attrs'];
+                $postId  = $signed['post_id'];
+                $expires = $signed['expires'];
+            } else {
                 $atts = SLN_Shortcode_SalonCalendar::normalizeAttrs(isset($_REQUEST['attrs']) && is_array($_REQUEST['attrs']) ? map_deep(wp_unslash($_REQUEST['attrs']), 'sanitize_text_field') : array());
                 unset($atts['visibility']);
             }
@@ -29,7 +37,7 @@ class SLN_Action_Ajax_SalonCalendar extends SLN_Action_Ajax_Abstract
 
             $plugin = SLN_Plugin::getInstance();
 
-            $obj    = new SLN_Shortcode_SalonCalendar($plugin,$atts );
+            $obj    = new SLN_Shortcode_SalonCalendar($plugin, $atts, $postId, $expires);
 
             $ret    = array();
             $ret['content'] = $obj->getContent();

@@ -55,7 +55,7 @@ $guides = array(
 		));
 		SLN_Admin_SettingsSection::toggle('enable_debug_logs', $this->getOpt('enable_debug_logs'), array(
 			'label' => __('Keep a detailed log', 'salon-booking-system'),
-			'help'  => __('Saved in wp-content/plugins/salon-booking-system/log.txt.', 'salon-booking-system'),
+			'help'  => __('Saved in wp-content/uploads/salon-booking-system/logs/log-….php (readable over FTP/SFTP only).', 'salon-booking-system'),
 			'was'   => __('Enable debug logs', 'salon-booking-system'),
 		));
 	}

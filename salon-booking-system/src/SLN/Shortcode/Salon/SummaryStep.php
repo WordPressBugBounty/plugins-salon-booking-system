@@ -10,8 +10,6 @@ class SLN_Shortcode_Salon_SummaryStep extends SLN_Shortcode_Salon_Step
     protected function dispatchForm()
     {
         SLN_Plugin::addLog('=== SummaryStep::dispatchForm() START ===');
-        SLN_Plugin::addLog('Mode: ' . (isset($_GET['mode']) ? $_GET['mode'] : 'NONE'));
-        SLN_Plugin::addLog('Booking ID in URL: ' . (isset($_GET['sln_booking_id']) ? $_GET['sln_booking_id'] : 'NONE'));
         
         // Do not block finalization on session_status() alone. Booking state is persisted in
         // session and/or transients (client_id); rejecting here caused false "expired" flows and
@@ -113,7 +111,6 @@ class SLN_Shortcode_Salon_SummaryStep extends SLN_Shortcode_Salon_Step
                     SLN_Plugin::addLog("ERROR: Booking data was lost - BookingBuilder has no services");
                     SLN_Plugin::addLog("Session state: " . (isset($_SESSION) ? 'isset' : 'not set'));
                     SLN_Plugin::addLog("Session status: " . session_status());
-                    SLN_Plugin::addLog("Client ID in request: " . (isset($_REQUEST['sln_client_id']) ? $_REQUEST['sln_client_id'] : 'NONE'));
                     SLN_Plugin::addLog("BookingBuilder storage mode: " . ($bookingBuilder->isUsingTransient() ? 'transient' : 'session'));
                     $this->addError(__('Booking data was lost. Please start the booking process again.', 'salon-booking-system'));
                 } else {

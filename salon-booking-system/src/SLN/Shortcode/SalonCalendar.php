@@ -12,11 +12,15 @@ class SLN_Shortcode_SalonCalendar {
 
 	private $plugin;
 	private $attrs;
+	private $postId;
+	private $tokenExpires;
 
-	function __construct(SLN_Plugin $plugin, $attrs)
+	function __construct(SLN_Plugin $plugin, $attrs, $postId = 0, $tokenExpires = null)
 	{
 		$this->plugin = $plugin;
 		$this->attrs = self::normalizeAttrs($attrs);
+		$this->postId = absint($postId);
+		$this->tokenExpires = $tokenExpires;
 	}
 
 	/**
@@ -59,16 +63,28 @@ class SLN_Shortcode_SalonCalendar {
 	/**
 	 * Signed copy of the attributes chosen by the site owner, sent to the browser
 	 * so the auto-refresh can prove that "visibility=public" came from the page
-	 * and not from the request.
+	 * and not from the request. The token is tied to the page that printed it;
+	 * without a page it expires after a day (and can never be public).
+	 *
+	 * @param int|null $expires keep this expiry (refresh of a page-less token) instead of a new one
 	 */
-	public static function signAttrs($attrs)
+	public static function signAttrs($attrs, $postId = 0, $expires = null)
 	{
-		$payload = bin2hex((string) wp_json_encode(self::normalizeAttrs($attrs)));
+		$postId  = absint($postId);
+		$data    = array(
+			'a' => self::normalizeAttrs($attrs),
+			'p' => $postId,
+			'e' => $postId ? 0 : ($expires ? (int) $expires : time() + DAY_IN_SECONDS),
+		);
+		$payload = bin2hex((string) wp_json_encode($data));
 		return $payload . '.' . hash_hmac('sha256', $payload, wp_salt('nonce') . self::NAME);
 	}
 
 	/**
-	 * @return array|null the signed attributes, or null when the token is missing or forged
+	 * @return array|null array('attrs' => …, 'post_id' => …, 'expires' => …), or null when the
+	 *                    token is missing, forged, in the old format, expired, or its page is
+	 *                    no longer published. "visibility" is removed when the page no longer
+	 *                    has this public calendar written by a salon manager.
 	 */
 	public static function verifySignedAttrs($token)
 	{
@@ -79,9 +95,81 @@ class SLN_Shortcode_SalonCalendar {
 		if (!hash_equals(hash_hmac('sha256', $payload, wp_salt('nonce') . self::NAME), $sig)) {
 			return null;
 		}
-		$json  = ctype_xdigit($payload) && strlen($payload) % 2 === 0 ? hex2bin($payload) : false;
-		$attrs = $json === false ? null : json_decode($json, true);
-		return is_array($attrs) ? self::normalizeAttrs($attrs) : null;
+		$json = ctype_xdigit($payload) && strlen($payload) % 2 === 0 ? hex2bin($payload) : false;
+		$data = $json === false ? null : json_decode($json, true);
+		if (!is_array($data) || !isset($data['a'], $data['p'], $data['e']) || !is_array($data['a'])) {
+			return null;
+		}
+		$attrs   = self::normalizeAttrs($data['a']);
+		$postId  = absint($data['p']);
+		$expires = (int) $data['e'];
+		if ($postId) {
+			$post = get_post($postId);
+			if (!$post || get_post_status($post) !== 'publish' || !empty($post->post_password)) {
+				return null;
+			}
+			if (isset($attrs['visibility']) && !self::contentHasPublicCalendar($post, $attrs)) {
+				unset($attrs['visibility']);
+			}
+		} elseif ($expires < time()) {
+			return null;
+		} else {
+			unset($attrs['visibility']);
+		}
+		return array('attrs' => $attrs, 'post_id' => $postId, 'expires' => $expires);
+	}
+
+	/**
+	 * Whether $post (or a synced pattern it uses) contains this calendar, with exactly these
+	 * attributes and visibility="public", in content whose author may manage the salon.
+	 * A Contributor's or Author's content can never publish customer bookings.
+	 */
+	public static function contentHasPublicCalendar(WP_Post $post, $attrs, $depth = 0)
+	{
+		if ($depth > 3) {
+			return false;
+		}
+		$content = (string) $post->post_content;
+
+		if ($post->post_author && user_can((int) $post->post_author, 'manage_salon') && has_shortcode($content, self::NAME)
+			&& preg_match_all('/' . get_shortcode_regex(array(self::NAME)) . '/', $content, $m, PREG_SET_ORDER)) {
+			foreach ($m as $shortcode) {
+				if ($shortcode[1] === '[' && $shortcode[6] === ']') {
+					continue; // escaped [[salon_booking_calendar]]: printed as text, never run
+				}
+				$atts = self::normalizeAttrs((array) shortcode_parse_atts($shortcode[3]));
+				if (isset($atts['visibility']) && $atts == $attrs) {
+					return true;
+				}
+			}
+		}
+
+		// Synced patterns (reusable blocks) are separate posts with their own author.
+		if (function_exists('parse_blocks') && strpos($content, '<!-- wp:block') !== false) {
+			foreach (self::findSyncedPatternRefs(parse_blocks($content)) as $ref) {
+				$pattern = get_post($ref);
+				if ($pattern && $pattern->post_type === 'wp_block' && get_post_status($pattern) === 'publish'
+					&& self::contentHasPublicCalendar($pattern, $attrs, $depth + 1)) {
+					return true;
+				}
+			}
+		}
+
+		return false;
+	}
+
+	private static function findSyncedPatternRefs($blocks)
+	{
+		$refs = array();
+		foreach ((array) $blocks as $block) {
+			if (isset($block['blockName']) && $block['blockName'] === 'core/block' && !empty($block['attrs']['ref'])) {
+				$refs[] = absint($block['attrs']['ref']);
+			}
+			if (!empty($block['innerBlocks'])) {
+				$refs = array_merge($refs, self::findSyncedPatternRefs($block['innerBlocks']));
+			}
+		}
+		return array_unique(array_filter($refs));
 	}
 
 	/**
@@ -104,7 +192,20 @@ class SLN_Shortcode_SalonCalendar {
 	{
 		SLN_TimeFunc::startRealTimezone();
 
-		$obj = new self(SLN_Plugin::getInstance(), $attrs);
+		// visibility="public" is honoured only when the published, non-protected post being shown
+		// (or a synced pattern in it) contains this exact calendar, written by a salon manager or
+		// administrator. Anywhere else (widgets, templates, builders, text by other users) the
+		// calendar is for salon staff only; site owners can still open it up with the
+		// sln_salon_calendar_shortcode_can_view filter.
+		$attrs  = self::normalizeAttrs($attrs);
+		$post   = get_post();
+		$postId = $post instanceof WP_Post ? $post->ID : 0;
+		if (!isset($attrs['visibility']) || !$postId || get_post_status($post) !== 'publish'
+			|| !empty($post->post_password) || !self::contentHasPublicCalendar($post, $attrs)) {
+			unset($attrs['visibility']);
+		}
+
+		$obj = new self(SLN_Plugin::getInstance(), $attrs, $postId);
 
 		$ret = $obj->execute();
 		SLN_TimeFunc::endRealTimezone(	);
@@ -236,7 +337,7 @@ class SLN_Shortcode_SalonCalendar {
         $ret['attendants'] = $attData;
 
 	$ret['attrs'] = $this->attrs;
-	$ret['attrs_token'] = self::signAttrs($this->attrs);
+	$ret['attrs_token'] = self::signAttrs($this->attrs, $this->postId, $this->tokenExpires);
 
         return $ret;
     }

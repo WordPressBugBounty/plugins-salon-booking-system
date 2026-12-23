@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4.8
-Stable tag: 10.33.1
+Stable tag: 10.33.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -392,6 +392,12 @@ PHP 7.4 and above.
 
 == Changelog ==
 
+
+23.12.2026 - 10.33.2
+
+* Security fix: when "Keep a detailed log" was on, the log could be downloaded from the website and contained customer details and login links. The log is now stored in wp-content/uploads/salon-booking-system/logs/ (readable over FTP/SFTP), cannot be opened from the web on any server, no longer contains tokens or customer contact details, and old log files are deleted. An expired login link is now replaced instead of being made valid again. Reported by WPScan
+* Security fix: a Contributor could make the booking calendar shortcode public and show customer bookings. visibility="public" now works only in content written by a salon manager or administrator, and a public calendar stops loading bookings once its page is unpublished or the calendar is removed. Reported by WPScan
+* Changed: a public booking calendar ([salon_booking_calendar visibility="public"]) now works only in the content of a published page or post written by an administrator or salon manager, synced patterns included. If it is placed in a widget, a theme template, a page builder that keeps its content outside the normal editor, or through do_shortcode(), it is now shown to salon staff only. Developers can show it to everyone again with the sln_salon_calendar_shortcode_can_view filter
 
 22.12.2026 - 10.33.1
 

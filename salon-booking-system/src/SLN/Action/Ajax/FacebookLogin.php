@@ -82,7 +82,7 @@ class SLN_Action_Ajax_FacebookLogin extends SLN_Action_Ajax_Abstract
 		            $newBuilderId, $newClientId, count($newBb->getData())));
 		    }
 		    
-		    SLN_Plugin::addLog(sprintf('[FB Login] Login successful, client_id preserved and BookingBuilder reset: %s', $clientId));
+		    SLN_Plugin::addLog(sprintf('[FB Login] Login successful, client_id preserved and BookingBuilder reset (client_id=%s)', $clientId));
 		}
 
 	    } catch (\Exception $ex) {

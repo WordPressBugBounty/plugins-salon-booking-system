@@ -116,7 +116,7 @@ class SLN_Action_SmsLocationDiagnostic
         }
 
         echo '</tbody></table>';
-        echo '<p style="margin-top:16px;color:#666;">A copy of each row was also written to the plugin log (log.txt) tagged <code>[SMS_LOC_DIAG]</code> when debug logging is enabled.</p>';
+        echo '<p style="margin-top:16px;color:#666;">A copy of each row was also written to the plugin log (uploads/salon-booking-system/logs/log-….php) tagged <code>[SMS_LOC_DIAG]</code> when debug logging is enabled.</p>';
         echo '</body></html>';
     }
 }
