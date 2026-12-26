@@ -21,7 +21,7 @@ if ( isset( $sln_license ) ) {
             $api_params['license'] = trim( $stored_license );
         }
         $url      = add_query_arg( $api_params, SLN_STORE_URL . '/edd-api/products' );
-        $response = wp_remote_get( $url, [ 'timeout' => 15, 'sslverify' => false ] );
+        $response = wp_remote_get( $url, [ 'timeout' => 15 ] );
         if ( ! is_wp_error( $response ) ) {
             $data     = json_decode( wp_remote_retrieve_body( $response ) );
             $products = isset( $data->products ) ? $data->products : [];
@@ -309,7 +309,7 @@ if ( $edition_is_pay && $license_valid && isset( $sln_license ) ) {
                         'url'         => home_url(),
                         'download_id' => $pid,
                     ], SLN_STORE_URL ),
-                    [ 'timeout' => 6, 'sslverify' => false ]
+                    [ 'timeout' => 6 ]
                 );
                 if ( ! is_wp_error( $resp ) ) {
                     $body = json_decode( wp_remote_retrieve_body( $resp ) );

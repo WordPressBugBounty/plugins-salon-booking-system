@@ -67,7 +67,6 @@ class RestAPI {
         $options = array(
             CURLOPT_URL => $url,
             CURLOPT_USERAGENT => "PHPPlivo/Curl",
-            CURLOPT_SSLVERSION => CURL_SSLVERSION_TLSv1,
             CURLOPT_HTTPAUTH => CURLAUTH_BASIC,
             CURLOPT_CUSTOMREQUEST => $method,
             CURLOPT_TIMEOUT => 30,
@@ -75,7 +74,8 @@ class RestAPI {
             CURLOPT_HEADER => FALSE,
             CURLOPT_RETURNTRANSFER => TRUE,
             CURLOPT_VERBOSE => FALSE,
-            CURLOPT_SSL_VERIFYPEER => FALSE
+            CURLOPT_SSL_VERIFYPEER => TRUE,
+            CURLOPT_SSL_VERIFYHOST => 2
         );
 
         $headers = array(
@@ -127,7 +127,8 @@ class RestAPI {
         $req->setAdapter('curl');
         $req->setConfig(array(
             'timeout' => 30,
-            'ssl_verify_peer' => FALSE,
+            'ssl_verify_peer' => TRUE,
+            'ssl_verify_host' => TRUE,
         ));
         $req->setAuth($this->auth_id, $this->auth_token, HTTP_Request2::AUTH_BASIC);
         $req->setHeader(array(

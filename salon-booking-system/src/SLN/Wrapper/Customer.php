@@ -501,7 +501,46 @@ class SLN_Wrapper_Customer {
 		$this->setMeta('next_booking_time', $timestamp);
 	}
 
+	/**
+	 * Auto-login links log the visitor in without a password: never for an
+	 * administrator or a staff account, whatever booking they are tied to.
+	 *
+	 * @return bool
+	 */
+	public function canUseLoginLink() {
+		return !$this->isEmpty() && !self::isAdmin($this->object) && !self::isStaff($this->object);
+	}
+
+	/**
+	 * Auto-login URL for a message sent about $booking, or '' when the link must
+	 * not be given: staff account, or a booking whose e-mail is not the account's.
+	 *
+	 * @param SLN_Wrapper_Booking|null $booking
+	 * @param array                    $args Extra query arguments.
+	 * @return string
+	 */
+	public function getLoginUrl($booking = null, array $args = array()) {
+		if (!$this->canUseLoginLink()) {
+			return '';
+		}
+		if ($booking) {
+			$email = trim((string) $booking->getEmail());
+			if ($email === '' || 0 !== strcasecmp($email, (string) $this->object->user_email)) {
+				return '';
+			}
+		}
+		$hash = $this->getHash();
+		if ($hash === '') {
+			return '';
+		}
+
+		return add_query_arg(array_merge(array('sln_customer_login' => $hash), $args), home_url('/'));
+	}
+
 	public function getHash() {
+		if (!$this->canUseLoginLink()) {
+			return '';
+		}
 	    $hash = $this->getMeta('hash');
 	    // An expired token is replaced, never made valid again: reuse the stored hash only
 	    // while its one-hour transient is still alive.

@@ -33,7 +33,16 @@ if (($booking->hasStatus(SLN_Enum_BookingStatus::PENDING_PAYMENT) || isset($payR
 		</tr>
 	</table>
 <?php endif ?>
-<?php if ($customer && $plugin->getSettings()->getBookingmyaccountPageId() && !$plugin->getSettings()->get('enabled_force_guest_checkout')): ?>
+<?php
+// With the booking's own customer account the button logs them in; otherwise
+// (guest, staff-owned booking, other e-mail) it opens My Account, where they log in.
+$myAccountPageId = $plugin->getSettings()->getBookingmyaccountPageId();
+$manageUrl = $customer ? $customer->getLoginUrl($booking) : '';
+if ($manageUrl === '' && $myAccountPageId) {
+	$manageUrl = get_permalink($myAccountPageId);
+}
+?>
+<?php if ($manageUrl && $myAccountPageId && !$plugin->getSettings()->get('enabled_force_guest_checkout')): ?>
 <table class="es-left" cellspacing="0" cellpadding="0" align="left" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-collapse:collapse;border-spacing:0px;float:left">
 	<tr>
 	<td class="es-m-p20b" align="center" style="padding:0;Margin:0;width:<?php echo esc_attr($size) ?>px">
@@ -41,7 +50,7 @@ if (($booking->hasStatus(SLN_Enum_BookingStatus::PENDING_PAYMENT) || isset($payR
 		<tr>
 		<td align="center" style="padding:0;Margin:0">
 			<span class="es-button-border" style="border-style:solid;border-color:#1e396c;background:#ffffff;border-width:2px;display:inline-block;border-radius:5px;width:100%;mso-border-alt:10px">
-				<a href="<?php echo home_url() . '?sln_customer_login=' . $customer->getHash(); ?>" class="es-button es-button-1" target="_blank" style="mso-style-priority:100 !important;text-decoration:none;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;color:#1e396c;font-size:18px;padding:20px;display:inline-block;background:#ffffff;border-radius:5px;font-family:'open sans', 'helvetica neue', helvetica, arial, sans-serif;font-weight:normal;font-style:normal;line-height:22px;width:auto;text-align:center;border-color:#1e396c"><?php
+				<a href="<?php echo esc_url($manageUrl); ?>" class="es-button es-button-1" target="_blank" style="mso-style-priority:100 !important;text-decoration:none;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;mso-line-height-rule:exactly;color:#1e396c;font-size:18px;padding:20px;display:inline-block;background:#ffffff;border-radius:5px;font-family:'open sans', 'helvetica neue', helvetica, arial, sans-serif;font-weight:normal;font-style:normal;line-height:22px;width:auto;text-align:center;border-color:#1e396c"><?php
 					esc_html_e('MANAGE', 'salon-booking-system') ?></a>
 			</span>
 		</td>

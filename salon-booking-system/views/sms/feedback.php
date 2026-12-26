@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  */
 $customer = $booking->getCustomer();
 $custom_url = $plugin->getSettings()->get('custom_feedback_url');
-$feedback_url = !empty($custom_url) ? $custom_url : home_url() . '?sln_customer_login=' . $customer->getHash() . '&feedback_id=' . $booking->getId();
+$feedback_url = !empty($custom_url) ? $custom_url : SLN_Helper_CustomerLoginLink::feedbackUrl($customer, $booking);
 $msg = $plugin->getSettings()->get('feedback_message') . "\r\n" . $feedback_url;
 // Guests have no customer record: use the name on the booking.
 $name = $customer->isEmpty() ? trim($booking->getDisplayName()) : $customer->getName();

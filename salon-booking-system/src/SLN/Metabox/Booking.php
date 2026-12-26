@@ -319,6 +319,10 @@ class SLN_Metabox_Booking extends SLN_Metabox_Abstract
 	    'post_author' => (int)$_REQUEST['post_author'], //save guest customer id 0
             'post_status' => SLN_Enum_BookingStatus::getForceStatus($new),
         );
+        // A staff account is never the customer of a booking: save it as a guest booking.
+        if ($postnew['post_author'] && SLN_Wrapper_Customer::isStaff($postnew['post_author'])) {
+            $postnew['post_author'] = 0;
+        }
         if (isset($_SESSION['_sln_booking_user_errors'])) {
             $this->restoreStatusAfterRefusedSave($post_id);
             return;

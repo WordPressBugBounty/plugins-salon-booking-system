@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4.8
-Stable tag: 10.33.2
+Stable tag: 10.33.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -392,6 +392,14 @@ PHP 7.4 and above.
 
 == Changelog ==
 
+
+26.12.2026 - 10.33.3
+
+* Security fix: e-mails and SMS sent to a customer could contain a login link for an administrator's account when the booking had been imported from a CSV file (imported bookings were saved under the administrator who ran the import). Opening the link logged the visitor in as that administrator. Login links are now never created or accepted for administrators or salon staff, and are sent only when the booking's e-mail is the customer account's e-mail. Imported bookings are linked to the customer account with the same e-mail, or saved as guest bookings, and links already sent for staff accounts stop working. Reported by Lennart Zibell (Patchstack)
+* Security fix: requests to salonbookingsystem.com (add-on catalogue) and to the Plivo SMS service now verify the server's security certificate
+* Security fix: licence and update requests and the PayPal payment check (sandbox included) now verify the server's security certificate, and the licence key is no longer written to the detailed log (PRO)
+* Changed: when a customer e-mail cannot include a login link (guest booking, or a booking e-mail different from the account e-mail), the MANAGE button opens the My Account page, where the customer logs in
+* Changed: users who can edit posts (for example contributors, authors or shop managers) count as salon staff: they no longer receive automatic login links, and a back-end booking saved with such a user as customer is saved as a guest booking. The "Bookings assigned to staff" section in Salon > Tools moves older bookings to the right customer
 
 23.12.2026 - 10.33.2
 

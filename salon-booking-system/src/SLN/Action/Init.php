@@ -965,6 +965,17 @@ class SLN_Action_Init
             $user = get_user_by('id', (int) $userid);
             if ($user) {
                 $customer = new SLN_Wrapper_Customer($user);
+                if (!$customer->canUseLoginLink()) {
+                    // Auto-login links never log in an administrator or staff account.
+                    delete_transient("sln_customer_login_{$userid}");
+                    $customer->deleteMeta('hash');
+                    SLN_Plugin::addLog(sprintf(
+                        '[Security] REFUSED - Auto-login for staff account %d from IP: %s',
+                        $userid,
+                        $client_ip
+                    ));
+                    return;
+                }
                 if (!$customer->isEmpty()) {
                     // SUCCESSFUL LOGIN - Reset rate limit for this IP
                     SLN_Helper_RateLimiter::resetRateLimit($rate_limit_identifier);

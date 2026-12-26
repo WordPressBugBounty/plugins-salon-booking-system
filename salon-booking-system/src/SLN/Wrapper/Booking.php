@@ -738,7 +738,13 @@ class SLN_Wrapper_Booking extends SLN_Wrapper_Abstract
      */
     public function getCustomer()
     {
-        $customer = new SLN_Wrapper_Customer($this->getUserId());
+        // A booking owned by a staff account (CSV import, back-end save) has no
+        // customer account: never hand out that account's data or login link.
+        $userId = (int) $this->getUserId();
+        if ($userId && SLN_Wrapper_Customer::isStaff($userId)) {
+            return new SLN_Wrapper_Customer(0);
+        }
+        $customer = new SLN_Wrapper_Customer($userId);
 
         return $customer;
     }

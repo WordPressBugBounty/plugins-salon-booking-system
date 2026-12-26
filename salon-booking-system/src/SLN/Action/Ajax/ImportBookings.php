@@ -184,6 +184,8 @@ class SLN_Action_Ajax_ImportBookings extends SLN_Action_Ajax_AbstractImport{
             $shopId = $shopIds[0];
         }
         
+        // Without an explicit author WordPress makes the importing administrator the customer.
+        $args['post_author'] = $this->findCustomerIdByEmail($this->getData('email'));
         $booking_id = wp_insert_post($args);
         
         // Normalize date format to handle localized month names
@@ -213,6 +215,20 @@ class SLN_Action_Ajax_ImportBookings extends SLN_Action_Ajax_AbstractImport{
         $booking->setMeta('amount', $this->parseAmount($this->getData('total')));
         $booking->setMeta('deposit', 0);
         return true;
+    }
+
+    /**
+     * @param string $email
+     * @return int Customer account with this e-mail, 0 (guest) when none or a staff account.
+     */
+    protected function findCustomerIdByEmail($email){
+        $email = sanitize_email((string) $email);
+        $user = $email ? get_user_by('email', $email) : false;
+        if (!$user || SLN_Wrapper_Customer::isStaff($user) || SLN_Wrapper_Customer::isAdmin($user)) {
+            return 0;
+        }
+
+        return (int) $user->ID;
     }
 
     protected function dataToErrorRespons($data, $error_message){
