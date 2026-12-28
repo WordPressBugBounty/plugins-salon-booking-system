@@ -18089,3 +18089,117 @@ msgstr "Sisesta oma litsentsivõti"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "Litsentsiserveriga ei saanud ühendust. Proovi mõne minuti pärast uuesti."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Juba %s veebibroneering: 40 %% allahindlust Business Planile"
+msgstr[1] "Juba %s veebibroneeringut: 40 %% allahindlust Business Planile"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Sinu 40 %% allahindlus Business Planile lõpeb %d tunni pärast."
+msgstr[1] "Sinu 40 %% allahindlus Business Planile lõpeb %d tunni pärast."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Viimane %d tund: 40 %% allahindlust Business Planile"
+msgstr[1] "Viimased %d tundi: 40 %% allahindlust Business Planile"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Saad selle sõnumi, sest Salon Booking System on paigaldatud saidile %s ja see on saidi administraatori e-posti aadress."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Tuletame sulle seda meelde ühe korra, päev enne pakkumise lõppu. Kui sa seda ei soovi, vali pluginas \"Ei, aitäh\"."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"See on viimane sõnum selle pakkumise kohta. Kui oled paketi juba ostnud, võid seda eirata."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Vali ettemaks: kindel summa või protsent"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Kliendid maksavad mitme külastuse eest ette"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "Seni %s veebibroneering. Businessiga saad küsida ettemaksu"
+msgstr[1] "Seni %s veebibroneeringut. Businessiga saad küsida ettemaksu"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Hiline tühistamine võib jätta aja tasustamata. Võta veebis ettemaks või kogu summa: 15 päeva tasuta, seejärel esimesel aastal 101,40 € 169 € asemel, lisandub käibemaks, kui see kohaldub. Pakkumine lõpeb %d tunni pärast."
+msgstr[1] ""
+"Hiline tühistamine võib jätta aja tasustamata. Võta veebis ettemaks või kogu summa: 15 päeva tasuta, seejärel esimesel aastal 101,40 € 169 € asemel, lisandub käibemaks, kui see kohaldub. Pakkumine lõpeb %d tunni pärast."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Saa raha kätte enne külastust: ettemaks või täishind broneerimisel, Stripe'i või PayPaliga (lisanduvad nende teenustasud)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Vaata päevakava kõikjalt: kalender sinu telefonis, töötajate rakendusega"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Lisa asukohti või müü pakette: Businessi kuuluvad lisad"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Kasuta seda 2 veebisaidil, eelistoega"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"Broneering ei ole veel raha. Kui klient tühistab hilja või ei tule kohale, võib see aeg jääda tühjaks ja tasustamata. Businessiga saad broneerimisel küsida ettemaksu või kogu summat."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Proovi 15 päeva tasuta: maksad alles prooviperioodi lõpus ja saad enne seda tühistada."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € esimesel aastal teeb 8,45 € kuus, lisandub käibemaks, kui see kohaldub, seejärel 14,08 € kuus. See tasub end ära, kui ettemaksud säästavad sulle sellest rohkem, pärast Stripe'i või PayPali teenustasusid."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Kui vajad ainult veebimakseid ja töötajate rakendust ühel veebisaidil, maksab Basic 89 € aastas, lisandub käibemaks, kui see kohaldub. Kui sulle sobib tasumine salongis, jää Free juurde: meeldetuletused ja Google Calendar on seal juba olemas."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Saa raha kätte enne külastust"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Ettemaksud: võta osa hinnast broneerimisel"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Töötajate rakendus: kalender sinu telefonis"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Eelistugi, kui vajad abi"

@@ -18155,3 +18155,118 @@ msgstr "Anna lisenssiavaimesi"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "Lisenssipalvelimeen ei saatu yhteyttä. Yritä uudelleen muutaman minuutin kuluttua."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Jo %s verkkovaraus: 40 %% alennus Business Planista"
+msgstr[1] "Jo %s verkkovarausta: 40 %% alennus Business Planista"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "40 %%:n alennuksesi Business Planista päättyy %d tunnin kuluttua."
+msgstr[1] "40 %%:n alennuksesi Business Planista päättyy %d tunnin kuluttua."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Viimeinen %d tunti: 40 %% alennus Business Planista"
+msgstr[1] "Viimeiset %d tuntia: 40 %% alennus Business Planista"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Saat tämän viestin, koska Salon Booking System on asennettu sivustolle %s ja tämä on sivuston ylläpitäjän sähköpostiosoite."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Muistutamme sinua kerran, tarjouksen päättymistä edeltävänä päivänä. Jos et halua muistutusta, valitse lisäosassa \"Ei kiitos\"."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Tämä on viimeinen viesti tästä tarjouksesta. Jos olet jo ostanut paketin, voit jättää sen huomiotta."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Valitse ennakkomaksu: kiinteä summa tai prosenttiosuus"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Asiakkaat maksavat useita käyntejä etukäteen"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "%s verkkovaraus tähän mennessä. Businessilla voit pyytää ennakkomaksun"
+msgstr[1] ""
+"%s verkkovarausta tähän mennessä. Businessilla voit pyytää ennakkomaksun"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Myöhäinen peruutus voi jättää ajan maksamatta. Ota ennakkomaksu tai koko maksu verkossa: 15 päivää ilmaiseksi, sitten ensimmäinen vuosi 101,40 € (norm. 169 €), lisäksi ALV soveltuvin osin. Tarjous päättyy %d tunnin kuluttua."
+msgstr[1] ""
+"Myöhäinen peruutus voi jättää ajan maksamatta. Ota ennakkomaksu tai koko maksu verkossa: 15 päivää ilmaiseksi, sitten ensimmäinen vuosi 101,40 € (norm. 169 €), lisäksi ALV soveltuvin osin. Tarjous päättyy %d tunnin kuluttua."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Saa maksu ennen käyntiä: ennakkomaksu tai koko hinta varauksen yhteydessä Stripellä tai PayPalilla (niiden kulut veloitetaan)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Näe päivän ohjelma mistä tahansa: kalenteri puhelimessasi henkilökunnan sovelluksella"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Lisää toimipisteitä tai myy paketteja: Businessiin sisältyvät lisäosat"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Käytä sitä 2 sivustolla, ensisijaisella tuella"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"Varaus ei ole vielä rahaa. Jos asiakas peruu myöhään tai jää tulematta, aika voi jäädä tyhjäksi ja maksamatta. Businessilla voit pyytää ennakkomaksun tai koko maksun varauksen yhteydessä."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Kokeile 15 päivää ilmaiseksi: maksat vasta kokeilujakson päättyessä, ja voit peruuttaa sitä ennen."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € ensimmäisenä vuonna on 8,45 € kuukaudessa, lisäksi ALV soveltuvin osin, ja sen jälkeen 14,08 € kuukaudessa. Se maksaa itsensä takaisin, kun ennakkomaksut säästävät sinulle tätä enemmän Stripen tai PayPalin kulujen jälkeen."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Jos tarvitset vain verkkomaksut ja henkilökunnan sovelluksen yhdelle sivustolle, Basic maksaa 89 € vuodessa, lisäksi ALV soveltuvin osin. Jos maksaminen salongissa sopii sinulle, pysy Free-versiossa: muistutukset ja Google Calendar ovat jo mukana."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Saa maksu ennen käyntiä"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Ennakkomaksut: veloita osa hinnasta varauksen yhteydessä"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Henkilökunnan sovellus: kalenteri puhelimessasi"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Ensisijainen tuki, kun tarvitset apua"

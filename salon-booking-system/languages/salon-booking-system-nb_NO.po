@@ -24462,3 +24462,118 @@ msgstr "Skriv inn lisensnøkkelen din"
 #: src/SLN/Update/Manager.php:1404
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr "Kunne ikke nå lisensserveren. Prøv igjen om noen minutter."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Allerede %s nettbestilling: 40 %% rabatt på Business Plan"
+msgstr[1] "Allerede %s nettbestillinger: 40 %% rabatt på Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Rabatten din på 40 %% på Business Plan slutter om %d time."
+msgstr[1] "Rabatten din på 40 %% på Business Plan slutter om %d timer."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Siste %d time: 40 %% rabatt på Business Plan"
+msgstr[1] "Siste %d timer: 40 %% rabatt på Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Du får denne meldingen fordi Salon Booking System er installert på %s, og dette er e-postadressen til nettstedets administrator."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Vi minner deg på det én gang, dagen før tilbudet slutter. Velg \"Nei takk\" i utvidelsen hvis du ikke vil ha påminnelsen."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Dette er den siste meldingen om dette tilbudet. Hvis du allerede har kjøpt planen, kan du se bort fra den."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Velg depositum: et fast beløp eller en prosentandel"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Kundene betaler for flere besøk på forhånd"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "%s nettbestilling så langt. Med Business kan du be om depositum"
+msgstr[1] "%s nettbestillinger så langt. Med Business kan du be om depositum"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"En sen avbestilling kan gi deg ubetalt tid. Ta depositum eller full betaling på nett: gratis i 15 dager, deretter €101,40 i stedet for €169 det første året, pluss mva. der det gjelder. Tilbudet utløper om %d time."
+msgstr[1] ""
+"En sen avbestilling kan gi deg ubetalt tid. Ta depositum eller full betaling på nett: gratis i 15 dager, deretter €101,40 i stedet for €169 det første året, pluss mva. der det gjelder. Tilbudet utløper om %d timer."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Få betalt før besøket: depositum eller hele prisen når kunden booker, med Stripe eller PayPal (deres gebyrer kommer i tillegg)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Se dagen uansett hvor du er: kalenderen på telefonen, med appen for ansatte"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr ""
+"Legg til flere lokasjoner eller selg klippekort og pakker: tilleggene som er inkludert i Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Bruk det på 2 nettsteder, med prioritert kundestøtte"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"En booking er ikke penger ennå. Hvis kunden avbestiller sent eller ikke møter opp, kan tiden bli stående tom og ubetalt. Med Business kan du be om depositum eller full betaling når kunden booker."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Prøv det gratis i 15 dager: du betaler først når prøveperioden er over, og du kan avslutte før det."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"€101,40 det første året er €8,45 i måneden pluss mva. der det gjelder, deretter €14,08 i måneden. Det lønner seg når depositumene sparer deg for mer enn dette, etter gebyrene fra Stripe eller PayPal."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Trenger du bare nettbetaling og appen for ansatte på ett nettsted, koster Basic €89 i året pluss mva. der det gjelder. Passer det deg å få betalt i salongen, kan du bli på Free: påminnelser og Google Calendar er allerede med."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Få betalt før besøket"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Depositum: ta betalt en del av prisen når kunden booker"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Appen for ansatte: kalenderen på telefonen"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Prioritert kundestøtte når du trenger hjelp"

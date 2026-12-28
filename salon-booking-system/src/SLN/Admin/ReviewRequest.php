@@ -150,6 +150,11 @@ class SLN_Admin_ReviewRequest
             return true;
         }
 
+        // Both start at 5 online bookings: the 72-hour offer goes first, the review request waits.
+        if (SLN_Admin_FifthBookingOffer::canSee() && SLN_Admin_FifthBookingOffer::activeOffer()) {
+            return false;
+        }
+
         $state = get_option(self::OPTION_STATE, 0);
         if ('done' === $state) {
             return false;

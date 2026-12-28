@@ -18336,3 +18336,117 @@ msgstr "Introduce tu clave de licencia"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "No se ha podido conectar con el servidor de licencias. Inténtalo de nuevo en unos minutos."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Ya %s reserva online: 40 %% de descuento en el Business Plan"
+msgstr[1] "Ya %s reservas online: 40 %% de descuento en el Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Tu descuento del 40 %% en el Business Plan termina en %d hora."
+msgstr[1] "Tu descuento del 40 %% en el Business Plan termina en %d horas."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Última %d hora: 40 %% de descuento en el Business Plan"
+msgstr[1] "Últimas %d horas: 40 %% de descuento en el Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Recibes este mensaje porque Salon Booking System está instalado en %s y esta es la dirección de correo del administrador del sitio."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Te lo recordaremos una sola vez, el día antes de que termine la oferta; para evitarlo, elige \"No, gracias\" en el plugin."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Este es el último mensaje sobre esta oferta. Si ya has comprado el plan, puedes ignorarlo."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Elige el depósito: un importe fijo o un porcentaje"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Los clientes pagan varias visitas por adelantado"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "%s reserva online hasta ahora. Con Business puedes pedir un depósito"
+msgstr[1] "%s reservas online hasta ahora. Con Business puedes pedir un depósito"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Una cancelación de última hora puede dejar un hueco sin cobrar. Cobra online un depósito o el pago completo: gratis durante 15 días, después 101,40 € en lugar de 169 € el primer año, más IVA cuando corresponda. La oferta termina en %d hora."
+msgstr[1] ""
+"Una cancelación de última hora puede dejar un hueco sin cobrar. Cobra online un depósito o el pago completo: gratis durante 15 días, después 101,40 € en lugar de 169 € el primer año, más IVA cuando corresponda. La oferta termina en %d horas."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Cobra antes de la visita: un depósito o el precio completo al reservar, con Stripe o PayPal (se aplican sus comisiones)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Consulta el día desde cualquier lugar: la agenda en tu teléfono, con la app para el personal"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Añade sedes o vende paquetes: los add-ons incluidos en Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Úsalo en 2 sitios, con soporte prioritario"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"Una reserva todavía no es dinero. Si el cliente cancela tarde o no viene, ese hueco puede quedarse vacío y sin cobrar. Con Business puedes pedir un depósito o el pago completo en el momento de reservar."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Pruébalo gratis durante 15 días: solo pagas cuando termina la prueba y puedes cancelar antes."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € el primer año son 8,45 € al mes más IVA cuando corresponda; después, 14,08 € al mes. Se paga solo cuando los depósitos te ahorran más que eso, una vez descontadas las comisiones de Stripe o PayPal."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Si solo necesitas los pagos online y la app para el personal en un sitio, Basic cuesta 89 € al año más IVA cuando corresponda. Si te va bien cobrar en el salón, quédate en Free: los recordatorios y Google Calendar ya están incluidos."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Cobra antes de la visita"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Depósitos: cobra una parte del precio al reservar"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "App para el personal: la agenda en tu teléfono"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Soporte prioritario cuando necesites ayuda"

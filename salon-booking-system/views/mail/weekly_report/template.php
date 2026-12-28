@@ -563,10 +563,7 @@ $_badge = static function ($rank) {
               <tr valign="middle">
                 <td>
                   <p style="font-family:'Montserrat',Arial,sans-serif; font-size:9px; font-weight:700; color:#3D5F9B; text-transform:uppercase; letter-spacing:2px; margin:0 0 4px 0;"><?php esc_html_e('Upgrade to Pro', 'salon-booking-system') ?></p>
-                  <p style="font-family:'Montserrat',Arial,sans-serif; font-size:18px; font-weight:800; color:#3D5F9B; margin:0;"><?php esc_html_e('Your salon is growing.', 'salon-booking-system') ?></p>
-                </td>
-                <td align="right" valign="top">
-                  <span style="font-family:'Montserrat',Arial,sans-serif; font-size:9px; font-weight:700; color:#FFFFFF; background-color:#3D5F9B; border-radius:4px; padding:5px 10px; letter-spacing:1.5px; text-transform:uppercase; white-space:nowrap;"><?php esc_html_e('Special Offer', 'salon-booking-system') ?></span>
+                  <p style="font-family:'Montserrat',Arial,sans-serif; font-size:18px; font-weight:800; color:#3D5F9B; margin:0;"><?php esc_html_e('Get paid before the visit', 'salon-booking-system') ?></p>
                 </td>
               </tr>
             </table>
@@ -578,13 +575,13 @@ $_badge = static function ($rank) {
                 <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Online payment processing (Stripe, PayPal)', 'salon-booking-system') ?></p>
               </td></tr>
               <tr><td style="border-bottom:1px solid #C4CFDA; padding:8px 0;">
-                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Automated SMS &amp; email reminders', 'salon-booking-system') ?></p>
+                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Deposits: collect part of the price at booking', 'salon-booking-system') ?></p>
               </td></tr>
               <tr><td style="border-bottom:1px solid #C4CFDA; padding:8px 0;">
-                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Google Calendar two-way sync', 'salon-booking-system') ?></p>
+                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Staff app: the agenda on your phone', 'salon-booking-system') ?></p>
               </td></tr>
               <tr><td style="padding:8px 0;">
-                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Unlimited staff &amp; service management', 'salon-booking-system') ?></p>
+                <p style="font-family:'Montserrat',Arial,sans-serif; font-size:12px; font-weight:500; color:#3D5F9B; margin:0;"><span style="font-weight:700;">&#10003;</span>&nbsp;&nbsp; <?php esc_html_e('Priority support when you need help', 'salon-booking-system') ?></p>
               </td></tr>
             </table>
 

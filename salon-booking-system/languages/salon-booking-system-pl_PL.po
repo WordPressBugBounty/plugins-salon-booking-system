@@ -18274,3 +18274,129 @@ msgstr "Wprowadź klucz licencyjny"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "Nie udało się połączyć z serwerem licencji. Spróbuj ponownie za kilka minut."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Już %s rezerwacja online: 40%% rabatu na Business Plan"
+msgstr[1] "Już %s rezerwacje online: 40%% rabatu na Business Plan"
+msgstr[2] "Już %s rezerwacji online: 40%% rabatu na Business Plan"
+msgstr[3] "Już %s rezerwacji online: 40%% rabatu na Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Twój rabat 40%% na Business Plan kończy się za %d godzinę."
+msgstr[1] "Twój rabat 40%% na Business Plan kończy się za %d godziny."
+msgstr[2] "Twój rabat 40%% na Business Plan kończy się za %d godzin."
+msgstr[3] "Twój rabat 40%% na Business Plan kończy się za %d godzin."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Ostatnia %d godzina: 40%% rabatu na Business Plan"
+msgstr[1] "Ostatnie %d godziny: 40%% rabatu na Business Plan"
+msgstr[2] "Ostatnie %d godzin: 40%% rabatu na Business Plan"
+msgstr[3] "Ostatnie %d godzin: 40%% rabatu na Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Otrzymujesz tę wiadomość, ponieważ Salon Booking System jest zainstalowany na %s, a to jest adres e-mail administratora strony."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Przypomnimy Ci o tym raz, dzień przed końcem oferty. Jeśli tego nie chcesz, wybierz „Nie, dziękuję” we wtyczce."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"To ostatnia wiadomość o tej ofercie. Jeśli plan został już kupiony, możesz ją zignorować."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Wybierz zadatek: stałą kwotę lub procent"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Klienci płacą z góry za kilka wizyt"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "Już %s rezerwacja online. Z Business możesz pobierać zadatek"
+msgstr[1] "Już %s rezerwacje online. Z Business możesz pobierać zadatek"
+msgstr[2] "Już %s rezerwacji online. Z Business możesz pobierać zadatek"
+msgstr[3] "Już %s rezerwacji online. Z Business możesz pobierać zadatek"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Po późnym odwołaniu ten czas może zostać nieopłacony. Pobieraj zadatek lub pełną płatność online: 15 dni za darmo, potem 101,40 € zamiast 169 € w pierwszym roku, plus VAT tam, gdzie obowiązuje. Oferta kończy się za %d godzinę."
+msgstr[1] ""
+"Po późnym odwołaniu ten czas może zostać nieopłacony. Pobieraj zadatek lub pełną płatność online: 15 dni za darmo, potem 101,40 € zamiast 169 € w pierwszym roku, plus VAT tam, gdzie obowiązuje. Oferta kończy się za %d godziny."
+msgstr[2] ""
+"Po późnym odwołaniu ten czas może zostać nieopłacony. Pobieraj zadatek lub pełną płatność online: 15 dni za darmo, potem 101,40 € zamiast 169 € w pierwszym roku, plus VAT tam, gdzie obowiązuje. Oferta kończy się za %d godzin."
+msgstr[3] ""
+"Po późnym odwołaniu ten czas może zostać nieopłacony. Pobieraj zadatek lub pełną płatność online: 15 dni za darmo, potem 101,40 € zamiast 169 € w pierwszym roku, plus VAT tam, gdzie obowiązuje. Oferta kończy się za %d godzin."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Otrzymuj płatność przed wizytą: zadatek lub pełną cenę przy rezerwacji, przez Stripe lub PayPal (obowiązują ich prowizje)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Sprawdzaj dzień z dowolnego miejsca: kalendarz w telefonie, w aplikacji dla personelu"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Dodaj lokalizacje lub sprzedawaj pakiety: dodatki zawarte w Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Używaj na 2 stronach, z priorytetowym wsparciem"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"Rezerwacja to jeszcze nie pieniądze. Jeśli klient odwoła za późno lub nie przyjdzie, ten czas może zostać pusty i nieopłacony. Z Business możesz pobierać zadatek lub pełną płatność w chwili rezerwacji."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Wypróbuj za darmo przez 15 dni: płacisz dopiero po zakończeniu okresu próbnego i możesz zrezygnować wcześniej."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € za pierwszy rok to 8,45 € miesięcznie plus VAT tam, gdzie obowiązuje, a potem 14,08 € miesięcznie. Zwraca się, gdy dzięki zadatkom oszczędzasz więcej, po odliczeniu prowizji Stripe lub PayPal."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Jeśli potrzebujesz tylko płatności online i aplikacji dla personelu na jednej stronie, Basic kosztuje 89 € rocznie plus VAT tam, gdzie obowiązuje. Jeśli odpowiada Ci płatność w salonie, zostań przy Free: przypomnienia i Google Calendar już tam są."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Otrzymuj płatność przed wizytą"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Zadatki: pobieraj część ceny przy rezerwacji"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Aplikacja dla personelu: kalendarz w telefonie"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Priorytetowe wsparcie, gdy potrzebujesz pomocy"

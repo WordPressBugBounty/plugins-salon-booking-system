@@ -17761,3 +17761,122 @@ msgstr "Introdu cheia ta de licență"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "Serverul de licențe nu a putut fi contactat. Încearcă din nou peste câteva minute."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Deja %s programare online: 40%% reducere la Business Plan"
+msgstr[1] "Deja %s programări online: 40%% reducere la Business Plan"
+msgstr[2] "Deja %s de programări online: 40%% reducere la Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Reducerea ta de 40%% la Business Plan se încheie în %d oră."
+msgstr[1] "Reducerea ta de 40%% la Business Plan se încheie în %d ore."
+msgstr[2] "Reducerea ta de 40%% la Business Plan se încheie în %d de ore."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Ultima %d oră: 40%% reducere la Business Plan"
+msgstr[1] "Ultimele %d ore: 40%% reducere la Business Plan"
+msgstr[2] "Ultimele %d de ore: 40%% reducere la Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Primești acest mesaj deoarece Salon Booking System este instalat pe %s, iar aceasta este adresa de e-mail a administratorului site-ului."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Îți vom reaminti o singură dată, cu o zi înainte de încheierea ofertei; dacă nu dorești, alege „Nu, mulțumesc” în plugin."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Acesta este ultimul mesaj despre această ofertă. Dacă ai cumpărat deja planul, îl poți ignora."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Alege avansul: o sumă fixă sau un procent"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Clienții plătesc în avans mai multe vizite"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "%s programare online până acum. Cu Business poți cere un avans"
+msgstr[1] "%s programări online până acum. Cu Business poți cere un avans"
+msgstr[2] "%s de programări online până acum. Cu Business poți cere un avans"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"O anulare târzie poate lăsa un interval neplătit. Încasează online un avans sau plata integrală: gratuit 15 zile, apoi 101,40 € în loc de 169 € în primul an, plus TVA acolo unde se aplică. Oferta se încheie în %d oră."
+msgstr[1] ""
+"O anulare târzie poate lăsa un interval neplătit. Încasează online un avans sau plata integrală: gratuit 15 zile, apoi 101,40 € în loc de 169 € în primul an, plus TVA acolo unde se aplică. Oferta se încheie în %d ore."
+msgstr[2] ""
+"O anulare târzie poate lăsa un interval neplătit. Încasează online un avans sau plata integrală: gratuit 15 zile, apoi 101,40 € în loc de 169 € în primul an, plus TVA acolo unde se aplică. Oferta se încheie în %d de ore."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Încasează înainte de vizită: un avans sau prețul integral la programare, cu Stripe sau PayPal (se aplică comisioanele lor)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr "Vezi ziua de oriunde: agenda pe telefon, cu aplicația pentru personal"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Adaugă locații sau vinde pachete: add-on-urile incluse în Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Folosește-l pe 2 site-uri, cu suport prioritar"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"O programare nu înseamnă încă bani. Dacă clientul anulează târziu sau nu vine, intervalul poate rămâne liber și neplătit. Cu Business poți cere un avans sau plata integrală în momentul programării."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Încearcă gratuit 15 zile: plătești doar când se termină perioada de probă și poți anula înainte."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € în primul an înseamnă 8,45 € pe lună plus TVA acolo unde se aplică, apoi 14,08 € pe lună. Își acoperă costul când avansurile te ajută să economisești mai mult de atât, după comisioanele Stripe sau PayPal."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Dacă ai nevoie doar de plăți online și de aplicația pentru personal pe un singur site, Basic costă 89 € pe an plus TVA acolo unde se aplică. Dacă îți convine plata la salon, rămâi pe Free: mementourile și Google Calendar sunt deja incluse."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Încasează înainte de vizită"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Avansuri: încasează o parte din preț la programare"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Aplicația pentru personal: agenda pe telefon"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Suport prioritar când ai nevoie de ajutor"

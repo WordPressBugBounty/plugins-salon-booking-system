@@ -17767,3 +17767,106 @@ msgstr "ライセンスキーを入力"
 #: src/SLN/Update/Manager.php:1404
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr "ライセンスサーバーに接続できませんでした。数分後にもう一度お試しください。"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "オンライン予約がすでに %s 件：Business Plan が40%%オフ"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Business Plan の40%%オフは残り %d 時間で終了します。"
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "残り %d 時間：Business Plan が40%%オフ"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"%s に Salon Booking System がインストールされており、このアドレスがサイト管理者のメールアドレスであるため、このメールをお送りしています。"
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr "特典終了の前日に一度だけお知らせします。不要な場合は、プラグインで「結構です」を選択してください。"
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr "この特典に関する最後のメールです。すでにプランを購入済みの場合は、無視してください。"
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "デポジットを選択：定額または割合"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "お客様が数回分の来店料金を前払いします"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "オンライン予約はこれまでに %s 件。Business ならデポジットを受け取れます"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"直前のキャンセルで、その時間が無収入になることがあります。デポジットまたは全額をオンラインで受け取りましょう。15日間無料、その後の初年度は €169 のところ €101.40（該当する場合はVAT別）。オファーは残り %d 時間で終了します。"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr "来店前に代金を受け取る：予約時にデポジットまたは全額を、Stripe か PayPal で（各社の手数料がかかります）"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr "どこからでも1日の予定を確認：スタッフ用アプリで、予定表をスマホに"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "店舗の追加や回数券・パッケージの販売：Business に含まれるアドオン"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "2サイトで利用可能、優先サポート付き"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"予約はまだ売上ではありません。お客様が直前にキャンセルしたり来店しなかったりすると、その時間は空いたまま、料金も入らないことがあります。Business なら、予約時にデポジットまたは全額を受け取れます。"
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr "15日間無料でお試しください。お支払いは試用期間の終了時のみで、それまではいつでもキャンセルできます。"
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"初年度の €101.40 は月あたり €8.45（該当する場合はVAT別）、その後は月 €14.08 です。Stripe や PayPal の手数料を差し引いても、デポジットで防げる損失がこれを上回れば元が取れます。"
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"1サイトでオンライン決済とスタッフ用アプリだけが必要なら、Basic は年間 €89（該当する場合はVAT別）です。店頭でのお支払いで問題なければ、Free のままで大丈夫です。リマインダーと Google Calendar はすでに使えます。"
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "来店前に代金を受け取る"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "デポジット：予約時に料金の一部を受け取る"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "スタッフ用アプリ：予定表をスマホに"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "困ったときは優先サポート"

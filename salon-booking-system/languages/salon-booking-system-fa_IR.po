@@ -18074,3 +18074,117 @@ msgstr "کلید مجوز خود را وارد کنید"
 #: src/SLN/Update/Manager.php:1404
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr "اتصال به سرور مجوز ممکن نشد. لطفاً چند دقیقه دیگر دوباره تلاش کنید."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "تاکنون %s رزرو آنلاین: ۴۰٪ تخفیف Business Plan"
+msgstr[1] "تاکنون %s رزرو آنلاین: ۴۰٪ تخفیف Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "تخفیف ۴۰٪ شما برای Business Plan تا %d ساعت دیگر به پایان می‌رسد."
+msgstr[1] "تخفیف ۴۰٪ شما برای Business Plan تا %d ساعت دیگر به پایان می‌رسد."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "آخرین %d ساعت: ۴۰٪ تخفیف Business Plan"
+msgstr[1] "آخرین %d ساعت: ۴۰٪ تخفیف Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"این پیام را دریافت می‌کنید چون Salon Booking System روی %s نصب است و این نشانی ایمیل مدیر سایت است."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"فقط یک بار، روز پیش از پایان پیشنهاد، به شما یادآوری می‌کنیم. اگر نمی‌خواهید، در افزونه «نه، ممنون» را انتخاب کنید."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"این آخرین پیام درباره این پیشنهاد است. اگر طرح را قبلاً خریده‌اید، می‌توانید آن را نادیده بگیرید."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "بیعانه را انتخاب کنید: مبلغ ثابت یا درصدی"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "مشتریان هزینه چند مراجعه را از پیش می‌پردازند"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "تاکنون %s رزرو آنلاین. با Business می‌توانید بیعانه دریافت کنید"
+msgstr[1] "تاکنون %s رزرو آنلاین. با Business می‌توانید بیعانه دریافت کنید"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"لغو دیرهنگام می‌تواند آن ساعت را بدون درآمد بگذارد. بیعانه یا کل مبلغ را آنلاین دریافت کنید: ۱۵ روز رایگان، سپس در سال اول ۱۰۱٫۴۰ یورو به جای ۱۶۹ یورو، به‌علاوه مالیات بر ارزش افزوده در صورت شمول. این پیشنهاد تا %d ساعت دیگر به پایان می‌رسد."
+msgstr[1] ""
+"لغو دیرهنگام می‌تواند آن ساعت را بدون درآمد بگذارد. بیعانه یا کل مبلغ را آنلاین دریافت کنید: ۱۵ روز رایگان، سپس در سال اول ۱۰۱٫۴۰ یورو به جای ۱۶۹ یورو، به‌علاوه مالیات بر ارزش افزوده در صورت شمول. این پیشنهاد تا %d ساعت دیگر به پایان می‌رسد."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"پیش از مراجعه پول خود را دریافت کنید: بیعانه یا کل مبلغ هنگام رزرو، با Stripe یا PayPal (کارمزد آن‌ها اعمال می‌شود)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr "روز کاری را از هر جا ببینید: تقویم روی گوشی شما، با اپلیکیشن کارکنان"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr ""
+"شعبه اضافه کنید یا بسته بفروشید: افزونه‌هایی که در Business گنجانده شده‌اند"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "در ۲ سایت استفاده کنید، با پشتیبانی اولویت‌دار"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"رزرو هنوز به معنی دریافت پول نیست. اگر مشتری دیر لغو کند یا نیاید، آن ساعت ممکن است خالی و بدون درآمد بماند. با Business می‌توانید هنگام رزرو بیعانه یا کل مبلغ را دریافت کنید."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"۱۵ روز رایگان امتحان کنید: فقط پس از پایان دوره آزمایشی پرداخت می‌کنید و پیش از آن می‌توانید لغو کنید."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"۱۰۱٫۴۰ یورو در سال اول یعنی ماهانه ۸٫۴۵ یورو به‌علاوه مالیات بر ارزش افزوده در صورت شمول، و پس از آن ماهانه ۱۴٫۰۸ یورو. وقتی بیعانه‌ها پس از کسر کارمزد Stripe یا PayPal بیش از این مبلغ برایتان صرفه‌جویی کنند، هزینه‌اش جبران می‌شود."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"اگر فقط پرداخت آنلاین و اپلیکیشن کارکنان را برای یک سایت می‌خواهید، Basic سالانه ۸۹ یورو به‌علاوه مالیات بر ارزش افزوده در صورت شمول است. اگر پرداخت در سالن برایتان مناسب است، در Free بمانید: یادآوری‌ها و Google Calendar همین حالا در آن هست."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "پیش از مراجعه پول خود را دریافت کنید"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "بیعانه: بخشی از مبلغ را هنگام رزرو دریافت کنید"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "اپلیکیشن کارکنان: تقویم روی گوشی شما"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "پشتیبانی اولویت‌دار وقتی به کمک نیاز دارید"

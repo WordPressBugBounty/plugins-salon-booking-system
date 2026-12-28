@@ -17665,3 +17665,111 @@ msgstr "ป้อนคีย์ใบอนุญาตของคุณ"
 #: src/SLN/Update/Manager.php:1404
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr "ไม่สามารถเชื่อมต่อเซิร์ฟเวอร์ใบอนุญาตได้ โปรดลองอีกครั้งในอีกสักครู่"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "มีการจองออนไลน์แล้ว %s รายการ: ลด 40%% สำหรับ Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "ส่วนลด 40%% ของคุณสำหรับ Business Plan จะสิ้นสุดใน %d ชั่วโมง"
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "%d ชั่วโมงสุดท้าย: ลด 40%% สำหรับ Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"คุณได้รับข้อความนี้เนื่องจาก Salon Booking System ติดตั้งอยู่บน %s และอีเมลนี้เป็นอีเมลของผู้ดูแลเว็บไซต์"
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"เราจะเตือนคุณเพียงครั้งเดียว หนึ่งวันก่อนข้อเสนอสิ้นสุด หากไม่ต้องการ ให้เลือก \"ไม่ล่ะ ขอบคุณ\" ในปลั๊กอิน"
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"นี่คือข้อความสุดท้ายเกี่ยวกับข้อเสนอนี้ หากคุณซื้อแพ็กเกจแล้ว ไม่ต้องสนใจข้อความนี้"
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "เลือกเงินมัดจำ: จำนวนคงที่หรือเปอร์เซ็นต์"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "ลูกค้าจ่ายล่วงหน้าสำหรับการมาใช้บริการหลายครั้ง"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] ""
+"มีการจองออนไลน์แล้ว %s รายการ ด้วย Business คุณสามารถเรียกเก็บเงินมัดจำได้"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"การยกเลิกกระชั้นชิดอาจทำให้ช่วงเวลานั้นไม่ได้เงิน รับเงินมัดจำหรือเต็มจำนวนทางออนไลน์: ฟรี 15 วัน จากนั้นปีแรก €101.40 แทน €169 บวก VAT ในกรณีที่ต้องชำระ ข้อเสนอจะสิ้นสุดใน %d ชั่วโมง"
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"รับเงินก่อนลูกค้ามา: เงินมัดจำหรือราคาเต็มตอนจอง ผ่าน Stripe หรือ PayPal (มีค่าธรรมเนียมของผู้ให้บริการ)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr "ดูตารางของวันได้จากทุกที่: ตารางนัดบนโทรศัพท์ของคุณ ด้วยแอปพนักงาน"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "เพิ่มสาขาหรือขายแพ็กเกจ: ส่วนเสริมที่รวมอยู่ใน Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "ใช้ได้ 2 เว็บไซต์ พร้อมการสนับสนุนแบบเร่งด่วน"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"การจองยังไม่ใช่เงิน หากลูกค้ายกเลิกช้าหรือไม่มา ช่วงเวลานั้นอาจว่างเปล่าและไม่ได้เงิน ด้วย Business คุณสามารถเรียกเก็บเงินมัดจำหรือเต็มจำนวนตอนที่ลูกค้าจอง"
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"ทดลองใช้ฟรี 15 วัน: จ่ายเมื่อหมดช่วงทดลองเท่านั้น และยกเลิกก่อนหน้านั้นได้"
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"€101.40 ในปีแรกเท่ากับเดือนละ €8.45 บวก VAT ในกรณีที่ต้องชำระ จากนั้นเดือนละ €14.08 จะคุ้มทุนเมื่อเงินมัดจำช่วยให้คุณประหยัดได้มากกว่านั้น หลังหักค่าธรรมเนียม Stripe หรือ PayPal"
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"หากคุณต้องการเพียงการชำระเงินออนไลน์และแอปพนักงานสำหรับหนึ่งเว็บไซต์ Basic ราคาปีละ €89 บวก VAT ในกรณีที่ต้องชำระ หากการจ่ายที่ร้านเหมาะกับคุณอยู่แล้ว ใช้ Free ต่อไปได้: มีการแจ้งเตือนและ Google Calendar อยู่แล้ว"
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "รับเงินก่อนลูกค้ามา"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "เงินมัดจำ: เก็บเงินบางส่วนของราคาตอนจอง"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "แอปพนักงาน: ตารางนัดบนโทรศัพท์ของคุณ"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "การสนับสนุนแบบเร่งด่วนเมื่อคุณต้องการความช่วยเหลือ"

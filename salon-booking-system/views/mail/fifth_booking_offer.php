@@ -1,21 +1,23 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 /**
- * 5th front-end booking offer e-mail (Free edition, sent once to the site administrator).
+ * 5th front-end booking offer e-mail (Free edition): the offer, then one reminder the day before it ends.
  *
  * @var string $site      site name
  * @var string $deadline  offer deadline, formatted
  * @var string $offer_url signed offer link
  * @var string $off_url   plugin admin page
  * @var int    $count     front-end bookings so far
+ * @var int    $hours     hours left
+ * @var bool   $is_reminder
+ * @var bool   $will_remind a reminder will follow this e-mail
  */
-$sln_cta  = add_query_arg( 'src', 'email', $offer_url );
+$sln_cta  = add_query_arg( 'src', $is_reminder ? 'reminder' : 'email', $offer_url );
 $sln_feat = array(
-	__( 'Take payments and deposits online with Stripe and PayPal', 'salon-booking-system' ),
-	__( 'The staff mobile app to manage the agenda from the phone', 'salon-booking-system' ),
-	__( 'All add-ons included: SMS and WhatsApp reminders, Google Calendar, Communicator, Dynamic Pricing and more', 'salon-booking-system' ),
-	__( 'Multi-location, white label and the AI Setup Assistant, on 2 sites', 'salon-booking-system' ),
-	__( 'Priority human support', 'salon-booking-system' ),
+	__( 'Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)', 'salon-booking-system' ),
+	__( 'See the day from anywhere: the agenda on your phone, with the staff app', 'salon-booking-system' ),
+	__( 'Add locations or sell packages: the add-ons included in Business', 'salon-booking-system' ),
+	__( 'Use it on 2 sites, with priority support', 'salon-booking-system' ),
 );
 ?>
 <!DOCTYPE html>
@@ -35,14 +37,24 @@ $sln_feat = array(
 		</div>
 	</td></tr>
 	<tr><td style="padding:28px 32px 8px;font-size:16px;line-height:1.6">
-		<p style="margin:0 0 16px"><?php esc_html_e( 'Your customers are already booking by themselves. It is the right moment to get even more from your booking system.', 'salon-booking-system' ); ?></p>
-		<p style="margin:0 0 8px"><strong><?php esc_html_e( 'For you, only for the next 72 hours: 40% off the Business Plan.', 'salon-booking-system' ); ?></strong></p>
+		<p style="margin:0 0 16px"><?php esc_html_e( 'A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book.', 'salon-booking-system' ); ?></p>
+		<p style="margin:0 0 8px"><strong><?php
+			if ( $is_reminder ) {
+				/* translators: %d: hours left */
+				echo esc_html( sprintf( _n( 'Your 40%% discount on the Business Plan ends in %d hour.', 'Your 40%% discount on the Business Plan ends in %d hours.', $hours, 'salon-booking-system' ), $hours ) );
+			} else {
+				esc_html_e( 'For you, only for the next 72 hours: 40% off the Business Plan.', 'salon-booking-system' );
+			}
+			?></strong></p>
 		<p style="margin:0 0 20px;font-size:28px;font-weight:700;color:#2171B1"><?php echo esc_html( '€' . number_format_i18n( 101.40, 2 ) ); ?> <span style="font-size:16px;font-weight:400;color:#8c8f94;text-decoration:line-through">€169</span> <span style="font-size:14px;font-weight:400;color:#50575e"><?php esc_html_e( 'first year', 'salon-booking-system' ); ?></span></p>
+		<p style="margin:0 0 20px"><?php esc_html_e( 'Try it free for 15 days: you pay only when the trial ends, and you can cancel before then.', 'salon-booking-system' ); ?></p>
+		<p style="margin:0 0 20px"><?php esc_html_e( '€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees.', 'salon-booking-system' ); ?></p>
 		<ul style="margin:0 0 24px;padding-left:20px">
 			<?php foreach ( $sln_feat as $sln_f ) : ?>
 				<li style="margin:0 0 6px"><?php echo esc_html( $sln_f ); ?></li>
 			<?php endforeach; ?>
 		</ul>
+		<p style="margin:0 0 24px;font-size:14px;color:#50575e"><?php esc_html_e( 'If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there.', 'salon-booking-system' ); ?></p>
 		<p style="margin:0 0 12px;text-align:center">
 			<a href="<?php echo esc_url( $sln_cta ); ?>" style="display:inline-block;background:#2171B1;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 28px;border-radius:8px"><?php esc_html_e( 'Get Business at 40% off', 'salon-booking-system' ); ?></a>
 		</p>
@@ -56,8 +68,15 @@ $sln_feat = array(
 	</td></tr>
 	<tr><td style="padding:16px 32px 24px;border-top:1px solid #e5e7eb;font-size:12px;line-height:1.5;color:#8c8f94">
 		<?php
-		/* translators: %s: site name */
-		echo esc_html( sprintf( __( 'You receive this one-time message because Salon Booking System is installed on %s and this address is the site administrator e-mail. We will not send it again.', 'salon-booking-system' ), $site ) );
+		if ( $is_reminder ) {
+			esc_html_e( 'This is the last message about this offer. If you have already bought the plan, you can ignore it.', 'salon-booking-system' );
+		} else {
+			/* translators: %s: site name */
+			echo esc_html( sprintf( __( 'You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail.', 'salon-booking-system' ), $site ) );
+			if ( $will_remind ) {
+				echo ' ' . esc_html__( 'We will remind you once, the day before the offer ends; to avoid it, choose "No thanks" in the plugin.', 'salon-booking-system' );
+			}
+		}
 		?>
 		<a href="<?php echo esc_url( $off_url ); ?>" style="color:#8c8f94"><?php esc_html_e( 'Open Salon Booking System', 'salon-booking-system' ); ?></a>
 	</td></tr>

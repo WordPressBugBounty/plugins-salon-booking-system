@@ -18232,3 +18232,118 @@ msgstr "Adja meg a licenckulcsát"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "A licenckiszolgáló nem érhető el. Kérjük, próbálja újra néhány perc múlva."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Már %s online foglalás: 40%% kedvezmény a Business Planre"
+msgstr[1] "Már %s online foglalás: 40%% kedvezmény a Business Planre"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "A Business Planre szóló 40%%-os kedvezményed %d óra múlva lejár."
+msgstr[1] "A Business Planre szóló 40%%-os kedvezményed %d óra múlva lejár."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Utolsó %d óra: 40%% kedvezmény a Business Planre"
+msgstr[1] "Utolsó %d óra: 40%% kedvezmény a Business Planre"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Ezt az üzenetet azért kapod, mert a Salon Booking System telepítve van ezen a webhelyen: %s, és ez a webhely adminisztrátorának e-mail-címe."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Egyszer emlékeztetünk rá, az ajánlat vége előtti napon. Ha ezt nem szeretnéd, válaszd a bővítményben a „Köszönöm, nem” lehetőséget."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Ez az utolsó üzenet erről az ajánlatról. Ha már megvásároltad a csomagot, hagyd figyelmen kívül."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Válaszd ki az előleget: fix összeg vagy százalék"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Az ügyfelek több alkalmat fizetnek ki előre"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "Eddig %s online foglalás. A Business csomaggal előleget is kérhetsz"
+msgstr[1] "Eddig %s online foglalás. A Business csomaggal előleget is kérhetsz"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Egy késői lemondás miatt az időpont kifizetetlen maradhat. Kérj online előleget vagy teljes fizetést: 15 napig ingyen, utána az első évben 169 € helyett 101,40 €, plusz áfa, ahol fizetendő. Az ajánlat %d óra múlva lejár."
+msgstr[1] ""
+"Egy késői lemondás miatt az időpont kifizetetlen maradhat. Kérj online előleget vagy teljes fizetést: 15 napig ingyen, utána az első évben 169 € helyett 101,40 €, plusz áfa, ahol fizetendő. Az ajánlat %d óra múlva lejár."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Kapd meg a pénzed a látogatás előtt: előleget vagy a teljes árat már foglaláskor, Stripe-pal vagy PayPallal (a díjaik érvényesek)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Lásd a napodat bárhonnan: a naptár a telefonodon, a munkatársi alkalmazással"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr ""
+"Adj hozzá új helyszíneket vagy árulj bérleteket: a Business csomagban benne lévő bővítmények"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Használd 2 weboldalon, kiemelt támogatással"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"A foglalás még nem bevétel. Ha az ügyfél későn mondja le, vagy nem jön el, az az időpont üresen és kifizetetlenül maradhat. A Business csomaggal már foglaláskor kérhetsz előleget vagy teljes fizetést."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Próbáld ki 15 napig ingyen: csak a próbaidő végén fizetsz, és addig bármikor lemondhatod."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"Az első évi 101,40 € havi 8,45 €, plusz áfa, ahol fizetendő, utána havi 14,08 €. Akkor térül meg, ha az előlegekkel ennél többet spórolsz a Stripe vagy PayPal díjainak levonása után."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Ha csak online fizetésre és a munkatársi alkalmazásra van szükséged egy weboldalon, a Basic évi 89 €, plusz áfa, ahol fizetendő. Ha megfelel, hogy a szalonban fizetnek, maradj a Free verziónál: az emlékeztetők és a Google Calendar abban is benne vannak."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Kapd meg a pénzed a látogatás előtt"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Előlegek: szedd be az ár egy részét foglaláskor"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Munkatársi alkalmazás: a naptár a telefonodon"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Kiemelt támogatás, ha segítségre van szükséged"

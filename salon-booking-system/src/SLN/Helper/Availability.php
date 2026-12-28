@@ -1667,6 +1667,14 @@ class SLN_Helper_Availability
         }
 
         if (!empty($availAttsForAllServices)) {
+            // One assistant for the whole booking: with "multiple assistants" off the
+            // summary check (CheckDateAlt::checkDateTimeServicesAndAttendants) refuses
+            // bookings whose services have different assistants. Picking at random per
+            // service gave two services different assistants about half of the time,
+            // and the customer got "Time-slot already booked" on the summary step.
+            $availAttsForAllServices = array_values($availAttsForAllServices);
+            $sharedAttId = $availAttsForAllServices[array_rand($availAttsForAllServices)];
+
             foreach ($bookingServices->getItems() as $bookingService) {
                 $service = $bookingService->getService();
                 if (!$service->isAttendantsEnabled()) {
@@ -1697,10 +1705,14 @@ class SLN_Helper_Availability
                     $flipped = array_flip($availAttsForAllServices);
                     SLN_Plugin::addLog('[Availability-Single] Flipped array: ' . print_r($flipped, true));
                     
-                    $selectedKeys = array_rand($flipped, $countRequired);
-                    // array_rand returns single value if count=1, array if count>1
-                    if (!is_array($selectedKeys)) {
-                        $selectedKeys = array($selectedKeys);
+                    // The booking's shared assistant first, then others at random
+                    // (as SLN_Shortcode_Salon_AttendantStep::dispatchSingle does).
+                    unset($flipped[$sharedAttId]);
+                    $selectedKeys = array($sharedAttId);
+                    if ($countRequired > 1) {
+                        $others = array_rand($flipped, $countRequired - 1);
+                        // array_rand returns single value if count=1, array if count>1
+                        $selectedKeys = array_merge($selectedKeys, is_array($others) ? $others : array($others));
                     }
                     
                     SLN_Plugin::addLog('[Availability-Single] Selected keys from array_rand: ' . print_r($selectedKeys, true));
@@ -1726,9 +1738,8 @@ class SLN_Helper_Availability
                     
                     SLN_Plugin::addLog('[Availability-Single] Assigned ' . count($attendants) . ' attendants (' . implode(', ', $selectedAttIds) . ') for service ' . $service->getName());
                 } else {
-                    // Single attendant for this service
-                    $selectedAttId = $availAttsForAllServices[array_rand($availAttsForAllServices)];
-                    $attendant     = SLN_Plugin::getInstance()->createAttendant($selectedAttId);
+                    // Single attendant for this service: the booking's shared assistant
+                    $attendant = SLN_Plugin::getInstance()->createAttendant($sharedAttId);
                     $bookingService->setAttendant($attendant);
                 }
             }

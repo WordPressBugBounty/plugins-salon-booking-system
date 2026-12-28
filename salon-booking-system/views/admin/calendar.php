@@ -270,8 +270,7 @@ echo expirePopup();
                                     <h3 class="sln-calendar-carousel__headline"><?php esc_html_e( 'Missing revenue from no-shows and cancellations?', 'salon-booking-system' ); ?></h3>
                                     <ul class="sln-calendar-carousel__benefits">
                                         <li><?php esc_html_e( 'Accept deposits via PayPal, Stripe, or Mollie', 'salon-booking-system' ); ?></li>
-                                        <li><?php esc_html_e( 'Reduce no-shows by 67% with upfront payments', 'salon-booking-system' ); ?></li>
-                                        <li><?php esc_html_e( 'Automated refund handling', 'salon-booking-system' ); ?></li>
+                                        <li><?php esc_html_e( 'Choose the deposit: a fixed amount or a percentage', 'salon-booking-system' ); ?></li>
                                     </ul>
                                     <p class="sln-calendar-carousel__proof"><?php esc_html_e( 'Trusted by 2,000+ salon professionals worldwide', 'salon-booking-system' ); ?></p>
                                     <a href="<?php echo admin_url('admin.php?page=salon-settings&tab=payments'); ?>" class="sln-calendar-carousel__cta">
@@ -339,7 +338,7 @@ echo expirePopup();
                                         <li><?php esc_html_e( 'Offer membership programs', 'salon-booking-system' ); ?></li>
                                         <li><?php esc_html_e( 'Increase revenue with recurring bookings', 'salon-booking-system' ); ?></li>
                                     </ul>
-                                    <p class="sln-calendar-carousel__proof"><?php esc_html_e( 'Boost revenue by 40% with packages', 'salon-booking-system' ); ?></p>
+                                    <p class="sln-calendar-carousel__proof"><?php esc_html_e( 'Clients pay for several visits in advance', 'salon-booking-system' ); ?></p>
                                     <a href="<?php echo admin_url('admin.php?page=salon-extensions'); ?>" class="sln-calendar-carousel__cta">
                                         <?php esc_html_e( 'Discover Package Solutions', 'salon-booking-system' ); ?>
                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -906,8 +905,11 @@ echo expirePopup();
         $firstBookingChecklist = new SLN_Admin_FirstBookingChecklist($plugin);
         // One banner at a time: the checklist can outlive the first bookings while only the sample service exists.
         if (!$firstBookingChecklist->showCalendarBanner()) {
-            $reviewRequest = new SLN_Admin_ReviewRequest($plugin);
-            $reviewRequest->showCalendarBanner();
+            $fifthBookingOffer = new SLN_Admin_FifthBookingOffer($plugin);
+            if (!$fifthBookingOffer->showCalendarBanner()) {
+                $reviewRequest = new SLN_Admin_ReviewRequest($plugin);
+                $reviewRequest->showCalendarBanner();
+            }
         }
         ?>
         <div class="row">

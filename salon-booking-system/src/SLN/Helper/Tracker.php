@@ -292,6 +292,20 @@ class SLN_Helper_Tracker
         self::sendFirstBooking();
     }
 
+    /**
+     * 5th-booking offer: shown, dismissed or reminded. The caller sends each one once per site.
+     *
+     * @param string $action shown|dismissed|reminded
+     */
+    public static function sendOffer($action)
+    {
+        if (!self::isOperationalPingEnabled() || !in_array($action, array('shown', 'dismissed', 'reminded'), true)) {
+            return;
+        }
+
+        self::ping('offer', array('action_type' => $action));
+    }
+
     public static function sendReviewPromptShown()
     {
         if (!self::isOperationalPingEnabled()) {

@@ -18157,3 +18157,129 @@ msgstr "Zadajte svoj licenčný kľúč"
 msgid "Could not reach the licence server. Please try again in a few minutes."
 msgstr ""
 "Licenčný server nie je dostupný. Skúste to prosím znova o niekoľko minút."
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far: 40%% off the Business Plan"
+msgid_plural "%s online bookings so far: 40%% off the Business Plan"
+msgstr[0] "Už %s online rezervácia: zľava 40 %% na Business Plan"
+msgstr[1] "Už %s online rezervácie: zľava 40 %% na Business Plan"
+msgstr[2] "Už %s online rezervácií: zľava 40 %% na Business Plan"
+msgstr[3] "Už %s online rezervácií: zľava 40 %% na Business Plan"
+
+#: views/mail/fifth_booking_offer.php:45
+msgid "Your 40%% discount on the Business Plan ends in %d hour."
+msgid_plural "Your 40%% discount on the Business Plan ends in %d hours."
+msgstr[0] "Vaša zľava 40 %% na Business Plan končí o %d hodinu."
+msgstr[1] "Vaša zľava 40 %% na Business Plan končí o %d hodiny."
+msgstr[2] "Vaša zľava 40 %% na Business Plan končí o %d hodiny."
+msgstr[3] "Vaša zľava 40 %% na Business Plan končí o %d hodín."
+
+#. translators: %d: hours left
+#: src/SLN/Admin/FifthBookingOffer.php:187
+msgid "Last %d hour: 40%% off the Business Plan"
+msgid_plural "Last %d hours: 40%% off the Business Plan"
+msgstr[0] "Posledná %d hodina: zľava 40 %% na Business Plan"
+msgstr[1] "Posledné %d hodiny: zľava 40 %% na Business Plan"
+msgstr[2] "Posledných %d hodiny: zľava 40 %% na Business Plan"
+msgstr[3] "Posledných %d hodín: zľava 40 %% na Business Plan"
+
+#. translators: %s: site name
+#: views/mail/fifth_booking_offer.php:73
+msgid "You receive this message because Salon Booking System is installed on %s and this address is the site administrator e-mail."
+msgstr ""
+"Túto správu dostávate, pretože Salon Booking System je nainštalovaný na %s a toto je e-mail správcu webu."
+
+#: views/mail/fifth_booking_offer.php:75
+msgid "We will remind you once, the day before the offer ends; to avoid it, choose \"No thanks\" in the plugin."
+msgstr ""
+"Pripomenieme vám to raz, deň pred koncom ponuky. Ak to nechcete, zvoľte v plugine „Nie, ďakujem“."
+
+#: views/mail/fifth_booking_offer.php:70
+msgid "This is the last message about this offer. If you have already bought the plan, you can ignore it."
+msgstr ""
+"Toto je posledná správa o tejto ponuke. Ak ste si plán už kúpili, môžete ju ignorovať."
+
+#: views/admin/calendar.php:273
+msgid "Choose the deposit: a fixed amount or a percentage"
+msgstr "Zvoľte zálohu: pevnú sumu alebo percento"
+
+#: views/admin/calendar.php:341
+msgid "Clients pay for several visits in advance"
+msgstr "Zákazníci platia za niekoľko návštev vopred"
+
+#. translators: %s: number of online bookings
+#: views/admin/_fifth_booking_offer.php:17
+msgid "%s online booking so far. With Business you can ask for a deposit"
+msgid_plural "%s online bookings so far. With Business you can ask for a deposit"
+msgstr[0] "Zatiaľ %s online rezervácia. S Business môžete žiadať zálohu"
+msgstr[1] "Zatiaľ %s online rezervácie. S Business môžete žiadať zálohu"
+msgstr[2] "Zatiaľ %s online rezervácie. S Business môžete žiadať zálohu"
+msgstr[3] "Zatiaľ %s online rezervácií. S Business môžete žiadať zálohu"
+
+#. translators: %d: hours left
+#: views/admin/_fifth_booking_offer.php:26
+msgid "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hour."
+msgid_plural "A late cancellation can leave time unpaid. Take a deposit or full payment online: free for 15 days, then €101.40 instead of €169 the first year, plus VAT where due. Offer ends in %d hours."
+msgstr[0] ""
+"Pri neskorom zrušení môže čas zostať nezaplatený. Vyberajte zálohu alebo celú platbu online: 15 dní zadarmo, potom 101,40 € namiesto 169 € v prvom roku, plus DPH, ak sa účtuje. Ponuka končí o %d hodinu."
+msgstr[1] ""
+"Pri neskorom zrušení môže čas zostať nezaplatený. Vyberajte zálohu alebo celú platbu online: 15 dní zadarmo, potom 101,40 € namiesto 169 € v prvom roku, plus DPH, ak sa účtuje. Ponuka končí o %d hodiny."
+msgstr[2] ""
+"Pri neskorom zrušení môže čas zostať nezaplatený. Vyberajte zálohu alebo celú platbu online: 15 dní zadarmo, potom 101,40 € namiesto 169 € v prvom roku, plus DPH, ak sa účtuje. Ponuka končí o %d hodiny."
+msgstr[3] ""
+"Pri neskorom zrušení môže čas zostať nezaplatený. Vyberajte zálohu alebo celú platbu online: 15 dní zadarmo, potom 101,40 € namiesto 169 € v prvom roku, plus DPH, ak sa účtuje. Ponuka končí o %d hodín."
+
+#: views/mail/fifth_booking_offer.php:17
+msgid "Get paid before the visit: a deposit or the full price at booking, with Stripe or PayPal (their fees apply)"
+msgstr ""
+"Získajte peniaze pred návštevou: zálohu alebo celú cenu pri rezervácii, cez Stripe alebo PayPal (účtujú sa ich poplatky)"
+
+#: views/mail/fifth_booking_offer.php:18
+msgid "See the day from anywhere: the agenda on your phone, with the staff app"
+msgstr ""
+"Majte prehľad o dni odkiaľkoľvek: kalendár v telefóne vďaka aplikácii pre personál"
+
+#: views/mail/fifth_booking_offer.php:19
+msgid "Add locations or sell packages: the add-ons included in Business"
+msgstr "Pridajte pobočky alebo predávajte balíčky: doplnky v cene Business"
+
+#: views/mail/fifth_booking_offer.php:20
+msgid "Use it on 2 sites, with priority support"
+msgstr "Používajte na 2 weboch, s prednostnou podporou"
+
+#: views/mail/fifth_booking_offer.php:40
+msgid "A booking is not money yet. If the client cancels late or does not come, that time can stay empty and unpaid. With Business, you can ask for a deposit or full payment when they book."
+msgstr ""
+"Rezervácia ešte nie sú peniaze. Ak zákazník zruší neskoro alebo nepríde, ten čas môže zostať prázdny a nezaplatený. S Business môžete žiadať zálohu alebo celú platbu už pri rezervácii."
+
+#: views/mail/fifth_booking_offer.php:50
+msgid "Try it free for 15 days: you pay only when the trial ends, and you can cancel before then."
+msgstr ""
+"Vyskúšajte 15 dní zadarmo: platíte až po skončení skúšobnej doby a dovtedy môžete zrušiť."
+
+#: views/mail/fifth_booking_offer.php:51
+msgid "€101.40 the first year is €8.45 a month plus VAT where due, then €14.08 a month. It pays for itself when deposits save you more than that, after Stripe or PayPal fees."
+msgstr ""
+"101,40 € za prvý rok je 8,45 € mesačne plus DPH, ak sa účtuje, potom 14,08 € mesačne. Oplatí sa, keď vám zálohy ušetria viac než túto sumu, po odpočítaní poplatkov Stripe alebo PayPal."
+
+#: views/mail/fifth_booking_offer.php:57
+msgid "If you only need online payments and the staff app on one site, Basic costs €89 a year plus VAT where due. If paying at the salon suits you, stay on Free: reminders and Google Calendar are already there."
+msgstr ""
+"Ak potrebujete len online platby a aplikáciu pre personál na jednom webe, Basic stojí 89 € ročne plus DPH, ak sa účtuje. Ak vám vyhovuje platenie v salóne, zostaňte pri Free: pripomienky a Google Calendar tam už sú."
+
+#: views/mail/weekly_report/template.php:566
+msgid "Get paid before the visit"
+msgstr "Získajte peniaze pred návštevou"
+
+#: views/mail/weekly_report/template.php:578
+msgid "Deposits: collect part of the price at booking"
+msgstr "Zálohy: vyberte časť ceny pri rezervácii"
+
+#: views/mail/weekly_report/template.php:581
+msgid "Staff app: the agenda on your phone"
+msgstr "Aplikácia pre personál: kalendár v telefóne"
+
+#: views/mail/weekly_report/template.php:584
+msgid "Priority support when you need help"
+msgstr "Prednostná podpora, keď potrebujete pomoc"

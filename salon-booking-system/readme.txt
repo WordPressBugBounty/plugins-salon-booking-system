@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4.8
-Stable tag: 10.33.3
+Stable tag: 10.33.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -392,6 +392,14 @@ PHP 7.4 and above.
 
 == Changelog ==
 
+
+28.12.2026 - 10.33.4
+
+* Fixed: with "Choose an assistant for me" and two or more services, the booking could be refused on the summary with "Time-slot already booked, please start over", because each service got a different assistant. When multiple assistants per booking are off, the same free assistant is now assigned to all the services
+* Improved: on Free sites, the one-time 72-hour Business plan offer after the 5th online booking is also shown on the Dashboard, and as a banner on the Calendar page. The review request waits until the offer has ended
+* Improved: the offer e-mail, the weekly report and the Calendar page now say only what the paid plans add. Some texts listed features that Free already has, such as reminders and Google Calendar, or figures without a source
+* Improved: one reminder e-mail is sent the day before the offer ends. Click "No thanks" on the notice to stop it
+* Changed: on Free sites, the plugin tells salonbookingsystem.com when the offer is shown, closed or its reminder is sent. It sends no customer or booking data, and a coded site ID instead of the site address
 
 26.12.2026 - 10.33.3
 
