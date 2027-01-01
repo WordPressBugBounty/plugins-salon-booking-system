@@ -64,6 +64,7 @@ foreach ($attendants as $attendant) {
         continue;
     }
     if ($attendant->hasServices($services)) {
+        $hasAttendants = true; // also when they are hidden below because busy
         $errors = SLN_Shortcode_Salon_AttendantHelper::validateItem($bookingServices->getItems(), $ah, $attendant);
     if($plugin->getSettings()->get('hide_invalid_attendants_enabled') && !empty($errors)){
         continue;
@@ -75,7 +76,6 @@ foreach ($attendants as $attendant) {
 	    $tmp .= SLN_Shortcode_Salon_AttendantHelper::renderItem($size, $errors, $attendant, null, false, $services);
 	}
 
-    $hasAttendants = true;
     if(is_null($errors)){
 	    $i++;
     }
@@ -101,6 +101,8 @@ $thousandSeparator = $plugin->getSettings()->getThousandSeparator();
     <?php endif ?>
     <?php if ($tmp) : ?>
         <?php echo $tmp ?>
+    <?php elseif (SLN_Helper_BookingFormV2::isEnabled()): ?>
+        <?php include SLN_Helper_BookingFormV2::partial('_attendants_empty'); ?>
     <?php else: ?>
         <div class="alert alert-warning">
             <p><?php echo wp_kses_post(apply_filters('sln.template.shortcode.attendant.emptyAttendantsList', __(

@@ -40,10 +40,10 @@ foreach($fields as $key => $field){
             <?php switch($key){
                 case 'password_confirm':
                 case 'password':
-                    SLN_Form::fieldText("sln[{$key}]", $value, array('required' => true, 'type' => 'password'));
+                    SLN_Form::fieldText("sln[{$key}]", $value, SLN_Helper_BookingFormV2::fieldOptions($key, array('required' => true, 'type' => 'password')));
                     break;
                 case 'email':
-                    SLN_Form::fieldText("sln[{$key}]", $value, array('required' => $field->isRequiredNotHidden(), 'type' => 'email'));
+                    SLN_Form::fieldText("sln[{$key}]", $value, SLN_Helper_BookingFormV2::fieldOptions($key, array('required' => $field->isRequiredNotHidden(), 'type' => 'email')));
                     break;
                 case 'phone': 
                     $prefix = !empty($bb->get('sms_prefix')) ? $bb->get('sms_prefix') : $plugin->getSettings()->get('sms_prefix');
@@ -66,6 +66,10 @@ foreach($fields as $key => $field){
 
                             $additional_opts[2]['type'] = 'text';
 
+                        }
+                        if ($type === 'text') {
+                            // New booking form design: phone keypad and browser autofill.
+                            $additional_opts[2] = SLN_Helper_BookingFormV2::fieldOptions($key, $additional_opts[2]);
                         }
                         $method_name ='field'.ucfirst($type);
                         if($type == 'checkbox'){

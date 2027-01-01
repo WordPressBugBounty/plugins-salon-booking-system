@@ -3329,7 +3329,7 @@
             "section": "Last step note",
             "path": "admin.php?page=salon-settings&tab=checkout",
             "type": "textarea",
-            "default": "You will receive a booking confirmation by email.If you do not receive an email in 5 minutes, check your Junk Mail or Spam Folder. If you need to change your reservation, please call <strong>[SALON PHONE]</strong> or send an e-mail to <strong>[SALON EMAIL]</strong>.",
+            "default": "You will receive a booking confirmation by email. If you do not receive an email in 5 minutes, check your Junk Mail or Spam Folder. If you need to change your reservation, please call <strong>[SALON PHONE]</strong> or send an e-mail to <strong>[SALON EMAIL]</strong>.",
             "allowed": null,
             "allowed_range": null,
             "allowed_source": null,

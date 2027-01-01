@@ -10397,7 +10397,7 @@ msgstr "I clienti ottengono punti"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:224
 msgid "User %s has been logged out."
-msgstr "La prenotazione #%1$s è stata riprogrammata da %2$s"
+msgstr "L'utente %s è stato disconnesso."
 
 #: src/SLB_Discount/Admin/DiscountsHistoryList.php:113
 msgid "No usages found."
@@ -13884,7 +13884,7 @@ msgstr "Salva senza il controllo"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:938
 msgid "Booking for %s has been moved to trash."
-msgstr "La prenotazione #%1$s è stata riprogrammata da %2$s"
+msgstr "La prenotazione di %s è stata spostata nel cestino."
 
 #: src/SLN/Metabox/Booking.php:942
 msgid "Restore booking"
@@ -24355,3 +24355,111 @@ msgstr "App per lo staff: l'agenda sul telefono"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Assistenza prioritaria quando ti serve aiuto"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Nuovo design del modulo di prenotazione"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Un modulo di prenotazione più semplice, pensato prima di tutto per il telefono. Si adatta a ogni larghezza, quindi la dimensione scelta sopra non viene usata. Passaggi, campi e add-on restano gli stessi."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Inviato con %s, come nelle impostazioni generali"
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Nessun assistente è libero a quell'ora"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Chi offre questi servizi è occupato. Cambia i servizi oppure torna indietro e scegli un altro giorno o un'altra ora."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Nessun assistente offre questo servizio"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Al momento nessuno può essere prenotato online per %s. Scegli un altro servizio."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Nessuno può fare questi servizi insieme"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"%1$s e %2$s non hanno un assistente in comune. Togli un servizio o prenotali separatamente."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Nessun assistente disponibile"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Cambia i servizi"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Aggiungi una nota"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Hai un codice sconto?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Abbiamo inviato i dettagli a %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Ricevuta della prenotazione"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "N. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "Da pagare in salone"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Pagato online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Acconto pagato online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Le mie prenotazioni"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Prenota un altro appuntamento"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s a persona"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Più persone di seguito"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Scegli la durata"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Il prezzo dipende dall'assistente"

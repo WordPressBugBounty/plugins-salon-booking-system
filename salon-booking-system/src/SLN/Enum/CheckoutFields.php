@@ -2,6 +2,12 @@
 // phpcs:ignoreFile WordPress.WP.I18n.TextDomainMismatch
 class SLN_Enum_CheckoutFields
 {
+    /**
+     * Booking data and the checkout's own fields: a custom field with one of these
+     * keys would overwrite them with what the customer typed.
+     */
+    const RESERVED_KEYS = array('date', 'time', 'services', 'service', 'attendants', 'attendant', 'amount', 'deposit', 'status', 'duration', 'discounts', 'note', 'admin_note', 'tips', 'shop', 'lang', 'origin', 'fb_id', 'sms_prefix', 'password', 'password_confirm', 'no_user_account', 'services_resources', 'soap_notes');
+
     static  $settings = [];
     static protected $fields = [];
     
@@ -76,6 +82,34 @@ class SLN_Enum_CheckoutFields
         self::$cache = [];
         self::$fields = self::createFields();
         self::update_wpml(SLN_Plugin::getInstance()->getSettings()->get('checkout_fields'));
+    }
+
+    /**
+     * Give new fields that use a reserved key a key of their own (same rule as
+     * js/admin/checkout-fields.js). Fields already saved keep theirs: bookings store
+     * their values under it.
+     *
+     * @param array $fields   Fields about to be saved, by key.
+     * @param mixed $existing Fields saved now, by key.
+     * @return array
+     */
+    static function renameReservedKeys(array $fields, $existing){
+        $existing = is_array($existing) ? $existing : array();
+        $ret = array();
+        foreach ($fields as $key => $field) {
+            if (in_array((string) $key, self::RESERVED_KEYS, true) && !isset($existing[$key])) {
+                $base = $key . '_field';
+                $key  = $base;
+                for ($i = 2; isset($fields[$key]) || isset($existing[$key]) || isset($ret[$key]); $i++) {
+                    $key = $base . '_' . $i;
+                }
+                if (is_array($field) && isset($field['key'])) {
+                    $field['key'] = $key;
+                }
+            }
+            $ret[$key] = $field;
+        }
+        return $ret;
     }
 
     static protected function get_wpml_config_path(){

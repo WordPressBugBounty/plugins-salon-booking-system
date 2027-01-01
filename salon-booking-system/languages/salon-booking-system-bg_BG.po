@@ -1420,7 +1420,7 @@ msgstr "Потребителят не е намерен"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr "Резервация #%s е пренасрочена от %s"
+msgstr "Потребителят %s е излязъл от системата."
 
 #: src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:66
 #: src/SLB_Discount/Wrapper/Discount.php:499
@@ -3139,7 +3139,7 @@ msgstr "Затвори"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "Този час вече е резервиран. Моля, изберете друг."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3147,7 +3147,7 @@ msgstr "Профилът е актуализиран успешно."
 
 #: src/SLN/Action/InitScripts.php:364
 msgid "break"
-msgstr "прекъсвам"
+msgstr "почивка"
 
 #: src/SLN/Action/InitScripts.php:389
 msgid "Could be not available"
@@ -4566,7 +4566,7 @@ msgstr "Всички дни"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Утре"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4695,7 +4695,7 @@ msgstr "имейлът не може да е празен"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:685
 msgid "Booking for %s has been moved to trash."
-msgstr "Резервация #%s е пренасрочена от %s"
+msgstr "Резервацията (%s) е преместена в кошчето."
 
 #: src/SLN/Metabox/Booking.php:689
 msgid "Restore booking"
@@ -11927,13 +11927,13 @@ msgstr "Приходи"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Бисквитките са изключени в браузъра ви."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
-msgstr ""
+msgstr "Резервацията изисква бисквитки. Включете ги и презаредете страницата."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -12086,7 +12086,7 @@ msgstr "Търси Услуги"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Изчистване на търсенето"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -12136,6 +12136,7 @@ msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
 msgstr ""
+"Готови ли сте за следващия си час? Изберете дата, а ние ще се погрижим за останалото."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
@@ -12149,7 +12150,7 @@ msgstr "Изберете любимия си метод на плащане"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Искам други варианти"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -12162,7 +12163,7 @@ msgstr "Имейлът съществува"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Вход"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -12177,6 +12178,7 @@ msgstr "Уведомете за тази отстъпка по имейл."
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Ще ви изпратим свободни часове по имейл, когато дойде време за резервация — без спам."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12233,7 +12235,7 @@ msgstr "Услуги и помощници"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Използван кредит от пакет"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12310,7 +12312,7 @@ msgstr "Ще бъдете пренасочени след %s секунди"
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr "Вземете своята отстъпка"
+msgstr "Към личния ви профил"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12395,7 +12397,7 @@ msgstr "Моля, започнете от начало вашата резерв
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Този час вече е зает, моля, започнете отначало."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -18326,3 +18328,319 @@ msgstr "Приложение за персонала: графикът в тел
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Приоритетна поддръжка, когато ви трябва помощ"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Запазване на промените"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Нов дизайн на формата за резервация"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"По-опростена форма за резервация, създадена преди всичко за телефон. Адаптира се към всяка ширина, затова избраният по-горе размер не се използва. Стъпките, полетата и добавките остават същите."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d ч"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d мин"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Предишна седмица"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Вече сте били при нас? Влезте"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Няма места"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Приключило"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Записването е затворено"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Дни от седмицата"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Категории"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s в %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "Остава %d място"
+msgstr[1] "Остават %d места"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Резервирайте"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "Няма занятия в този ден."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "Няма занятия тази седмица."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Продължаване към резервацията"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Не е нужен профил — резервирате само в няколко стъпки."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Вход"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "Като авансов депозит %d%%"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Авансов депозит"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr ""
+"Влезте в профила си, за да резервирате по-бързо със запазените си данни."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"В момента няма свободни дати за вашия избор. Променете избора или се свържете с нас."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "Няма свободни часове за този ден. Моля, изберете друга дата."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Изпраща се чрез %s, както в общите настройки"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Копирано"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Добре дошли отново"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Изход"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Раздели на профила"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Показване на часовете"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Предстоящи (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Минали"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Няма предстоящи часове"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Следващ час"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "По-късно"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Как беше преживяването ви при нас?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Оценете услугата ни"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Вашите коментари"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "Моля, изберете оценка и напишете няколко думи, преди да изпратите."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "След %d ден"
+msgstr[1] "След %d дни"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s, служител: %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Очаква потвърждение от салона"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· платете, за да потвърдите"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Резервация № %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Показване на паролата"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Скриване на паролата"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Използва се за напомняния за часове"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Лични данни"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Смяна на паролата"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Оставете двете полета празни, за да запазите текущата си парола."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Няма свободен служител в този час"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Всички, които предлагат тези услуги, са заети. Променете услугите или се върнете и изберете друг ден или час."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Никой служител не предлага тази услуга"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"В момента никой не може да бъде резервиран онлайн за %s. Изберете друга услуга."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Никой не извършва тези услуги заедно"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"%1$s и %2$s нямат общ служител. Премахнете една услуга или ги резервирайте отделно."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Няма наличен служител"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Промяна на услугите"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Добавяне на бележка"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Имате код за отстъпка?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Изпратихме подробностите на %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Разписка за резервацията"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "№ %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "За плащане в салона"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Платено онлайн"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Депозит, платен онлайн"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Моите резервации"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Резервирайте още един час"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s на човек"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Няколко души един след друг"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Изберете продължителност"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Цената зависи от служителя"

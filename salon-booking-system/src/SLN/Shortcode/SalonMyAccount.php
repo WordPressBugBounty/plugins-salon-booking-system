@@ -33,7 +33,8 @@ class SLN_Shortcode_SalonMyAccount
     {
         if (!is_user_logged_in()) {
             add_filter('login_form_bottom', array($this, 'hook_login_form_bottom'), 10, 2);
-            $content = '<div id="sln-salon" class="sln-bootstrap sln-loginform">' . wp_login_form(array('echo' => false)) . '<span class="help-block"><a href="' . wp_lostpassword_url() . '" class="tec-link">' . __('Forgot password?', 'salon-booking-system') . '</a></span></div>';
+            $v2 = SLN_Helper_BookingFormV2::isEnabled();
+            $content = '<div id="sln-salon" class="sln-bootstrap sln-loginform' . ($v2 ? ' sln-v2' : '') . '"' . ($v2 ? ' style="' . esc_attr(SLN_Helper_BookingFormV2::cssVariables()) . '"' : '') . '>' . wp_login_form(array('echo' => false)) . '<span class="help-block"><a href="' . wp_lostpassword_url() . '" class="tec-link">' . __('Forgot password?', 'salon-booking-system') . '</a></span></div>';
             remove_filter('login_form_bottom', array($this, 'hook_login_form_bottom'), 10);
 
             return $content;

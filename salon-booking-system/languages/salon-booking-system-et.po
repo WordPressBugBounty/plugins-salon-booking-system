@@ -1413,7 +1413,7 @@ msgstr "Kasutajat ei leitud"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr "Broneering #%s on ümber broneeritud %s poolt"
+msgstr "Kasutaja %s on välja logitud."
 
 #: src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:66
 #: src/SLB_Discount/Wrapper/Discount.php:499
@@ -3130,7 +3130,7 @@ msgstr "Sulge"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "See aeg on juba broneeritud. Palun valige teine aeg."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -4559,7 +4559,7 @@ msgstr "Terve päev"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Homme"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4688,7 +4688,7 @@ msgstr "E-posti aadress ei tohi olla tühi"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:685
 msgid "Booking for %s has been moved to trash."
-msgstr "Broneering #%s on ümber broneeritud %s poolt"
+msgstr "Broneering (%s) on viidud prügikasti."
 
 #: src/SLN/Metabox/Booking.php:689
 msgid "Restore booking"
@@ -11851,13 +11851,14 @@ msgstr "Tulud"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Küpsised on teie brauseris keelatud."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
 msgstr ""
+"Broneerimiseks on vaja küpsiseid. Palun lubage küpsised ja laadige leht uuesti."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -12010,7 +12011,7 @@ msgstr "Otsi teenuseid"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Tühjenda otsing"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -12060,6 +12061,7 @@ msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
 msgstr ""
+"Kas olete valmis järgmiseks ajaks? Valige kuupäev, ülejäänu eest hoolitseme meie."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
@@ -12073,7 +12075,7 @@ msgstr "Valige oma lemmik makseviis"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Soovin teisi valikuid"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -12086,7 +12088,7 @@ msgstr "E-post on olemas"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Logi sisse"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -12101,6 +12103,7 @@ msgstr "Teatage sellest katkestamisest meili teel."
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Saadame teile e-postiga vabad ajad, kui on aeg broneerida. Rämpsposti me ei saada."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12157,7 +12160,7 @@ msgstr "Teenused ja assistendid"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Kasutatud paketikrediit"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12234,7 +12237,7 @@ msgstr "Teid suunatakse %s sekundi pärast ümber"
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr "Hankige sooduspakkumine"
+msgstr "Mine oma kontole"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12319,7 +12322,7 @@ msgstr "Palun alustage oma broneeringuga algusest"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "See aeg on juba broneeritud, palun alustage uuesti."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -18203,3 +18206,319 @@ msgstr "Töötajate rakendus: kalender sinu telefonis"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Eelistugi, kui vajad abi"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Salvesta muudatused"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Broneerimisvormi uus kujundus"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Lihtsam, eelkõige telefonile mõeldud broneerimisvorm. See kohandub iga laiusega, seega ülal valitud vormi suurust ei kasutata. Sammud, väljad ja lisad jäävad samaks."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d t"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d min"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Eelmine nädal"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Olete juba klient? Logige sisse"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Täis"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Lõppenud"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Broneerimine suletud"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Nädalapäevad"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Kategooriad"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s kell %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "%d koht vaba"
+msgstr[1] "%d kohta vaba"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Broneeri"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "Sel päeval tunde pole."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "Sel nädalal tunde pole."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Jätka broneerimisega"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Kontot pole vaja – broneerige vaid mõne sammuga."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Logi sisse"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "%d%% ettemaksuna"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Ettemaks"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr ""
+"Logige oma kontole sisse ja broneerige salvestatud andmetega kiiremini."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Teie valikule pole praegu vabu kuupäevi. Muutke valikut või võtke meiega ühendust."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "Sel päeval vabu aegu pole. Palun valige teine kuupäev."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Saadetakse teenusega %s, nagu üldseadetes"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Kopeeritud"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Tere tulemast tagasi"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Logi välja"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Konto jaotised"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Näita aegu"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Tulevased (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Möödunud"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Tulevasi aegu pole"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Järgmine aeg"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "Hiljem"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Kuidas jäite meie juures rahule?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Hinnake meie teenindust"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Teie kommentaarid"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "Enne saatmist valige hinnang ja kirjutage paar sõna."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "%d päeva pärast"
+msgstr[1] "%d päeva pärast"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s, teenindaja %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Ootab salongi kinnitust"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· kinnitamiseks makske"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Broneering nr %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Näita parooli"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Peida parool"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Kasutatakse meeldetuletuste saatmiseks"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Isikuandmed"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Muuda parooli"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Praeguse parooli säilitamiseks jätke mõlemad väljad tühjaks."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Sel ajal pole ükski töötaja vaba"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Kõik neid teenuseid pakkuvad töötajad on hõivatud. Muutke teenuseid või minge tagasi ja valige teine päev või kellaaeg."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Ükski töötaja ei paku seda teenust"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Teenust %s ei saa praegu veebis kellegi juurde broneerida. Valige teine teenus."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Keegi ei saa neid teenuseid koos teha"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"Teenustel %1$s ja %2$s pole ühist töötajat. Eemaldage üks teenus või broneerige need eraldi."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Ühtegi töötajat pole saadaval"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Muuda teenuseid"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Lisa märkus"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Kas teil on sooduskood?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Saatsime andmed aadressile %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Broneeringu kviitung"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Nr %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "Tasuda salongis"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Makstud veebis"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Ettemaks tasutud veebis"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Minu broneeringud"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Broneeri uus aeg"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s inimese kohta"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Mitu inimest järjest"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Valige kestus"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Hind sõltub töötajast"

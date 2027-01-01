@@ -191,8 +191,20 @@ class SLN_Wrapper_Booking_Builder
     public function setTime($time)
     {
         $this->data['time'] = SLN_Func::filter($time, 'time');
+        $this->data['time_chosen'] = true;
 
         return $this;
+    }
+
+    /**
+     * False while the time is only the default of an empty booking (now, plus the
+     * minimum advance), i.e. nobody has picked a time yet.
+     *
+     * @return bool
+     */
+    public function isTimeChosen()
+    {
+        return !empty($this->data['time_chosen']);
     }
 
     public function setAttendant(SLN_Wrapper_AttendantInterface $attendant, SLN_Wrapper_ServiceInterface $service)
@@ -529,6 +541,9 @@ class SLN_Wrapper_Booking_Builder
         SLN_Plugin::addLog('[BookingBuilder] Services in data: ' . print_r($this->get('services'), true));
         
         foreach ($this->data as $k => $v) {
+            if ('time_chosen' === $k) {
+                continue; // only for the booking form, see isTimeChosen()
+            }
             update_post_meta($id, '_'.SLN_Plugin::POST_TYPE_BOOKING.'_'.$k, $v);
         }
 

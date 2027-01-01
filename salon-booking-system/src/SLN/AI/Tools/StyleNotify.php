@@ -221,7 +221,7 @@ class SLN_AI_Tools_SetCheckoutFields extends SLN_AI_Tools_Abstract
 			);
 		}
 
-		return $merged;
+		return SLN_Enum_CheckoutFields::renameReservedKeys($merged, $current);
 	}
 
 	/**

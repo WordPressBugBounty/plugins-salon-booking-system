@@ -1,5 +1,6 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
+if (SLN_Helper_BookingFormV2::isEnabled()) { include SLN_Helper_BookingFormV2::partial('_salon_thankyou_600'); return; }
  // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 <div class="row sln-box--main sln-box--fixed_height">
     <div class="col-xs-12">

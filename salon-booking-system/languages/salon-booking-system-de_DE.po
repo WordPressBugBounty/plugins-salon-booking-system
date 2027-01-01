@@ -1448,7 +1448,7 @@ msgstr "Benutzer nicht gefunden"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr "Buchung Nr. %s wurde von %s verschoben"
+msgstr "Benutzer %s wurde abgemeldet."
 
 #: src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:66
 #: src/SLB_Discount/Wrapper/Discount.php:499
@@ -3177,6 +3177,7 @@ msgstr "Schließen"
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
 msgstr ""
+"Dieser Termin ist bereits gebucht. Bitte wählen Sie eine andere Uhrzeit."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3184,7 +3185,7 @@ msgstr "Profil erfolgreich aktualisiert."
 
 #: src/SLN/Action/InitScripts.php:364
 msgid "break"
-msgstr "brechen"
+msgstr "Pause"
 
 #: src/SLN/Action/InitScripts.php:389
 msgid "Could be not available"
@@ -4620,7 +4621,7 @@ msgstr "Alle Tage"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Morgen"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4749,7 +4750,7 @@ msgstr "E-Mail-Adresse fehlt"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:685
 msgid "Booking for %s has been moved to trash."
-msgstr "Buchung Nr. %s wurde von %s verschoben"
+msgstr "Die Buchung von %s wurde in den Papierkorb verschoben."
 
 #: src/SLN/Metabox/Booking.php:689
 msgid "Restore booking"
@@ -12027,13 +12028,14 @@ msgstr "Einnahmen"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Cookies sind in Ihrem Browser deaktiviert."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
 msgstr ""
+"Für die Buchung sind Cookies erforderlich. Bitte aktivieren Sie Cookies und laden Sie die Seite neu."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -12188,7 +12190,7 @@ msgstr "Dienstleistungen suchen"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Suche löschen"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -12240,6 +12242,7 @@ msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
 msgstr ""
+"Bereit für Ihren nächsten Termin? Wählen Sie ein Datum, wir kümmern uns um den Rest."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
@@ -12253,7 +12256,7 @@ msgstr "Wählen Sie Ihre bevorzugte Zahlungsmethode"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Ich möchte andere Optionen"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -12266,7 +12269,7 @@ msgstr "die E-Mail-Adresse existiert"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Einloggen"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -12281,6 +12284,7 @@ msgstr "Benachrichtigen Sie uns per E-Mail über diesen Rabatt."
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Wir schicken Ihnen freie Termine per E-Mail, wenn es Zeit zum Buchen ist. Kein Spam."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12337,7 +12341,7 @@ msgstr "Services & Assistenten"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Paketguthaben eingelöst"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12414,7 +12418,7 @@ msgstr "Sie werden in %s Sekunden weitergeleitet"
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr "Sichern Sie sich Ihren Rabatt"
+msgstr "Zu Ihrem persönlichen Konto"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12500,7 +12504,7 @@ msgstr "Bitte beginnen Sie mit Ihrer Reservierung"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Dieser Termin ist bereits gebucht, bitte beginnen Sie erneut."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -18590,3 +18594,321 @@ msgstr "Team-App: der Kalender auf deinem Handy"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Bevorzugter Support, wenn du Hilfe brauchst"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Neues Design des Buchungsformulars"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Ein einfacheres Buchungsformular, zuerst für das Smartphone gedacht. Es passt sich jeder Breite an, daher wird die oben gewählte Formulargröße nicht verwendet. Schritte, Felder und Add-ons bleiben gleich."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d Std."
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d Min."
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Vorherige Woche"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Schon Kunde? Einloggen"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Ausgebucht"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Beendet"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Buchung geschlossen"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Wochentage"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Kategorien"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s um %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "%d Platz frei"
+msgstr[1] "%d Plätze frei"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Buchen"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "An diesem Tag gibt es keine Kurse."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "In dieser Woche gibt es keine Kurse."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Weiter zur Buchung"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Kein Konto nötig – buchen Sie in wenigen Schritten."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Einloggen"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "Als %d%% Anzahlung"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Anzahlung"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr ""
+"Melden Sie sich an und buchen Sie schneller mit Ihren gespeicherten Daten."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Für Ihre Auswahl sind derzeit keine Termine verfügbar. Bitte ändern Sie Ihre Auswahl oder kontaktieren Sie uns."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr ""
+"An diesem Tag sind keine Zeiten frei. Bitte wählen Sie ein anderes Datum."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Versand über %s, wie in den allgemeinen Einstellungen"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Kopiert"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Willkommen zurück"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Abmelden"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Kontobereiche"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Termine anzeigen"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Anstehend (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Vergangen"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Keine anstehenden Termine"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Nächster Termin"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "Später"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Wie war Ihr Besuch bei uns?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Bewerten Sie unseren Service"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Ihr Kommentar"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr ""
+"Bitte wählen Sie eine Bewertung und schreiben Sie ein paar Worte, bevor Sie senden."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "In %d Tag"
+msgstr[1] "In %d Tagen"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s mit %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Wartet auf Bestätigung durch den Salon"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· zur Bestätigung bezahlen"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Buchung Nr. %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Passwort anzeigen"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Passwort verbergen"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Für Terminerinnerungen"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Persönliche Daten"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Passwort ändern"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Lassen Sie beide Felder leer, um Ihr aktuelles Passwort zu behalten."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Zu dieser Zeit ist kein Mitarbeiter frei"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Alle, die diese Dienstleistungen anbieten, sind belegt. Ändern Sie die Dienstleistungen oder gehen Sie zurück und wählen Sie einen anderen Tag oder eine andere Uhrzeit."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Kein Mitarbeiter bietet diese Dienstleistung an"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"%s kann derzeit bei niemandem online gebucht werden. Wählen Sie eine andere Dienstleistung."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Niemand kann diese Dienstleistungen zusammen ausführen"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"%1$s und %2$s haben keinen gemeinsamen Mitarbeiter. Entfernen Sie eine Dienstleistung oder buchen Sie sie einzeln."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Kein Mitarbeiter verfügbar"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Dienstleistungen ändern"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Notiz hinzufügen"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Haben Sie einen Rabattcode?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Wir haben die Details an %s gesendet"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Buchungsbeleg"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Nr. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "Im Salon zu zahlen"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Online bezahlt"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Anzahlung online bezahlt"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Meine Buchungen"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Weiteren Termin buchen"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s pro Person"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Mehrere Personen nacheinander"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Dauer wählen"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Preis hängt vom Mitarbeiter ab"

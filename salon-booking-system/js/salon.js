@@ -1425,11 +1425,12 @@ function sln_init($) {
             return;
         }
 
-        $.ajax({
+        sln_queueServicesCheck($, {
             url: salon.ajax_url,
             data: data,
             method: "POST",
             dataType: "json",
+            timeout: 20000,
             success: function (data) {
                 if (!data.success) {
                     var alertBox = $(
@@ -1676,6 +1677,41 @@ function sln_stepSummary($) {
 }
 
 var sln_stepLoadingInFlight = false;
+
+// Every service check rewrites the chosen services on the server. Two checks at the same
+// time, or a check still running when the step is submitted, could end in the wrong order
+// and drop a service from the booking: run one at a time (only the latest one waits) and
+// let sln_loadStep() start when they are finished.
+var sln_servicesCheckRunning = false;
+var sln_servicesCheckNext = null;
+var sln_servicesCheckWaiting = [];
+function sln_queueServicesCheck($, request) {
+    if (sln_servicesCheckRunning) {
+        sln_servicesCheckNext = request;
+        return;
+    }
+    sln_servicesCheckRunning = true;
+    request.complete = function () {
+        var next = sln_servicesCheckNext;
+        sln_servicesCheckRunning = false;
+        sln_servicesCheckNext = null;
+        if (next) {
+            sln_queueServicesCheck($, next);
+            return;
+        }
+        sln_servicesCheckWaiting.splice(0).forEach(function (resolve) { resolve(); });
+    };
+    $.ajax(request);
+}
+function sln_servicesCheckDone() {
+    return new Promise(function (resolve) {
+        if (sln_servicesCheckRunning) {
+            sln_servicesCheckWaiting.push(resolve);
+        } else {
+            resolve();
+        }
+    });
+}
 function sln_loadStep($, data) {
     // IN-FLIGHT GUARD: ignore overlapping step submissions. Without this, a double-click on
     // "Next" / "Pay later" / "Back" (or a discount re-bind) fires parallel salonStep requests
@@ -1840,7 +1876,12 @@ function sln_loadStep($, data) {
     }
     
     // Get reCAPTCHA token before submitting (async)
-    sln_getRecaptchaToken('booking_submit').then(function(token) {
+    $("#sln-notifications")
+        .html(loadingMessage)
+        .addClass("sln-notifications--active");
+    sln_servicesCheckDone().then(function() {
+        return sln_getRecaptchaToken('booking_submit');
+    }).then(function(token) {
         // Add reCAPTCHA token to data if available
         if (token) {
             if (data instanceof FormData) {
@@ -2170,6 +2211,8 @@ function sln_stepDate($) {
     var validateXhr = null;
     // Day ("Y-m-d") of the latest checkDate request sent.
     var lastRequestedYmd = null;
+    // Day ("Y-m-d") the times on screen belong to.
+    var shownTimesYmd = null;
 
     // Debounce timer for validate() — prevents a burst of checkDate AJAX
     // requests when the user rapidly taps through calendar dates, which can
@@ -2536,12 +2579,17 @@ function sln_stepDate($) {
                     // valid slot in the freshly validated times. Without this, the
                     // initial (silent) checkDate response would race the user's first
                     // click and force the selection back to the first available slot.
-                    // Fall back to the first available slot only when there is no
-                    // valid current selection.
+                    // Fall back to the first available slot when there is no valid
+                    // current selection, or when the day has changed and the time was
+                    // only suggested by us (the customer never picked one).
                     var availableTimes = Object.values(data.intervals.times);
                     var currentTimeValue = slnTimeToHm($("input[name='sln[time]']").val());
+                    var keepCurrentTime =
+                        $("#salon-step-date").data("time-chosen") !== 0 ||
+                        shownTimesYmd === requestedYmd;
+                    shownTimesYmd = requestedYmd;
                     var timeValue =
-                        currentTimeValue && availableTimes.indexOf(currentTimeValue) !== -1
+                        keepCurrentTime && currentTimeValue && availableTimes.indexOf(currentTimeValue) !== -1
                             ? currentTimeValue
                             : availableTimes[0] || "";
                     var hours = parseInt(timeValue, 10) || 0;
@@ -2945,11 +2993,12 @@ function sln_serviceTotal($) {
             return;
         }
 
-        $.ajax({
+        sln_queueServicesCheck($, {
             url: salon.ajax_url,
             data: data,
             method: "POST",
             dataType: "json",
+            timeout: 20000,
             success: function (data) {
                 if (!data.success) {
                     var alertBox = $(
@@ -3222,11 +3271,11 @@ function sln_initTimepickers($, data) {
 
                 let [hours, minutes] = slicedTime.split(":");
 
-                if (hours === "12") {
+                // "12" is noon in the 24-hour format ("12:15") and in "12:15pm";
+                // only "12:15am" is midnight
+                if (/am$/.test(time) && hours === "12") {
                     hours = "00";
-                }
-
-                if (time.endsWith("pm")) {
+                } else if (/pm$/.test(time) && hours !== "12") {
                     hours = parseInt(hours, 10) + 12;
                 }
 
@@ -3981,6 +4030,7 @@ function sln_renderAvailableTimeslots($, data, changeMinute = false) {
 
         $("#sln-booking-cloned-notice").hide();
         $("input[name='sln[time]']").val(time);
+        $("#salon-step-date").data("time-chosen", 1);
         //for reschedule timepicker
         $("input[name='_sln_booking_time']").val(time);
     });

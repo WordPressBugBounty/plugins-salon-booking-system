@@ -41,6 +41,7 @@ class SLN_Action_Init
     private function init()
     {
         $p = $this->plugin;
+        SLN_Helper_BookingFormV2::init();
         if (!defined("SLN_VERSION_CODECANYON") && defined("SLN_PRO_BUILD")) { $this->initLicense(); } // also while PRO is locked: the licence page must stay
         
         // CRITICAL DEBUG: Log ALL booking status transitions to catch status reversion

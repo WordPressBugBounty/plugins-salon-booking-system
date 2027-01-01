@@ -21,6 +21,13 @@ class SLN_Admin_SettingTabs_CheckoutTab extends SLN_Admin_SettingTabs_AbstractTa
 
     protected function validate()
     {
+        if (is_array($this->submitted['checkout_fields'])) {
+            $this->submitted['checkout_fields'] = SLN_Enum_CheckoutFields::renameReservedKeys(
+                $this->submitted['checkout_fields'],
+                $this->settings->get('checkout_fields')
+            );
+        }
+
         // The v2 form sends thankyou_redirect_delay (0/3/5/10/15 or "never"); keep the
         // old flag in step so the classic form and the AI tool read the same choice.
         // The classic form sends only the flag, and the delay falls back to 15.

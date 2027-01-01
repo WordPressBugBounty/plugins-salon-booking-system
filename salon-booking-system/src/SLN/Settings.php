@@ -298,6 +298,11 @@ class SLN_Settings {
 	}
 
 	public function getStyleShortcode() {
+		// The new booking form design has one responsive layout: on the site it always uses the
+		// medium markup, whatever size was chosen for the classic design (kept for Settings > Style).
+		if ((!is_admin() || wp_doing_ajax()) && SLN_Helper_BookingFormV2::isEnabled()) {
+			return SLN_Enum_ShortcodeStyle::_MEDIUM;
+		}
 		$val = $this->get('style_shortcode');
 
 		return $val ? $val : SLN_Enum_ShortcodeStyle::_DEFAULT;

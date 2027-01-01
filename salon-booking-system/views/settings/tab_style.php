@@ -148,6 +148,14 @@ sum(
             <div class="row">
                 <div class="col-xs-12 col-sm-6 col-md-3">
                     <div class="sln-checkbox">
+                        <?php $this->row_input_checkbox('booking_form_v2', __('New booking form design', 'salon-booking-system'), array('default' => '1'));?>
+                    </div>
+                    <div class="sln-box-maininfo">
+                        <p class="sln-box-info"><?php esc_html_e('A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same.', 'salon-booking-system')?></p>
+                    </div>
+                </div>
+                <div class="col-xs-12 col-sm-6 col-md-3">
+                    <div class="sln-checkbox">
                         <?php $this->row_input_checkbox('disable_forecast_screen', __('Disable bookings forecast screen', 'salon-booking-system'));?>
                     </div>
                     <div class="sln-box-maininfo">

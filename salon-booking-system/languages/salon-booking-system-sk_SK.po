@@ -1420,7 +1420,7 @@ msgstr "Užívateľ nenájdený"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr ""
+msgstr "Používateľ %s bol odhlásený."
 
 #: src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:66
 #: src/SLB_Discount/Wrapper/Discount.php:499
@@ -3147,7 +3147,7 @@ msgstr "Zavrieť"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "Tento termín je už rezervovaný. Vyberte iný čas."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3155,7 +3155,7 @@ msgstr "Nastavenia sú úspešne aktualizované"
 
 #: src/SLN/Action/InitScripts.php:364
 msgid "break"
-msgstr ""
+msgstr "prestávka"
 
 #: src/SLN/Action/InitScripts.php:389
 msgid "Could be not available"
@@ -3167,6 +3167,7 @@ msgid ""
 "Please enter in monetary decimal (%s) format without thousand separators and "
 "currency symbols."
 msgstr ""
+"Zadajte sumu s desatinným oddeľovačom (%s), bez oddeľovačov tisícov a symbolov meny."
 
 #: src/SLN/Action/Install.php:35
 #: src/SLN/Action/Updates/sln-update-for-3.0.php:93
@@ -3727,7 +3728,7 @@ msgstr ""
 
 #: src/SLN/Admin/Onboarding.php:154 views/shortcode/_progbar.php:13
 msgid "Step"
-msgstr ""
+msgstr "Krok"
 
 #: src/SLN/Admin/Onboarding.php:155 views/admin/tools.php:254
 msgid "of"
@@ -4496,7 +4497,7 @@ msgstr "Pracovník %s nie je dostupný pre %s službu"
 #. translators: %1$s will be replaced by service name, %2$d will be replaced by required count
 #: src/SLN/Helper/Availability.php:1168 src/SLN/Helper/Availability.php:1254
 msgid "Not enough attendants available for %1$s service. Required: %2$d"
-msgstr "Pracovník %s nie je k dispozícii na %s službu v %s"
+msgstr "Pre službu %1$s nie je dostatok voľných pracovníkov. Potrebných: %2$d"
 
 #: src/SLN/Helper/Availability.php:1230
 msgid ""
@@ -4573,7 +4574,7 @@ msgstr "Všetky dni"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Zajtra"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4702,7 +4703,7 @@ msgstr "Email musí byť vyplnený"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:685
 msgid "Booking for %s has been moved to trash."
-msgstr ""
+msgstr "Rezervácia (%s) bola presunutá do koša."
 
 #: src/SLN/Metabox/Booking.php:689
 msgid "Restore booking"
@@ -5461,7 +5462,7 @@ msgstr "Zvoľte si pracovníka"
 #. translators: s%1$ will be replaced by service name, s%1$ will be replaced by booking time
 #: src/SLN/Shortcode/Salon/AttendantStep.php:145
 msgid "There is no attendants available for %1$s service at %2$s"
-msgstr "Pracovník %s nie je k dispozícii na %s službu v %s"
+msgstr "Pre službu %1$s o %2$s nie je k dispozícii žiadny pracovník"
 
 #: src/SLN/Shortcode/Salon/AttendantStep.php:375
 msgid "Select your assistants"
@@ -5534,7 +5535,7 @@ msgstr "Pracovník %s nie je k dispozícii na %s službu v %s"
 #. translators: s%1$ will be replaced by service name, %2$s will be replaced by booking time
 #: src/SLN/Shortcode/Salon/ResourceStep.php:128
 msgid "There is no resources available for %1$s service at %2$s"
-msgstr "Pracovník %s nie je k dispozícii na %s službu v %s"
+msgstr "Pre službu %1$s o %2$s nie sú k dispozícii žiadne zdroje"
 
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:30
 msgid "You need to choose "
@@ -5642,7 +5643,7 @@ msgstr ""
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:37
 #: views/shortcode/salon_my_account/_salon_my_account_profile.php:102
 msgid "Last update on %1$s at %2$s"
-msgstr ""
+msgstr "Posledná aktualizácia %1$s o %2$s"
 
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:89
 msgid "Something goes wrong"
@@ -7607,7 +7608,7 @@ msgstr ""
 #: views/shortcode/_salon_summary_600.php:136
 #: views/shortcode/_salon_summary_900.php:135
 msgid "Transaction fee"
-msgstr ""
+msgstr "Transakčný poplatok"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:422
 #: views/metabox/booking.php:485
@@ -7637,7 +7638,7 @@ msgstr "Pracovník"
 #: views/admin/_calendar_tooltip_data_attributes.php:433
 #: views/shortcode/_salon_summary_show_tips.php:17
 msgid "Tips"
-msgstr ""
+msgstr "Prepitné"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:434
 msgid "Close tooltip"
@@ -8466,7 +8467,7 @@ msgstr "Nová rezervácia na"
 #: views/mail/template.php:167 views/shortcode/container.php:84
 #: views/shortcode/salon_my_account/salon_my_account.php:16
 msgid "Proudly powered by"
-msgstr ""
+msgstr "S hrdosťou beží na"
 
 #. translators: %s: salon name
 #: views/mail/weekly_report.php:13
@@ -11853,13 +11854,13 @@ msgstr "Príjmy"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Vo vašom prehliadači sú zakázané súbory cookie."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
-msgstr ""
+msgstr "Rezervácia vyžaduje súbory cookie. Povoľte ich a obnovte stránku."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -11887,7 +11888,7 @@ msgstr "Účet sa automaticky vytvorí"
 
 #: views/shortcode/salon_fbphone.php:9
 msgid "Please, insert your phone number."
-msgstr ""
+msgstr "Zadajte svoje telefónne číslo."
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:5
 msgid "Welcome back "
@@ -11903,7 +11904,7 @@ msgstr "Ďalšie schôdzky"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:39
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:49
 msgid "The booking has been cancelled"
@@ -11984,7 +11985,7 @@ msgstr "Rezervácia zrušená"
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:93
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:129
 msgid "Reschedule"
-msgstr ""
+msgstr "Zmeniť termín"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:155
 msgid "Feedback submitted"
@@ -12012,7 +12013,7 @@ msgstr "Prehľadať služby"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Vymazať vyhľadávanie"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -12061,7 +12062,7 @@ msgstr "Vitame Vás znova%s!"
 msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
-msgstr ""
+msgstr "Pripravení na ďalšiu návštevu? Vyberte dátum a o zvyšok sa postaráme."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
@@ -12075,7 +12076,7 @@ msgstr "Rezervujte si schôdzku"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Chcem iné možnosti"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -12088,7 +12089,7 @@ msgstr "Zadaný email existuje"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Prihlásiť sa"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -12098,11 +12099,12 @@ msgstr "prejsť do pokladne ako hosť"
 #: views/shortcode/_forecast_notify_optin.php:20
 #: views/shortcode/_forecast_notify_optin.php:35
 msgid "Notify me on suitable slots by email"
-msgstr ""
+msgstr "Upozorniť ma e-mailom na vhodné termíny"
 
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Voľné termíny vám pošleme e-mailom, keď bude čas na rezerváciu — žiadny spam."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12159,7 +12161,7 @@ msgstr "Služby & Pracovníci"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Použitý kredit z balíka"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12193,7 +12195,7 @@ msgstr "Prosím, začnite znovu"
 #: views/shortcode/_salon_summary_600.php:233
 #: views/shortcode/_salon_summary_900.php:231
 msgid "Choose your favourite payment method"
-msgstr ""
+msgstr "Vyberte si spôsob platby"
 
 #: views/shortcode/_salon_summary_400.php:236
 #: views/shortcode/_salon_summary_600.php:235
@@ -12205,7 +12207,7 @@ msgstr "Prosím, začnite znovu"
 #: views/shortcode/_salon_summary_600.php:236
 #: views/shortcode/_salon_summary_900.php:234
 msgid "Click on Next button"
-msgstr ""
+msgstr "Kliknite na tlačidlo Ďalej"
 
 #: views/shortcode/_salon_summary_400.php:241
 #: views/shortcode/_salon_summary_600.php:240
@@ -12215,7 +12217,7 @@ msgstr "Podmienky"
 
 #: views/shortcode/_salon_summary_add_tips.php:28
 msgid "key in the desired amount"
-msgstr ""
+msgstr "zadajte požadovanú sumu"
 
 #: views/shortcode/_salon_summary_show_tax.php:21
 msgid "Total amount tax excluded"
@@ -12223,20 +12225,20 @@ msgstr "Suma celkom"
 
 #: views/shortcode/_salon_summary_show_tax.php:40
 msgid "TAX"
-msgstr ""
+msgstr "DAŇ"
 
 #. translators: %s will be replaced by the number of seconds
 #: views/shortcode/_salon_thankyou_400.php:13
 #: views/shortcode/_salon_thankyou_600.php:13
 #: views/shortcode/_salon_thankyou_900.php:12
 msgid "You'll be redirected in %s seconds"
-msgstr ""
+msgstr "O %s sekúnd budete presmerovaní"
 
 #: views/shortcode/_salon_thankyou_400.php:22
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr ""
+msgstr "Prejsť na váš účet"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12272,7 +12274,7 @@ msgstr ""
 
 #: views/shortcode/_salon_thankyou_alert_paid.php:5
 msgid "You already paid for this reservation."
-msgstr ""
+msgstr "Túto rezerváciu ste už zaplatili."
 
 #: views/shortcode/_salon_thankyou_okbox.php:7
 msgid "Choose a payment option"
@@ -12305,11 +12307,11 @@ msgstr "Číslo rezervácie"
 #. translators: %s will be replaced by the number of transaction fee
 #: views/shortcode/_salon_thankyou_transaction_fee.php:12
 msgid "A transaction fee of %s will be applied"
-msgstr ""
+msgstr "Bude účtovaný transakčný poplatok %s"
 
 #: views/shortcode/_services_data_empty.php:7
 msgid "SORRY! The services/assistants data is empty"
-msgstr ""
+msgstr "ĽUTUJEME! Údaje o službách a pracovníkoch sú prázdne"
 
 #: views/shortcode/_services_data_empty.php:9
 #: views/shortcode/_unavailable.php:7
@@ -12318,7 +12320,7 @@ msgstr "Prosím, začnite znovu"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Tento termín je už obsadený, začnite znova."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -12332,7 +12334,7 @@ msgstr ""
 #: views/sms/status_canceled.php:43 views/sms/summary.php:34
 #: views/sms/summary_modified.php:33
 msgid "...more details in the email confirmation"
-msgstr ""
+msgstr "...viac podrobností v potvrdzujúcom e-maile"
 
 #: views/sms/remind.php:47
 msgid "don't forget your reservation at"
@@ -17838,9 +17840,6 @@ msgstr ""
 #~ msgid "Services to be booked simultaneously"
 #~ msgstr "Služby, ktoré treba rezervovať súčasne"
 
-#~ msgid "Hide"
-#~ msgstr "Skryť"
-
 #~ msgid ""
 #~ "Before to contact us for support please consider to look at these "
 #~ "resources:"
@@ -18283,3 +18282,327 @@ msgstr "Aplikácia pre personál: kalendár v telefóne"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Prednostná podpora, keď potrebujete pomoc"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Uložiť zmeny"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Nový vzhľad rezervačného formulára"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Jednoduchší rezervačný formulár navrhnutý predovšetkým pre telefón. Prispôsobí sa každej šírke, preto sa vyššie zvolená veľkosť nepoužíva. Kroky, polia a doplnky zostávajú rovnaké."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d h"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d min"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Predchádzajúci týždeň"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Už ste u nás boli? Prihláste sa"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Obsadené"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Skončilo"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Rezervácie uzavreté"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Dni v týždni"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Kategórie"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s o %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "Zostáva %d miesto"
+msgstr[1] "Zostávajú %d miesta"
+msgstr[2] "Zostáva %d miesta"
+msgstr[3] "Zostáva %d miest"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Rezervovať"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "V tento deň nie sú žiadne lekcie."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "Tento týždeň nie sú žiadne lekcie."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Pokračovať k rezervácii"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Účet nepotrebujete — rezervácia v niekoľkých krokoch."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Prihlásiť sa"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "Ako záloha %d%% vopred"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Záloha vopred"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr ""
+"Prihláste sa do svojho účtu a rezervujte rýchlejšie s uloženými údajmi."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Pre váš výber momentálne nie sú voľné žiadne dátumy. Zmeňte výber alebo nás kontaktujte."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "V tento deň nie sú žiadne voľné časy. Vyberte iný dátum."
+
+#: src/SLN/Action/InitScripts.php:319, src/SLN/Action/InitScripts.php:378
+msgid "Hide"
+msgstr "Skryť"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Odosielané cez %s, ako vo všeobecných nastaveniach"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Skopírované"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Vitajte späť"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Odhlásiť sa"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Sekcie účtu"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Zobraziť rezervácie"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Nadchádzajúce (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Minulé"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Žiadne nadchádzajúce rezervácie"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Ďalšia rezervácia"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "Neskôr"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Ako ste boli u nás spokojní?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Ohodnoťte naše služby"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Vaše komentáre"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "Pred odoslaním vyberte hodnotenie a napíšte pár slov."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "O %d deň"
+msgstr[1] "O %d dni"
+msgstr[2] "O %d dňa"
+msgstr[3] "O %d dní"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s, pracovník: %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Čaká na potvrdenie salónom"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· zaplaťte na potvrdenie"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Rezervácia č. %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Zobraziť heslo"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Skryť heslo"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Používa sa na pripomienky rezervácií"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Osobné údaje"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Zmeniť heslo"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Ak chcete ponechať súčasné heslo, nechajte obe polia prázdne."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "V tomto čase nie je voľný žiadny pracovník"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Všetci, ktorí poskytujú tieto služby, sú obsadení. Zmeňte služby alebo sa vráťte a vyberte iný deň či čas."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Túto službu neposkytuje žiadny pracovník"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Na službu %s sa momentálne nedá u nikoho objednať online. Vyberte inú službu."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Tieto služby nikto neposkytuje spolu"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"Služby %1$s a %2$s nemajú spoločného pracovníka. Jednu odstráňte alebo ich rezervujte osobitne."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Žiadny pracovník nie je k dispozícii"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Zmeniť služby"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Pridať poznámku"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Máte zľavový kód?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Podrobnosti sme odoslali na %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Potvrdenie o rezervácii"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Č. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "Na zaplatenie v salóne"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Zaplatené online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Záloha zaplatená online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Moje rezervácie"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Rezervovať ďalší termín"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s za osobu"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Niekoľko osôb po sebe"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Vyberte dĺžku trvania"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Cena závisí od pracovníka"

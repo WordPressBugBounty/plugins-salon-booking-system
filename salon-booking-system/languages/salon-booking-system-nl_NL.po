@@ -7068,13 +7068,14 @@ msgstr "Verdiensten"
 
 #: views/shortcode/salon_date.php:73, views/shortcode/salon_services.php:127
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Cookies zijn uitgeschakeld in uw browser."
 
 #: views/shortcode/salon_date.php:74, views/shortcode/salon_services.php:128
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
 msgstr ""
+"Voor het boeken zijn cookies nodig. Schakel cookies in en laad de pagina opnieuw."
 
 #: views/shortcode/salon_details.php:41
 msgid "Returning user? Log-in"
@@ -7106,7 +7107,7 @@ msgstr "Gelieve uw telefoonnummer in te geven."
 
 #: views/shortcode/salon_services.php:46
 msgid "Returning customer? Log in"
-msgstr ""
+msgstr "Al klant? Log in"
 
 #: views/shortcode/salon_services.php:84, views/shortcode/salon_services.php:72
 msgid "No services found for your search."
@@ -7118,7 +7119,7 @@ msgstr "Zoek Behandeling"
 
 #: views/shortcode/salon_services.php:89, views/shortcode/salon_services.php:77
 msgid "Clear search"
-msgstr ""
+msgstr "Zoekopdracht wissen"
 
 #: views/shortcode/salon_sms.php:22
 msgid "SMS sent successfully."
@@ -7157,19 +7158,19 @@ msgstr "Volgende stap"
 #: views/shortcode/weekly_schedule.php:41
 msgctxt "class status in the weekly schedule"
 msgid "Full"
-msgstr ""
+msgstr "Vol"
 
 #: views/shortcode/weekly_schedule.php:42
 msgid "Ended"
-msgstr ""
+msgstr "Afgelopen"
 
 #: views/shortcode/weekly_schedule.php:43
 msgid "Booking closed"
-msgstr ""
+msgstr "Boeken gesloten"
 
 #: views/shortcode/weekly_schedule.php:55
 msgid "Previous week"
-msgstr ""
+msgstr "Vorige week"
 
 #: views/shortcode/weekly_schedule.php:64,
 #: src/SLN/Helper/BookingForecaster.php:698
@@ -7178,37 +7179,37 @@ msgstr "week"
 
 #: views/shortcode/weekly_schedule.php:73
 msgid "Days of the week"
-msgstr ""
+msgstr "Dagen van de week"
 
 #: views/shortcode/weekly_schedule.php:93,
 #: src/SLN/WeeklySchedule/Elementor/Widget.php:69
 msgid "Categories"
-msgstr ""
+msgstr "Categorieën"
 
 #. translators: 1: service name, 2: day, 3: time
 #: views/shortcode/weekly_schedule.php:133
 msgid "%1$s, %2$s at %3$s"
-msgstr ""
+msgstr "%1$s, %2$s om %3$s"
 
 #. translators: %d: number of remaining spots
 #: views/shortcode/weekly_schedule.php:154
 msgid "%d spot left"
 msgid_plural "%d spots left"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d plek vrij"
+msgstr[1] "%d plekken vrij"
 
 #: views/shortcode/weekly_schedule.php:167,
 #: views/shortcode/weekly_schedule.php:162
 msgid "Book"
-msgstr ""
+msgstr "Boeken"
 
 #: views/shortcode/weekly_schedule.php:120
 msgid "No classes on this day."
-msgstr ""
+msgstr "Geen lessen op deze dag."
 
 #: views/shortcode/weekly_schedule.php:70
 msgid "No classes this week."
-msgstr ""
+msgstr "Geen lessen deze week."
 
 #: views/shortcode/_attendants.php:106, views/shortcode/_m_attendants.php:80
 msgid ""
@@ -7252,11 +7253,11 @@ msgstr "Ik wil andere opties"
 
 #: views/shortcode/_forecast_login.php:34
 msgid "Continue to booking"
-msgstr ""
+msgstr "Doorgaan met boeken"
 
 #: views/shortcode/_forecast_login.php:38
 msgid "No account needed — book in just a few steps."
-msgstr ""
+msgstr "Geen account nodig: boek in een paar stappen."
 
 #: views/shortcode/_forecast_login.php:47,
 #: src/SLN/Shortcode/Salon/DetailsStep.php:338
@@ -7265,7 +7266,7 @@ msgstr "Terugkerende klant?"
 
 #: views/shortcode/_forecast_login.php:48
 msgid "Log in"
-msgstr ""
+msgstr "Inloggen"
 
 #: views/shortcode/_forecast_login.php:64,
 #: views/shortcode/_services_login_tab.php:44
@@ -7292,7 +7293,7 @@ msgstr "Wachtwoord vergeten?"
 #: views/shortcode/_forecast_login_actions.php:19,
 #: views/shortcode/_services_login_tab.php:70
 msgid "Log In"
-msgstr ""
+msgstr "Inloggen"
 
 #: views/shortcode/_forecast_login.php:101,
 #: views/shortcode/_forecast_login.php:118,
@@ -7312,6 +7313,7 @@ msgstr "Breng deze korting per e-mail op de hoogte."
 #: views/shortcode/_forecast_notify_optin.php:25
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"We mailen u de vrije tijden wanneer het tijd is om te boeken. Nooit spam."
 
 #: views/shortcode/_forecast_notify_optin.php:29
 msgid "Toggle email notifications"
@@ -7333,11 +7335,11 @@ msgstr "Start op"
 
 #: views/shortcode/_form_actions.php:162
 msgid "As %d%% upfront deposit"
-msgstr ""
+msgstr "Als %d%% aanbetaling"
 
 #: views/shortcode/_form_actions.php:163
 msgid "Upfront deposit"
-msgstr ""
+msgstr "Aanbetaling"
 
 #: views/shortcode/_m_attendants.php:89
 msgid "The choice of assistant is not provided for this service"
@@ -7386,7 +7388,7 @@ msgstr "Diensten & assistenten"
 #: views/shortcode/_salon_summary_600.php:164,
 #: views/shortcode/_salon_summary_900.php:163
 msgid "Package credit used"
-msgstr ""
+msgstr "Pakkettegoed gebruikt"
 
 #: views/shortcode/_salon_summary_400.php:179,
 #: views/shortcode/_salon_summary_400.php:214,
@@ -7561,11 +7563,11 @@ msgstr "Er is helaas niet genoeg tijd voor deze behandeling"
 
 #: views/shortcode/_services_login_tab.php:32
 msgid "Log in to your account to book faster with your saved details."
-msgstr ""
+msgstr "Log in op uw account en boek sneller met uw opgeslagen gegevens."
 
 #: views/shortcode/_unavailable.php:7
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Dit tijdstip is al geboekt, begin opnieuw."
 
 #: views/sms/pending.php:10, views/sms/remind.php:47,
 #: views/shortcode/salon_my_account/salon_my_account_details.php:143
@@ -8994,7 +8996,7 @@ msgstr "Gebruiker niet gevonden"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr "Afspraak #%s is aangepast door %s"
+msgstr "Gebruiker %s is uitgelogd."
 
 #: src/SLB_Discount/Admin/DiscountsHistoryList.php:113
 msgid "No usages found."
@@ -9582,11 +9584,11 @@ msgstr "Vul dit veld in"
 
 #: src/SLN/Action/InitScripts.php:101
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "Dit tijdstip is al geboekt. Kies een andere tijd."
 
 #: src/SLN/Action/InitScripts.php:102
 msgid "No available time slots for this day. Please choose another date."
-msgstr ""
+msgstr "Geen vrije tijden op deze dag. Kies een andere datum."
 
 #: src/SLN/Action/InitScripts.php:187
 msgid "Profile updated successfully."
@@ -11178,7 +11180,7 @@ msgstr ""
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:928
 msgid "Booking for %s has been moved to trash."
-msgstr "Afspraak #%s is aangepast door %s"
+msgstr "De boeking van %s is naar de prullenbak verplaatst."
 
 #: src/SLN/Metabox/Booking.php:932
 msgid "Restore booking"
@@ -12452,12 +12454,12 @@ msgstr ""
 #. translators: %d: number of minutes
 #: src/SLN/WeeklySchedule/Builder.php:472
 msgid "%d min"
-msgstr ""
+msgstr "%d min"
 
 #. translators: %d: number of hours
 #: src/SLN/WeeklySchedule/Builder.php:476
 msgid "%d h"
-msgstr ""
+msgstr "%d u"
 
 #. translators: 1: number of hours, 2: number of minutes
 #: src/SLN/WeeklySchedule/Builder.php:480
@@ -22734,3 +22736,116 @@ msgstr "Medewerkers-app: de agenda op je telefoon"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Prioriteitsondersteuning als je hulp nodig hebt"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Nieuw ontwerp van het boekingsformulier"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Een eenvoudiger boekingsformulier, in de eerste plaats voor mobiel. Het past zich aan elke breedte aan, dus de formuliergrootte hierboven wordt niet gebruikt. Stappen, velden en add-ons blijven hetzelfde."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Er zijn momenteel geen data beschikbaar voor uw keuze. Pas uw keuze aan of neem contact met ons op."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Verzonden met %s, zoals in de algemene instellingen"
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Geen medewerker is op dat tijdstip vrij"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Iedereen die deze behandelingen aanbiedt, is bezet. Wijzig de behandelingen of ga terug en kies een andere dag of tijd."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Geen medewerker biedt deze behandeling aan"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Niemand kan momenteel online geboekt worden voor %s. Kies een andere behandeling."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Niemand kan deze behandelingen samen uitvoeren"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"%1$s en %2$s hebben geen gemeenschappelijke medewerker. Verwijder een behandeling of boek ze apart."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Geen medewerker beschikbaar"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Behandelingen wijzigen"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Opmerking toevoegen"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Hebt u een kortingscode?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "We hebben de gegevens naar %s gestuurd"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Boekingsbewijs"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Nr. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "Te betalen in de salon"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Online betaald"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Aanbetaling online betaald"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Mijn boekingen"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Nog een afspraak boeken"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s per persoon"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Meerdere personen na elkaar"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Kies de duur"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Prijs hangt af van de medewerker"

@@ -1,0 +1,3821 @@
+@charset "UTF-8";
+#sln-salon.sln-v2 {
+  font-family: inherit;
+  color: var(--sln-v2-text, #0E223E);
+  background: transparent;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;
+}
+#sln-salon.sln-v2:not(.sln-loginform) {
+  width: 95vw;
+  max-width: 95vw;
+  margin-left: calc(50% - 47.5vw) !important;
+  margin-right: 0 !important;
+}
+@media (min-width: 1024px) {
+  #sln-salon.sln-v2:not(.sln-loginform) {
+    --sln-v2-desktop-w: min(50vw, 960px);
+    width: var(--sln-v2-desktop-w);
+    max-width: var(--sln-v2-desktop-w);
+    margin-left: calc(50% - var(--sln-v2-desktop-w) / 2) !important;
+  }
+}
+#sln-salon.sln-v2 > #sln-salon__content {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+#sln-salon.sln-v2:has(.sln-step-thankyou) > #sln-salon__content > .sln-content__tabs__nav {
+  display: none;
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0 0 16px;
+  padding: 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-segment, #E5ECF2);
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav::before, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav::after {
+  display: none;
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.active, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li:hover {
+  float: none;
+  margin: 0;
+  border: 0 !important;
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.active > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li:hover > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 12px;
+  border: 0 !important;
+  border-radius: 999px;
+  background: transparent !important;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: none;
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li > a:focus:not(:focus-visible), #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current > a:focus:not(:focus-visible), #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.active > a:focus:not(:focus-visible), #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li:hover > a:focus:not(:focus-visible) {
+  outline: none;
+}
+#sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li > a.active, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current.current > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.current > a.active, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.active.current > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li.active > a.active, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li:hover.current > a, #sln-salon.sln-v2 > #sln-salon__content > .sln-content__tabs__nav > li:hover > a.active {
+  background: var(--sln-v2-card, #FFFFFF) !important;
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(14, 34, 62, 0.12);
+}
+
+#sln-salon.sln-v2 :is(p, ul, ol, li, span, a, button, label, input, textarea, select, h1, h2, h3, h4, h5, h6, div, small, strong, em, table, th, td):not([class*=glyphicon]):not([class*=dashicons]):not(.fa):not([class*=fa-]):not([class*=sln-icon]) {
+  font-family: inherit;
+}
+
+#sln-salon.sln-v2, .sbs-wl-modal {
+  --sbs-wl-primary: var(--sln-v2-accent);
+  --sbs-wl-primary-hover: var(--sln-v2-accent);
+  --sbs-wl-on-primary: var(--sln-v2-on-accent);
+}
+
+#sln-salon #sln-salon-booking.sln-v2, #sln-salon.sln-v2 #sln-salon-packages {
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--sln-v2-text, #0E223E);
+  -webkit-font-smoothing: antialiased;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-salon-booking__content, #sln-salon #sln-salon-booking.sln-v2 #sln-salon-packages__content, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-booking__content, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content {
+  background: var(--sln-v2-ground, #F3F6F9);
+  border-radius: 20px;
+  padding: 16px 16px 0;
+  max-width: none;
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 *, #sln-salon #sln-salon-booking.sln-v2 *::before, #sln-salon #sln-salon-booking.sln-v2 *::after, #sln-salon.sln-v2 #sln-salon-packages *, #sln-salon.sln-v2 #sln-salon-packages *::before, #sln-salon.sln-v2 #sln-salon-packages *::after {
+  box-sizing: border-box;
+}
+#sln-salon #sln-salon-booking.sln-v2 h1, #sln-salon #sln-salon-booking.sln-v2 h2, #sln-salon #sln-salon-booking.sln-v2 h3, #sln-salon #sln-salon-booking.sln-v2 h4, #sln-salon #sln-salon-booking.sln-v2 p, #sln-salon.sln-v2 #sln-salon-packages h1, #sln-salon.sln-v2 #sln-salon-packages h2, #sln-salon.sln-v2 #sln-salon-packages h3, #sln-salon.sln-v2 #sln-salon-packages h4, #sln-salon.sln-v2 #sln-salon-packages p {
+  font-family: inherit;
+  color: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 a:focus-visible, #sln-salon #sln-salon-booking.sln-v2 button:focus-visible, #sln-salon #sln-salon-booking.sln-v2 input:focus-visible, #sln-salon #sln-salon-booking.sln-v2 select:focus-visible, #sln-salon #sln-salon-booking.sln-v2 textarea:focus-visible, #sln-salon #sln-salon-booking.sln-v2 label:has(:focus-visible), #sln-salon.sln-v2 #sln-salon-packages a:focus-visible, #sln-salon.sln-v2 #sln-salon-packages button:focus-visible, #sln-salon.sln-v2 #sln-salon-packages input:focus-visible, #sln-salon.sln-v2 #sln-salon-packages select:focus-visible, #sln-salon.sln-v2 #sln-salon-packages textarea:focus-visible, #sln-salon.sln-v2 #sln-salon-packages label:has(:focus-visible) {
+  outline: 2px solid var(--sln-v2-accent, #3D5F9B);
+  outline-offset: 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 a:focus:not(:focus-visible), #sln-salon.sln-v2 #sln-salon-packages a:focus:not(:focus-visible) {
+  outline: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-salon-title, #sln-salon.sln-v2 #sln-salon-packages .sln-salon-title {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-step-forecast #sln-salon-booking__content, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast #sln-salon-booking__content {
+  padding-bottom: 20px;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-step-forecast .sln-topbar, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast .sln-topbar {
+  top: 18px;
+  right: 10px;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-step-forecast .sln-salon-title, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast .sln-salon-title {
+  display: block;
+  margin: 0 0 4px;
+  padding: 0;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: start;
+}
+@media (max-width: 479px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-step-forecast .sln-topbar, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast .sln-topbar {
+    top: 9px;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-step-forecast .sln-topbar__name, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast .sln-topbar__name {
+    display: none;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-step-forecast .sln-salon-title, #sln-salon.sln-v2 #sln-salon-packages.sln-step-forecast .sln-salon-title {
+    padding-right: 40px;
+  }
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-head, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 4px 0 12px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-head__step, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-head__step {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .salon-step-title, #sln-salon #sln-salon-booking.sln-v2 h2.salon-step-title, #sln-salon.sln-v2 #sln-salon-packages .salon-step-title, #sln-salon.sln-v2 #sln-salon-packages h2.salon-step-title {
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: left;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-progress, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-progress {
+  display: grid;
+  grid-template-columns: repeat(var(--sln-v2-steps, 5), minmax(0, 1fr));
+  gap: 4px;
+  margin: 0 0 16px;
+  padding: 0;
+  height: auto;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-progress__seg, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-progress__seg {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-progress__seg.is-done, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-progress__seg.is-done {
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sbs-vw, #sln-salon.sln-v2 #sln-salon-packages .sbs-vw {
+  margin: 0 0 12px;
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-v2-first-step) .sbs-vw, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-v2-first-step) .sbs-vw {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-topbar, #sln-salon.sln-v2 #sln-salon-packages .sln-topbar {
+  margin: 0 0 8px;
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast) .sln-topbar, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast) .sln-topbar {
+  top: 6px;
+  right: 10px;
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast) .sln-topbar .sln-topbar__name, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast) .sln-topbar .sln-topbar__name {
+  max-width: 130px;
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast) .sln-topbar__account, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast) .sln-topbar__account {
+  flex-direction: row;
+  gap: 2px;
+  min-height: 44px;
+  line-height: 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-topbar .sln-topbar__account, #sln-salon.sln-v2 #sln-salon-packages .sln-topbar .sln-topbar__account {
+  color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-topbar .sln-topbar__icon, #sln-salon.sln-v2 #sln-salon-packages .sln-topbar .sln-topbar__icon {
+  box-sizing: content-box;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw), #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) {
+  position: static;
+  float: right;
+  margin: 0 0 12px 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__account, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__account {
+  box-sizing: border-box;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: none;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__icon, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__icon {
+  order: -1;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__name, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__name {
+  display: block;
+  max-width: 120px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  gap: 20px;
+  width: auto;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__text, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__text {
+  flex: 0 1 auto;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__title, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__title {
+  font-size: 14px;
+  line-height: 18px;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__desc, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__desc {
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn {
+  padding: 7px 14px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .editable:has(> .sln-salon-title), #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .editable:has(> .sln-salon-title) {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sln-v2-head, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sln-v2-head {
+  clear: both;
+}
+@media (max-width: 599px), (min-width: 1024px) and (max-width: 1279px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__desc, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__desc {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (max-width: 480px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw), #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) {
+    max-width: 50%;
+    margin-left: 8px;
+  }
+}
+@media (max-width: 480px) and (max-width: 359px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__account, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__account {
+    gap: 4px;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__name, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) .sln-topbar__name {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__text, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw__text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn {
+    flex: 0 1 auto;
+    min-width: 0;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn svg, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn svg {
+    flex: none;
+  }
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn span, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+@media (max-width: 480px) and (max-width: 359px) {
+  #sln-salon #sln-salon-booking.sln-v2.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn, #sln-salon.sln-v2 #sln-salon-packages.sln-v2-first-step:not(.sln-step-forecast) .sln-topbar:has(~ .sbs-vw) ~ .sbs-vw .sbs-vw-btn {
+    gap: 4px;
+    font-size: 12px;
+  }
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast):not(.sln-v2-first-step:has(.sbs-vw)) .sln-topbar ~ .sln-v2-head, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast):not(.sln-v2-first-step:has(.sbs-vw)) .sln-topbar ~ .sln-v2-head {
+  margin-top: -6px;
+}
+#sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast):not(.sln-v2-first-step:has(.sbs-vw)) .sln-topbar ~ .sln-v2-head .sln-v2-head__step, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast):not(.sln-v2-first-step:has(.sbs-vw)) .sln-topbar ~ .sln-v2-head .sln-v2-head__step {
+  line-height: 36px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 0 14px;
+  padding: 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-segment, #E5ECF2);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav::before, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav::after, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav::before, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav::after, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav::before, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav::after, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav::before, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li:hover, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li:hover {
+  float: none;
+  margin: 0;
+  border: 0 !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li:hover > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li:hover > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li:hover > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li:hover > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 0;
+  padding: 4px 10px;
+  border: 0 !important;
+  border-radius: 999px;
+  background: transparent !important;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.current > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li.active > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li:hover.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li:hover.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-services-tabs__nav > li:hover > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.current > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li.active > a.active, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li:hover.current > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li:hover.active > a, #sln-salon #sln-salon-booking.sln-v2 .sln-content__tabs__nav > li:hover > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.current > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li.active > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li:hover.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li:hover.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-services-tabs__nav > li:hover > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.current > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li.active > a.active, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li:hover.current > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li:hover.active > a, #sln-salon.sln-v2 #sln-salon-packages .sln-content__tabs__nav > li:hover > a.active {
+  background: var(--sln-v2-card, #FFFFFF) !important;
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(14, 34, 62, 0.12);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box--main, #sln-salon #sln-salon-booking.sln-v2 .sln-box--fixed_height, #sln-salon #sln-salon-booking.sln-v2 #sln-box--fixed_height, #sln-salon #sln-salon-booking.sln-v2 .is_scrollable, #sln-salon.sln-v2 #sln-salon-packages .sln-box--main, #sln-salon.sln-v2 #sln-salon-packages .sln-box--fixed_height, #sln-salon.sln-v2 #sln-salon-packages #sln-box--fixed_height, #sln-salon.sln-v2 #sln-salon-packages .is_scrollable {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .is_scrollable .sln-datetimepicker-minutes-wrapper-table, #sln-salon.sln-v2 #sln-salon-packages .is_scrollable .sln-datetimepicker-minutes-wrapper-table {
+  margin-top: 0 !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .row, #sln-salon.sln-v2 #sln-salon-packages .row {
+  display: block;
+  margin-left: 0;
+  margin-right: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 [class*=col-xs-], #sln-salon #sln-salon-booking.sln-v2 [class*=col-md-], #sln-salon #sln-salon-booking.sln-v2 [class*=col-sm-], #sln-salon.sln-v2 #sln-salon-packages [class*=col-xs-], #sln-salon.sln-v2 #sln-salon-packages [class*=col-md-], #sln-salon.sln-v2 #sln-salon-packages [class*=col-sm-] {
+  padding-left: 0;
+  padding-right: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-search, #sln-salon.sln-v2 #sln-salon-packages .sln-service-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 0 0 14px;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-search .sln-service-search__icon, #sln-salon.sln-v2 #sln-salon-packages .sln-service-search .sln-service-search__icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--sln-v2-muted, #4E5C68);
+  line-height: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-search input.sln-input, #sln-salon #sln-salon-booking.sln-v2 .sln-service-search input, #sln-salon #sln-salon-booking.sln-v2 .sln-service-search.sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]), #sln-salon.sln-v2 #sln-salon-packages .sln-service-search input.sln-input, #sln-salon.sln-v2 #sln-salon-packages .sln-service-search input, #sln-salon.sln-v2 #sln-salon-packages .sln-service-search.sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]) {
+  width: 100%;
+  height: 48px;
+  padding: 0 44px 0 40px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  font-size: 16px;
+  color: var(--sln-v2-text, #0E223E);
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-search .sln-service-search__clear, #sln-salon.sln-v2 #sln-salon-packages .sln-service-search .sln-service-search__clear {
+  position: absolute;
+  right: 2px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list, #sln-salon.sln-v2 #sln-salon-packages .sln-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item {
+  max-width: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+  padding: 14px 14px 14px 16px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item::before, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item::after, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item:has(input:checked), #sln-salon #sln-salon-booking.sln-v2 .sln-list__item:has(.is-checked), #sln-salon.sln-v2 #sln-salon-packages .sln-list__item:has(input:checked), #sln-salon.sln-v2 #sln-salon-packages .sln-list__item:has(.is-checked) {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  box-shadow: none;
+  background: var(--sln-v2-card, #EEF2F8);
+  background: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 7%, var(--sln-v2-card, #FFFFFF));
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item.sln-list__item--icons, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item.sln-list__item--icons {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__fkbkg, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__fkbkg {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__thumb, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__thumb {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__thumb img, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__content, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__content {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0;
+  float: none;
+  width: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__name, #sln-salon #sln-salon-booking.sln-v2 h3.sln-list__item__name, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__name, #sln-salon.sln-v2 #sln-salon-packages h3.sln-list__item__name {
+  margin: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__description, #sln-salon #sln-salon-booking.sln-v2 p.sln-list__item__description, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__description, #sln-salon.sln-v2 #sln-salon-packages p.sln-list__item__description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__description:empty, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item__description:blank, #sln-salon #sln-salon-booking.sln-v2 p.sln-list__item__description:empty, #sln-salon #sln-salon-booking.sln-v2 p.sln-list__item__description:blank, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__description:empty, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__description:blank, #sln-salon.sln-v2 #sln-salon-packages p.sln-list__item__description:empty, #sln-salon.sln-v2 #sln-salon-packages p.sln-list__item__description:blank {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__info, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 6px;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__info h3, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__info h3 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__info > h3 + h3::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__info > h3 + h3::before {
+  content: "·";
+  margin-right: 6px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__price, #sln-salon #sln-salon-booking.sln-v2 .sln-steps-price, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__price, #sln-salon.sln-v2 #sln-salon-packages .sln-steps-price {
+  color: var(--sln-v2-text, #0E223E) !important;
+  font-weight: 600 !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__action, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__action {
+  flex: none;
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item {
+  flex-wrap: wrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item > .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item > .sln-alert {
+  order: 5;
+  flex: 0 0 100%;
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors:empty, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors:empty {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors .sln-alert, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item > .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item > .sln-alert {
+  margin: 2px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--sln-v2-danger, #B42318);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors .sln-alert p, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item > .sln-alert p, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors .sln-alert p, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item > .sln-alert p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors .sln-alert::before, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item__errors .sln-alert::after, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item > .sln-alert::before, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item > .sln-alert::after, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors .sln-alert::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__errors .sln-alert::after, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item > .sln-alert::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item > .sln-alert::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item:has(.sln-service-error.visible):not(:has(input:checked)) .sln-list__item__content, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item:has(.sln-service-error.visible):not(:has(input:checked)) .sln-list__item__action, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item:has(.sln-service-error.visible):not(:has(input:checked)) .sln-list__item__content, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item:has(.sln-service-error.visible):not(:has(input:checked)) .sln-list__item__action {
+  opacity: 0.55;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox input, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox input, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox input, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox label, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox label, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox label, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox label {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--sln-v2-ring, #B8C4CF);
+  border-radius: 50%;
+  background: var(--sln-v2-card, #FFFFFF);
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox label::before, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox label::before, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox label::before, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox label::before {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox label::after, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox label::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  width: 8px;
+  height: 13px;
+  border: solid var(--sln-v2-on-accent, #FFFFFF);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox input:checked + label, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox.is-checked label, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox input:checked + label, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox.is-checked label, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox input:checked + label, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox.is-checked label, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox input:checked + label, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox.is-checked label {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox input:checked + label::after, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox.is-checked label::after, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox input:checked + label::after, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox.is-checked label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox input:checked + label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox.is-checked label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox input:checked + label::after, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox.is-checked label::after {
+  opacity: 1;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox input:focus-visible + label, #sln-salon #sln-salon-booking.sln-v2 .sln-radiobox input:focus-visible + label, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox input:focus-visible + label, #sln-salon.sln-v2 #sln-salon-packages .sln-radiobox input:focus-visible + label {
+  outline: 2px solid var(--sln-v2-accent, #3D5F9B);
+  outline-offset: 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-], #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] {
+  width: auto;
+  height: auto;
+  min-height: 28px;
+  margin: 4px 0 18px;
+  padding: 0;
+  padding-inline-start: 40px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > label:first-child, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-].is-checked > label:first-child, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > label:first-child, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-].is-checked > label:first-child {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > label:first-child::after, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-].is-checked > label:first-child::after, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > label:first-child::after, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-].is-checked > label:first-child::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > label:first-child a, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-].is-checked > label:first-child a, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > label:first-child a, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-].is-checked > label:first-child a {
+  color: var(--sln-v2-accent, #3D5F9B);
+  text-decoration: underline;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > input, #sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > input + label, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > input, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > input + label {
+  inset: 0 auto auto auto;
+  inset-inline-start: 0;
+  width: 28px;
+  height: 28px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-checkbox[class*=field-] > input, #sln-salon.sln-v2 #sln-salon-packages .sln-checkbox[class*=field-] > input {
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration {
+  flex: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--minus,
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--minus,
+#sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  background: var(--sln-v2-card, #FFFFFF);
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--minus::before, #sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--minus::after,
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus::before,
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--minus::before, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--minus::after,
+#sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus::before,
+#sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  margin: -1px 0 0 -7px;
+  border-radius: 1px;
+  background: currentColor;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--minus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--minus::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus::before, #sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus::before, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus::after {
+  background: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--plus::after {
+  transform: rotate(90deg);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--button--disabled, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--button--disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item:has(.sln-service-variable-duration) > .sln-list__item__action, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item:has(.sln-service-variable-duration) > .sln-list__item__action {
+  flex: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item.sln-service.sln-v2-has-count, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item.sln-service.sln-v2-has-count {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  box-shadow: none;
+  background: var(--sln-v2-card, #EEF2F8);
+  background: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 7%, var(--sln-v2-card, #FFFFFF));
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service .sln-list__item__info:has(~ .sln-v2-svc__meta), #sln-salon #sln-salon-booking.sln-v2 .sln-service .sln-list__item__content:has(.sln-v2-svc__meta) > .sln-list__item__info, #sln-salon.sln-v2 #sln-salon-packages .sln-service .sln-list__item__info:has(~ .sln-v2-svc__meta), #sln-salon.sln-v2 #sln-salon-packages .sln-service .sln-list__item__content:has(.sln-v2-svc__meta) > .sln-list__item__info {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-svc__meta, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-svc__meta {
+  margin: 3px 0 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-variant-numeric: tabular-nums;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-svc__tag, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-svc__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  margin: 7px 0 0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--sln-v2-segment, #E5ECF2);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-svc__tag svg, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-svc__tag svg {
+  flex: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-service-variable-duration--counter--value, #sln-salon.sln-v2 #sln-salon-packages .sln-service-variable-duration--counter--value {
+  min-width: 28px;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: center;
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list--multiple, #sln-salon.sln-v2 #sln-salon-packages .sln-list--multiple {
+  margin: 0 0 20px;
+  padding: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list--multiple .sln-service-name, #sln-salon.sln-v2 #sln-salon-packages .sln-list--multiple .sln-service-name {
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__horscroller, #sln-salon.sln-v2 #sln-salon-packages .sln-list__horscroller {
+  overflow: visible;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__horscroller__in, #sln-salon.sln-v2 #sln-salon-packages .sln-list__horscroller__in {
+  display: flex !important;
+  flex-direction: column;
+  gap: 8px;
+  grid-template-columns: none !important;
+  width: 100%;
+  overflow: visible;
+  transform: none !important;
+  cursor: auto;
+  user-select: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__horscroller .sln-list__item, #sln-salon.sln-v2 #sln-salon-packages .sln-list__horscroller .sln-list__item {
+  width: 100% !important;
+  min-width: 0;
+  max-width: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 20px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty__icon, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--sln-v2-segment, #E5ECF2);
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty__title, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty__text, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty__text {
+  max-width: 34em;
+  margin: 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty__text strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty__text strong {
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-empty__action, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-empty__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  min-height: 48px;
+  margin: 4px 0 0;
+  padding: 0 24px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+#sln-salon #sln-salon-booking.sln-v2:has(.sln-v2-empty) .sln-btn--nextstep, #sln-salon.sln-v2 #sln-salon-packages:has(.sln-v2-empty) .sln-btn--nextstep {
+  background: var(--sln-v2-segment, #C9D3DC);
+  pointer-events: none;
+}
+#sln-salon #sln-salon-booking.sln-v2:has(.sln-v2-empty) .sln-btn--nextstep > button, #sln-salon #sln-salon-booking.sln-v2:has(.sln-v2-empty) .sln-btn--nextstep > a, #sln-salon #sln-salon-booking.sln-v2:has(.sln-v2-empty) .sln-btn--nextstep button#sln-step-submit, #sln-salon.sln-v2 #sln-salon-packages:has(.sln-v2-empty) .sln-btn--nextstep > button, #sln-salon.sln-v2 #sln-salon-packages:has(.sln-v2-empty) .sln-btn--nextstep > a, #sln-salon.sln-v2 #sln-salon-packages:has(.sln-v2-empty) .sln-btn--nextstep button#sln-step-submit {
+  color: var(--sln-v2-muted, #5F6E7B) !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats {
+  display: flex;
+  gap: 8px;
+  margin: 0 -16px 12px 0;
+  padding: 2px 16px 4px 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats::-webkit-scrollbar, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats::-webkit-scrollbar {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats__pill, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats__pill {
+  flex: none;
+  min-height: 36px;
+  margin: 0;
+  padding: 0 16px;
+  border: 1px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 999px;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: none;
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats__pill:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats__pill:hover {
+  border-color: var(--sln-v2-text, #0E223E);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats__pill:focus-visible, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats__pill:focus-visible {
+  outline: 2px solid var(--sln-v2-accent, #3D5F9B);
+  outline-offset: 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats__pill.is-active, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats__pill.is-active:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats__pill.is-active, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats__pill.is-active:hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel[hidden], #sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on > .sln-service[hidden], #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel[hidden], #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on > .sln-service[hidden] {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-content, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-content.collapse, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-content, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-content.collapse {
+  display: flex !important;
+  flex-direction: column;
+  gap: 8px;
+  height: auto !important;
+  padding-top: 8px;
+  visibility: visible;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-heading, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-heading {
+  pointer-events: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-heading h2, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-heading .sln-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-heading h2, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-heading .sln-btn {
+  min-height: 0;
+  margin: 12px 0 0;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-heading h2::after, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on .sln-panel-heading .sln-btn::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-heading h2::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on .sln-panel-heading .sln-btn::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel-heading, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel-heading {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel {
+  margin-top: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel-content, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-cats-on.sln-v2-cats-filtered .sln-panel-content {
+  padding-top: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading .sln-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading .sln-btn {
+  z-index: 1;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel, #sln-salon.sln-v2 #sln-salon-packages .sln-panel {
+  margin: 8px 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading {
+  display: block;
+  background: none !important;
+  float: none;
+  width: 100%;
+  padding: 0;
+  text-decoration: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading h2, #sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading .sln-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading h2, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading .sln-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 52px;
+  margin: 0;
+  padding: 0 48px 0 16px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: left;
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading h2::before, #sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading .sln-btn::before, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading h2::before, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading .sln-btn::before {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading h2::after, #sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading .sln-btn::after, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading h2::after, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading .sln-btn::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  left: auto;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin-top: -6px;
+  border: solid var(--sln-v2-muted, #4E5C68);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  background: none;
+  transition: transform 0.15s ease;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-heading:not(.collapsed) h2::after, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-heading:not(.collapsed) h2::after {
+  transform: rotate(-135deg);
+  margin-top: -2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-content, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-content {
+  float: none;
+  width: 100%;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-panel-content.in, #sln-salon #sln-salon-booking.sln-v2 .sln-panel-content.collapsing, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-content.in, #sln-salon.sln-v2 #sln-salon-packages .sln-panel-content.collapsing {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-alert {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--sln-v2-line, #DFE6EC);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-size: 14px;
+  line-height: 20px;
+  text-align: start;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-alert::before, #sln-salon #sln-salon-booking.sln-v2 .sln-alert::after, #sln-salon.sln-v2 #sln-salon-packages .sln-alert::before, #sln-salon.sln-v2 #sln-salon-packages .sln-alert::after {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-alert a, #sln-salon.sln-v2 #sln-salon-packages .sln-alert a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-alert--problem, #sln-salon.sln-v2 #sln-salon-packages .sln-alert--problem {
+  border-color: #F4C7C2;
+  background: #FEF3F2;
+  color: #7A271A;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-notifications, #sln-salon.sln-v2 #sln-salon-packages #sln-notifications {
+  position: static !important;
+  background: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-notifications .sln-alert, #sln-salon.sln-v2 #sln-salon-packages #sln-notifications .sln-alert {
+  position: static;
+  display: block;
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  box-shadow: none;
+  transform: none;
+  animation: none;
+  width: auto;
+  text-align: start;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-notifications .sln-alert::after, #sln-salon.sln-v2 #sln-salon-packages #sln-notifications .sln-alert::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-notifications:not(:empty), #sln-salon.sln-v2 #sln-salon-packages #sln-notifications:not(:empty) {
+  margin-bottom: 4px;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln-notifications .sln-alert--wait, #sln-salon.sln-v2 #sln-salon-packages #sln-notifications .sln-alert--wait {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-loader, #sln-salon.sln-v2 #sln-salon-packages .sln-loader {
+  grid-column: 1/-1;
+  height: 8px;
+  margin: 18px 4px;
+  border-radius: 999px;
+  background: var(--sln-v2-card, #EEF2F8);
+  background: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 14%, var(--sln-v2-card, #FFFFFF));
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-loader::before, #sln-salon #sln-salon-booking.sln-v2 .sln-loader::after, #sln-salon.sln-v2 #sln-salon-packages .sln-loader::before, #sln-salon.sln-v2 #sln-salon-packages .sln-loader::after {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-calendar-loading td.day, #sln-salon.sln-v2 #sln-salon-packages .sln-calendar-loading td.day {
+  opacity: 0.55;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+  margin: 16px -16px 0 !important;
+  padding: 0;
+  background: var(--sln-v2-card, #FFFFFF);
+  border-top: 1px solid var(--sln-v2-line, #DFE6EC);
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 -8px 24px -12px rgba(14, 34, 62, 0.18);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar .sln-box__bottombar__fkbg--customcolors, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar .sln-box__bottombar__fkbg--customcolors {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar__inner, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar__inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep {
+  flex: none;
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep a, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep .sln-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep a, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep .sln-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 50%;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep #start-over, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep #start-over {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-sr, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-total, #sln-salon.sln-v2 #sln-salon-packages .sln-total {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-total .sln-total-label, #sln-salon.sln-v2 #sln-salon-packages .sln-total .sln-total-label {
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-total .sln-total-price, #sln-salon.sln-v2 #sln-salon-packages .sln-total .sln-total-price {
+  white-space: nowrap;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar__spacer, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar__spacer {
+  flex: 1;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box--formactions, #sln-salon.sln-v2 #sln-salon-packages .sln-box--formactions {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  width: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep {
+  position: relative;
+  display: block;
+  width: auto;
+  min-width: 132px;
+  height: auto;
+  min-height: 48px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-accent, #3D5F9B);
+  box-shadow: none;
+  overflow: hidden;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep::before, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep::after, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep::before, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep > button, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep > a, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep button#sln-step-submit, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep > button, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep > a, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep button#sln-step-submit {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sln-v2-on-accent, #FFFFFF) !important;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  text-transform: none;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep .sln-btn__info, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep .sln-btn__info {
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep.sln-btn--disabled, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep.sln-btn--disabled {
+  background: var(--sln-v2-segment, #C9D3DC);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep.sln-btn--disabled > button, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep.sln-btn--disabled > a, #sln-salon #sln-salon-booking.sln-v2 .sln-btn--nextstep.sln-btn--disabled button#sln-step-submit, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep.sln-btn--disabled > button, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep.sln-btn--disabled > a, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--nextstep.sln-btn--disabled button#sln-step-submit {
+  color: var(--sln-v2-muted, #5F6E7B) !important;
+  cursor: not-allowed;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-deposit-note, #sln-salon.sln-v2 #sln-salon-packages .sln-deposit-note {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box--main--datepicker, #sln-salon.sln-v2 #sln-salon-packages .sln-box--main--datepicker {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--datepicker, #sln-salon #sln-salon-booking.sln-v2 .sln-input--timepicker, #sln-salon.sln-v2 #sln-salon-packages .sln-input--datepicker, #sln-salon.sln-v2 #sln-salon-packages .sln-input--timepicker {
+  width: 100%;
+  float: none;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker {
+  width: 100% !important;
+  margin: 0;
+  padding: 8px 8px 4px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker table, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker th, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker th, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td {
+  border: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker tr, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker tr:nth-child(odd), #sln-salon #sln-salon-booking.sln-v2 .datetimepicker tr:nth-child(even), #sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th:not(.prev):not(.next), #sln-salon #sln-salon-booking.sln-v2 .datetimepicker tbody td:not(.day), #sln-salon.sln-v2 #sln-salon-packages .datetimepicker tr, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker tr:nth-child(odd), #sln-salon.sln-v2 #sln-salon-packages .datetimepicker tr:nth-child(even), #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th:not(.prev):not(.next), #sln-salon.sln-v2 #sln-salon-packages .datetimepicker tbody td:not(.day) {
+  background-color: transparent !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th {
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  text-transform: none;
+  letter-spacing: normal;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th.prev, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th.next, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th.prev, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th.next {
+  width: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th.prev:hover, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th.next:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th.prev:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th.next:hover {
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker thead th.dow, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker thead th.dow {
+  height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-transform: uppercase;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day {
+  position: relative;
+  height: 44px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: center;
+  background: none !important;
+  border-radius: 0;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day::before, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day::before {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day .num, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day .num {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 44px;
+  color: inherit;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day .numbg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 0;
+  width: 40px !important;
+  height: 40px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: auto;
+  margin: -20px 0 0 -20px;
+  border-radius: 50%;
+  background: transparent;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 5px;
+  width: 4px;
+  height: 4px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day:hover .numbg {
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.old, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.new, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.full, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.old, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.new, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.full {
+  color: var(--sln-v2-faint, #A7B3BE);
+  font-weight: 400;
+  cursor: default;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled::after, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.old::after, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.new::after, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.full::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.old::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.new::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.full::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled:hover .numbg, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.old:hover .numbg, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.new:hover .numbg, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.full:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.old:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.new:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.full:hover .numbg {
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.old, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.new, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.old, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.new {
+  visibility: hidden;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active:hover {
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active .num, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active:hover .num, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active .num, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active:hover .num {
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active .numbg, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active:hover .numbg {
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active::after, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.active:hover::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.active:hover::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist {
+  color: var(--sln-v2-muted, #4E5C68) !important;
+  cursor: pointer !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist .num, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist .num {
+  border: 0 !important;
+  border-radius: 0;
+  background: none !important;
+  color: inherit !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist .num::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist .num::after {
+  top: 2px;
+  right: auto;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  margin-left: 9px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist .numbg {
+  border: 1.5px dashed var(--sln-v2-ring, #B8C4CF);
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist:hover .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist:hover .numbg {
+  border-color: var(--sln-v2-muted, #4E5C68);
+  background: var(--sln-v2-card, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist.active, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist.active {
+  color: var(--sln-v2-on-accent, #FFFFFF) !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker td.day.disabled.full.sbs-waitlist.active .numbg, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker td.day.disabled.full.sbs-waitlist.active .numbg {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  float: none;
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 4px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 999px;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute:hover, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour:hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.active, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.active:hover, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.active, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.active:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.active, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.active:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.active, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.active:hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.disabled, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.disabled, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.disabled, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.disabled {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.disabled.sbs-waitlist, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.disabled.sbs-waitlist, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.disabled.sbs-waitlist, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.disabled.sbs-waitlist {
+  display: inline-flex !important;
+  position: relative;
+  padding: 0 6px;
+  border: 1.5px dashed var(--sln-v2-ring, #B8C4CF) !important;
+  border-radius: 999px;
+  background: var(--sln-v2-ground, #F3F6F9);
+  color: var(--sln-v2-muted, #4E5C68);
+  font-weight: 500;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.disabled.sbs-waitlist::after, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.disabled.sbs-waitlist::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.disabled.sbs-waitlist::after, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.disabled.sbs-waitlist::after {
+  position: static;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-inline-start: 6px;
+  opacity: 0.75;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.minute.disabled.sbs-waitlist:hover, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker span.hour.disabled.sbs-waitlist:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.minute.disabled.sbs-waitlist:hover, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker span.hour.disabled.sbs-waitlist:hover {
+  border-color: var(--sln-v2-muted, #4E5C68) !important;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker {
+  height: auto !important;
+  padding: 12px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker .datetimepicker-minutes, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker .datetimepicker-hours, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker .sln-datetimepicker-minutes-wrapper-table, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker .datetimepicker-minutes, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker .datetimepicker-hours, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker .sln-datetimepicker-minutes-wrapper-table {
+  height: auto !important;
+  max-height: none !important;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker table, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker tbody, #sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker tbody tr, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker table, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker tbody, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker tbody tr {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker thead, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker thead {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker tbody td, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker tbody td {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 8px;
+  width: 100%;
+  height: auto !important;
+  opacity: 1;
+  padding: 0;
+  background: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker .sln-v2-slotgroup, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker .sln-v2-slotgroup {
+  grid-column: 1/-1;
+  margin: 8px 0 -2px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: start;
+  pointer-events: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker.timepicker .sln-v2-slotgroup:first-child, #sln-salon.sln-v2 #sln-salon-packages .datetimepicker.timepicker .sln-v2-slotgroup:first-child {
+  margin-top: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln_timepicker::after, #sln-salon #sln-salon-booking.sln-v2 .sln_timepicker::before, #sln-salon #sln-salon-booking.sln-v2 .sln_datepicker::after, #sln-salon #sln-salon-booking.sln-v2 .sln_datepicker::before, #sln-salon.sln-v2 #sln-salon-packages .sln_timepicker::after, #sln-salon.sln-v2 #sln-salon-packages .sln_timepicker::before, #sln-salon.sln-v2 #sln-salon-packages .sln_datepicker::after, #sln-salon.sln-v2 #sln-salon-packages .sln_datepicker::before {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box--fixed_height .datetimepicker-minutes,
+#sln-salon #sln-salon-booking.sln-v2 .datetimepicker-minutes, #sln-salon.sln-v2 #sln-salon-packages .sln-box--fixed_height .datetimepicker-minutes,
+#sln-salon.sln-v2 #sln-salon-packages .datetimepicker-minutes {
+  max-height: none !important;
+  overflow: visible !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 #salon-step-date.sbs-wl-hide-unavailable .datetimepicker table td span.minute.disabled.sbs-waitlist, #sln-salon.sln-v2 #sln-salon-packages #salon-step-date.sbs-wl-hide-unavailable .datetimepicker table td span.minute.disabled.sbs-waitlist {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 #sln_timepicker_viewdate, #sln-salon.sln-v2 #sln-salon-packages #sln_timepicker_viewdate {
+  display: block;
+  height: auto;
+  margin: 6px 0 8px;
+  padding: 0;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 form h2.salon-step-title, #sln-salon #sln-salon-booking.sln-v2 .tab-pane h2.salon-step-title, #sln-salon.sln-v2 #sln-salon-packages form h2.salon-step-title, #sln-salon.sln-v2 #sln-salon-packages .tab-pane h2.salon-step-title {
+  margin: 4px 0 14px;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 label, #sln-salon #sln-salon-booking.sln-v2 .control-label, #sln-salon.sln-v2 #sln-salon-packages label, #sln-salon.sln-v2 #sln-salon-packages .control-label {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--text, #sln-salon #sln-salon-booking.sln-v2 input[type=text], #sln-salon #sln-salon-booking.sln-v2 input[type=email], #sln-salon #sln-salon-booking.sln-v2 input[type=tel], #sln-salon #sln-salon-booking.sln-v2 input[type=password], #sln-salon #sln-salon-booking.sln-v2 input[type=number], #sln-salon #sln-salon-booking.sln-v2 select, #sln-salon #sln-salon-booking.sln-v2 textarea, #sln-salon.sln-v2 #sln-salon-packages .sln-input--text, #sln-salon.sln-v2 #sln-salon-packages input[type=text], #sln-salon.sln-v2 #sln-salon-packages input[type=email], #sln-salon.sln-v2 #sln-salon-packages input[type=tel], #sln-salon.sln-v2 #sln-salon-packages input[type=password], #sln-salon.sln-v2 #sln-salon-packages input[type=number], #sln-salon.sln-v2 #sln-salon-packages select, #sln-salon.sln-v2 #sln-salon-packages textarea {
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .form-group, #sln-salon #sln-salon-booking.sln-v2 .sln-input, #sln-salon.sln-v2 #sln-salon-packages .form-group, #sln-salon.sln-v2 #sln-salon-packages .sln-input {
+  margin-bottom: 14px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--simple, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple {
+  margin: 0 0 14px;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--simple > label, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple > label {
+  display: block;
+  margin: 0 0 6px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--simple:empty, #sln-salon #sln-salon-booking.sln-v2 .sln-input--simple:has(> .row:empty), #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple:empty, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple:has(> .row:empty) {
+  display: none;
+}
+@media (min-width: 560px) {
+  #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar), #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar), #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar), #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar)::before, #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar)::after, #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar)::before, #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar)::after, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar)::before, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar)::after, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar)::before, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar)::after {
+    display: none;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar) > [class*=col-], #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar) > [class*=col-], #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar) > [class*=col-], #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar) > [class*=col-] {
+    width: auto;
+    max-width: none;
+    flex: none;
+    float: none;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar) > .col-xs-12:not([class*=col-sm-6]), #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar) > .field-address, #sln-salon #sln-salon-booking.sln-v2 #salon-step-details-new > .row:not(.sln-box__bottombar) > [class*=col-md-12], #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar) > .col-xs-12:not([class*=col-sm-6]), #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar) > .field-address, #sln-salon #sln-salon-booking.sln-v2 #salon-step-details > .row:not(.sln-box__bottombar) > [class*=col-md-12], #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar) > .col-xs-12:not([class*=col-sm-6]), #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar) > .field-address, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details-new > .row:not(.sln-box__bottombar) > [class*=col-md-12], #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar) > .col-xs-12:not([class*=col-sm-6]), #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar) > .field-address, #sln-salon.sln-v2 #sln-salon-packages #salon-step-details > .row:not(.sln-box__bottombar) > [class*=col-md-12] {
+    grid-column: 1/-1;
+  }
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]),
+#sln-salon #sln-salon-booking.sln-v2 .sln-input select,
+#sln-salon #sln-salon-booking.sln-v2 .sln-input textarea,
+#sln-salon #sln-salon-booking.sln-v2 .form-control, #sln-salon.sln-v2 #sln-salon-packages .sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]),
+#sln-salon.sln-v2 #sln-salon-packages .sln-input select,
+#sln-salon.sln-v2 #sln-salon-packages .sln-input textarea,
+#sln-salon.sln-v2 #sln-salon-packages .form-control {
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]):focus,
+#sln-salon #sln-salon-booking.sln-v2 .sln-input select:focus,
+#sln-salon #sln-salon-booking.sln-v2 .sln-input textarea:focus,
+#sln-salon #sln-salon-booking.sln-v2 .form-control:focus, #sln-salon.sln-v2 #sln-salon-packages .sln-input input:not([type=checkbox]):not([type=radio]):not([type=hidden]):focus,
+#sln-salon.sln-v2 #sln-salon-packages .sln-input select:focus,
+#sln-salon.sln-v2 #sln-salon-packages .sln-input textarea:focus,
+#sln-salon.sln-v2 #sln-salon-packages .form-control:focus {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  outline: 0;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 18%, transparent);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input textarea, #sln-salon #sln-salon-booking.sln-v2 textarea.form-control, #sln-salon.sln-v2 #sln-salon-packages .sln-input textarea, #sln-salon.sln-v2 #sln-salon-packages textarea.form-control {
+  height: auto;
+  min-height: 96px;
+  padding: 12px 14px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-invalid, #sln-salon #sln-salon-booking.sln-v2 input.sln-invalid, #sln-salon #sln-salon-booking.sln-v2 .has-error input, #sln-salon.sln-v2 #sln-salon-packages .sln-invalid, #sln-salon.sln-v2 #sln-salon-packages input.sln-invalid, #sln-salon.sln-v2 #sln-salon-packages .has-error input {
+  border-color: var(--sln-v2-danger, #C0392B) !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-invalid-p, #sln-salon #sln-salon-booking.sln-v2 .help-block, #sln-salon.sln-v2 #sln-salon-packages .sln-invalid-p, #sln-salon.sln-v2 #sln-salon-packages .help-block {
+  display: block;
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--sln-v2-danger, #B42318);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-invalid-p a, #sln-salon #sln-salon-booking.sln-v2 .help-block a, #sln-salon.sln-v2 #sln-salon-packages .sln-invalid-p a, #sln-salon.sln-v2 #sln-salon-packages .help-block a {
+  color: var(--sln-v2-accent, #3D5F9B);
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-input--simple > label:has(+ .sln-btn--emphasis), #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple > label:has(+ .sln-btn--emphasis) {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--login, #sln-salon #sln-salon-booking.sln-v2 .sln-input--simple > .sln-btn--emphasis, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--login, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple > .sln-btn--emphasis {
+  width: 100%;
+  min-height: 48px;
+  margin: 4px 0 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--login button, #sln-salon #sln-salon-booking.sln-v2 .sln-input--simple > .sln-btn--emphasis button, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--login button, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple > .sln-btn--emphasis button {
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  background: transparent;
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--login button .glyphicon, #sln-salon #sln-salon-booking.sln-v2 .sln-input--simple > .sln-btn--emphasis button .glyphicon, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--login button .glyphicon, #sln-salon.sln-v2 #sln-salon-packages .sln-input--simple > .sln-btn--emphasis button .glyphicon {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-summary, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-summary {
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt {
+  position: relative;
+  display: block;
+  margin: 0 0 16px;
+  padding: 18px 18px 20px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-summary-row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-summary-row {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-desc, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-desc .label, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-desc span, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-desc, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-desc .label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-desc span {
+  display: block;
+  margin: 0 0 4px;
+  padding: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-val, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-val {
+  font-size: 16px;
+  line-height: 22px;
+  color: var(--sln-v2-text, #0E223E);
+  padding: 0;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-desc::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-desc::after, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-val::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt .sln-data-val::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-desc::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-desc::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-val::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt .sln-data-val::after {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__when, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__when {
+  padding-bottom: 14px !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__when strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__when strong {
+  display: block;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__time, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__time {
+  display: block;
+  font-size: 15px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__services, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__total, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__services, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__total {
+  padding-top: 14px !important;
+  border-top: 1.5px dashed var(--sln-v2-line-strong, #D3DCE4) !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__item, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__info, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__name, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__name {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__secondary, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__attendant, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__secondary, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__attendant {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__lines .sln-summary__list__price, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__lines .sln-summary__list__price {
+  flex: none;
+  order: 2;
+  padding: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras:empty, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras:empty {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras .sln-summary-row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras .sln-summary-row {
+  display: flex !important;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0 !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras .sln-data-desc, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras .sln-data-desc .label, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras .sln-data-desc span, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras .sln-data-desc, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras .sln-data-desc .label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras .sln-data-desc span {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__extras .sln-data-val, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__extras .sln-data-val {
+  order: 2;
+  font-size: 14px;
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__total, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__total {
+  display: flex !important;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__total .sln-data-desc, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__total .sln-data-desc {
+  margin: 0 !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__total .sln-total-price, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt__total .sln-data-val.sln-total-price, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__total .sln-total-price, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt__total .sln-data-val.sln-total-price {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more {
+  margin: 16px 0;
+  background: var(--sln-v2-card, #FFFFFF);
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  overflow: hidden;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__item, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__item + .sln-v2-more__item, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__item + .sln-v2-more__item {
+  border-top: 1px solid var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__toggle, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  margin: 0;
+  padding: 0 16px;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--sln-v2-text, #0E223E);
+  cursor: pointer;
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__toggle::-webkit-details-marker, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__toggle::-webkit-details-marker {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__toggle::marker, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__toggle::marker {
+  content: "";
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__toggle:focus-visible, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__toggle:focus-visible {
+  outline: 2px solid var(--sln-v2-accent);
+  outline-offset: -2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__toggle svg, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__toggle svg {
+  flex: none;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__label {
+  flex: 1;
+  min-width: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__plus, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__plus {
+  position: relative;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__plus::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__plus::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__plus::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__plus::after {
+  transform: rotate(90deg);
+  transition: transform 0.15s;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__item[open] .sln-v2-more__plus::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__item[open] .sln-v2-more__plus::after {
+  transform: rotate(0deg);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-more__panel, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-more__panel {
+  padding: 0 16px 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__message > label, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__message > label {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__message textarea, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__message textarea {
+  width: 100%;
+  min-height: 88px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  font-size: 16px;
+  resize: vertical;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__reminder, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__reminder {
+  margin: 14px 0 0;
+  padding: 0;
+  text-align: left;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__reminder h3, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__reminder h3 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__reminder h5, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__reminder h5 {
+  margin: 2px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep a:not(:has(svg)), #sln-salon #sln-salon-booking.sln-v2 .sln-btn--prevstep .sln-btn:not(:has(svg)), #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep a:not(:has(svg)), #sln-salon.sln-v2 #sln-salon-packages .sln-btn--prevstep .sln-btn:not(:has(svg)) {
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package, #sln-salon.sln-v2 #sln-salon-packages .sln-package {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  align-items: start;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package > .sln-list__item__content, #sln-salon.sln-v2 #sln-salon-packages .sln-package > .sln-list__item__content {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package > .sln-list__item__action, #sln-salon.sln-v2 #sln-salon-packages .sln-package > .sln-list__item__action {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package > .sln-list__item__morecontent, #sln-salon.sln-v2 #sln-salon-packages .sln-package > .sln-list__item__morecontent {
+  grid-column: 1/-1;
+  grid-row: 2;
+  width: auto;
+  max-width: none;
+  float: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__info, #sln-salon.sln-v2 #sln-salon-packages .sln-package__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 8px 0 0;
+  padding: 0;
+  float: none;
+  width: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__price, #sln-salon.sln-v2 #sln-salon-packages .sln-package__price {
+  margin: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__price__note, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__price__note {
+  margin: 0;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent {
+  margin: 10px 0 0;
+  padding: 0;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-accent, #3D5F9B);
+  text-decoration: none;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger::before, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger::after, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger span::before, #sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger span::after, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger::after, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger span::before, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger span::after {
+  display: none !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger span, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger span {
+  width: auto;
+  padding: 0;
+  border: 0;
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger .sln-list__item__morecontent__trigger--hide, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger .sln-list__item__morecontent__trigger--hide {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger.active .sln-list__item__morecontent__trigger--show, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger.active .sln-list__item__morecontent__trigger--show {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-list__item__morecontent__trigger.active .sln-list__item__morecontent__trigger--hide, #sln-salon.sln-v2 #sln-salon-packages .sln-list__item__morecontent__trigger.active .sln-list__item__morecontent__trigger--hide {
+  display: inline;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__services, #sln-salon.sln-v2 #sln-salon-packages .sln-package__services {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  list-style: none;
+  border-radius: 12px;
+  background: var(--sln-v2-ground, #F3F6F9);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__service, #sln-salon.sln-v2 #sln-salon-packages .sln-package__service {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  font-size: 14px;
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__service + .sln-package__service, #sln-salon.sln-v2 #sln-salon-packages .sln-package__service + .sln-package__service {
+  border-top: 1px dashed var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__service__count, #sln-salon.sln-v2 #sln-salon-packages .sln-package__service__count {
+  font-weight: 700;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__service__count::after, #sln-salon.sln-v2 #sln-salon-packages .sln-package__service__count::after {
+  content: "×";
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: inherit;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-package__service__divider, #sln-salon.sln-v2 #sln-salon-packages .sln-package__service__divider {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar), #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+  margin: 16px -16px 0 !important;
+  padding: 0;
+  background: var(--sln-v2-card, #FFFFFF);
+  border-top: 1px solid var(--sln-v2-line, #DFE6EC);
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 -8px 24px -12px rgba(14, 34, 62, 0.18);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar)::before, #sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar)::after, #sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-box__bottombar__fkbg--customcolors, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar)::before, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar)::after, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-box__bottombar__fkbg--customcolors {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) > .col-xs-12, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) > .col-xs-12 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  float: none;
+  width: auto;
+  padding: 12px 16px 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-total, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-total {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: start;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-total-label, #sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-total-price, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-total-label, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-total-price {
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  text-align: start;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-btn--prevstep:empty, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-btn--prevstep:empty {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .glyphicon, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .glyphicon {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-box__bottombar:not(.sln-v2-bar) .sln-box--formactions, #sln-salon.sln-v2 #sln-salon-packages .sln-box__bottombar:not(.sln-v2-bar) .sln-box--formactions {
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 16px;
+  margin-inline-start: auto;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-login, #sln-salon.sln-v2 #sln-salon-packages .sln-services-login {
+  max-width: none;
+  margin: 0;
+  padding: 4px 0 8px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-services-login__hint, #sln-salon.sln-v2 #sln-salon-packages .sln-services-login__hint {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 22px;
+  text-align: start;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__returning, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__returning button, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__returning, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__returning button {
+  font-family: inherit;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__toggle-action, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__toggle-action {
+  color: var(--sln-v2-accent, #3D5F9B);
+  font-family: inherit;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sbs-vw, #sln-salon.sln-v2 #sln-salon-packages .sbs-vw {
+  border-radius: 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sbs-vw-btn, #sln-salon.sln-v2 #sln-salon-packages .sbs-vw-btn {
+  font-family: inherit;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__form, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__form {
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  padding: 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__fields, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: none;
+  margin: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__field, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__field {
+  margin: 0;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__label, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__field input.sln-input, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__field input.sln-input {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4) !important;
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__field input.sln-input::placeholder, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__field input.sln-input::placeholder {
+  color: var(--sln-v2-faint, #A7B3BE);
+  opacity: 1;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__field input.sln-input:focus, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__field input.sln-input:focus {
+  border-color: var(--sln-v2-accent, #3D5F9B) !important;
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 18%, transparent);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__forgot, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__forgot {
+  display: block;
+  margin: 8px 0 0;
+  text-align: end;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__forgot a, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__forgot a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--sln-v2-accent, #3D5F9B);
+  text-decoration: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__submit, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__submit {
+  margin: 4px 0 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-login__submit button, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-login__submit button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  margin: 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__terms, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__terms {
+  margin: 20px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--sln-v2-line, #DFE6EC);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__terms h5, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__terms h5 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+  text-transform: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__terms p, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__terms p {
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-summary__terms p:last-child, #sln-salon.sln-v2 #sln-salon-packages .sln-summary__terms p:last-child {
+  margin-bottom: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__greeting, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__greeting {
+  margin: 0 0 6px;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__subtitle, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__subtitle {
+  margin: 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__service-info, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__service-info {
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__service-img, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__service-img {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__service-name, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__service-name {
+  font-size: 17px;
+  line-height: 22px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__service-duration, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__service-price, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__attendant-name, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__service-duration, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__service-price, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__attendant-name {
+  font-size: 14px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__attendant-name, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__attendant-name {
+  border-top-color: var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slots, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slots {
+  gap: 8px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot {
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  gap: 14px !important;
+  padding: 14px 16px;
+  transition: box-shadow 0.15s;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot:hover {
+  background: var(--sln-v2-card, #FFFFFF);
+  box-shadow: 0 0 0 1.5px var(--sln-v2-ring, #B8C4CF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot.is-selected, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot.is-selected {
+  background: var(--sln-v2-card, #EEF2F8);
+  background: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 8%, var(--sln-v2-card, #FFFFFF));
+  box-shadow: 0 0 0 2px var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot input[type=radio], #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot input[type=radio] {
+  width: 22px !important;
+  height: 22px !important;
+  accent-color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot-text, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot-primary, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot-text, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot-primary {
+  color: var(--sln-v2-text, #0E223E);
+  font-size: 16px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__slot-label, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__slot-label {
+  color: var(--sln-v2-muted, #4E5C68);
+  font-size: 13px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-notify, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-notify {
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  background: var(--sln-v2-card, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-notify__checkbox:checked + .sln-forecast-notify__switch, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-notify__checkbox:checked + .sln-forecast-notify__switch {
+  background-color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-notify__checkbox:focus + .sln-forecast-notify__switch, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-notify__checkbox:focus + .sln-forecast-notify__switch {
+  outline: 2px solid var(--sln-v2-accent, #3D5F9B);
+  outline-offset: 2px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-notify__switch, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-notify__switch {
+  background-color: var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__book-btn, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__skip, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__book-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__skip {
+  min-height: 52px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__book-btn, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__book-btn:hover, #sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__book-btn:focus, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__book-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__book-btn:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__book-btn:focus {
+  background-color: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__book-btn:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__book-btn:hover {
+  filter: brightness(0.94);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__skip, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__skip {
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-forecast-cards__skip:hover, #sln-salon.sln-v2 #sln-salon-packages .sln-forecast-cards__skip:hover {
+  border-color: var(--sln-v2-text, #0E223E);
+  background: var(--sln-v2-card, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou {
+  padding: 0 0 24px;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done {
+  margin-top: 4px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou--okbox, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou--okbox, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou--okbox, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou--okbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 4px 0 18px;
+  text-align: center;
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__status, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__status, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__img, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__img, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__img, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__img {
+  position: relative;
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: #E7F6EE;
+  color: #12794A;
+  font-size: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__img, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__img, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__img, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__img {
+  object-fit: none;
+  object-position: -999px -999px;
+  background: #FFF4E0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon::after, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon::after {
+  content: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon--checked::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--checked::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon--checked::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--checked::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 20px;
+  height: 11px;
+  margin: -9px 0 0 -10px;
+  border: solid currentColor;
+  border-width: 0 0 3px 3px;
+  transform: rotate(-45deg);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon--time, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--time, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon--time, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--time {
+  background: #FFF4E0;
+  color: #A15C00;
+  box-shadow: inset 0 0 0 3px currentColor;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon--time::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon--time::after, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--time::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--time::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon--time::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon--time::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--time::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--time::after {
+  content: "";
+  position: absolute;
+  left: 26px;
+  top: 15px;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: currentColor;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__icon--time::after, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--time::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__icon--time::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--time::after {
+  top: 26px;
+  width: 11px;
+  height: 3px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__label, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__label {
+  margin: 14px 0 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__id, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__id, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__id, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__id {
+  margin: 2px 0 0;
+  padding: 0;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+  font-variant-numeric: tabular-nums;
+  background: none;
+  border: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__id::before, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__id::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__id::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__id::before {
+  content: "#";
+  color: var(--sln-v2-faint, #A7B3BE);
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__status__row, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status__row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__status__row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+  padding: 8px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: left;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__status__row strong, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status__row strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__status__row strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status__row strong {
+  color: var(--sln-v2-text, #0E223E);
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-thankyou__status--pending + .sln-thankyou__status__row, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status--pending + .sln-thankyou__status__row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-thankyou__status--pending + .sln-thankyou__status__row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status--pending + .sln-thankyou__status__row {
+  margin-top: 14px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-v2-receipt__when, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-v2-receipt__when, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-v2-receipt__when, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-v2-receipt__when {
+  padding-top: 14px !important;
+  border-top: 1.5px dashed var(--sln-v2-line-strong, #D3DCE4) !important;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-receipt--thankyou .sln-v2-receipt__total .sln-data-val, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-v2-receipt__total .sln-data-val, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-receipt--thankyou .sln-v2-receipt__total .sln-data-val, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-v2-receipt__total .sln-data-val {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou--okbox, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou--okbox {
+  padding: 8px 0 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status {
+  gap: 16px;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.01em;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__label, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__id, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__id {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--checked, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--checked {
+  background: #E3F5EA;
+  color: #15803D;
+  box-shadow: inset 0 0 0 2px #BBE5CB;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done__sent, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done__sent {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done__sent strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done__sent strong {
+  display: block;
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+  overflow-wrap: break-word;
+}
+#sln-salon #sln-salon-booking.sln-v2.sln-step-thankyou:has(.sln-v2-done) .sln-v2-head, #sln-salon.sln-v2 #sln-salon-packages.sln-step-thankyou:has(.sln-v2-done) .sln-v2-head {
+  display: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket {
+  margin: 20px 0 0;
+  filter: drop-shadow(0 0 1px rgba(14, 34, 62, 0.22)) drop-shadow(0 10px 18px rgba(14, 34, 62, 0.08));
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__head, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 18px 20px 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border-radius: 16px 16px 0 0;
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__label, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__salon, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__salon {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__meta, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__meta {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__perf, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__perf {
+  position: relative;
+  height: 24px;
+  background: radial-gradient(circle at 0 50%, transparent 11px, var(--sln-v2-card, #FFFFFF) 11.5px) left/51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 11px, var(--sln-v2-card, #FFFFFF) 11.5px) right/51% 100% no-repeat;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__perf::after, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__perf::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: 11px;
+  border-top: 2px dashed var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__body, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 20px 14px;
+  background: var(--sln-v2-card, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__when strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__when strong {
+  display: block;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__when span, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__when span {
+  display: block;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__lines, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__lines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 6px 0 0;
+  padding: 14px 0 0;
+  border-top: 1.5px dashed var(--sln-v2-line-strong, #D3DCE4);
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__lines li, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__lines li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--sln-v2-text, #0E223E);
+  list-style: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__dots, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__dots {
+  flex: 1 1 16px;
+  border-bottom: 1.5px dotted var(--sln-v2-ring, #B8C4CF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__price, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__price {
+  flex: none;
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__totals, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__totals {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 6px 0 0;
+  padding: 14px 0 0;
+  border-top: 1.5px dashed var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__row, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__row span:last-child, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__row span:last-child {
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__row--total, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__row--total {
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__due, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__due {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--sln-v2-accent) 10%, var(--sln-v2-card, #FFFFFF));
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__due span, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__due span {
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__due strong, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__due strong {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__due--paid, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__due--paid {
+  background: #E3F5EA;
+  color: #15803D;
+  box-shadow: inset 0 0 0 1px #BBE5CB;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-ticket__edge, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-ticket__edge {
+  height: 12px;
+  background: linear-gradient(135deg, var(--sln-v2-card, #FFFFFF) 50%, transparent 50%) 0 0/12px 12px repeat-x, linear-gradient(225deg, var(--sln-v2-card, #FFFFFF) 50%, transparent 50%) 0 0/12px 12px repeat-x;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done__actions, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 24px 0 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done__actions .sln-btn, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done__actions .sln-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done__actions .sln-btn--emphasis, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done__actions .sln-btn--emphasis {
+  background: var(--sln-v2-accent);
+  border: 0;
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-alert {
+  margin: 20px 0 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-alert p, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-alert p {
+  margin: 0 0 8px;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-alert p:last-child, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-alert p:last-child {
+  margin-bottom: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-v2-thankyou__redirect, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-v2-thankyou__redirect {
+  float: none;
+  width: auto;
+  margin: 16px 0 0;
+  padding: 0;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-v2-thankyou__redirect p, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-v2-thankyou__redirect p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou .sln-box--formactions--summary, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou .sln-box--formactions--summary {
+  margin: 20px 0 0;
+  text-align: center;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-btn--borderonly, #sln-salon.sln-v2 #sln-salon-packages .sln-btn--borderonly {
+  border: 1.5px solid var(--sln-v2-text, #0E223E);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--checked, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--checked {
+  animation: sln-v2-pop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) 0.05s backwards;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__icon--checked::before, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__icon--checked::before {
+  animation: sln-v2-tick 0.32s ease-out 0.38s backwards;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-thankyou__status__message, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-v2-done__sent, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-thankyou__status__message, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-v2-done__sent {
+  animation: sln-v2-fade 0.35s ease-out 0.3s backwards;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-done .sln-v2-ticket, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-done .sln-v2-ticket {
+  animation: sln-v2-print 0.9s cubic-bezier(0.22, 0.9, 0.3, 1) 0.55s backwards;
+}
+#sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou:has(> .sln-v2-done) > .sln-v2-done__actions, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou:has(> .sln-v2-done) > .sln-alert, #sln-salon #sln-salon-booking.sln-v2 .sln-v2-thankyou:has(> .sln-v2-done) > .sln-v2-thankyou__redirect, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou:has(> .sln-v2-done) > .sln-v2-done__actions, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou:has(> .sln-v2-done) > .sln-alert, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-thankyou:has(> .sln-v2-done) > .sln-v2-thankyou__redirect {
+  animation: sln-v2-fade 0.35s ease-out 1.35s backwards;
+}
+@media (min-width: 720px) {
+  #sln-salon #sln-salon-booking.sln-v2 #sln-salon-booking__content, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-booking__content {
+    padding: 24px 24px 0;
+  }
+  #sln-salon #sln-salon-booking.sln-v2:not(.sln-step-forecast) .sln-topbar, #sln-salon.sln-v2 #sln-salon-packages:not(.sln-step-forecast) .sln-topbar {
+    top: 14px;
+    right: 18px;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar {
+    margin: 20px -24px 0 !important;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 .sln-v2-bar__inner, #sln-salon.sln-v2 #sln-salon-packages .sln-v2-bar__inner {
+    padding: 14px 24px 18px;
+  }
+  #sln-salon #sln-salon-booking.sln-v2 .salon-step-title, #sln-salon #sln-salon-booking.sln-v2 h2.salon-step-title, #sln-salon.sln-v2 #sln-salon-packages .salon-step-title, #sln-salon.sln-v2 #sln-salon-packages h2.salon-step-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #sln-salon #sln-salon-booking.sln-v2 *, #sln-salon #sln-salon-booking.sln-v2 *::before, #sln-salon #sln-salon-booking.sln-v2 *::after, #sln-salon.sln-v2 #sln-salon-packages *, #sln-salon.sln-v2 #sln-salon-packages *::before, #sln-salon.sln-v2 #sln-salon-packages *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > h2.salon-step-title {
+  margin: 4px 0 12px;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > #salon-step-info + #salon-step-details-new {
+  margin-top: 24px;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row:has(.sln-summary__list) {
+  flex-direction: column-reverse;
+  align-items: stretch;
+  gap: 4px;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-val, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc {
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-val {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc .label {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc .label {
+  padding: 0;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc::before, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-desc::after, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-val::before, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-data-val::after {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__recap .sln-summary-row .sln-total-price {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__list__item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__list__info {
+  min-width: 0;
+  padding: 0;
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__list__name {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-summary__list__price {
+  flex: none;
+  order: 2;
+  padding: 0;
+  line-height: 22px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+@media (min-width: 560px) {
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > #salon-step-info > .row:first-child {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > #salon-step-info > .row:first-child::before, #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > #salon-step-info > .row:first-child::after {
+    display: none;
+  }
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content > #salon-step-info > .row:first-child > [class*=col-] {
+    width: auto;
+    max-width: none;
+    flex: none;
+    float: none;
+  }
+}
+@media (min-width: 720px) {
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content {
+    padding: 24px 24px 0;
+  }
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-box__bottombar {
+    margin-left: -24px !important;
+    margin-right: -24px !important;
+  }
+  #sln-salon.sln-v2 #sln-salon-packages #sln-salon-packages__content .sln-box__bottombar > [class*=col-] {
+    padding: 14px 24px 18px;
+  }
+}
+
+@keyframes sln-v2-pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes sln-v2-tick {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes sln-v2-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sln-v2-print {
+  0% {
+    clip-path: inset(0 -40px 100% -40px);
+    transform: translateY(-14px);
+  }
+  35% {
+    clip-path: inset(0 -40px 58% -40px);
+    transform: translateY(-8px);
+  }
+  45% {
+    clip-path: inset(0 -40px 52% -40px);
+    transform: translateY(-7px);
+  }
+  88% {
+    clip-path: inset(0 -40px -40px -40px);
+    transform: translateY(2px);
+  }
+  100% {
+    clip-path: inset(0 -40px -40px -40px);
+    transform: none;
+  }
+}
+#sln-salon.sln-v2.sln-salon--m:has(#sln-salon-my-account) {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account {
+  --sln-accent: var(--sln-v2-accent, #3D5F9B);
+  --sln-accent-hover: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 86%, #000);
+  --sln-on-accent: var(--sln-v2-on-accent, #FFFFFF);
+  --sln-ground: var(--sln-v2-ground, #F3F6F9);
+  --sln-card: var(--sln-v2-card, #FFFFFF);
+  --sln-tint: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 9%, var(--sln-v2-card, #FFFFFF));
+  --sln-soft: var(--sln-v2-ground, #F3F6F9);
+  --sln-date-block: var(--sln-v2-ground, #EEF2F6);
+  --sln-segment: var(--sln-v2-segment, #E5ECF2);
+  --sln-text: var(--sln-v2-text, #0E223E);
+  --sln-text-2: var(--sln-v2-muted, #4E5C68);
+  --sln-text-3: var(--sln-v2-muted, #4E5C68);
+  --sln-on-tint: var(--sln-v2-text, #0E223E);
+  --sln-highlight: var(--sln-v2-accent, #3D5F9B);
+  --sln-border: var(--sln-v2-line-strong, #D3DCE4);
+  --sln-divider: var(--sln-v2-line, #DFE6EC);
+  --sln-input-border: var(--sln-v2-line-strong, #D3DCE4);
+  --sln-dashed: var(--sln-v2-line-strong, #D3DCE4);
+  --sln-required: var(--sln-v2-danger, #B42318);
+  --sln-st-confirmed-bg: color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 12%, var(--sln-v2-card, #FFFFFF));
+  --sln-st-confirmed: var(--sln-v2-text, #0E223E);
+  --sln-st-paid-bg: #E3F5EA;
+  --sln-st-paid: #15803D;
+  --sln-st-pending-border: var(--sln-v2-ring, #B8C4CF);
+  --sln-st-pending-bg: var(--sln-v2-card, #fff);
+  --sln-st-pending: var(--sln-v2-muted, #3f4c57);
+  --sln-st-paylater-bg: var(--sln-v2-segment, #eef1f4);
+  --sln-st-paylater: var(--sln-v2-muted, #3f4c57);
+  --sln-progress-used: var(--sln-v2-ring, #c3cdd6);
+  --sln-radius-card: 16px;
+  --sln-radius-card-sm: 16px;
+  --sln-radius-control: 12px;
+  --sln-radius-cta: 12px;
+  --sln-shadow-card: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  --sln-shadow-card-sm: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  --sln-focus-ring: 0 0 0 2px var(--sln-v2-card, #FFFFFF), 0 0 0 4px var(--sln-v2-accent, #3D5F9B);
+  --sln-font: inherit;
+  max-width: none;
+  padding: 16px 16px 20px;
+  border-radius: 20px;
+  background: var(--sln-v2-ground, #F3F6F9);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top {
+  padding: 4px 0 0;
+  background: transparent;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top__user {
+  gap: 12px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__avatar {
+  width: 48px;
+  height: 48px;
+  background: var(--sln-tint);
+  color: var(--sln-v2-text, #0E223E);
+  font-size: 16px;
+  font-weight: 700;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top__welcome {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top__name {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top .sln-account__iconbtn {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top .sln-account__iconbtn svg {
+  width: 20px;
+  height: 20px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top .sln-account__iconbtn:hover {
+  border: 0;
+  background: var(--sln-v2-segment, #E5ECF2);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__tabs {
+  margin-top: 16px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav {
+  display: flex;
+  gap: 0;
+  padding: 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-segment, #E5ECF2);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] > a[href] {
+  flex-direction: row;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 999px;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] > a[href]:hover {
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] > a[href] svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role].active > a[href] {
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(14, 34, 62, 0.12);
+}
+@media (max-width: 399px) {
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+@media (min-width: 560px) {
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] > a[href] {
+    padding: 0 10px;
+    font-size: 14px;
+  }
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__nav > li[role] > a[href] svg {
+    display: block;
+  }
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__body {
+  padding: 20px 0 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__section-title {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__empty, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__notice {
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__segment {
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--sln-v2-segment, #E5ECF2);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__segment__btn {
+  min-height: 40px;
+  border-radius: 999px;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__segment__btn[aria-pressed=true] {
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(14, 34, 62, 0.12);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn {
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 600;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--primary {
+  font-size: 16px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--primary:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--primary:focus {
+  background-color: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  filter: brightness(0.94);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--secondary {
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--secondary:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--secondary:focus {
+  border-color: var(--sln-v2-text, #0E223E);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--text {
+  color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__btn--cta {
+  min-height: 52px;
+  font-size: 16px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__tabpanel--bookings > .sln-account__btn--cta {
+  box-shadow: 0 8px 24px -8px rgba(14, 34, 62, 0.35);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn {
+  border-radius: 999px;
+  font-family: inherit;
+  box-shadow: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn.sln-btn--emphasis, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn.sln-btn--emphasis input, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn.sln-btn--emphasis button {
+  background-color: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  border-color: transparent;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn.sln-btn--borderonly {
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn input, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-btn button {
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 600;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__datebox {
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__datebox--sm {
+  box-shadow: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__datebox__day {
+  font-weight: 700;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt__time, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt__total, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--compact .sln-account__appt__total {
+  font-weight: 700;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--next .sln-account__appt__head {
+  background: var(--sln-tint);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--next .sln-account__appt__time {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.01em;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--next .sln-account__appt__total {
+  font-size: 20px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--next .sln-account__appt__services + .sln-account__card__total,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--next .sln-account__appt__discount {
+  border-top: 1.5px dashed var(--sln-v2-line-strong, #D3DCE4);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__appt--compact .sln-account__appt__footer {
+  border-top-color: var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__chip {
+  font-weight: 600;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__coupon__amount {
+  font-weight: 700;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account {
+  justify-content: flex-start;
+  gap: 10px 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account .sbs-vw__text {
+  flex: 0 1 auto;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account .sbs-vw__title {
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account .sbs-vw__desc {
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account .sbs-vw-btn {
+  flex: none;
+  padding: 7px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-accent, #3D5F9B);
+}
+@media (max-width: 599px) {
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sbs-vw.sbs-vw--account .sbs-vw__text {
+    flex: 1 1 100%;
+  }
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__panel {
+  padding: 16px;
+  gap: 14px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field .iti--separate-dial-code input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]) {
+  padding-left: 64px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field .iti__selected-flag {
+  border-radius: 12px 0 0 12px;
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field .iti__selected-flag .iti__flag[class=iti__flag] {
+  width: 18px;
+  height: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234E5C68' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z'/%3E%3C/svg%3E") center/18px no-repeat;
+  box-shadow: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__password__toggle {
+  right: 2px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--sln-v2-muted, #4E5C68);
+  box-shadow: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__password__toggle:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__password__toggle.is-visible {
+  border: 0;
+  background: transparent;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__logout-bottom {
+  align-self: center;
+  width: auto;
+  min-height: 44px;
+  margin: 4px auto 0;
+  padding: 0 12px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--sln-v2-muted, #4E5C68);
+  font-size: 15px;
+  font-weight: 500;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__logout-bottom svg {
+  width: 18px;
+  height: 18px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__logout-bottom:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__logout-bottom:focus {
+  border: 0;
+  background: transparent;
+  color: var(--sln-v2-text, #0E223E);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__panel__title {
+  font-size: 18px;
+  line-height: 24px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]),
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field select,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field textarea {
+  border-radius: 12px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file])::placeholder,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field select::placeholder,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field textarea::placeholder {
+  color: var(--sln-v2-faint, #A7B3BE);
+  opacity: 1;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]):focus,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field select:focus,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__field textarea:focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 18%, transparent);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker {
+  width: 100% !important;
+  margin: 0;
+  padding: 8px 8px 4px;
+  background: var(--sln-v2-card, #FFFFFF);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 2px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker th, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td {
+  border: 0;
+  background: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker tr, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker tr:nth-child(odd), #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker tr:nth-child(even), #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th:not(.prev):not(.next), #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker tbody td:not(.day) {
+  background-color: transparent !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th {
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  text-transform: none;
+  letter-spacing: normal;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th.prev, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th.next {
+  width: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th.prev:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th.next:hover {
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker thead th.dow {
+  height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-transform: uppercase;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day {
+  position: relative;
+  height: 44px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+  text-align: center;
+  background: none !important;
+  border-radius: 0;
+  cursor: pointer;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day::before {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day .num {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 44px;
+  color: inherit;
+  background: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day .numbg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 0;
+  width: 40px !important;
+  height: 40px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: auto;
+  margin: -20px 0 0 -20px;
+  border-radius: 50%;
+  background: transparent;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 5px;
+  width: 4px;
+  height: 4px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day:hover .numbg {
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.old, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.new, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.full {
+  color: var(--sln-v2-faint, #A7B3BE);
+  font-weight: 400;
+  cursor: default;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.old::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.new::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.full::after {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled:hover .numbg, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.old:hover .numbg, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.new:hover .numbg, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.full:hover .numbg {
+  background: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.old, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.new {
+  visibility: hidden;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active:hover {
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active .num, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active:hover .num {
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active .numbg, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active:hover .numbg {
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.active:hover::after {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist {
+  color: var(--sln-v2-muted, #4E5C68) !important;
+  cursor: pointer !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist .num {
+  border: 0 !important;
+  border-radius: 0;
+  background: none !important;
+  color: inherit !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist .num::after {
+  top: 2px;
+  right: auto;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  margin-left: 9px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist .numbg {
+  border: 1.5px dashed var(--sln-v2-ring, #B8C4CF);
+  background: var(--sln-v2-ground, #F3F6F9);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist:hover .numbg {
+  border-color: var(--sln-v2-muted, #4E5C68);
+  background: var(--sln-v2-card, #FFFFFF);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist.active {
+  color: var(--sln-v2-on-accent, #FFFFFF) !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker td.day.disabled.full.sbs-waitlist.active .numbg {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  float: none;
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 4px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 999px;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour:hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.active, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.active:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.active, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.active:hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.disabled, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.disabled {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.disabled.sbs-waitlist, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.disabled.sbs-waitlist {
+  display: inline-flex !important;
+  position: relative;
+  padding: 0 6px;
+  border: 1.5px dashed var(--sln-v2-ring, #B8C4CF) !important;
+  border-radius: 999px;
+  background: var(--sln-v2-ground, #F3F6F9);
+  color: var(--sln-v2-muted, #4E5C68);
+  font-weight: 500;
+  cursor: pointer;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.disabled.sbs-waitlist::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.disabled.sbs-waitlist::after {
+  position: static;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-inline-start: 6px;
+  opacity: 0.75;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.minute.disabled.sbs-waitlist:hover, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker span.hour.disabled.sbs-waitlist:hover {
+  border-color: var(--sln-v2-muted, #4E5C68) !important;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker {
+  height: auto !important;
+  padding: 12px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker .datetimepicker-minutes, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker .datetimepicker-hours, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker .sln-datetimepicker-minutes-wrapper-table {
+  height: auto !important;
+  max-height: none !important;
+  padding: 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker table, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker tbody, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker tbody tr {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker thead {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker tbody td {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 8px;
+  width: 100%;
+  height: auto !important;
+  opacity: 1;
+  padding: 0;
+  background: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker .sln-v2-slotgroup {
+  grid-column: 1/-1;
+  margin: 8px 0 -2px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+  text-align: start;
+  pointer-events: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.timepicker .sln-v2-slotgroup:first-child {
+  margin-top: 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln_timepicker::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln_timepicker::before, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln_datepicker::after, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln_datepicker::before {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-box--fixed_height .datetimepicker-minutes,
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker-minutes {
+  max-height: none !important;
+  overflow: visible !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-account__reschedule {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 16px 0 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-account__reschedule__header h3, #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-account__reschedule__header {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-input--datepicker {
+  width: 100%;
+  float: none;
+  margin: 0;
+  padding: 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form #_sln_booking_date .sln-salon-bs-wrap .table-condensed tbody tr td .num {
+  position: relative;
+  top: auto;
+  left: auto;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form #_sln_booking_date .sln-salon-bs-wrap .table-condensed {
+  border-spacing: 0 2px;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.sln-datetimepicker table tr td span.minute:not(.disabled):not(.active) {
+  border-color: var(--sln-v2-line-strong, #D3DCE4);
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .datetimepicker.sln-datetimepicker table tr td span.minute:not(.disabled):not(.active):hover {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-input--datepicker--time .datetimepicker.timepicker:not(:has(span.minute:not(.disabled))) {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-reschedule-selected-datetime {
+  margin: 0 !important;
+  font-size: 15px !important;
+  line-height: 22px;
+  font-weight: 600 !important;
+  color: var(--sln-v2-text, #0E223E) !important;
+  text-align: start !important;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-reschedule-selected-datetime:empty {
+  display: none;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-reschedule-form__btnwrp {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-reschedule-form__btnwrp .sln-btn {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-reschedule-form .sln-reschedule-form__btnwrp .sln-btn.disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__modal .modal-content {
+  border-radius: 20px;
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC), 0 24px 48px -12px rgba(14, 34, 62, 0.28);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__modal .sln-account__modal__eyebrow {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sln-v2-muted, #4E5C68);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__modal .sln-account__modal__title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__modal .sln-account__modal__textarea {
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 12px;
+  font-family: inherit;
+}
+#sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__modal .sln-account__modal__done-icon {
+  background: #E3F5EA;
+  color: #15803D;
+  box-shadow: inset 0 0 0 2px #BBE5CB;
+}
+@media (min-width: 768px) {
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account {
+    padding: 20px 24px 24px;
+  }
+  #sln-salon.sln-v2 #sln-salon-my-account.sln-account .sln-account__top__name {
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap {
+  width: auto;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--sln-v2-card, #FFFFFF);
+  box-shadow: 0 0 0 1px var(--sln-v2-line, #DFE6EC);
+  color: var(--sln-v2-text, #0E223E);
+  font-family: inherit;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform p {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform label {
+  display: block;
+  margin: 0 0 6px;
+  padding: 0;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=text], #sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=email], #sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=password] {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 12px;
+  background: var(--sln-v2-card, #FFFFFF);
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--sln-v2-text, #0E223E);
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=text]:focus, #sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=email]:focus, #sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=password]:focus {
+  border-color: var(--sln-v2-accent, #3D5F9B);
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sln-v2-accent, #3D5F9B) 18%, transparent);
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform .login-remember label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-weight: 500;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform input[type=checkbox] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--sln-v2-accent, #3D5F9B);
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform #wp-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  margin: 4px 0 0;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform #wp-submit:hover, #sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform #wp-submit:focus {
+  background: var(--sln-v2-accent, #3D5F9B);
+  color: var(--sln-v2-on-accent, #FFFFFF);
+  filter: brightness(0.94);
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap #loginform #wp-submit:focus-visible {
+  outline: 2px solid var(--sln-v2-accent, #3D5F9B);
+  outline-offset: 2px;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap .help-block {
+  margin: 12px 0 0;
+  text-align: center;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap .help-block a, #sln-salon.sln-v2.sln-loginform.sln-bootstrap .tec-link {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sln-v2-accent, #3D5F9B);
+  text-decoration: none;
+}
+#sln-salon.sln-v2.sln-loginform.sln-bootstrap .sln-loginform--sociallogin .sln-btn {
+  min-height: 48px;
+  border: 1.5px solid var(--sln-v2-line-strong, #D3DCE4);
+  border-radius: 999px;
+  background: var(--sln-v2-card, #FFFFFF);
+  color: var(--sln-v2-text, #0E223E);
+  font-family: inherit;
+  font-weight: 600;
+}

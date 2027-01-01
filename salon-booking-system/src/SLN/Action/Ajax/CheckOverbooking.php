@@ -66,23 +66,14 @@ class SLN_Action_Ajax_CheckOverbooking extends SLN_Action_Ajax_Abstract
                 $bookings = get_posts($args);
                 // check each booking for conflict with selected assistant
                 foreach ($bookings as $booking) {
-                    // check _sln_booking_attendants field (array)
+                    // check _sln_booking_attendants field (array). WordPress already decodes a stored
+                    // array: a string here comes from the booking form, never unserialize it.
                     $booking_attendants = get_post_meta($booking->ID, '_sln_booking_attendants', true);
                     if (is_array($booking_attendants)) {
                         if (in_array($assistant_id, array_map('intval', $booking_attendants))) {
                             return [
                                 'success' => false
                             ];
-                        }
-                    } else {
-                        // if not an array, might be serialized data
-                        $unserialized = @unserialize($booking_attendants);
-                        if ($unserialized !== false && is_array($unserialized)) {
-                            if (in_array($assistant_id, array_map('intval', $unserialized))) {
-                                return [
-                                    'success' => false
-                                ];
-                            }
                         }
                     }
                     // also check single _sln_booking_attendant field

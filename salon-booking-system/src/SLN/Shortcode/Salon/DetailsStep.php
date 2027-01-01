@@ -2,9 +2,20 @@
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 class SLN_Shortcode_Salon_DetailsStep extends SLN_Shortcode_Salon_AbstractUserStep
 {
+    /**
+     * Whether this step is skipped for the current visitor: a logged-in customer
+     * whose profile already has every required field. No side effects.
+     *
+     * @return bool
+     */
+    public function isAutoSkipped()
+    {
+        return $this->isSkipCheckoutWhenLoggedInEnabled() && is_user_logged_in() && $this->loggedInUserHasAllRequiredFields();
+    }
+
     public function isValid()
     {
-        if ($this->isSkipCheckoutWhenLoggedInEnabled() && is_user_logged_in() && $this->loggedInUserHasAllRequiredFields()) {
+        if ($this->isAutoSkipped()) {
             wp_get_current_user();
             $customer_fields = SLN_Enum_CheckoutFields::forRegistration()->appendSmsPrefix();
             $values = array();
@@ -15,10 +26,13 @@ class SLN_Shortcode_Salon_DetailsStep extends SLN_Shortcode_Salon_AbstractUserSt
             }
             $this->bindValues($values);
             $_SESSION['sln_sms_dontcheck'] = true;
+            // the step counter of the new form design reads this once the step is behind
+            $_SESSION['sln_details_auto_skipped'] = true;
             SLN_Plugin::addLog('[Details Step] Logged-in user has all required fields - auto-skipping step');
             return true;
         }
 
+        $_SESSION['sln_details_auto_skipped'] = false;
         return parent::isValid();
     }
 

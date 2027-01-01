@@ -4,7 +4,7 @@ Tags: salon, hairdresser, barber, beauty salon, appointment booking
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4.8
-Stable tag: 10.33.4
+Stable tag: 10.34.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -392,6 +392,20 @@ PHP 7.4 and above.
 
 == Changelog ==
 
+
+01.01.2027 - 10.34.0
+
+* Security fix: with some custom checkout fields, a visitor could send harmful data through the booking form (reported by Mike Reavey)
+* New: new booking form design, simpler and made first for phones. It is on by default, also on sites that update. Steps, fields, payments and add-ons stay the same. To go back to the previous design, untick "New booking form design" in Settings > Style
+* New: with the new design on, the Booking My Account page and its log-in form have the same look
+* Fixed: with "Use my own colors" on, the new design now follows all your colors, background included, on the booking form and My Account
+* Improved: the date step suggests the first available time of the day, until the customer picks a time
+* Improved: Booking My Account no longer has a grey frame around the page
+* Fixed: in the date step, a suggested time at noon could be read as midnight
+* Fixed: on a slow server, choosing two services and pressing Next straight away could book only the first one
+* Fixed: wrong placeholders in some translations could stop a page with PHP 8, for example after moving a booking to the trash (22 languages) or on the assistant step (Greek, Japanese, Mexican Spanish and Slovak); in Serbian, about 60 texts were affected
+* Improved: the booking form and My Account texts that were still in English are now translated into 27 languages
+* Fixed: missing space in the default note of the booking confirmation (new installations)
 
 28.12.2026 - 10.33.4
 

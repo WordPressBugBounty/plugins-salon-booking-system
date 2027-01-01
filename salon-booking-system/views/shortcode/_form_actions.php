@@ -1,5 +1,6 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
+if (SLN_Helper_BookingFormV2::isEnabled()) { include SLN_Helper_BookingFormV2::partial('_form_actions'); return; }
 
 // phpcs:ignoreFile WordPress.Security.EscapeOutput.OutputNotEscaped
 /**

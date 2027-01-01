@@ -3131,7 +3131,7 @@ msgstr "閉じる"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "この時間はすでに予約されています。別の時間をお選びください。"
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3139,7 +3139,7 @@ msgstr "設定の更新が完了しました！"
 
 #: src/SLN/Action/InitScripts.php:364
 msgid "break"
-msgstr ""
+msgstr "休憩"
 
 #: src/SLN/Action/InitScripts.php:389
 msgid "Could be not available"
@@ -3150,7 +3150,7 @@ msgstr "こちらの日時までご予約いただけません :"
 msgid ""
 "Please enter in monetary decimal (%s) format without thousand separators and "
 "currency symbols."
-msgstr ""
+msgstr "桁区切りや通貨記号を付けず、小数点（%s）を使った金額で入力してください。"
 
 #: src/SLN/Action/Install.php:35
 #: src/SLN/Action/Updates/sln-update-for-3.0.php:93
@@ -3709,7 +3709,7 @@ msgstr ""
 
 #: src/SLN/Admin/Onboarding.php:154 views/shortcode/_progbar.php:13
 msgid "Step"
-msgstr ""
+msgstr "ステップ"
 
 #: src/SLN/Admin/Onboarding.php:155 views/admin/tools.php:254
 msgid "of"
@@ -4047,7 +4047,7 @@ msgstr "作成されました"
 #: views/shortcode/_services_item_600.php:36
 #: views/shortcode/_services_item_900.php:36
 msgid "from"
-msgstr ""
+msgstr "開始"
 
 #: src/SLN/Admin/Tools.php:212 src/SLN/Helper/Availability.php:283
 #: src/SLN/Helper/Availability.php:300 views/admin/calendar.php:1099
@@ -4469,7 +4469,7 @@ msgstr "%s は %s に対応できません"
 #. translators: %1$s will be replaced by service name, %2$d will be replaced by required count
 #: src/SLN/Helper/Availability.php:1168 src/SLN/Helper/Availability.php:1254
 msgid "Not enough attendants available for %1$s service. Required: %2$d"
-msgstr "%sは %s%s に対応できません"
+msgstr "%1$s に対応できるスタッフが足りません。必要人数: %2$d"
 
 #: src/SLN/Helper/Availability.php:1230
 msgid ""
@@ -4547,7 +4547,7 @@ msgstr "全ての日"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "明日"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -5435,7 +5435,7 @@ msgstr "担当スタッフはお任せします"
 #. translators: s%1$ will be replaced by service name, s%1$ will be replaced by booking time
 #: src/SLN/Shortcode/Salon/AttendantStep.php:145
 msgid "There is no attendants available for %1$s service at %2$s"
-msgstr "%sは %s%s に対応できません"
+msgstr "%2$s に %1$s を担当できるスタッフがいません"
 
 #: src/SLN/Shortcode/Salon/AttendantStep.php:375
 msgid "Select your assistants"
@@ -5508,7 +5508,7 @@ msgstr "%sは %s%s に対応できません"
 #. translators: s%1$ will be replaced by service name, %2$s will be replaced by booking time
 #: src/SLN/Shortcode/Salon/ResourceStep.php:128
 msgid "There is no resources available for %1$s service at %2$s"
-msgstr "%sは %s%s に対応できません"
+msgstr "%2$s に %1$s で利用できる設備がありません"
 
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:30
 msgid "You need to choose "
@@ -5612,7 +5612,7 @@ msgstr ""
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:37
 #: views/shortcode/salon_my_account/_salon_my_account_profile.php:102
 msgid "Last update on %1$s at %2$s"
-msgstr ""
+msgstr "最終更新：%1$s %2$s"
 
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:89
 msgid "Something goes wrong"
@@ -7567,7 +7567,7 @@ msgstr ""
 #: views/shortcode/_salon_summary_600.php:136
 #: views/shortcode/_salon_summary_900.php:135
 msgid "Transaction fee"
-msgstr ""
+msgstr "取引手数料"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:422
 #: views/metabox/booking.php:485
@@ -7597,7 +7597,7 @@ msgstr "担当スタッフ"
 #: views/admin/_calendar_tooltip_data_attributes.php:433
 #: views/shortcode/_salon_summary_show_tips.php:17
 msgid "Tips"
-msgstr ""
+msgstr "チップ"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:434
 msgid "Close tooltip"
@@ -8427,7 +8427,7 @@ msgstr "新規ご予約"
 #: views/mail/template.php:167 views/shortcode/container.php:84
 #: views/shortcode/salon_my_account/salon_my_account.php:16
 msgid "Proudly powered by"
-msgstr ""
+msgstr "Powered by"
 
 #. translators: %s: salon name
 #: views/mail/weekly_report.php:13
@@ -8794,7 +8794,7 @@ msgstr ""
 #: views/mail/_status_canceled_content.php:7
 #: views/shortcode/salon_summary.php:124
 msgid "Dear"
-msgstr ""
+msgstr "こんにちは"
 
 #: views/mail/_payment_confirmed_content.php:14
 msgid "We received the payment for your booking."
@@ -9032,7 +9032,7 @@ msgstr ""
 
 #: views/metabox/booking.php:783 views/shortcode/_salon_thankyou_okbox.php:28
 msgid "Amount to be paid"
-msgstr ""
+msgstr "お支払い金額"
 
 #. translators: %s will be replaced by the "Update booking"
 #: views/metabox/booking.php:843
@@ -9157,7 +9157,7 @@ msgstr ""
 #: views/metabox/resource.php:16 views/settings/tab_checkout.php:458
 #: views/shortcode/_salon_date_pickers.php:33
 msgid "Disable"
-msgstr ""
+msgstr "無効にする"
 
 #: views/metabox/resource.php:18
 msgid "Use it to temporarily disable this resource"
@@ -11719,7 +11719,7 @@ msgstr "こんにちは"
 
 #: views/shortcode/salon.php:49
 msgid "Your account"
-msgstr ""
+msgstr "アカウント"
 
 #: views/shortcode/salon.php:55 views/trial/shortcode.php:6
 msgid "Book an appointment"
@@ -11741,13 +11741,13 @@ msgstr "収益"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "ブラウザのCookieが無効になっています。"
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
-msgstr ""
+msgstr "ご予約にはCookieが必要です。Cookieを有効にして、ページを再読み込みしてください。"
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -11755,7 +11755,7 @@ msgstr "以前にご利用されたことがありますか？"
 
 #: views/shortcode/salon_details.php:34
 msgid "New customer? Fill out the form"
-msgstr ""
+msgstr "初めての方はフォームにご入力ください"
 
 #: views/shortcode/salon_details.php:73
 msgid "checkout as a guest"
@@ -11775,7 +11775,7 @@ msgstr "アカウントが自動的に作成されます。"
 
 #: views/shortcode/salon_fbphone.php:9
 msgid "Please, insert your phone number."
-msgstr ""
+msgstr "電話番号を入力してください。"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:5
 msgid "Welcome back "
@@ -11791,7 +11791,7 @@ msgstr "次回のご予約"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:39
 msgid "Profile"
-msgstr ""
+msgstr "プロフィール"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:49
 msgid "The booking has been cancelled"
@@ -11823,7 +11823,7 @@ msgstr "ご予約履歴"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:104
 msgid "Scroll down to load past reservations"
-msgstr ""
+msgstr "下にスクロールすると過去の予約を読み込みます"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:136
 msgid "How was your experience with us this time? (required)"
@@ -11861,7 +11861,7 @@ msgstr "日にち"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table.php:17
 msgid "Action"
-msgstr ""
+msgstr "操作"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:73
 msgid "Pay"
@@ -11874,7 +11874,7 @@ msgstr "ご予約はキャンセルされました"
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:93
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:129
 msgid "Reschedule"
-msgstr ""
+msgstr "日時を変更"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:155
 msgid "Feedback submitted"
@@ -11902,7 +11902,7 @@ msgstr "サービスを探す"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "検索をクリア"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -11942,17 +11942,17 @@ msgstr ""
 #. translators: %s = customer first name
 #: views/shortcode/_forecast_cards.php:53
 msgid "Welcome back, %s!"
-msgstr ""
+msgstr "%sさん、お帰りなさい！"
 
 #: views/shortcode/_forecast_cards.php:60
 msgid "Welcome back!"
-msgstr ""
+msgstr "お帰りなさい！"
 
 #: views/shortcode/_forecast_cards.php:64
 msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
-msgstr ""
+msgstr "次回のご予約はいかがですか？日付を選ぶだけで、あとはお任せください。"
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
@@ -11966,7 +11966,7 @@ msgstr "予約する"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "ほかの候補を見る"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -11979,7 +11979,7 @@ msgstr "このメールアドレスは過去に登録済みです"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "ログイン"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -11989,11 +11989,11 @@ msgstr "ゲストとしてお会計"
 #: views/shortcode/_forecast_notify_optin.php:20
 #: views/shortcode/_forecast_notify_optin.php:35
 msgid "Notify me on suitable slots by email"
-msgstr ""
+msgstr "ご都合のよい空き時間をメールで知らせる"
 
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
-msgstr ""
+msgstr "ご予約の時期になりましたら、空き時間をメールでお知らせします。迷惑メールは送りません。"
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12050,7 +12050,7 @@ msgstr "スタッフを検索"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "使用したパッケージクレジット"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12078,13 +12078,13 @@ msgstr "メッセージを残す"
 #: views/shortcode/_salon_summary_600.php:232
 #: views/shortcode/_salon_summary_900.php:230
 msgid "Complete the payment to confirm your reservation"
-msgstr ""
+msgstr "ご予約を確定するにはお支払いを完了してください"
 
 #: views/shortcode/_salon_summary_400.php:234
 #: views/shortcode/_salon_summary_600.php:233
 #: views/shortcode/_salon_summary_900.php:231
 msgid "Choose your favourite payment method"
-msgstr ""
+msgstr "ご希望のお支払い方法を選択してください"
 
 #: views/shortcode/_salon_summary_400.php:236
 #: views/shortcode/_salon_summary_600.php:235
@@ -12096,7 +12096,7 @@ msgstr "ご予約をお忘れにならないようにお願いいたします。
 #: views/shortcode/_salon_summary_600.php:236
 #: views/shortcode/_salon_summary_900.php:234
 msgid "Click on Next button"
-msgstr ""
+msgstr "「次へ」ボタンをクリックしてください"
 
 #: views/shortcode/_salon_summary_400.php:241
 #: views/shortcode/_salon_summary_600.php:240
@@ -12106,7 +12106,7 @@ msgstr "利用規約"
 
 #: views/shortcode/_salon_summary_add_tips.php:28
 msgid "key in the desired amount"
-msgstr ""
+msgstr "金額を入力"
 
 #: views/shortcode/_salon_summary_show_tax.php:21
 msgid "Total amount tax excluded"
@@ -12114,20 +12114,20 @@ msgstr "合計"
 
 #: views/shortcode/_salon_summary_show_tax.php:40
 msgid "TAX"
-msgstr ""
+msgstr "税"
 
 #. translators: %s will be replaced by the number of seconds
 #: views/shortcode/_salon_thankyou_400.php:13
 #: views/shortcode/_salon_thankyou_600.php:13
 #: views/shortcode/_salon_thankyou_900.php:12
 msgid "You'll be redirected in %s seconds"
-msgstr ""
+msgstr "%s秒後に移動します"
 
 #: views/shortcode/_salon_thankyou_400.php:22
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr ""
+msgstr "マイアカウントへ"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12147,7 +12147,7 @@ msgstr ""
 msgid ""
 "You have <strong>%s</strong> to complete your payment before this "
 "reservation is canceled"
-msgstr ""
+msgstr "<strong>%s</strong>以内にお支払いを完了しないと、ご予約はキャンセルされます"
 
 #. translators: %1$s will be replaced by the phone number, %2$s will be replaced by the email
 #: views/shortcode/_salon_thankyou_alert.php:42
@@ -12162,11 +12162,11 @@ msgstr ""
 
 #: views/shortcode/_salon_thankyou_alert_paid.php:5
 msgid "You already paid for this reservation."
-msgstr ""
+msgstr "このご予約はお支払い済みです。"
 
 #: views/shortcode/_salon_thankyou_okbox.php:7
 msgid "Choose a payment option"
-msgstr ""
+msgstr "お支払い方法を選択"
 
 #: views/shortcode/_salon_thankyou_okbox.php:10
 msgid "Pending booking number"
@@ -12195,20 +12195,20 @@ msgstr "予約番号"
 #. translators: %s will be replaced by the number of transaction fee
 #: views/shortcode/_salon_thankyou_transaction_fee.php:12
 msgid "A transaction fee of %s will be applied"
-msgstr ""
+msgstr "%sの取引手数料がかかります"
 
 #: views/shortcode/_services_data_empty.php:7
 msgid "SORRY! The services/assistants data is empty"
-msgstr ""
+msgstr "申し訳ありません。サービス／スタッフのデータがありません"
 
 #: views/shortcode/_services_data_empty.php:9
 #: views/shortcode/_unavailable.php:7
 msgid "Please start over your reservation"
-msgstr ""
+msgstr "最初から予約し直してください"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "この時間帯はすでに予約されています。最初からやり直してください。"
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -12222,7 +12222,7 @@ msgstr ""
 #: views/sms/status_canceled.php:43 views/sms/summary.php:34
 #: views/sms/summary_modified.php:33
 msgid "...more details in the email confirmation"
-msgstr ""
+msgstr "…詳しくは確認メールをご覧ください"
 
 #: views/sms/remind.php:47
 msgid "don't forget your reservation at"
@@ -17500,9 +17500,6 @@ msgstr ""
 #~ "もしれません。 <br /><br />私たちは、あなたが開発ウェブサイト上で最初にそ"
 #~ "れをテストすることを提案しています。"
 
-#~ msgid "Hide"
-#~ msgstr "隠す"
-
 #~ msgid ""
 #~ "Before to contact us for support please consider to look at these "
 #~ "resources:"
@@ -17870,3 +17867,316 @@ msgstr "スタッフ用アプリ：予定表をスマホに"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "困ったときは優先サポート"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "新しい予約フォームのデザイン"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"よりシンプルなスマートフォン優先の予約フォームです。どの幅にも対応するため、上のフォームサイズは使用されません。ステップ、入力欄、アドオンは変わりません。"
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d時間"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d分"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "前の週"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "ご利用経験のある方はログイン"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "満員"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "終了"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "受付終了"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "曜日"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "カテゴリー"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s、%2$s %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "残り%d席"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "予約する"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "この日のクラスはありません。"
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "今週のクラスはありません。"
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "予約に進む"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "アカウント不要。簡単なステップで予約できます。"
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "ログイン"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "前払いデポジット（%d%%）"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "前払いデポジット"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr "ログインすると、保存した情報ですばやく予約できます。"
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr "現在、ご選択の内容で予約できる日がありません。内容を変更するか、お問い合わせください。"
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "この日は空き時間がありません。別の日をお選びください。"
+
+#: src/SLN/Action/InitScripts.php:319, src/SLN/Action/InitScripts.php:378
+msgid "Hide"
+msgstr "非表示"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "一般設定のとおり%sで送信されます"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "コピーしました"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "お帰りなさい"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "ログアウト"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "アカウントのメニュー"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "ご予約を表示"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "今後の予約（%d）"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "過去"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "今後のご予約はありません"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "次回のご予約"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "それ以降"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "当店でのご体験はいかがでしたか？"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "サービスを評価する"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "コメント"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "送信する前に、評価を選んで一言ご記入ください。"
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "%d日後"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s（担当：%2$s）"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "サロンの確認待ち"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "・お支払いで確定"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "ご予約 #%s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "パスワードを表示"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "パスワードを隠す"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "ご予約のリマインダーに使用します"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "お客様情報"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "パスワードの変更"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "現在のパスワードを変えない場合は、両方の欄を空欄にしてください。"
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "その時間に空いているスタッフがいません"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr "このサービスを担当できるスタッフは全員予約済みです。サービスを変更するか、戻って別の日時をお選びください。"
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "このサービスを担当するスタッフがいません"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr "%sは現在オンラインで予約できません。別のサービスをお選びください。"
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "これらのサービスをまとめて担当できるスタッフがいません"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr "%1$sと%2$sを両方担当できるスタッフがいません。サービスを1つ外すか、別々にご予約ください。"
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "対応できるスタッフがいません"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "サービスを変更"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "メモを追加"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "割引コードをお持ちですか？"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "詳細を%sに送信しました"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "予約控え"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "番号 %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "サロンでのお支払い額"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "オンライン支払い済み"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "オンライン支払い済みデポジット"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "予約一覧"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "別の予約をする"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "1人あたり%s"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "複数人を順番に"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "所要時間を選択"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "料金はスタッフにより異なります"

@@ -525,7 +525,7 @@ msgstr "Одабране услуге."
 #: src/SLB_API_Mobile/Controller/AvailabilityAssistants_Controller.php:149
 #: src/SLN/Shortcode/Salon/AttendantStep.php:89
 msgid "Attendant %1$s isn't available for %2$s service at %3$s"
-msgstr "Послужитељ %с није доступан за услугу %с на %с"
+msgstr "Послужитељ %s није доступан за услугу %s на %s"
 
 #: src/SLB_API/Controller/AvailabilityBooking_Controller.php:52
 #: src/SLB_API/Controller/AvailabilityBooking_Controller.php:115
@@ -1414,7 +1414,7 @@ msgstr "Корисник није пронађен"
 
 #: src/SLB_API_Mobile/Controller/Users_Controller.php:217
 msgid "User %s has been logged out."
-msgstr "%с је поново заказао резервацију #%с"
+msgstr "Корисник %s је одјављен."
 
 #: src/SLB_Discount/Action/Ajax/ApplyDiscountCode.php:66
 #: src/SLB_Discount/Wrapper/Discount.php:499
@@ -1619,7 +1619,7 @@ msgstr "Попуст је ажуриран."
 #. translators: %s will be replaced by the revision title
 #: src/SLB_Discount/PostType/Discount.php:337
 msgid "Discount restored to revision from %s"
-msgstr "Попуст је враћен на ревизију од %с"
+msgstr "Попуст је враћен на ревизију од %s"
 
 #: src/SLB_Discount/PostType/Discount.php:341
 msgid "Discount published."
@@ -1733,7 +1733,7 @@ msgstr "Овај купон не важи за одабране услуге"
 #. translators: %s will be replaced by the days Of week
 #: src/SLB_Discount/Wrapper/Discount.php:853
 msgid "This coupon is not valid on %s"
-msgstr "Овај купон не важи за %с"
+msgstr "Овај купон не важи за %s"
 
 #: src/SLB_Discount/Wrapper/Discount.php:867
 #: src/SLB_Discount/Wrapper/Discount.php:879
@@ -2309,7 +2309,7 @@ msgstr "Ван времена"
 #: src/SLN/Action/Ajax/CheckAttendants.php:99
 #: src/SLN/Action/Ajax/CheckAttendants.php:108
 msgid "%s more assistant"
-msgstr "%с више помоћника"
+msgstr "%s више помоћника"
 
 #: src/SLN/Action/Ajax/CheckDate.php:76
 msgid "Please select a date before proceeding."
@@ -2384,7 +2384,7 @@ msgstr "Нема доступних помоћника за ову услугу 
 #: src/SLN/Third/GoogleCalendarImport.php:489 src/SLN/Third/GoogleScope.php:895
 #: src/SLN/Third/GoogleScope.php:909
 msgid "You can select up to %d items"
-msgstr "Можете да изаберете највише %д ставки"
+msgstr "Можете да изаберете највише %d ставки"
 
 #: src/SLN/Action/Ajax/CheckServices.php:270
 msgid "This service is exclusive. Please remove other services."
@@ -3136,7 +3136,7 @@ msgstr "Затвори"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "Овај термин је већ резервисан. Изаберите друго време."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3156,7 +3156,7 @@ msgid ""
 "Please enter in monetary decimal (%s) format without thousand separators and "
 "currency symbols."
 msgstr ""
-"Унесите у монетарном децималном (%с) формату без сепаратора хиљада и симбола "
+"Унесите у монетарном децималном (%s) формату без сепаратора хиљада и симбола "
 "валуте."
 
 #: src/SLN/Action/Install.php:35
@@ -3876,7 +3876,7 @@ msgstr "Врхунски купци"
 #: src/SLN/Admin/Reports/RevenuesReport.php:30
 #: src/SLN/Admin/Reports/TopCustomersReport.php:27
 msgid "Earnings (%s)"
-msgstr "Зарада (%с)"
+msgstr "Зарада (%s)"
 
 #: src/SLN/Admin/Reports/RevenuesByAssistantsReport.php:36
 #: src/SLN/Data/FeatureIndex.php:91 src/SLN/PostType/Service.php:255
@@ -4485,12 +4485,12 @@ msgstr "Нема доступних помоћника за ову услугу 
 #: src/SLN/Helper/Availability.php:1151
 #: src/SLN/Shortcode/Salon/AttendantAltStep.php:46
 msgid "Attendant %1$s isn't available for %2$s service"
-msgstr "Послужитељ %с није доступан за услугу %с"
+msgstr "Послужитељ %s није доступан за услугу %s"
 
 #. translators: %1$s will be replaced by service name, %2$d will be replaced by required count
 #: src/SLN/Helper/Availability.php:1168 src/SLN/Helper/Availability.php:1254
 msgid "Not enough attendants available for %1$s service. Required: %2$d"
-msgstr "Нема доступних пратилаца за услугу %с у %с"
+msgstr "Нема довољно помоћника за услугу %1$s. Потребно: %2$d"
 
 #: src/SLN/Helper/Availability.php:1230
 msgid ""
@@ -4533,7 +4533,7 @@ msgstr "Нема довољно времена за ову услугу"
 #. translators: %s will be replaced by the time
 #: src/SLN/Helper/Availability/ErrorHelper.php:70
 msgid "The service for %s is currently full"
-msgstr "Услуга за %с је тренутно пуна"
+msgstr "Услуга за %s је тренутно пуна"
 
 #: src/SLN/Helper/Availability/ErrorHelper.php:85
 msgid "No assistants available for this service at "
@@ -4546,12 +4546,12 @@ msgstr "Овај пратилац је недоступан "
 #. translators: %s will be replaced by the time
 #: src/SLN/Helper/Availability/ErrorHelper.php:108
 msgid "This assistant is full at %s"
-msgstr "Овај помоћник је пун на %с"
+msgstr "Овај помоћник је пун на %s"
 
 #. translators: %s will be replaced by the time
 #: src/SLN/Helper/Availability/ErrorHelper.php:121
 msgid "This resource is full at %s"
-msgstr "Овај ресурс је пун на %с"
+msgstr "Овај ресурс је пун на %s"
 
 #: src/SLN/Helper/Availability/ErrorHelper.php:136
 msgid "No resources available for this service at "
@@ -4567,7 +4567,7 @@ msgstr "Свих дана"
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Сутра"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4696,7 +4696,7 @@ msgstr "е-маил не може бити празан"
 #. translators: %s is the booking customer name
 #: src/SLN/Metabox/Booking.php:685
 msgid "Booking for %s has been moved to trash."
-msgstr "%с је поново заказао резервацију #%с"
+msgstr "Резервација (%s) је премештена у отпад."
 
 #: src/SLN/Metabox/Booking.php:689
 msgid "Restore booking"
@@ -4923,7 +4923,7 @@ msgstr "Асистент је ажуриран."
 #. translators: %s will be replaced by the revision title
 #: src/SLN/PostType/Attendant.php:209
 msgid "Assistant restored to revision from %s"
-msgstr "Помоћник је враћен на ревизију са %с"
+msgstr "Помоћник је враћен на ревизију са %s"
 
 #: src/SLN/PostType/Attendant.php:213
 msgid "Assistant published."
@@ -4940,7 +4940,7 @@ msgstr "Асистент је послат."
 #. translators: %s will be replaced by the date
 #: src/SLN/PostType/Attendant.php:221
 msgid "Assistant scheduled for: <strong>%1$s</strong>. "
-msgstr "Помоћник је заказан за: <стронг>%1$с</стронг>. "
+msgstr "Помоћник је заказан за: <стронг>%1$s</стронг>. "
 
 #: src/SLN/PostType/Attendant.php:225 src/SLN/PostType/Booking.php:645
 #: src/SLN/PostType/Resource.php:184 src/SLN/PostType/Service.php:229
@@ -5036,12 +5036,12 @@ msgstr "Смеће"
 #. translators: %s will be replaced by the datetime
 #: src/SLN/PostType/Booking.php:443
 msgid "Email correctly sent on %s"
-msgstr "Е-пошта је исправно послата %с"
+msgstr "Е-пошта је исправно послата %s"
 
 #. translators: %s will be replaced by the datetime
 #: src/SLN/PostType/Booking.php:458
 msgid "Email will be sent at %s"
-msgstr "Е-пошта ће бити послата на %с"
+msgstr "Е-пошта ће бити послата на %s"
 
 #: src/SLN/PostType/Booking.php:463
 msgid "Email failed"
@@ -5050,7 +5050,7 @@ msgstr "Е-пошта није успела"
 #. translators: %s will be replaced by the datetime
 #: src/SLN/PostType/Booking.php:493
 msgid "Sms correctly sent on %s"
-msgstr "Смс је исправно послат на %с"
+msgstr "Смс је исправно послат на %s"
 
 #: src/SLN/PostType/Booking.php:508 src/SLN/PostType/Booking.php:520
 msgid "Sms failed"
@@ -5059,7 +5059,7 @@ msgstr "СМС није успео"
 #. translators: %s will be replaced by the datetime
 #: src/SLN/PostType/Booking.php:513
 msgid "Sms will be sent at %s"
-msgstr "Смс ће бити послат на %с"
+msgstr "Смс ће бити послат на %s"
 
 #: src/SLN/PostType/Booking.php:541
 msgid "Switch to PRO to unlock the \"Quick approval\""
@@ -5098,7 +5098,7 @@ msgstr "Резервација је отказана"
 #. translators: %s will be replaced by the revision title
 #: src/SLN/PostType/Booking.php:629
 msgid "Booking restored to revision from %s"
-msgstr "Резервација је враћена на ревизију од %с"
+msgstr "Резервација је враћена на ревизију од %s"
 
 #: src/SLN/PostType/Booking.php:633
 msgid "Booking published."
@@ -5115,7 +5115,7 @@ msgstr "Резервација послата."
 #. translators: %1$s will be replaced by the date
 #: src/SLN/PostType/Booking.php:641
 msgid "Booking scheduled for: <strong>%1$s</strong>."
-msgstr "Резервација је заказана за: <стронг>%1$с</стронг>."
+msgstr "Резервација је заказана за: <стронг>%1$s</стронг>."
 
 #: src/SLN/PostType/Booking.php:648
 msgid "Booking draft updated."
@@ -5217,7 +5217,7 @@ msgstr "Ресурс је ажуриран."
 #. translators: %s will be replaced by the revision
 #: src/SLN/PostType/Resource.php:168
 msgid "Resource restored to revision from %s"
-msgstr "Ресурс враћен на ревизију са %с"
+msgstr "Ресурс враћен на ревизију са %s"
 
 #: src/SLN/PostType/Resource.php:172
 msgid "Resource published."
@@ -5234,7 +5234,7 @@ msgstr "Ресурс је достављен."
 #. translators: %1$s will be replaced by the date
 #: src/SLN/PostType/Resource.php:180
 msgid "Resource scheduled for: <strong>%1$s</strong>. "
-msgstr "Ресурс заказан за: <стронг>%1$с</стронг>. "
+msgstr "Ресурс заказан за: <стронг>%1$s</стронг>. "
 
 #: src/SLN/PostType/Resource.php:187
 msgid "Resource draft updated."
@@ -5321,7 +5321,7 @@ msgstr "Услуга је ажурирана."
 #. translators: %s will be replaced by the revision title
 #: src/SLN/PostType/Service.php:213
 msgid "Service restored to revision from %s"
-msgstr "Услуга је враћена на ревизију од %с"
+msgstr "Услуга је враћена на ревизију од %s"
 
 #: src/SLN/PostType/Service.php:217
 msgid "Service published."
@@ -5338,7 +5338,7 @@ msgstr "Услуга је послата."
 #. translators: %s will be replaced by the date
 #: src/SLN/PostType/Service.php:225
 msgid "Service scheduled for: <strong>%1$s</strong>. "
-msgstr "Услуга је заказана за: <стронг>%1$с</стронг>. "
+msgstr "Услуга је заказана за: <стронг>%1$s</стронг>. "
 
 #: src/SLN/PostType/Service.php:232
 msgid "Service draft updated."
@@ -5411,7 +5411,7 @@ msgstr ""
 #. Translators: %s Prop name.
 #: src/SLN/Privacy/Erasers.php:27
 msgid "Removed customer \"%s\""
-msgstr "Уклоњен клијент „%с“"
+msgstr "Уклоњен клијент „%s“"
 
 #: src/SLN/Shortcode/Salon/AbstractUserStep.php:70
 msgid "username can't be empty"
@@ -5426,7 +5426,7 @@ msgstr "лозинка не може бити празна"
 #: src/SLN/Shortcode/Salon/AttendantAltStep.php:32
 #: src/SLN/Shortcode/Salon/AttendantStep.php:75
 msgid "No one of the attendants isn't available for %s service"
-msgstr "Нико од пратилаца није доступан за услугу %с"
+msgstr "Нико од пратилаца није доступан за услугу %s"
 
 #. translators: %1$s will be replaced by the service name, %2$s will be replaced by the service count multiple attendants
 #: src/SLN/Shortcode/Salon/AttendantAltStep.php:58
@@ -5436,7 +5436,7 @@ msgstr "Нико од пратилаца није доступан за услу
 msgid ""
 "There are not enough attendants for %1$s service. Required for the service: "
 "%2$s"
-msgstr "Нема довољно пратилаца за %с услугу. Потребно за услугу: %с"
+msgstr "Нема довољно пратилаца за %s услугу. Потребно за услугу: %s"
 
 #. translators: %s will be replaced by the service name
 #: src/SLN/Shortcode/Salon/AttendantAltStep.php:125
@@ -5457,7 +5457,7 @@ msgstr "Изаберите помоћника за мене"
 #. translators: s%1$ will be replaced by service name, s%1$ will be replaced by booking time
 #: src/SLN/Shortcode/Salon/AttendantStep.php:145
 msgid "There is no attendants available for %1$s service at %2$s"
-msgstr "Нема доступних пратилаца за услугу %с у %с"
+msgstr "Нема доступних пратилаца за услугу %s у %s"
 
 #: src/SLN/Shortcode/Salon/AttendantStep.php:375
 msgid "Select your assistants"
@@ -5520,17 +5520,17 @@ msgstr ""
 #. translators: %s will be replaced by the service name
 #: src/SLN/Shortcode/Salon/ResourceStep.php:76
 msgid "No one of the resources isn't available for %s service"
-msgstr "Ниједан од ресурса није доступан за услугу %с"
+msgstr "Ниједан од ресурса није доступан за услугу %s"
 
 #. translators: s%1$ will be replaced by resource name, %2$s will be replaced by service name, s%3$ will be replaced by booking time
 #: src/SLN/Shortcode/Salon/ResourceStep.php:90
 msgid "Resource %1$s isn't available for %2$s service at %3$s"
-msgstr "Ресурс %с није доступан за услугу %с на %с"
+msgstr "Ресурс %s није доступан за услугу %s на %s"
 
 #. translators: s%1$ will be replaced by service name, %2$s will be replaced by booking time
 #: src/SLN/Shortcode/Salon/ResourceStep.php:128
 msgid "There is no resources available for %1$s service at %2$s"
-msgstr "Нема доступних ресурса за услугу %с на %с"
+msgstr "Нема доступних ресурса за услугу %s на %s"
 
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:30
 msgid "You need to choose "
@@ -5540,8 +5540,8 @@ msgstr "Треба изабрати "
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:32
 msgid "%d service"
 msgid_plural "%d services"
-msgstr[0] "%д услуга"
-msgstr[1] "%д услуге"
+msgstr[0] "%d услуга"
+msgstr[1] "%d услуге"
 msgstr[2] ""
 
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:99
@@ -5574,7 +5574,7 @@ msgstr "СМС-ом"
 #. translators: %s will be replaced by the minimum order amount
 #: src/SLN/Shortcode/Salon/Step.php:219
 msgid "The minimum order amount is %s"
-msgstr "Минимални износ поруџбине је %с"
+msgstr "Минимални износ поруџбине је %s"
 
 #: src/SLN/Shortcode/Salon/Step.php:296
 msgid ""
@@ -5637,7 +5637,7 @@ msgstr "Вронг Нонце."
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:37
 #: views/shortcode/salon_my_account/_salon_my_account_profile.php:102
 msgid "Last update on %1$s at %2$s"
-msgstr "Последње ажурирање %с у %с"
+msgstr "Последње ажурирање %s у %s"
 
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:89
 msgid "Something goes wrong"
@@ -6095,11 +6095,11 @@ msgstr ""
 
 #: src/SLN/Update/Page.php:397
 msgid "Rollback to Previous Version"
-msgstr "Вратите се на верзију %с"
+msgstr "Вратите претходну верзију"
 
 #: src/SLN/Update/Page.php:402
 msgid "Rollback Options"
-msgstr "Вратите се на верзију %с"
+msgstr "Опције враћања верзије"
 
 #: src/SLN/Update/Page.php:410
 msgid "Available Rollback Versions:"
@@ -6161,8 +6161,8 @@ msgid ""
 "There is a new version of %1$s available. <a target=\"_blank\" "
 "class=\"thickbox\" href=\"%2$s\">View version %3$s details</a>."
 msgstr ""
-"Доступна је нова верзија %1$с. <a target=\"_blank\" class=\"thickbox\" "
-"href=\"%2$s\">Погледајте детаље о верзији %3$с</a> ."
+"Доступна је нова верзија %1$s. <a target=\"_blank\" class=\"thickbox\" "
+"href=\"%2$s\">Погледајте детаље о верзији %3$s</a> ."
 
 #. translators: %1$s will be replaced by the version name, %2$s will be replaced by the changelog link, %3$s will be replaced by the new version, %4$s will be replaced by the link update
 #: src/SLN/Update/Processor.php:160
@@ -6171,8 +6171,8 @@ msgid ""
 "class=\"thickbox\" href=\"%2$s\">View version %3$s details</a> or <a "
 "href=\"%4$s\">update now</a>."
 msgstr ""
-"Доступна је нова верзија %1$с. <a target=\"_blank\" class=\"thickbox\" "
-"href=\"%2$s\">Погледајте детаље о верзији %3$с</a> или <a "
+"Доступна је нова верзија %1$s. <a target=\"_blank\" class=\"thickbox\" "
+"href=\"%2$s\">Погледајте детаље о верзији %3$s</a> или <a "
 "href=\"%4$s\">ажурирајте одмах</a> ."
 
 #: src/SLN/Update/Rollback.php:79
@@ -6185,7 +6185,7 @@ msgstr ""
 
 #: src/SLN/Update/Rollback.php:99
 msgid "Successfully rolled back to version %s"
-msgstr "Вратите се на верзију %с"
+msgstr "Вратите се на верзију %s"
 
 #: src/SLN/Update/Rollback.php:154
 msgid "Could not create backup directory."
@@ -6222,7 +6222,7 @@ msgstr "Слн радник"
 #. translators: %1$d will be replaced by the left hours, %2$d will be replaced by the left minutes
 #: src/SLN/Wrapper/Booking.php:716
 msgid "%1$d hours and %2$d minutes"
-msgstr "%д сати и %д минута"
+msgstr "%1$d сати и %2$d минута"
 
 #: src/SLN/Wrapper/Booking.php:801
 msgid " hours"
@@ -6480,8 +6480,8 @@ msgstr ""
 #: views/admin/calendar.php:449 views/admin/calendar.php:526
 msgid "%s day"
 msgid_plural "%s days"
-msgstr[0] "%с дан"
-msgstr[1] "%с дана"
+msgstr[0] "%s дан"
+msgstr[1] "%s дана"
 msgstr[2] ""
 
 #: views/admin/calendar.php:462
@@ -6502,7 +6502,7 @@ msgid ""
 "Your license will expire in %s, then you need to purchase a new one at its "
 "full price to continue using our services."
 msgstr ""
-"Ваша лиценца истиче за %с, а затим морате да купите нову по пуној цени да "
+"Ваша лиценца истиче за %s, а затим морате да купите нову по пуној цени да "
 "бисте наставили да користите наше услуге."
 
 #: views/admin/calendar.php:481
@@ -6525,7 +6525,7 @@ msgstr ""
 #. translators: %s will be replaced by the license expiration time
 #: views/admin/calendar.php:507
 msgid "Your license will expire in %s, then will be automatically renewed."
-msgstr "Ваша лиценца истиче за %с, а затим ће бити аутоматски обновљена."
+msgstr "Ваша лиценца истиче за %s, а затим ће бити аутоматски обновљена."
 
 #: views/admin/calendar.php:512
 msgid ""
@@ -6550,7 +6550,7 @@ msgid ""
 msgstr ""
 "<стронг>Пажња:</стронг> ваша претплата на <стронг>Систем за резервацију "
 "салона „Бизнис план“</стронг> је истекла, али је ваша лиценца и даље активна "
-"и <стронг>истиче за %с</стронг>"
+"и <стронг>истиче за %s</стронг>"
 
 #: views/admin/calendar.php:540
 msgid "<strong>Renew it now and get a discounted price.</strong>"
@@ -8077,7 +8077,7 @@ msgstr "Преглед"
 #. translators: %s will be replaced by the version number rollback
 #: views/admin/_tools_rollback.php:13
 msgid "Rollback to %s version"
-msgstr "Вратите се на верзију %с"
+msgstr "Вратите се на верзију %s"
 
 #. translators: %1$s will be replaced by the current version, %2$s will be replaced by the version to rollback
 #: views/admin/_tools_rollback.php:18
@@ -8086,24 +8086,24 @@ msgid ""
 "something goes wrong you can use this tool to restore the %2$s version. The "
 "rollack process consist into three steps:"
 msgstr ""
-"Ако након инсталације %с верзије Салон Боокинг-а схватите да нешто није у "
-"реду, можете користити ову алатку да вратите %с верзију. Процес ролања се "
+"Ако након инсталације %s верзије Салон Боокинг-а схватите да нешто није у "
+"реду, можете користити ову алатку да вратите %s верзију. Процес ролања се "
 "састоји од три корака:"
 
 #. translators: %s will be replaced by the version to rollback
 #: views/admin/_tools_rollback.php:25
 msgid "1. Rollback your database to the %s version "
-msgstr "1. Вратите своју базу података на верзију %с "
+msgstr "1. Вратите своју базу података на верзију %s "
 
 #. translators: %s will be replaced by the version to rollback
 #: views/admin/_tools_rollback.php:31
 msgid "2. Download Salon Booking %s"
-msgstr "2. Преузмите Салон Резервације %с"
+msgstr "2. Преузмите Салон Резервације %s"
 
 #. translators: %s will be replaced by the version to rollback
 #: views/admin/_tools_rollback.php:36
 msgid "3. Upload Salon Booking %s folder on your server "
-msgstr "3. Отпремите фасциклу Резервације салона %с на ваш сервер "
+msgstr "3. Отпремите фасциклу Резервације салона %s на ваш сервер "
 
 #: views/admin/_tools_rollback.php:41
 msgid "Rollback database"
@@ -8358,7 +8358,7 @@ msgstr "Уклоните ово правило"
 #. translators: %d: name of the total usages number
 #: views/discount/metabox/_discount_history.php:16
 msgid "Total usage ( %d )"
-msgstr "Укупна употреба ( %д )"
+msgstr "Укупна употреба ( %d )"
 
 #: views/discount/metabox/_mail_special_offer.php:9
 msgid "AVAILABLE DISCOUNTS"
@@ -8380,7 +8380,7 @@ msgstr "Истицање"
 #: views/discount/shortcode/_salon_my_account_content.php:72
 #: views/discount/shortcode/_salon_my_account_content.php:79
 msgid "Used <strong>%s</strong> times"
-msgstr "Искоришћено <стронг>%с</стронг> пута"
+msgstr "Искоришћено <стронг>%s</стронг> пута"
 
 #: views/discount/shortcode/_salon_my_account_content.php:74
 msgid "Display reservations"
@@ -8461,7 +8461,7 @@ msgstr "Ваша резервација у [САЛОН НАМЕ] је измењ
 #. translators: %1$s will be replaced by the booking ID, %2$s will be replaced by the username
 #: views/mail/summary.php:40 views/mail/summary_admin.php:58
 msgid "Booking #%1$s has been re-scheduled by %2$s"
-msgstr "%с је поново заказао резервацију #%с"
+msgstr "%2$s је поново заказао резервацију #%1$s"
 
 #: views/mail/summary_admin.php:30
 msgid "Reservation has been modified "
@@ -8866,7 +8866,7 @@ msgstr "Важне напомене"
 #. translators: %s: the name of the salon
 #: views/mail/_status_canceled_content.php:24
 msgid "the following booking at %s has been canceled"
-msgstr "следећа резервација у %с је отказана"
+msgstr "следећа резервација у %s је отказана"
 
 #: views/metabox/attendant.php:28 views/metabox/booking.php:189
 msgid "no users found"
@@ -9096,7 +9096,7 @@ msgstr "Износ који треба платити"
 #. translators: %s will be replaced by the "Update booking"
 #: views/metabox/booking.php:843
 msgid "Please click on \"%s\" button to see the updated prices"
-msgstr "Кликните на дугме „%с“ да бисте видели ажуриране цене"
+msgstr "Кликните на дугме „%s“ да бисте видели ажуриране цене"
 
 #. translators: %s will be replaced by the "Update booking"
 #: views/metabox/booking.php:844
@@ -9641,7 +9641,7 @@ msgstr "Покрените програм за ажурирање"
 #: views/payment_method/stripe/pay.php:22
 #: views/payment_method/stripe/pay.php:25
 msgid "Pay %s"
-msgstr "Платите са %с"
+msgstr "Платите са %s"
 
 #: views/payment_method/paypal/settings.php:4
 msgid "Paypal account informations"
@@ -10283,7 +10283,7 @@ msgid ""
 "strong> to be used"
 msgstr ""
 "Ако ово поље оставите празним, биће коришћен подразумевани назив сајта "
-"<стронг>(%с)</стронг>"
+"<стронг>(%s)</стронг>"
 
 #: views/settings/tab_general.php:44
 msgid "Admin notification e-mail(s)"
@@ -10296,7 +10296,7 @@ msgid ""
 "empty will use the default site email <strong>(%s)</strong>."
 msgstr ""
 "Ако ово поље оставите празним, биће коришћена подразумевана адреса е-поште "
-"сајта <стронг>(%с)</стронг>"
+"сајта <стронг>(%s)</стронг>"
 
 #: views/settings/tab_general.php:56
 msgid "Salon telephone number"
@@ -11867,7 +11867,7 @@ msgstr ""
 
 #: views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:63
 msgid "more than"
-msgstr "%с више помоћника"
+msgstr "више од"
 
 #: views/settings/_tab_payments_pro_pay_deposit_advanced_rules.php:152
 msgid "Add rule"
@@ -11903,13 +11903,14 @@ msgstr "Зарада"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Колачићи су онемогућени у вашем прегледачу."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
 msgstr ""
+"За резервацију су потребни колачићи. Омогућите их и поново учитајте страницу."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -12062,7 +12063,7 @@ msgstr "Сеарцх Сервицес"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Обриши претрагу"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -12101,7 +12102,7 @@ msgstr "Нема доступних помоћника за изабрано в�
 #. translators: %s = customer first name
 #: views/shortcode/_forecast_cards.php:53
 msgid "Welcome back, %s!"
-msgstr "Добродошли назад %с!"
+msgstr "Добродошли назад %s!"
 
 #: views/shortcode/_forecast_cards.php:60
 msgid "Welcome back!"
@@ -12112,11 +12113,12 @@ msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
 msgstr ""
+"Спремни за следећи термин? Изаберите датум, а за остало ћемо се побринути ми."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
 msgid "with %s"
-msgstr "Платите са %с"
+msgstr "Платите са %s"
 
 #: views/shortcode/_forecast_cards.php:99
 msgid "Choose your appointment date"
@@ -12125,7 +12127,7 @@ msgstr "Одаберите свој омиљени начин плаћања"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Желим друге опције"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -12138,7 +12140,7 @@ msgstr "Е-пошта постоји"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Пријавите се"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -12153,6 +12155,7 @@ msgstr "Обавестите овај дискоут путем е-поште."
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Послаћемо вам слободне термине е-поштом кад буде време за резервацију — без спама."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -12209,7 +12212,7 @@ msgstr "Услуге и помоћници"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Искоришћен кредит из пакета"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12280,13 +12283,13 @@ msgstr "ПОРЕЗ"
 #: views/shortcode/_salon_thankyou_600.php:13
 #: views/shortcode/_salon_thankyou_900.php:12
 msgid "You'll be redirected in %s seconds"
-msgstr "Бићете преусмерени за %с секунди"
+msgstr "Бићете преусмерени за %s секунди"
 
 #: views/shortcode/_salon_thankyou_400.php:22
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr "Добијте свој попуст"
+msgstr "Идите на свој налог"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12299,7 +12302,7 @@ msgid ""
 "please call the %1$s or send an e-mail to %2$s"
 msgstr ""
 "Ако не добијате никакве вести од нас или желите да промените своју "
-"резервацију, позовите %с или пошаљите е-маил на %с"
+"резервацију, позовите %s или пошаљите е-маил на %s"
 
 #. translators: %s will be replaced by the remaining payment time
 #: views/shortcode/_salon_thankyou_alert.php:33
@@ -12307,7 +12310,7 @@ msgid ""
 "You have <strong>%s</strong> to complete your payment before this "
 "reservation is canceled"
 msgstr ""
-"Имате <стронг>%с</стронг> да завршите уплату пре него што се ова резервација "
+"Имате <стронг>%s</стронг> да завршите уплату пре него што се ова резервација "
 "откаже"
 
 #. translators: %1$s will be replaced by the phone number, %2$s will be replaced by the email
@@ -12320,8 +12323,8 @@ msgid ""
 msgstr ""
 "Добићете потврду резервације путем е-поште. Ако не добијете е-поруку за 5 "
 "минута, проверите своју нежељену пошту или фасциклу за нежељену пошту. Ако "
-"треба да промените своју резервацију, позовите <стронг>%с</стронг> или "
-"пошаљите е-пошту на <стронг>%с</стронг>."
+"треба да промените своју резервацију, позовите <стронг>%s</стронг> или "
+"пошаљите е-пошту на <стронг>%s</стронг>."
 
 #: views/shortcode/_salon_thankyou_alert_paid.php:5
 msgid "You already paid for this reservation."
@@ -12358,7 +12361,7 @@ msgstr "Број резервација"
 #. translators: %s will be replaced by the number of transaction fee
 #: views/shortcode/_salon_thankyou_transaction_fee.php:12
 msgid "A transaction fee of %s will be applied"
-msgstr "Биће примењена накнада за трансакцију од %с"
+msgstr "Биће примењена накнада за трансакцију од %s"
 
 #: views/shortcode/_services_data_empty.php:7
 msgid "SORRY! The services/assistants data is empty"
@@ -12371,7 +12374,7 @@ msgstr "Почните испочетка резервације"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Термин је већ заузет, почните испочетка."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -18296,3 +18299,320 @@ msgstr "Апликација за особље: распоред на телеф
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Приоритетна подршка кад вам треба помоћ"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Сачувај измене"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Нови дизајн обрасца за резервацију"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Једноставнији образац за резервацију, осмишљен пре свега за телефон. Прилагођава се свакој ширини, па се горе изабрана величина не користи. Кораци, поља и додаци остају исти."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d ч"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d мин"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Претходна недеља"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Већ сте били код нас? Пријавите се"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Попуњено"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Завршено"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Пријаве затворене"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Дани у недељи"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Категорије"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s у %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "Преостало %d место"
+msgstr[1] "Преостала %d места"
+msgstr[2] "Преостало %d места"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Резервиши"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "Нема часова овог дана."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "Нема часова ове недеље."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Настави на резервацију"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Налог није потребан — резервишите у само неколико корака."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Пријавите се"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "Као депозит од %d%% унапред"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Депозит унапред"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr "Пријавите се на свој налог и резервишите брже са сачуваним подацима."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Тренутно нема слободних датума за ваш избор. Промените избор или нас контактирајте."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "Нема слободних термина за овај дан. Изаберите други датум."
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Шаље се преко %s, као у општим подешавањима"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Копирано"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Добро дошли назад"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Одјавите се"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Одељци налога"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Прикажи термине"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Предстојећи (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Прошли"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Нема предстојећих термина"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Следећи термин"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "Касније"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Какво је било ваше искуство код нас?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Оцените нашу услугу"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Ваши коментари"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "Пре слања изаберите оцену и напишите неколико речи."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "За %d дан"
+msgstr[1] "За %d дана"
+msgstr[2] "За %d дана"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s, асистент: %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Чека потврду салона"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· платите да бисте потврдили"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Резервација бр. %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Прикажи лозинку"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Сакриј лозинку"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Користи се за подсетнике о терминима"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Лични подаци"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Промени лозинку"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Оставите оба поља празна да бисте задржали тренутну лозинку."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Ниједан асистент није слободан у то време"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Сви који пружају ове услуге су заузети. Промените услуге или се вратите и изаберите други дан или време."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Ниједан асистент не пружа ову услугу"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Тренутно се за услугу %s нико не може резервисати преко интернета. Изаберите другу услугу."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Нико не пружа ове услуге заједно"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"Услуге %1$s и %2$s немају заједничког асистента. Уклоните једну или их резервишите одвојено."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Нема доступних асистената"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Промени услуге"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Додај напомену"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Имате код за попуст?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Послали смо детаље на %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Потврда о резервацији"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Бр. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "За плаћање у салону"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Плаћено преко интернета"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Депозит плаћен преко интернета"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Моје резервације"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Резервишите још један термин"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s по особи"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Неколико особа једна за другом"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Изаберите трајање"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Цена зависи од асистента"

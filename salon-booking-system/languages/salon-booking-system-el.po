@@ -4473,7 +4473,8 @@ msgstr "Ο παρευρισκόμενος %s δεν είναι διαθέσιμ�
 #. translators: %1$s will be replaced by service name, %2$d will be replaced by required count
 #: src/SLN/Helper/Availability.php:1168 src/SLN/Helper/Availability.php:1254
 msgid "Not enough attendants available for %1$s service. Required: %2$d"
-msgstr "Ο παρευρισκόμενος %s δεν είναι διαθέσιμος για την υπηρεσία %s στο %s"
+msgstr ""
+"Δεν υπάρχουν αρκετοί διαθέσιμοι βοηθοί για την υπηρεσία %1$s. Απαιτούνται: %2$d"
 
 #: src/SLN/Helper/Availability.php:1230
 msgid ""
@@ -5439,7 +5440,7 @@ msgstr ""
 #. translators: s%1$ will be replaced by service name, s%1$ will be replaced by booking time
 #: src/SLN/Shortcode/Salon/AttendantStep.php:145
 msgid "There is no attendants available for %1$s service at %2$s"
-msgstr "Ο παρευρισκόμενος %s δεν είναι διαθέσιμος για την υπηρεσία %s στο %s"
+msgstr "Δεν υπάρχει διαθέσιμος βοηθός για την υπηρεσία %1$s στις %2$s"
 
 #: src/SLN/Shortcode/Salon/AttendantStep.php:375
 msgid "Select your assistants"
@@ -5512,7 +5513,7 @@ msgstr "Ο παρευρισκόμενος %s δεν είναι διαθέσιμ�
 #. translators: s%1$ will be replaced by service name, %2$s will be replaced by booking time
 #: src/SLN/Shortcode/Salon/ResourceStep.php:128
 msgid "There is no resources available for %1$s service at %2$s"
-msgstr "Ο παρευρισκόμενος %s δεν είναι διαθέσιμος για την υπηρεσία %s στο %s"
+msgstr "Δεν υπάρχουν διαθέσιμοι πόροι για την υπηρεσία %1$s στις %2$s"
 
 #: src/SLN/Shortcode/Salon/SecondaryStep.php:30
 msgid "You need to choose "

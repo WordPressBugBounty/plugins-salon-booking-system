@@ -44,6 +44,10 @@ class SLN_Shortcode_Container
 
     public function getStyleShortcode()
     {
+        // The new design has one responsive layout: it always uses the medium markup.
+        if (SLN_Helper_BookingFormV2::isEnabled()) {
+            return 'medium';
+        }
         return $this->attrs['style'] ?? $this->plugin->getSettings()->getStyleShortcode();
     }
 

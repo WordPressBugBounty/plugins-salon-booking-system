@@ -8189,6 +8189,9 @@ body.modal-open {
   box-sizing: border-box;
   background-color: rgb(245, 245, 245);
 }
+#sln-salon.sln-salon--account {
+  background-color: transparent;
+}
 #sln-salon *,
 #sln-salon *:before,
 #sln-salon *:after {

@@ -1641,7 +1641,7 @@ msgstr ""
 #: views/discount/shortcode/_salon_summary_before_total_amount.php:16
 #: views/metabox/booking.php:831
 msgid "Discount"
-msgstr ""
+msgstr "Reducere"
 
 #: src/SLB_Discount/PostType/Discount.php:373 src/SLN/Admin/Calendar.php:11
 #: src/SLN/PostType/Attendant.php:251 src/SLN/PostType/Booking.php:679
@@ -3122,7 +3122,7 @@ msgstr "Chiar vrei sa anulezi?"
 
 #: src/SLN/Action/InitScripts.php:167
 msgid "fill this field"
-msgstr ""
+msgstr "completează acest câmp"
 
 #: src/SLN/Action/InitScripts.php:168 views/admin/calendar.php:263
 #: views/admin/calendar.php:751 views/admin/calendar.php:753
@@ -3134,7 +3134,7 @@ msgstr "Închide"
 
 #: src/SLN/Action/InitScripts.php:169
 msgid "This slot is already booked. Please choose a different time."
-msgstr ""
+msgstr "Acest interval este deja rezervat. Alege altă oră."
 
 #: src/SLN/Action/InitScripts.php:243
 msgid "Profile updated successfully."
@@ -3142,11 +3142,11 @@ msgstr "SMS-ul a fost trimis cu succes"
 
 #: src/SLN/Action/InitScripts.php:364
 msgid "break"
-msgstr ""
+msgstr "pauză"
 
 #: src/SLN/Action/InitScripts.php:389
 msgid "Could be not available"
-msgstr ""
+msgstr "Ar putea fi indisponibil"
 
 #. translators: %s will be replaced by decimal separator
 #: src/SLN/Action/InitScripts.php:554
@@ -3154,6 +3154,7 @@ msgid ""
 "Please enter in monetary decimal (%s) format without thousand separators and "
 "currency symbols."
 msgstr ""
+"Introdu suma în format zecimal (%s), fără separatori de mii și simboluri monetare."
 
 #: src/SLN/Action/Install.php:35
 #: src/SLN/Action/Updates/sln-update-for-3.0.php:93
@@ -3712,7 +3713,7 @@ msgstr ""
 
 #: src/SLN/Admin/Onboarding.php:154 views/shortcode/_progbar.php:13
 msgid "Step"
-msgstr ""
+msgstr "Pasul"
 
 #: src/SLN/Admin/Onboarding.php:155 views/admin/tools.php:254
 msgid "of"
@@ -4050,7 +4051,7 @@ msgstr ""
 #: views/shortcode/_services_item_600.php:36
 #: views/shortcode/_services_item_900.php:36
 msgid "from"
-msgstr ""
+msgstr "de la"
 
 #: src/SLN/Admin/Tools.php:212 src/SLN/Helper/Availability.php:283
 #: src/SLN/Helper/Availability.php:300 views/admin/calendar.php:1099
@@ -4516,7 +4517,7 @@ msgstr ""
 #: views/shortcode/_services_item_600.php:63
 #: views/shortcode/_services_item_900.php:63
 msgid "Not enough time for this service"
-msgstr ""
+msgstr "Nu este suficient timp pentru acest serviciu"
 
 #. translators: %s will be replaced by the time
 #: src/SLN/Helper/Availability/ErrorHelper.php:70
@@ -4555,7 +4556,7 @@ msgstr ""
 
 #: src/SLN/Helper/BookingForecaster.php:642
 msgid "Tomorrow"
-msgstr ""
+msgstr "Mâine"
 
 #. translators: %d = number of days
 #: src/SLN/Helper/BookingForecaster.php:647
@@ -4883,7 +4884,7 @@ msgstr "Miniatură"
 
 #: src/SLN/PostType/Attendant.php:137 views/shortcode/salon_assistant.php:39
 msgid "Skills"
-msgstr ""
+msgstr "Competențe"
 
 #: src/SLN/PostType/Attendant.php:138 views/admin/tools.php:263
 #: views/admin/_calendar_tooltip_data_attributes.php:410
@@ -5611,7 +5612,7 @@ msgstr "Ati uitat parola?"
 #: views/shortcode/_salon_detail_login.php:55
 #: views/shortcode/_salon_detail_login.php:95
 msgid "log-in with Facebook"
-msgstr ""
+msgstr "autentificare cu Facebook"
 
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:12
 msgid "Wrong Nonce."
@@ -5622,7 +5623,7 @@ msgstr ""
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:37
 #: views/shortcode/salon_my_account/_salon_my_account_profile.php:102
 msgid "Last update on %1$s at %2$s"
-msgstr ""
+msgstr "Ultima actualizare pe %1$s la %2$s"
 
 #: src/SLN/Shortcode/SalonMyAccount/ProfileUpdater.php:89
 msgid "Something goes wrong"
@@ -7058,7 +7059,7 @@ msgstr "Până la"
 #: views/discount/shortcode/_salon_summary_after_total_amount.php:31
 #: views/shortcode/_salon_summary_add_tips.php:33
 msgid "Apply"
-msgstr ""
+msgstr "Aplică"
 
 #: views/admin/reports-dashboard.php:76
 msgid "Shop:"
@@ -7573,7 +7574,7 @@ msgstr ""
 #: views/shortcode/_salon_summary_600.php:136
 #: views/shortcode/_salon_summary_900.php:135
 msgid "Transaction fee"
-msgstr ""
+msgstr "Comision de tranzacție"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:422
 #: views/metabox/booking.php:485
@@ -7603,7 +7604,7 @@ msgstr "Participant"
 #: views/admin/_calendar_tooltip_data_attributes.php:433
 #: views/shortcode/_salon_summary_show_tips.php:17
 msgid "Tips"
-msgstr ""
+msgstr "Bacșiș"
 
 #: views/admin/_calendar_tooltip_data_attributes.php:434
 msgid "Close tooltip"
@@ -8358,7 +8359,7 @@ msgstr "Rezervă Acum"
 #: views/shortcode/_salon_summary_600.php:182
 #: views/shortcode/_salon_summary_900.php:180
 msgid "Enter discount code"
-msgstr ""
+msgstr "Introdu codul de reducere"
 
 #: views/discount/shortcode/_salon_summary_after_total_amount.php:26
 msgid "key in your coupon code"
@@ -8429,7 +8430,7 @@ msgstr "Rezervare nouă pentru"
 #: views/mail/template.php:167 views/shortcode/container.php:84
 #: views/shortcode/salon_my_account/salon_my_account.php:16
 msgid "Proudly powered by"
-msgstr ""
+msgstr "Cu mândrie, susținut de"
 
 #. translators: %s: salon name
 #: views/mail/weekly_report.php:13
@@ -9042,7 +9043,7 @@ msgstr ""
 
 #: views/metabox/booking.php:783 views/shortcode/_salon_thankyou_okbox.php:28
 msgid "Amount to be paid"
-msgstr ""
+msgstr "Suma de plată"
 
 #. translators: %s will be replaced by the "Update booking"
 #: views/metabox/booking.php:843
@@ -9167,7 +9168,7 @@ msgstr ""
 #: views/metabox/resource.php:16 views/settings/tab_checkout.php:458
 #: views/shortcode/_salon_date_pickers.php:33
 msgid "Disable"
-msgstr ""
+msgstr "Dezactivează"
 
 #: views/metabox/resource.php:18
 msgid "Use it to temporarily disable this resource"
@@ -11673,11 +11674,11 @@ msgstr "Adaugă"
 #: views/shortcode/salon_my_account/salon_my_account_details.php:135
 #: views/sms/pending.php:8 views/sms/remind.php:45
 msgid "Hi"
-msgstr ""
+msgstr "Bună"
 
 #: views/shortcode/salon.php:49
 msgid "Your account"
-msgstr ""
+msgstr "Contul tău"
 
 #: views/shortcode/salon.php:55 views/trial/shortcode.php:6
 msgid "Book an appointment"
@@ -11686,7 +11687,7 @@ msgstr "Faceti o programare"
 #: views/shortcode/salon_booking_calendar/calendar_content.php:98
 #: views/shortcode/salon_my_account/salon_my_account_details.php:110
 msgid "No bookings"
-msgstr ""
+msgstr "Nicio rezervare"
 
 #: views/shortcode/salon_booking_calendar/calendar_full.php:3
 msgid "Booking Calendar by Assistant"
@@ -11699,13 +11700,14 @@ msgstr "Încasări"
 
 #: views/shortcode/salon_date.php:71 views/shortcode/salon_services.php:90
 msgid "Cookies are disabled in your browser."
-msgstr ""
+msgstr "Cookie-urile sunt dezactivate în browserul tău."
 
 #: views/shortcode/salon_date.php:72 views/shortcode/salon_services.php:91
 msgid ""
 "The booking process requires cookies to work properly. Please enable cookies "
 "and reload the page."
 msgstr ""
+"Procesul de rezervare are nevoie de cookie-uri pentru a funcționa corect. Activează cookie-urile și reîncarcă pagina."
 
 #: views/shortcode/salon_details.php:29
 msgid "Returning user? Log-in"
@@ -11713,15 +11715,15 @@ msgstr "Client existent"
 
 #: views/shortcode/salon_details.php:34
 msgid "New customer? Fill out the form"
-msgstr ""
+msgstr "Client nou? Completează formularul"
 
 #: views/shortcode/salon_details.php:73
 msgid "checkout as a guest"
-msgstr ""
+msgstr "finalizează ca vizitator"
 
 #: views/shortcode/salon_details.php:73
 msgid "no account will be created"
-msgstr ""
+msgstr "nu se va crea niciun cont"
 
 #: views/shortcode/salon_details.php:77
 msgid "Checkout as a guest"
@@ -11733,7 +11735,7 @@ msgstr "Un cont va fi creat automat"
 
 #: views/shortcode/salon_fbphone.php:9
 msgid "Please, insert your phone number."
-msgstr ""
+msgstr "Introdu numărul tău de telefon."
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:5
 msgid "Welcome back "
@@ -11749,11 +11751,11 @@ msgstr "Următoarele programări"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:39
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:49
 msgid "The booking has been cancelled"
-msgstr ""
+msgstr "Rezervarea a fost anulată"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:55
 msgid "New reservation"
@@ -11781,7 +11783,7 @@ msgstr "Istoric rezervări"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:104
 msgid "Scroll down to load past reservations"
-msgstr ""
+msgstr "Derulează în jos pentru a încărca rezervările trecute"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:136
 msgid "How was your experience with us this time? (required)"
@@ -11792,6 +11794,7 @@ msgid ""
 "please, drop us some lines to understand if your experience has been  in "
 "line  with your expectations"
 msgstr ""
+"scrie-ne câteva rânduri ca să știm dacă experiența ta a fost pe măsura așteptărilor"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:140
 msgid "Rate our service (required)"
@@ -11799,15 +11802,16 @@ msgstr ""
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:143
 msgid "Send your review"
-msgstr ""
+msgstr "Trimite recenzia"
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:148
 msgid "Thank you for your review. It will help us improving our services."
 msgstr ""
+"Îți mulțumim pentru recenzie. Ne va ajuta să ne îmbunătățim serviciile."
 
 #: views/shortcode/salon_my_account/salon_my_account_details.php:149
 msgid "We hope to see you again at"
-msgstr ""
+msgstr "Sperăm să te revedem la"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table.php:8
 msgid "When"
@@ -11828,7 +11832,7 @@ msgstr "Rezervarea a fost anulată"
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:93
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:129
 msgid "Reschedule"
-msgstr ""
+msgstr "Reprogramează"
 
 #: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:155
 msgid "Feedback submitted"
@@ -11856,7 +11860,7 @@ msgstr "Caută servicii"
 
 #: views/shortcode/salon_services.php:49 views/shortcode/salon_services.php:61
 msgid "Clear search"
-msgstr ""
+msgstr "Șterge căutarea"
 
 #: views/shortcode/salon_sms.php:20
 msgid "SMS sent successfully."
@@ -11890,7 +11894,7 @@ msgstr "Acestea sunt detaliile rezervarii dvs.:"
 msgid ""
 "No assistants available for the selected time/slot - please choose another "
 "one"
-msgstr ""
+msgstr "Niciun asistent disponibil pentru ora/intervalul ales - alege altul"
 
 #. translators: %s = customer first name
 #: views/shortcode/_forecast_cards.php:53
@@ -11906,11 +11910,12 @@ msgid ""
 "Ready for your next appointment? Choose a date and we'll take care of the "
 "rest."
 msgstr ""
+"Ești gata pentru următoarea programare? Alege o dată și ne ocupăm noi de rest."
 
 #. translators: %s = attendant name in uppercase
 #: views/shortcode/_forecast_cards.php:89
 msgid "with %s"
-msgstr ""
+msgstr "cu %s"
 
 #: views/shortcode/_forecast_cards.php:99
 msgid "Choose your appointment date"
@@ -11919,7 +11924,7 @@ msgstr "Faceti o programare"
 #: views/shortcode/_forecast_cards.php:178
 #: views/shortcode/_forecast_form_actions.php:80
 msgid "I want different options"
-msgstr ""
+msgstr "Vreau alte opțiuni"
 
 #: views/shortcode/_forecast_login.php:18
 msgid "Are you a returning customer?"
@@ -11932,7 +11937,7 @@ msgstr "E-mail-ul exista deja"
 #: views/shortcode/_forecast_login.php:60
 #: views/shortcode/_forecast_login_actions.php:17
 msgid "Log In"
-msgstr ""
+msgstr "Autentificare"
 
 #: views/shortcode/_forecast_login.php:106
 #: views/shortcode/_forecast_login_actions.php:31
@@ -11942,11 +11947,12 @@ msgstr "Finalizați comanda ca vizitator."
 #: views/shortcode/_forecast_notify_optin.php:20
 #: views/shortcode/_forecast_notify_optin.php:35
 msgid "Notify me on suitable slots by email"
-msgstr ""
+msgstr "Anunță-mă pe e-mail despre intervale potrivite"
 
 #: views/shortcode/_forecast_notify_optin.php:23
 msgid "We'll email you available slots when it's time to book — no spam ever."
 msgstr ""
+"Îți trimitem pe e-mail intervalele disponibile când e timpul să rezervi — fără spam."
 
 #: views/shortcode/_forecast_notify_optin.php:27
 msgid "Toggle email notifications"
@@ -11959,15 +11965,15 @@ msgstr "Sub-total"
 
 #: views/shortcode/_form_actions.php:134
 msgid "Start over"
-msgstr ""
+msgstr "Ia-o de la început"
 
 #: views/shortcode/_m_attendants.php:87
 msgid "The choice of assistant is not provided for this service"
-msgstr ""
+msgstr "Alegerea asistentului nu este disponibilă pentru acest serviciu"
 
 #: views/shortcode/_package_item.php:33
 msgid "Discover included services"
-msgstr ""
+msgstr "Descoperă serviciile incluse"
 
 #: views/shortcode/_package_item.php:34
 msgid "Hide included services"
@@ -12003,7 +12009,7 @@ msgstr "Caută Asistent"
 #: views/shortcode/_salon_summary_600.php:162
 #: views/shortcode/_salon_summary_900.php:161
 msgid "Package credit used"
-msgstr ""
+msgstr "Credit din pachet folosit"
 
 #: views/shortcode/_salon_summary_400.php:177
 #: views/shortcode/_salon_summary_400.php:212
@@ -12031,25 +12037,25 @@ msgstr "Lasă un mesaj"
 #: views/shortcode/_salon_summary_600.php:232
 #: views/shortcode/_salon_summary_900.php:230
 msgid "Complete the payment to confirm your reservation"
-msgstr ""
+msgstr "Finalizează plata pentru a confirma rezervarea"
 
 #: views/shortcode/_salon_summary_400.php:234
 #: views/shortcode/_salon_summary_600.php:233
 #: views/shortcode/_salon_summary_900.php:231
 msgid "Choose your favourite payment method"
-msgstr ""
+msgstr "Alege metoda de plată preferată"
 
 #: views/shortcode/_salon_summary_400.php:236
 #: views/shortcode/_salon_summary_600.php:235
 #: views/shortcode/_salon_summary_900.php:233
 msgid "Complete your reservation"
-msgstr ""
+msgstr "Finalizează rezervarea"
 
 #: views/shortcode/_salon_summary_400.php:237
 #: views/shortcode/_salon_summary_600.php:236
 #: views/shortcode/_salon_summary_900.php:234
 msgid "Click on Next button"
-msgstr ""
+msgstr "Apasă butonul Următorul"
 
 #: views/shortcode/_salon_summary_400.php:241
 #: views/shortcode/_salon_summary_600.php:240
@@ -12059,7 +12065,7 @@ msgstr "Termeni & Conditii"
 
 #: views/shortcode/_salon_summary_add_tips.php:28
 msgid "key in the desired amount"
-msgstr ""
+msgstr "introdu suma dorită"
 
 #: views/shortcode/_salon_summary_show_tax.php:21
 msgid "Total amount tax excluded"
@@ -12067,20 +12073,20 @@ msgstr "Sumă totală"
 
 #: views/shortcode/_salon_summary_show_tax.php:40
 msgid "TAX"
-msgstr ""
+msgstr "TAXĂ"
 
 #. translators: %s will be replaced by the number of seconds
 #: views/shortcode/_salon_thankyou_400.php:13
 #: views/shortcode/_salon_thankyou_600.php:13
 #: views/shortcode/_salon_thankyou_900.php:12
 msgid "You'll be redirected in %s seconds"
-msgstr ""
+msgstr "Vei fi redirecționat în %s secunde"
 
 #: views/shortcode/_salon_thankyou_400.php:22
 #: views/shortcode/_salon_thankyou_600.php:22
 #: views/shortcode/_salon_thankyou_900.php:23
 msgid "Go to your personal account"
-msgstr ""
+msgstr "Mergi la contul tău personal"
 
 #: views/shortcode/_salon_thankyou_alert.php:14
 msgid "You will receive a confirmation of your booking by email."
@@ -12101,6 +12107,7 @@ msgid ""
 "You have <strong>%s</strong> to complete your payment before this "
 "reservation is canceled"
 msgstr ""
+"Ai <strong>%s</strong> pentru a finaliza plata înainte ca rezervarea să fie anulată"
 
 #. translators: %1$s will be replaced by the phone number, %2$s will be replaced by the email
 #: views/shortcode/_salon_thankyou_alert.php:42
@@ -12115,11 +12122,11 @@ msgstr ""
 
 #: views/shortcode/_salon_thankyou_alert_paid.php:5
 msgid "You already paid for this reservation."
-msgstr ""
+msgstr "Ai plătit deja această rezervare."
 
 #: views/shortcode/_salon_thankyou_okbox.php:7
 msgid "Choose a payment option"
-msgstr ""
+msgstr "Alege o opțiune de plată"
 
 #: views/shortcode/_salon_thankyou_okbox.php:10
 msgid "Pending booking number"
@@ -12127,11 +12134,11 @@ msgstr "Numarul rezervării"
 
 #: views/shortcode/_salon_thankyou_okbox.php:15
 msgid "Total amount of the reservation"
-msgstr ""
+msgstr "Suma totală a rezervării"
 
 #: views/shortcode/_salon_thankyou_okbox.php:21
 msgid "Amount to be paid in advance"
-msgstr ""
+msgstr "Suma de plată în avans"
 
 #: views/shortcode/_salon_thankyou_okbox.php:43
 msgid "Your booking is pending"
@@ -12139,7 +12146,7 @@ msgstr "Rezervarea dvs este in asteptare"
 
 #: views/shortcode/_salon_thankyou_okbox.php:43
 msgid "Your booking is completed"
-msgstr ""
+msgstr "Rezervarea ta este finalizată"
 
 #: views/shortcode/_salon_thankyou_okbox.php:45
 msgid "Booking number"
@@ -12148,20 +12155,20 @@ msgstr "Numarul rezervării"
 #. translators: %s will be replaced by the number of transaction fee
 #: views/shortcode/_salon_thankyou_transaction_fee.php:12
 msgid "A transaction fee of %s will be applied"
-msgstr ""
+msgstr "Se va aplica un comision de tranzacție de %s"
 
 #: views/shortcode/_services_data_empty.php:7
 msgid "SORRY! The services/assistants data is empty"
-msgstr ""
+msgstr "NE PARE RĂU! Datele despre servicii/asistenți sunt goale"
 
 #: views/shortcode/_services_data_empty.php:9
 #: views/shortcode/_unavailable.php:7
 msgid "Please start over your reservation"
-msgstr ""
+msgstr "Te rugăm să reiei rezervarea"
 
 #: views/shortcode/_unavailable.php:5
 msgid "Time-slot already booked, please start over."
-msgstr ""
+msgstr "Intervalul este deja rezervat, ia-o de la început."
 
 #: views/sms/pending.php:8
 msgid "you reservation well be reviewd soon"
@@ -12175,7 +12182,7 @@ msgstr ""
 #: views/sms/status_canceled.php:43 views/sms/summary.php:34
 #: views/sms/summary_modified.php:33
 msgid "...more details in the email confirmation"
-msgstr ""
+msgstr "...mai multe detalii în e-mailul de confirmare"
 
 #: views/sms/remind.php:47
 msgid "don't forget your reservation at"
@@ -17507,9 +17514,6 @@ msgstr ""
 #~ msgid "Define your time-session average duration"
 #~ msgstr "Definiti durata estimativa a serviciului"
 
-#~ msgid "Hide"
-#~ msgstr "Ascunde"
-
 #~ msgid "Allow users to pay in advance using PayPal."
 #~ msgstr "Permite utilizatorilor de a face plata in avans folosind PayPal."
 
@@ -17880,3 +17884,324 @@ msgstr "Aplicația pentru personal: agenda pe telefon"
 #: views/mail/weekly_report/template.php:584
 msgid "Priority support when you need help"
 msgstr "Suport prioritar când ai nevoie de ajutor"
+
+#: views/admin/_customer_v2.php:296, views/admin/settings/_save_bar.php:13, views/shortcode/salon_my_account/_salon_my_account_profile.php:159
+msgid "Save changes"
+msgstr "Salvează modificările"
+
+#: views/settings/tab_style.php:151
+msgid "New booking form design"
+msgstr "Design nou al formularului de rezervare"
+
+#: views/settings/tab_style.php:154
+msgid "A simpler, mobile-first booking form. It adapts to any width, so the form size above is not used. Steps, fields and add-ons stay the same."
+msgstr ""
+"Un formular de rezervare mai simplu, gândit în primul rând pentru telefon. Se adaptează la orice lățime, deci dimensiunea aleasă mai sus nu este folosită. Pașii, câmpurile și extensiile rămân aceleași."
+
+#. translators: %d: hours
+#. translators: %d: number of hours
+#: views/settings/_rule_editor.php:89, src/SLN/Admin/EntityForm.php:161, src/SLN/WeeklySchedule/Builder.php:476, views/discount/metabox/_discount_exclusion_rules_v2.php:63, views/v2/shortcode/_services_item_meta.php:32
+msgid "%d h"
+msgstr "%d h"
+
+#. translators: %d: minutes
+#. translators: %d: number of minutes
+#: views/settings/_rule_editor.php:91, src/SLN/Admin/EntityForm.php:163, src/SLN/WeeklySchedule/Builder.php:472, views/discount/metabox/_discount_exclusion_rules_v2.php:65, views/v2/shortcode/_services_item_meta.php:36
+msgid "%d min"
+msgstr "%d min"
+
+#: views/settings/_week_preview_week.php:27, views/shortcode/weekly_schedule.php:55
+msgid "Previous week"
+msgstr "Săptămâna anterioară"
+
+#: views/shortcode/salon_services.php:46
+msgid "Returning customer? Log in"
+msgstr "Ești deja client? Autentifică-te"
+
+#: views/shortcode/weekly_schedule.php:41
+msgctxt "class status in the weekly schedule"
+msgid "Full"
+msgstr "Complet"
+
+#: views/shortcode/weekly_schedule.php:42
+msgid "Ended"
+msgstr "Încheiat"
+
+#: views/shortcode/weekly_schedule.php:43
+msgid "Booking closed"
+msgstr "Rezervări închise"
+
+#: views/shortcode/weekly_schedule.php:73, views/discount/metabox/discount_v2.php:138
+msgid "Days of the week"
+msgstr "Zilele săptămânii"
+
+#: views/shortcode/weekly_schedule.php:93, src/SLN/WeeklySchedule/Elementor/Widget.php:69
+msgid "Categories"
+msgstr "Categorii"
+
+#. translators: 1: service name, 2: day, 3: time
+#: views/shortcode/weekly_schedule.php:133
+msgid "%1$s, %2$s at %3$s"
+msgstr "%1$s, %2$s la %3$s"
+
+#. translators: %d: number of remaining spots
+#: views/shortcode/weekly_schedule.php:154
+msgid "%d spot left"
+msgid_plural "%d spots left"
+msgstr[0] "%d loc rămas"
+msgstr[1] "%d locuri rămase"
+msgstr[2] "%d de locuri rămase"
+
+#: views/shortcode/weekly_schedule.php:167, views/shortcode/weekly_schedule.php:162
+msgid "Book"
+msgstr "Rezervă"
+
+#: views/shortcode/weekly_schedule.php:120
+msgid "No classes on this day."
+msgstr "Nu există cursuri în această zi."
+
+#: views/shortcode/weekly_schedule.php:70
+msgid "No classes this week."
+msgstr "Nu există cursuri în această săptămână."
+
+#: views/shortcode/_forecast_login.php:34
+msgid "Continue to booking"
+msgstr "Continuă spre rezervare"
+
+#: views/shortcode/_forecast_login.php:38
+msgid "No account needed — book in just a few steps."
+msgstr "Nu ai nevoie de cont — rezervi în doar câțiva pași."
+
+#: views/shortcode/_forecast_login.php:48
+msgid "Log in"
+msgstr "Autentificare"
+
+#: views/shortcode/_form_actions.php:163, views/v2/shortcode/_form_actions.php:117
+msgid "As %d%% upfront deposit"
+msgstr "Ca avans de %d%%"
+
+#: views/shortcode/_form_actions.php:164, views/v2/shortcode/_form_actions.php:118
+msgid "Upfront deposit"
+msgstr "Avans"
+
+#: views/shortcode/_services_login_tab.php:32
+msgid "Log in to your account to book faster with your saved details."
+msgstr "Autentifică-te în cont ca să rezervi mai repede cu datele salvate."
+
+#: src/SLN/Action/InitScripts.php:119, src/SLN/Action/Ajax/CheckDateAlt.php:149
+msgid "No dates are currently available for your selection. Please change your selection or contact us."
+msgstr ""
+"Momentan nu există date disponibile pentru selecția ta. Modifică selecția sau contactează-ne."
+
+#: src/SLN/Action/InitScripts.php:120
+msgid "No available time slots for this day. Please choose another date."
+msgstr "Nu există intervale disponibile în această zi. Alege altă dată."
+
+#: src/SLN/Action/InitScripts.php:319, src/SLN/Action/InitScripts.php:378
+msgid "Hide"
+msgstr "Ascunde"
+
+#. translators: %s: name of the SMS provider
+#: src/SLN/Action/InitScripts.php:337
+msgid "Sent with %s, as in the general settings"
+msgstr "Trimis cu %s, ca în setările generale"
+
+#: src/SLN/Action/InitScripts.php:379, src/SLN/Admin/EntityForm.php:123, views/discount/shortcode/_salon_my_account_content.php:126
+msgid "Copied"
+msgstr "Copiat"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:10
+msgid "Welcome back"
+msgstr "Bine ai revenit"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:19, views/shortcode/salon_my_account/_salon_my_account_profile.php:180
+msgid "Log out"
+msgstr "Deconectare"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:24
+msgid "Account sections"
+msgstr "Secțiunile contului"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:64
+msgid "Show appointments"
+msgstr "Afișează programările"
+
+#. translators: %d: number of upcoming appointments
+#: views/shortcode/salon_my_account/salon_my_account_details.php:68
+msgid "Upcoming (%d)"
+msgstr "Viitoare (%d)"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:72
+msgid "Past"
+msgstr "Trecute"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:102
+msgid "No upcoming appointments"
+msgstr "Nicio programare viitoare"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:78
+msgid "Next appointment"
+msgstr "Următoarea programare"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:88
+msgid "Later"
+msgstr "Mai târziu"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:144
+msgid "How was your experience with us?"
+msgstr "Cum a fost experiența ta la noi?"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:147
+msgid "Rate our service"
+msgstr "Evaluează serviciul nostru"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:154
+msgid "Your comments"
+msgstr "Comentariile tale"
+
+#: views/shortcode/salon_my_account/salon_my_account_details.php:158
+msgid "Please choose a rating and write a few words before sending."
+msgstr "Alege o notă și scrie câteva cuvinte înainte de a trimite."
+
+#. translators: %d: number of days until the appointment
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:40
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] "Peste %d zi"
+msgstr[1] "Peste %d zile"
+msgstr[2] "Peste %d de zile"
+
+#. translators: 1: service name, 2: assistant name
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:53, views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:48
+msgid "%1$s with %2$s"
+msgstr "%1$s cu %2$s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:151
+msgid "Waiting for the salon to confirm"
+msgstr "Se așteaptă confirmarea salonului"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:149
+msgid "· pay to confirm"
+msgstr "· plătește pentru confirmare"
+
+#: views/shortcode/salon_my_account/_salon_my_account_details_table_rows.php:143
+msgid "Booking #%s"
+msgstr "Rezervarea nr. %s"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56, views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Show password"
+msgstr "Afișează parola"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:56
+msgid "Hide password"
+msgstr "Ascunde parola"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:113
+msgid "Used for appointment reminders"
+msgstr "Folosit pentru mementourile de programare"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:127
+msgid "Personal details"
+msgstr "Date personale"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:145
+msgid "Change password"
+msgstr "Schimbă parola"
+
+#: views/shortcode/salon_my_account/_salon_my_account_profile.php:146
+msgid "Leave both fields empty to keep your current password."
+msgstr "Lasă ambele câmpuri goale ca să păstrezi parola actuală."
+
+#: views/v2/shortcode/_attendants_empty.php:44
+msgid "No assistant is free at that time"
+msgstr "Niciun asistent nu este liber la acea oră"
+
+#: views/v2/shortcode/_attendants_empty.php:45
+msgid "Everyone who offers these services is busy. Change the services, or go back and choose another day or time."
+msgstr ""
+"Toți cei care oferă aceste servicii sunt ocupați. Schimbă serviciile sau revino și alege altă zi sau oră."
+
+#: views/v2/shortcode/_attendants_empty.php:37
+msgid "No assistant offers this service"
+msgstr "Niciun asistent nu oferă acest serviciu"
+
+#: views/v2/shortcode/_attendants_empty.php:40
+msgid "Nobody can book %s online at the moment. Choose another service."
+msgstr ""
+"Momentan nimeni nu poate fi rezervat online pentru %s. Alege alt serviciu."
+
+#: views/v2/shortcode/_attendants_empty.php:28
+msgid "Nobody can do these services together"
+msgstr "Nimeni nu poate face aceste servicii împreună"
+
+#: views/v2/shortcode/_attendants_empty.php:32
+msgid "%1$s and %2$s have no assistant in common. Remove a service or book them separately."
+msgstr ""
+"%1$s și %2$s nu au niciun asistent în comun. Elimină un serviciu sau rezervă-le separat."
+
+#: views/v2/shortcode/_attendants_empty.php:25
+msgid "No assistant available"
+msgstr "Niciun asistent disponibil"
+
+#: views/v2/shortcode/_attendants_empty.php:59
+msgid "Change the services"
+msgstr "Schimbă serviciile"
+
+#: views/v2/shortcode/_salon_summary_600.php:117
+msgid "Add a note"
+msgstr "Adaugă o notă"
+
+#: views/v2/shortcode/_salon_summary_600.php:142
+msgid "Have a discount code?"
+msgstr "Ai un cod de reducere?"
+
+#. translators: %s: customer e-mail address
+#: views/v2/shortcode/_salon_thankyou_600.php:54
+msgid "We have sent the details to %s"
+msgstr "Am trimis detaliile la %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:60
+msgid "Booking receipt"
+msgstr "Confirmarea rezervării"
+
+#. translators: %s: booking number
+#: views/v2/shortcode/_salon_thankyou_600.php:65
+msgid "No. %s"
+msgstr "Nr. %s"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:119, views/v2/shortcode/_salon_thankyou_600.php:109
+msgid "To pay at the salon"
+msgstr "De plătit la salon"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:114
+msgid "Paid online"
+msgstr "Plătit online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:105
+msgid "Deposit paid online"
+msgstr "Avans plătit online"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:139
+msgid "My bookings"
+msgstr "Rezervările mele"
+
+#: views/v2/shortcode/_salon_thankyou_600.php:141
+msgid "Book another appointment"
+msgstr "Rezervă altă programare"
+
+#. translators: %s: duration such as "20 min"
+#: views/v2/shortcode/_services_item_meta.php:77
+msgid "%s per person"
+msgstr "%s de persoană"
+
+#: views/v2/shortcode/_services_item_meta.php:97
+msgid "Several people in a row"
+msgstr "Mai multe persoane pe rând"
+
+#: views/v2/shortcode/_services_item_meta.php:95
+msgid "Choose the duration"
+msgstr "Alege durata"
+
+#: views/v2/shortcode/_services_item_meta.php:93
+msgid "Price depends on the assistant"
+msgstr "Prețul depinde de asistent"

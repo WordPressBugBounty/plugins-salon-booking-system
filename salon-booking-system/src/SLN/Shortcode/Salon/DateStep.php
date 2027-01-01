@@ -12,7 +12,13 @@ class SLN_Shortcode_Salon_DateStep extends SLN_Shortcode_Salon_Step
         $plugin = $this->getPlugin();
         $bb = $plugin->getBookingBuilder();
         $duration = $bb->getServices() ? \Salon\Util\Time::create($bb->getDuration()) : null;
-        $intervals = $plugin->getIntervals($bb->getDateTime(), $duration);
+        $dateTime = $bb->getDateTime();
+        if (!$bb->isTimeChosen()) {
+            // No time picked yet: start from midnight, so that the first available slot of the
+            // day is suggested and not the one closest to the current time.
+            $dateTime->setTime(0, 0);
+        }
+        $intervals = $plugin->getIntervals($dateTime, $duration);
         $date = $intervals->getSuggestedDate();
         $customerTimezone = $plugin->getSettings()->isDisplaySlotsCustomerTimezone() ? $bb->get('customer_timezone') : '';
         

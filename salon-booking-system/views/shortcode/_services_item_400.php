@@ -16,6 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
     <?php endif ?>
 <div class="sln-list__item__content">
         <h3 class="sln-steps-name sln-service-name sln-list__item__name"><?php echo esc_html($service->getName()); ?></h3>
+        <?php if (SLN_Helper_BookingFormV2::isEnabled()) { include SLN_Helper_BookingFormV2::partial('_services_item_meta'); } ?>
         <?php
             $string = $service->getContent();
             $incipit = explode("\n", wordwrap($string, 50));

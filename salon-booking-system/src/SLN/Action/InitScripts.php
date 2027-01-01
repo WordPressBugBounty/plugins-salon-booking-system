@@ -3,7 +3,7 @@
 
 class SLN_Action_InitScripts
 {
-    const ASSETS_VERSION = SLN_VERSION . '-20261214-cust-12';
+    const ASSETS_VERSION = SLN_VERSION . '-20261229-bfv2-31';
 	private static $isInclude = false;
 	private $isAdmin;
 	private $plugin;
@@ -66,6 +66,16 @@ class SLN_Action_InitScripts
 			true
 		);
 		wp_enqueue_script('salon', SLN_PLUGIN_URL . '/js/salon.js', array('jquery', 'salon-raty'), self::ASSETS_VERSION, true);
+		if (SLN_Helper_BookingFormV2::isEnabled()) {
+			wp_enqueue_script('salon-booking-form-v2', SLN_PLUGIN_URL . '/js/booking-form-v2.js', array('salon'), self::ASSETS_VERSION, true);
+			wp_localize_script('salon-booking-form-v2', 'slnBookingFormV2', array(
+				'morning'   => __('Morning', 'salon-booking-system'),
+				'afternoon' => __('Afternoon', 'salon-booking-system'),
+				'evening'   => __('Evening', 'salon-booking-system'),
+				/* translators: filter pill that shows the services of every category */
+				'all'       => __('All', 'salon-booking-system'),
+			));
+		}
 
 		// Enqueue discount JS alongside salon.js so it is available regardless of
 		// whether scripts are loaded via wp_enqueue_scripts or the late preloadEnqueueScript()
@@ -236,7 +246,7 @@ class SLN_Action_InitScripts
 		wp_localize_script('salon-checkout-fields', 'slnCheckoutFields', array(
 			// Booking data and the checkout's own fields: a custom field with one
 			// of these keys would overwrite them.
-			'reserved' => array('date', 'time', 'services', 'service', 'attendants', 'attendant', 'amount', 'deposit', 'status', 'duration', 'discounts', 'note', 'admin_note', 'tips', 'shop', 'lang', 'origin', 'fb_id', 'sms_prefix', 'password', 'password_confirm', 'no_user_account', 'services_resources', 'soap_notes'),
+			'reserved' => SLN_Enum_CheckoutFields::RESERVED_KEYS,
 			'guestOnly' => (bool) SLN_Plugin::getInstance()->getSettings()->get('enabled_force_guest_checkout'),
 			'types' => array(
 				'text' => __('Short text', 'salon-booking-system'),
@@ -491,6 +501,13 @@ class SLN_Action_InitScripts
 			}
 
 			wp_enqueue_style('sln-custom', $dir . '/sln-colors.css', array(), self::ASSETS_VERSION, 'all');
+		}
+		if (SLN_Helper_BookingFormV2::isEnabled()) {
+			// New booking form design: loaded last so it wins over salon.css and sln-colors.css.
+			wp_enqueue_style('salon-booking-form-v2', SLN_PLUGIN_URL . '/css/booking-form-v2.css', array('salon'), self::ASSETS_VERSION, 'all');
+			wp_style_add_data('salon-booking-form-v2', 'rtl', 'replace');
+			// add-on dialogs mounted on <body> (Smart Waitlist) read the form colors from here
+			wp_add_inline_style('salon-booking-form-v2', '.sbs-wl-modal{' . SLN_Helper_BookingFormV2::cssVariables() . '}');
 		}
 		self::enqueueSalonMyAccount();
 	}
